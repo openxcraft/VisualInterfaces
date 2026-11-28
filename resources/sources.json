@@ -1,6 +1,6 @@
 {
  "version": "0.1.0",
- "updated": "2026-11-23",
+ "updated": "2026-11-28",
  "sources": [
   {
    "title": "Design trends overview for 2026",
@@ -7787,14 +7787,6 @@
    "notes": "Operator check-in guide: self-service kiosks print boarding pass and bag tags after confirming the booking by reference or passport, the tag is attached to the luggage and the bag is taken to the bag drop-off area; staffed desks remain available for help."
   },
   {
-   "title": "EN 301 549 v4.1.1 is final: what changed and what it means",
-   "url": "https://www.deque.com/blog/en-301-549-v4-1-1-is-final-what-changed-what-it-means-and-what-you-should-do/",
-   "category": "patterns",
-   "type": "guidance",
-   "accessed": "2026-11-17",
-   "notes": "EN 301 549 v4.1.1 adopted 24 August 2026 and published 2 September 2026: web, document and software clauses move to WCAG 2.2 Level AA, six new criteria, clause 10.7 on user preferences, clause 12 rewritten, real-time communication widened to total conversation; Official Journal citation expected 22 January 2027."
-  },
-  {
    "title": "Modern Web Guidance 1.0: the web platform expertise your coding agent is missing",
    "url": "https://developer.chrome.com/blog/modern-web-guidance-v1",
    "category": "patterns",
@@ -9617,6 +9609,846 @@
    "type": "article",
    "accessed": "2026-11-23",
    "notes": "Scrolling time picker: hours and minutes chosen by vertical scroll, a compact form best placed inline with other content; the same scrolling field form selects measured units such as distance, weight or temperature; input and dial variants gain higher contrast and expressive shape and colour."
+  },
+  {
+   "title": "Sign in with prompts on a trusted phone",
+   "url": "https://support.google.com/accounts/answer/7026266?hl=ka",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-11-23",
+   "notes": "A sign-in from a new device sends a prompt to a signed-in phone giving the device, location and time of the attempt; tapping No blocks it. A number shown on the signing-in screen must be matched on the phone, and an expired prompt means the attempt ended; a prompt not started by the person means changing the password."
+  },
+  {
+   "title": "Change notification settings on a watch",
+   "url": "https://support.apple.com/en-jo/guide/watch/apd9b833c9f3/watchos",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-11-23",
+   "notes": "Tap to Show Full Notification stops the full notification appearing unless the wearer taps it; Show Summary When Locked shows only app name, icon and a brief headline while locked; Show Notifications on Wrist Down controls whether anything appears while the wrist is down."
+  },
+  {
+   "title": "Notifications on a watch",
+   "url": "https://support.apple.com/en-us/108369",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-11-23",
+   "notes": "Per-app notification choice mirrors the phone or is set per app; turning on Tap to Show Full Notification means a notification shows only a quick summary until tapped; turning off Show Summary When Locked hides summaries while locked."
+  },
+  {
+   "title": "Pet grooming software with multi-pet bookings",
+   "url": "https://www.vagaro.com/pro/pet-grooming-software",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-11-23",
+   "notes": "Book multiple pets for one client in a single booking, combine different grooming services, add buffers for drying or cleanup, and assign pets to different groomers where needed."
+  },
+  {
+   "title": "Dog grooming: pet cards, several dogs, report cards",
+   "url": "https://slotora.io/help-dog-grooming-pets-usa",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-11-23",
+   "notes": "Up to four dogs in one appointment, each timed and priced by its own row or size; owners add another pet from the booking page and the offered times cover all the dogs together; a report card with photos goes to the owner when the groom is done."
+  },
+  {
+   "title": "EN 301 549 v4.1.1 published",
+   "url": "https://nda.ie/news/en301549-published",
+   "category": "trends",
+   "type": "article",
+   "accessed": "2026-11-23",
+   "notes": "EN 301 549 v4.1.1 published 2 September 2026; citation in the Official Journal currently expected 16 December 2026; until then v3.2.1 (2021), built on WCAG 2.1, remains the version in force."
+  },
+  {
+   "title": "Booking an appointment online as a client",
+   "url": "https://support.massagebook.com/hc/en-us/articles/18572057152397-Booking-an-Appointment-Online-as-a-Client",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-11-23",
+   "notes": "Choose category, service and duration, add-ons, then a time and date beside an available staff member; review the reservation, accept the cancellation and prepayment policies, pay, and reach a confirmed page; online booking times out after 20 minutes."
+  },
+  {
+   "title": "Booking an in-office appointment through the search directory",
+   "url": "https://support.massagebook.com/hc/en-us/articles/18572077952909-How-Do-I-Book-an-In-Office-Appointment-Through-the-Search-Directory",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-11-23",
+   "notes": "Search by location and preferred time, open the business listing, choose service and duration, pick a time beside a staff member, accept the cancellation and prepayment policies, and pay by card, saved card, gift certificate, or at the time of service."
+  },
+  {
+   "title": "Appointment policies at a day spa",
+   "url": "https://www.serenityaugusta.com/appointment-policies",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-11-23",
+   "notes": "A 50 percent deposit is required to book, refundable up to 24 hours before the appointment; late arrivals get a 10-minute grace period, then the session is shortened and charged in full; intake forms must be completed before the appointment time."
+  },
+  {
+   "title": "Terms and booking policy at a nail spa",
+   "url": "https://wondernailslv.com/terms",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-11-23",
+   "notes": "An online request is not a booking until confirmed, usually by text, and the request status page shows where it stands; more than 15 minutes late may shorten the service, move it, or ask for a rebooking; no payment is taken online."
+  },
+  {
+   "title": "Battery video doorbell with live view and two-way talk",
+   "url": "https://www.harveynorman.co.uk/products/ring-battery-video-doorbell-venetian-bronze",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-11-23",
+   "notes": "HD live view with head-to-toe framing and two-way talk, real-time motion notifications, quick replies that answer the door when the person cannot, doorbell calls that cut through notification clutter, and person and package alerts with a subscription."
+  },
+  {
+   "title": "Wi-Fi video doorbell review: answer the door from anywhere",
+   "url": "https://thegadgetflow.com/blog/answer-your-front-door-anywhere-with-this-wi-fi-video-doorbell/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-23",
+   "notes": "1080p video with night vision and a wide-angle view, two-way talk to speak with visitors or delivery people, a motion sensor that sends real-time alerts, and recording of events outside the door."
+  },
+  {
+   "title": "Lock or erase a lost phone or computer",
+   "url": "https://support.google.com/accounts/answer/7177579?hl=en&ref_topic=7189123",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-11-23",
+   "notes": "Sign out of a lost phone, tablet or computer from the account device list, find a lost device, then change the account password and change saved passwords; a device that is found again can be signed in to once more."
+  },
+  {
+   "title": "Recover after replacing a lost device",
+   "url": "https://docs.pingidentity.com/pingoneaic/am-authentication/authn-mfa-using-lost.html",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-11-23",
+   "notes": "After a registered device is lost, sign in with a saved single-use recovery code, delete the lost device from the profile, and register the new device; without saved codes, an administrator removes the device instead."
+  },
+  {
+   "title": "What to do if your phone is lost or stolen",
+   "url": "https://www.asurion.com/connect/tech-tips/what-to-do-when-your-phone-is-lost-or-stolen/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-23",
+   "notes": "Ring the phone remotely, locate it with the built-in finding service, activate Lost Mode or Mark as lost to lock it and show a message, and erase it only as a last resort; keep the device on the account so the activation lock holds."
+  },
+  {
+   "title": "Student portal UX: what universities get wrong",
+   "url": "https://williamalexander.co/articles/student-portal-ux-universities/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-24",
+   "notes": "Portals organised around administrative offices instead of student tasks; fragmented sign-in across portal, mail, learning system and library; desktop-first design while most use is on a phone; information overload from every link and announcement at once."
+  },
+  {
+   "title": "Student portal best practices",
+   "url": "https://www.squiz.net/blog/student-portal-best-practices",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-24",
+   "notes": "A slim alert banner for urgent information at the top; identity panel confirming the student is in the right account with quick links; calendar and timeline at the side; modular panels for grades, fees, courses and deadlines; enrolled courses manageable in place."
+  },
+  {
+   "title": "SEU Student: registration week, without the queue",
+   "url": "https://www.khomeriki.design/work/seu-student/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-24",
+   "notes": "The credit budget sits fixed in the header on every tab during registration; eligibility is stated beside each course row; every selection resolves to a visible state; one table seen through filters covers programme, free credits, concentration, history and exchanges."
+  },
+  {
+   "title": "Digital Utdanningsportal: one portal for student administration",
+   "url": "https://www.ilyag.no/projects/digital-utdanningsportal",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-24",
+   "notes": "Navigation restructured around student tasks rather than institutions; semester registration as a wizard with a progress indicator, verb-led step titles, sticky navigation and inline validation; a single sign-on replacing a separate login per system."
+  },
+  {
+   "title": "What are user profiles on OTT platforms?",
+   "url": "https://www.enveu.com/glossary/user-profiles",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-24",
+   "notes": "Each profile keeps independent watch history, continue watching, recommendations, language and parental controls; profile count is typically limited by subscription tier to two to five; kids profiles offer restricted content and a simplified interface; PIN protection prevents switching to adult profiles."
+  },
+  {
+   "title": "IPTV app with profiles and parental controls",
+   "url": "https://neverlag.app/iptv-profiles-parental-controls/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-24",
+   "notes": "A child profile sees only the channels, movies and series explicitly allowed, with new groups staying hidden until allowed; a PIN protects profile switching and settings; a 'Who is watching?' picker appears on launch with more than one profile."
+  },
+  {
+   "title": "Streaming and consoles: the family fortress",
+   "url": "https://www.familyfortressbook.com/streaming/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-24",
+   "notes": "Kid profiles pinned to a maturity tier, adult profiles locked behind a PIN, and profile creation restricted where the service allows it; per-service steps for setting maturity ceilings, profile lock PINs, junior modes and kid-proof exits."
+  },
+  {
+   "title": "How school meal ordering works",
+   "url": "https://www.lunchmanage.ie/how-it-works.html",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-24",
+   "notes": "Allergens are set by parents once on the child's account and checked automatically on every future order; each school has its own ordering cut-off, cancellation window and closure calendar; confirmed orders become a production list and printed labels per meal."
+  },
+  {
+   "title": "School lunch ordering system: how a K-12 meal program actually runs",
+   "url": "https://www.app8solutions.com/blog/school-lunch-ordering-system",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-24",
+   "notes": "Families order ahead from a calendar view starting with the student, with one parent account covering all children; allergen and diet filters carry through every order to the kitchen and the reports; rolling orders and credit balances sit behind the family view."
+  },
+  {
+   "title": "Rafters: one connected system for school meals",
+   "url": "https://www.elevateengineinc.com/case-studies/rafters-food-services",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-24",
+   "notes": "Parents set a recurring weekly lunch preference per child and the system generates and charges the orders automatically; allergen-aware menus filter unsafe items before they can be ordered; the app checks that the credit balance covers the order before allowing credit payment."
+  },
+  {
+   "title": "School lunch ordering and meal payment software",
+   "url": "https://nutrilinktechnologies.com/products/my-meal-ordering/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-24",
+   "notes": "Parents order in a week or month view for all students on the account at once and see purchased meals per student in a calendar view; order deadlines can be set daily, weekly or monthly; administrators receive a pick ticket with quantities per item for the date range."
+  },
+  {
+   "title": "What YouTube's Navigation Redesign Teaches Us About Changing Habits",
+   "url": "https://www.uxmatters.com/mt/archives/2026/11/what-youtubes-navigation-redesign-teaches-us-about-changing-habits.php",
+   "category": "layouts",
+   "type": "article",
+   "accessed": "2026-11-24",
+   "notes": "Moving a primary feed off the bottom bar into a top tab adds a step to reach it; the change rolled out gradually and drew complaints from people who could no longer find it at a glance."
+  },
+  {
+   "title": "ChatGPT Moved Projects Under “Explore.” Some Users Thought Their Work Was Gone.",
+   "url": "https://medium.com/design-bootcamp/chatgpt-moved-projects-under-explore-some-users-thought-their-work-was-gone-5c6b3f27c723",
+   "category": "layouts",
+   "type": "article",
+   "accessed": "2026-11-24",
+   "notes": "A bottom tab bar with pinned shortcuts for frequent tools; moving a daily-used destination under a nested menu hid it and left people unsure where it had gone."
+  },
+  {
+   "title": "Building Trust: UX Research Insights on University Admissions Websites",
+   "url": "https://blog.moldstud.com/articles/p-building-trust-ux-research-insights-on-university-admissions-websites",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-25",
+   "notes": "Intuitive navigation with clear labels, comprehensive FAQs, distinct calls to action, mobile responsiveness, and trust signals such as accreditation marks and readable type."
+  },
+  {
+   "title": "Key Insights from UX Research on Improving University Admissions Experience",
+   "url": "https://blog.moldstud.com/articles/p-key-findings-from-ux-research-on-university-admissions",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-25",
+   "notes": "Streamline the application process with user-friendly forms limited to essential fields; map the flow to find bottlenecks; keep applicants informed at each stage with automated status updates."
+  },
+  {
+   "title": "Application Process Optimization: Removing Friction to Increase Application Completion Rates",
+   "url": "https://resources.rework.com/libraries/higher-education-growth/application-process-optimization",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-25",
+   "notes": "Balance information needs against applicant burden; over 40 percent of applications start on mobile and many finish on desktop; document confusion, fee friction, and unclear instructions stop applications; one state-system form can serve several campuses."
+  },
+  {
+   "title": "The Admission Page Checklist: What Students Actually Look For",
+   "url": "https://thrivemattic.com/blog/the-admission-page-checklist-what-students-actually-look-for/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-25",
+   "notes": "A read of 187 university admission pages: treat the admission page as a hub holding canonical fees, deadlines, eligibility, and the application link, with each reachable within two clicks; fragmented pages with conflicting numbers leak applications."
+  },
+  {
+   "title": "Reservation and Waitlist Flows That Finish on a Phone",
+   "url": "https://www.eaterywebstudio.com/blog/reservation-and-waitlist-flows-that-finish-on-a-phone",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-25",
+   "notes": "Keep the reservation entry point in the same fixed position on every page; embed the booking step in the page rather than bouncing to an outbound link; fully booked is a design state offering a waitlist, nearby times, and the walk-in policy in the same view."
+  },
+  {
+   "title": "Design a Restaurant Reservation System",
+   "url": "https://uiready.dev/system-design/restaurant-reservation-system",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-25",
+   "notes": "Shown times are candidates until the service confirms a compatible table for the full seating and cleanup window; only a returned reservation ID means the booking is complete; a waitlist offer is a limited chance to claim capacity, never silently a booking."
+  },
+  {
+   "title": "A Restaurant Reservation Page That Actually Fills Tables",
+   "url": "https://blog.forge-web-studio.com/blog/restaurant-reservation-page",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-25",
+   "notes": "Ask only for details staff use that night: name, contact, party size, date, time, seating preference, and special requests; confirm on screen and by message at once; send a reminder 24 to 48 hours ahead; give a direct modify-or-cancel link."
+  },
+  {
+   "title": "How To Increase Restaurant Reservations Directly From The Website",
+   "url": "https://curated.spot/en/blog/revenue/reservation-conversion/restaurant-website-reservations/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-25",
+   "notes": "Remove uncertainty at every step: a visible reservation action, real availability, only necessary details, and immediate confirmation; audit the journey on a real phone starting from the most common landing page, not the booking page."
+  },
+  {
+   "title": "Auto Insurance Quote Flow, Conversational UX Case Study",
+   "url": "https://miguelclavel.com/work/auto-insurance-conversational-flow",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-25",
+   "notes": "A 30-question quote rebuilt as one question at a time in five named stages, easy questions first and personal ones last, with a stated reason for each sensitive question; answers by tapping, editable in place."
+  },
+  {
+   "title": "Car Insurance Quote Redesign Concept",
+   "url": "https://aaditha.com/turners",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-25",
+   "notes": "One dense form became a four-step quote with inputs per page cut from seven to three; a docs-needed checklist up front, save and resume by message, and plain-words premium details beside each option."
+  },
+  {
+   "title": "Liberty Mutual: Auto Insurance Quote Redesign",
+   "url": "https://www.smileux.com/featured_item/liberty-mutual-auto-quote/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-25",
+   "notes": "Quote split into four wizard stages with a side space explaining why each question is asked and where to find details such as the vehicle number; cover limits explained against the legal minimum and typical cover."
+  },
+  {
+   "title": "Digital Quote & Onboarding",
+   "url": "https://www.acapp.ca/projects/all-risks-quote",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-25",
+   "notes": "The original five-step quote hid its length and offered no review of answers; the redesign adds a journey preview, even steps, a review of all answers before submitting, and stated next steps after submitting."
+  },
+  {
+   "title": "User perceptions of deceptive in-vehicle infotainment user interfaces",
+   "url": "https://arxiv.org/abs/2611.25195",
+   "category": "layouts",
+   "type": "research",
+   "accessed": "2026-11-25",
+   "notes": "Accepted to NDSS 2027; audit of four Android Automotive OS emulators documenting 17 deceptive-pattern types across 65 observations, with user studies showing subtler patterns are less likely to trigger suspicion and that implementation choices change how a pattern is perceived; privacy and consent decisions are increasingly mediated through infotainment software."
+  },
+  {
+   "title": "Reinventing Airport Check-in",
+   "url": "http://eringkingsley.com/airport.html",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-26",
+   "notes": "Cognizant-sponsored airport check-in research: bag-drop and wayfinding concepts from five airport visits, single and multi-bag kiosk forms, tested with participants in a recreated floor plan."
+  },
+  {
+   "title": "Turkish Airlines Self Bag Drop Kiosk",
+   "url": "https://www.damlaatmaca.com/selfbagdropoffkiosk",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-26",
+   "notes": "Self bag drop kiosk for a new airport: minimal time at the device, kiosk proceeds by itself unless language is changed or baggage exceeds allowance, low cognitive load for novice users."
+  },
+  {
+   "title": "Redesigning the Airport",
+   "url": "https://www.elena-zubowicz.com/redesigning-the-airport",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-26",
+   "notes": "Airline lobby self-service ecosystem: bag tag kiosk attract screen redirecting guests from tapping to scanning, legibility at 5 feet, multilingual UI, first-time versus repeat guest education, testing across six airports."
+  },
+  {
+   "title": "Building an Effortless Airport Baggage Drop Solution",
+   "url": "https://www.frog.co/work/daifuku-airport-technologies-building-an-effortless-airport-baggage-drop",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-26",
+   "notes": "Self-service bag drop redesign: machine and interface as one seamless experience, animation as the guide through the flow, attention directed by dimming and brightening the screen."
+  },
+  {
+   "title": "Home Network Setup: Step-by-Step Guide",
+   "url": "https://www.morhafsh.com/blog/the-ultimate-guide-to-home-network-setup/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-26",
+   "notes": "Step-by-step home network setup: change default administrator credentials immediately, unique network name and strong password, WPA3 where devices support it, placement before buying more equipment."
+  },
+  {
+   "title": "Belkin router out-of-box and setup",
+   "url": "https://jonplummer.com/portfolio/belkin-router-out-of-box/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-26",
+   "notes": "Practitioner out-of-box study with in-home testing: setup runs through box, printed guide, and software as one flow; identify customer equipment for the person rather than asking them to name it; cables pre-connected where possible."
+  },
+  {
+   "title": "Beginner's Guide: Setting Up a Home Network",
+   "url": "https://techquantus.com/beginners-guide-setting-up-a-home-network/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-26",
+   "notes": "Home network setup: central elevated router placement, change default passwords, separate guest network with expiry, document dead zones with a Wi-Fi analyser before upgrading."
+  },
+  {
+   "title": "Home network setup guide: router setup and Wi-Fi optimization tips",
+   "url": "https://www.exitlag.com/blog/how-to-setup-and-optimize-your-home-network/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-26",
+   "notes": "Router setup in one order: plan, connect, secure, then optimise; map usage and device count before choosing or placing equipment; stable connection in most-used rooms with minimal dead zones."
+  },
+  {
+   "title": "ScottishPower - Your Energy",
+   "url": "https://play.google.com/store/apps/details?id=uk.co.scottishpower&hl=en",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-26",
+   "notes": "Energy supplier app listing: tariff change, direct debit manager, meter reading entry, usage and bill graphs, account features organised by category on a personalised home screen."
+  },
+  {
+   "title": "EDF",
+   "url": "https://play.google.com/store/apps/details?id=com.edf.mobile",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-26",
+   "notes": "Energy supplier app listing: meter reading entry with a built-in torch, tariff compare and change in a few taps, three-click bill payment, direct debit manager, 30-minute usage breakdowns, pay-as-you-go top-up with auto top-ups, multiple properties."
+  },
+  {
+   "title": "Posterity - Estate Planning Platform",
+   "url": "https://www.agportfolio.com/posterity",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-26",
+   "notes": "Will-creation design case study: start from topic pages and make progress without creating an account, goals with estimates and status, sign-in only when saving progress or generating documents."
+  },
+  {
+   "title": "FeedingBird - guided will-creation app for estate planning",
+   "url": "https://www.couwed.us/case-studies/feedingbird",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-26",
+   "notes": "Guided will-creation case study: one question at a time in plain language, a Flightpath showing progress per section, a Smart Checklist catching skipped questions, 16-24pt type and 44px+ targets."
+  },
+  {
+   "title": "Trust & Will's thoughtful and informative approach to document creation",
+   "url": "https://goodux.appcues.com/blog/trust-will-onboarding",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-26",
+   "notes": "Will-creation UX review: mistakes allowed with answers saved and editable, one question per page, explanations above each field, progress bar and a completed-section checklist, help on every page."
+  },
+  {
+   "title": "Kaleidoscope - Estate Planning",
+   "url": "https://www.caitlin-harris.com/projects/kaleidoscope-j9tl8",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-26",
+   "notes": "Estate planning onboarding case study: education woven into the flow, will-building checklist, document upload by category, add team members and preview the document before finishing."
+  },
+  {
+   "title": "When AI becomes a friend: UNICEF recommendations for business on AI chatbots and companions",
+   "url": "https://www.unicef.org/media/181136/file/UNICEF-When-AI-becomes-friend-Business-recommendations-2026.pdf",
+   "category": "trends",
+   "type": "research",
+   "accessed": "2026-11-26",
+   "notes": "UNICEF recommendations for business on AI chatbots and companions (May 2026): test risks to children's safety, privacy, autonomy, and mental well-being; tier products by risk and apply stricter safeguards to high-risk companion functionality."
+  },
+  {
+   "title": "Safety by design (Art. 8-25) - KIDS Act",
+   "url": "https://digitalhorizon.hannessnellman.com/digital-service-package/kids-act/chapter-iii-safety-by-design-art-8-25/?art=6",
+   "category": "trends",
+   "type": "article",
+   "accessed": "2026-11-26",
+   "notes": "KIDS Act Article 14 obligations for AI companions and general conversational chatbots: no addictive designs simulating interpersonal relations that create emotional dependencies, safe settings by default with no use of a minor's prior interactions, guardian-controlled access below age 13, pre-deployment evaluation and post-market monitoring, no automatic activation in social, video, or game services."
+  },
+  {
+   "title": "HB 1782: AI Companion Systems; Conversational AI Services; Minors; Regulation",
+   "url": "https://civilbeat.digitaldemocracy.org/bills/hi_20250hb1782",
+   "category": "trends",
+   "type": "article",
+   "accessed": "2026-11-26",
+   "notes": "Hawaii bill on AI companion systems and minors: findings on simulated human emotions and emotional dependency, manipulative design features such as gamification and emotional reinforcement, minors misled into believing they interact with a human, and crisis-signal handling beyond a system's intended purpose."
+  },
+  {
+   "title": "Fintech UX best practices for 2026: trust, fees, access",
+   "url": "https://wsa.design/news/top-10-fintech-ux-design-best-practices-for-2026",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-26",
+   "notes": "Transfer cost disclosure before confirmation: send and receive amounts, fee line items, exchange rate with timestamp, arrival estimate, and total fees on the confirmation screen; progressive identity checks with a stated purpose per step; transaction states that explain every state and next action."
+  },
+  {
+   "title": "UI/UX Design for Realwill - A Streamlined Will Creation Application",
+   "url": "https://emergedigital.co/portfolio/realwill-will-creation-application-ui-ux-design/",
+   "category": "patterns",
+   "type": "case study",
+   "accessed": "2026-11-27",
+   "notes": "Guided step-by-step will creation in plain language, with progress indicators, trust signals, and a calm minimal presentation; convergent with the Posterity, FeedingBird, and Kaleidoscope case studies on starting without an account, one question at a time, a visible checklist, and skipped-question recovery."
+  },
+  {
+   "title": "BBBY Registry Redesign (2022)",
+   "url": "https://beckydrexler.com/project/bbby-registry-app",
+   "category": "patterns",
+   "type": "case study",
+   "accessed": "2026-11-27",
+   "notes": "Registry creation simplified by reducing redundancy and adding focus; abandonment before the event date traced to a hard creation flow; convergent with the wishlist guide and the registry-planning case study on reserve-or-claim states and a single shareable link."
+  },
+  {
+   "title": "Cart Reservation for E-commerce: Complete Guide (2025)",
+   "url": "https://www.getattribute.com/blog/cart-reservation-ecommerce-complete-guide",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-27",
+   "notes": "Temporary inventory holds with visible or invisible timers; reservation at product, variant, or quantity level; 8-30 minute windows by product type; show the timer only where the hold is genuine."
+  },
+  {
+   "title": "Shopify Cart Reservation Timer: What It Actually Reserves (2026)",
+   "url": "https://www.applass.com/blog/shopify-cart-reservation-timer",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-27",
+   "notes": "A front-end countdown does not hold inventory unless the platform holds it; word the timer for what the system actually does - 'cart expires in' rather than 'reserved for' - and 10-30 minutes with 15 the most common default."
+  },
+  {
+   "title": "How Long Should Cart Reservations Last?",
+   "url": "https://www.getattribute.com/blog/how-long-should-cart-reservations-last",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-27",
+   "notes": "Reservation windows of roughly two to three times the average checkout duration, segmented by price and inventory level; timer visibility and wording matter more than the exact duration."
+  },
+  {
+   "title": "Home Services App Design: Home Screen Before and After",
+   "url": "https://brainy.ink/paper/home-services-app-design",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-27",
+   "notes": "One plain question first ('What needs fixing'), the offer reduced to one line, three categories with a More, and each professional shown with name, one rating line, next opening, and one Book control."
+  },
+  {
+   "title": "Build an On-Demand Services App: Cleaning & Repairs Guide",
+   "url": "https://koder.ai/blog/build-on-demand-services-mobile-app-cleaning-repairs",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-27",
+   "notes": "Booking blocks of service selection, address, time slots, and job details, in a request, confirm, complete, pay, review loop; common complaints are late arrivals, unclear pricing, weak support, and inconsistent quality."
+  },
+  {
+   "title": "Urban Company Booking Drop-offs",
+   "url": "https://harini-design-urbancompany.netlify.app/full",
+   "category": "patterns",
+   "type": "case study",
+   "accessed": "2026-11-27",
+   "notes": "Drop-off at the package step traced to choosing a package before the home is understood; the fix recommends only after learning the home, and states what each choice includes and how it changes the price."
+  },
+  {
+   "title": "UX Design in Home Services App: The High-Converting Blueprint",
+   "url": "https://www.developers.dev/tech-talk/ux-design-in-home-services-app.html",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-27",
+   "notes": "Three-to-four-step booking, a two-sided customer and provider experience, real-time updates, and transparent pricing as the conversion and retention core."
+  },
+  {
+   "title": "How to take adoption applications online for your rescue",
+   "url": "https://secondtail.com/help/adoption-applications-online",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Apply from the animal's page with the shelter's own questions; review applications in one place; schedule a meet and greet in person, by video, or by phone; approve and send a checkout link, or decline with a kind email; one approved adopter per animal; move an application to another animal with the answers kept; trial adoption with an end date and reminders."
+  },
+  {
+   "title": "Apply to adopt or foster",
+   "url": "https://docs.vivetra.vet/portal/shelter-apply-to-adopt-or-foster/",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-11-28",
+   "notes": "Application statuses submitted, under review, approved, declined, and withdrawn; required questions marked, with the count of unanswered questions kept; answers readable again after sending; contract and fee after approval; foster to adopt from the placements page."
+  },
+  {
+   "title": "Pet adoption application",
+   "url": "https://fillio.so/templates/pet-adoption-application",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Eight questions are enough for a first read, with deeper questions saved for the meet and greet; conditional questions, landlord approval asked of renters only; reply to every applicant including declines, with a suggestion of another pet; private notes kept on each application; fee stated in the intro."
+  },
+  {
+   "title": "Adoption Process + Application — Baltimore Animal Rescue and Care Shelter (BARCS)",
+   "url": "https://www.barcs.org/adoption-process-application",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Pre-fill the application online to save time at the shelter; the application is processed after meeting the animal; an adoption class follows approval; animals ready to go can often go home the same day."
+  },
+  {
+   "title": "Applying Online",
+   "url": "https://hart90.org/Applications/Applications.aspx",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Apply from the animal's details page; name several animals of interest in one application; a printed and emailed copy after submitting; bring the application to the adoption event."
+  },
+  {
+   "title": "ScallyTuck — Smart School Tuckshop & Canteen Platform",
+   "url": "https://scallytuck.com/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Pre-order breakfast, break snacks, lunch, and after-school meals days or weeks ahead, with configurable cut-off and collection windows per school; parent-controlled wallets; instant notifications after every purchase; menus, prices, and schedules per school."
+  },
+  {
+   "title": "SchoolLunch",
+   "url": "https://lunch.school/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Families order and pay ahead for each child from a phone; a visible order deadline; cancel before ordering closes with the money back to the card; children and classes saved; one checkout for the whole week; a receipt naming who has what and when; calendar sync."
+  },
+  {
+   "title": "School Lunch Ordering Made Simple",
+   "url": "https://hotlunchpro.com/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Weekly ordering with cutoff times; kitchen and classroom reports; multi-student support in one account; sick-day cancellations with automatic account credit; automated reminders when new menus are available."
+  },
+  {
+   "title": "FoodDays school lunch ordering",
+   "url": "https://hwmountz.myfooddays.com/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Order period and menu set by the school; change the order until the close of the ordering period; email reminders for ordering and payment; orders downloadable to a calendar; children may choose their own food; the account can be pre-loaded to cover further orders."
+  },
+  {
+   "title": "Online Services – Arkansas Department of Finance and Administration",
+   "url": "https://www.dfa.arkansas.gov/online-services/?_sft_service-category=motor-vehicle",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Renew car tags online, update the mailing address, pay fees, and set up reminders in one place; register a vehicle and pay sales tax online; the annual vehicle assessment window is stated."
+  },
+  {
+   "title": "Rapid Renewal | Vehicle & Trailer Registration Renewal Service",
+   "url": "https://apps1.web.maine.gov/online/bmv/rapid-renewal/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Renew a current registration online by paying local excise tax, the state registration fee, and a small service fee; in-person renewal where the registration expired more than seven months ago or expires more than two months ahead; current registration, insurance card, and mileage needed."
+  },
+  {
+   "title": "How do I pay my vehicle's tax online?",
+   "url": "https://parivahan.gov.in/en/node/141",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Pay vehicle tax online by registration number, with chassis-number validation and a one-time code to the registered mobile; insurance details updated before the fee panel; receipt generated at once."
+  },
+  {
+   "title": "American Water Shares Convenient Ways for Customers to Pay their Water Bill",
+   "url": "https://markets.financialcontent.com/pennwell.waterworld/article/bizwire-2024-2-6-american-water-shares-convenient-ways-for-customers-to-pay-their-water-bill",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Five payment options including automatic payment and online one-time payment; budget billing for predictable monthly payments; paperless billing with an email stating the amount due, the due date, and a link; up to 36 months of past bills; third-party notification for a relative or trustee."
+  },
+  {
+   "title": "City of Bloomington Utilities To Launch Utility Access Customer Portal",
+   "url": "https://www.bloomington.in.gov/news/2025/07/07/6300",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Customer portal with 24/7 account access; multiple accounts under one email address; automatic payment enrolment; paperless billing; usage tracking over time; secure payments."
+  },
+  {
+   "title": "New water e-billing is just around the corner",
+   "url": "https://www.phila.gov/2019-09-19-new-water-e-billing-is-just-around-the-corner/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Free automatic payment from a checking or savings account; account history up to 13 months; due-date email notifications; account creation needs a nine-digit water access code from the paper bill and a postcode; free one-time payments by e-check."
+  },
+  {
+   "title": "The Utility Biller — Modern Water Billing Software for Your System",
+   "url": "https://www.theutilitybiller.com/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Customer self-service portal to view bills and pay online by card, debit, or bank transfer; paperless signup; usage trend charts; multiple accounts linked; due-date reminders; delinquency rules with automated late fees and shutoff notices on a clear timeline."
+  },
+  {
+   "title": "Water Billing Software for Water Associations",
+   "url": "https://onlinewaterbill.com/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Customer portal with balance, usage, and pay from a phone or computer; card and bank-transfer payments; due-date reminders and bulk email and messages; delinquency reports; meter-reading routes with position tracking and offline maps."
+  },
+  {
+   "title": "Applicant Portal for Colleges | CampusIRIS",
+   "url": "https://www.campusiris.com/admissions/applicant-portal",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Self-service applicant account with verified email or mobile credentials; save-and-resume application progress; step-by-step categorized forms; milestone-based status tracking from under review to offered; a document vault for certificates; integrated fee payment."
+  },
+  {
+   "title": "Apply to Al-Mamoun University",
+   "url": "https://www.almamonuc.edu.iq/admissions?locale=en",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Applications electronic through a central platform, with dates set by the ministry; profile, ordered programme choices, and result tracking in one place; confirmation within a stated period; documents verified in person after nomination; login details never shared."
+  },
+  {
+   "title": "In-Home Care Provider Management Software | GullySystem",
+   "url": "https://www.gullysystem.com/product/in-home-care-provider-management-software",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Referrals, care plans, caregiver rosters, visits, and billing in one system; coordinators match caregivers by skills, language, and distance, with a second caregiver where a hoist needs two; the weekly roster is published to each caregiver's phone; check in and out from a phone, with hours feeding pay and billing; a family portal for upcoming visits."
+  },
+  {
+   "title": "Nourish Empower | Care Rostering Software | Nourish Care",
+   "url": "https://nourishcare.com/product/empower/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Drag-and-drop rostering with travel times and recommended matches by skills, availability, and client preferences; electronic call monitoring with real-time alerts where a carer has not checked in; time-off management in the app; invoices and timesheets generated from recorded times."
+  },
+  {
+   "title": "Home Care Rostering Software & App | Get My Roster",
+   "url": "https://www.getmyroster.com/industry/inhomecare",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "One shift per visit, so carers see exactly where they are going and when; service regions as locations; availability and leave set in the app; uncovered visits offered to every eligible carer by email and app notification; clock in and out from the app with position recorded; certificates and checks with expiry dates held on every plan."
+  },
+  {
+   "title": "Prepare your app for the resizability and orientation changes in Android 17",
+   "url": "https://developer.android.com/blog/posts/prepare-your-app-for-the-resizability-and-orientation-changes-in-android-17",
+   "category": "trends",
+   "type": "documentation",
+   "accessed": "2026-11-28",
+   "notes": "Android 17 removes the developer opt-out for orientation and resizability restrictions on large-screen devices (smallest width 600dp and up); apps targeting API level 37 must support landscape and portrait layouts across the full range of aspect ratios, with no pillarboxing; games exempt; users keep control through aspect-ratio settings."
+  },
+  {
+   "title": "Restrictions on orientation and resizability are ignored",
+   "url": "https://developer.android.com/about/versions/17/changes/ff-restrictions-ignored",
+   "category": "trends",
+   "type": "documentation",
+   "accessed": "2026-11-28",
+   "notes": "For apps targeting Android 17 (API level 37) or higher, orientation, resizability, and aspect-ratio restrictions no longer apply on displays whose smallest width is greater than 600dp; the app fills the entire display window regardless of aspect ratio or preferred orientation; games, user opt-in to the app's default behaviour, and screens below sw600dp are excepted."
+  },
+  {
+   "title": "Common-use self bag drop",
+   "url": "https://cuss-solutions.com/self-bag-drop.html",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Self bag drop on shared equipment: the passenger identifies themselves and their booking, the bag is weighed and measured, a tag is applied, the bag is accepted onto the belt, and a baggage message goes downstream; the CUSS standard covers self-service baggage drop-off and Recommended Practice 1741 standardises the data exchange; one-step and two-step deployments compared by hall geometry, peak-hour profile, and transfer share."
+  },
+  {
+   "title": "Top 5 Tips: Bag Drop",
+   "url": "https://www.sita.aero/globalassets/docs/guides/sita-smart-path-bag-drop-top-5-tips.pdf",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Design the bag drop area to remove the biggest bottleneck; one-step drop (weigh, tag, send in one place) against two-step (tag first, then weigh and induct); ergonomics such as a low-profile loading conveyor and side-loading; fast and accurate tag reading, intrusion and bag-hygiene detection, and streamlined dimensioning."
+  },
+  {
+   "title": "Meal Kit UX Research",
+   "url": "https://baymard.com/research/meal-kits",
+   "category": "patterns",
+   "type": "research",
+   "accessed": "2026-11-28",
+   "notes": "Research-institute meal kit study: 270+ guidelines, 3,000+ performance scores and 2,200+ examples across leading meal kit services; connects the subscription explanation with plan choice, recipe browsing, quizzes, signup and account use."
+  },
+  {
+   "title": "3 High-Level UX Takeaways from 950+ Hours of Testing Leading Meal Kits Sites",
+   "url": "https://baymard.com/research-articles/meal-kits-launch",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-28",
+   "notes": "Account walls saved for the last possible moment; the primary call to action must not lead to a page requesting user information; meal kit sites need the same basic information and functionality as general e-commerce sites. 950+ hours of testing, 128 sessions, six leading services, 1,000+ usability issues, 350+ guidelines."
+  },
+  {
+   "title": "Council Tax",
+   "url": "https://www.gov.uk/regional-and-local-government/local-government-council-tax",
+   "category": "patterns",
+   "type": "guidance",
+   "accessed": "2026-11-28",
+   "notes": "Central-government council tax hub: check the tax band, pay the bill, apply for a reduction on a low income, apply for a discount, and how the bill is worked out."
+  },
+  {
+   "title": "Manage your Council Tax account online",
+   "url": "https://www.hastings.gov.uk/council-tax/citizen-access/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Online council tax account: check bills and payments, set up or change a direct debit, apply for a discount or report lost eligibility, check banding charges, with downtime notices published when the system is offline."
+  },
+  {
+   "title": "Ohme App, Smart EV Charging Control",
+   "url": "https://ohme-ev.com/ohme-app/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Charger app: set a target charge and a ready-by time, add a price cap so charging happens at the cheapest tariff rates, repeat routines, manage multiple vehicles, charging history with cost estimates, remote lock, one-tap maximum charge."
+  },
+  {
+   "title": "ev.energy: Smart EV Charging",
+   "url": "https://play.google.com/store/apps/details?id=energy.ev.app&hl=en_IN",
+   "category": "patterns",
+   "type": "listing",
+   "accessed": "2026-11-28",
+   "notes": "Smart-charging app: plug in and set the ready time, charging shifts to off-peak hours automatically, solar charging from self-generated power, cost and carbon tracking, one-tap boost override, rewards for smart charging."
+  },
+  {
+   "title": "SmartCharge.AI App",
+   "url": "https://apps.apple.com/us/app/smartcharge-ai/id6755981617",
+   "category": "patterns",
+   "type": "listing",
+   "accessed": "2026-11-28",
+   "notes": "Smart-charging app: state when the vehicle must be ready and the minimum required range, charging scheduled around off-peak periods, notifications about upcoming sessions, coordination between multiple vehicles in one home."
+  },
+  {
+   "title": "Smart EV Charging App",
+   "url": "https://evcharge.mobi/for-drivers",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Charger platform driver app: start or schedule charging, price-aware smart charging windows, automatic charging to a ready-by time, session history with energy, timing and cost."
+  },
+  {
+   "title": "Agentic interface patterns for 2026",
+   "url": "https://zylos.ai/research/2026-05-28-agentic-ux-frontend-design-patterns-ai-agents/",
+   "category": "trends",
+   "type": "article",
+   "accessed": "2026-11-28",
+   "notes": "Agent-user event stream protocol, declarative surface descriptions, server-supplied interfaces in the conversation, approval checkpoints, step-level intervention, and live tool-call visibility."
+  },
+  {
+   "title": "Release V6.0.0",
+   "url": "https://ix.siemens.io/blog/2026/11/25/release-6",
+   "category": "resources",
+   "type": "article",
+   "accessed": "2026-11-28",
+   "notes": "Industrial design system release notes: new List and Info page components, shared design-language tokens, unified status names, colours and icons, and a square information icon so status is not carried by colour alone."
+  },
+  {
+   "title": "This Week in ArtisanPack UI: Nov. 20, 2026",
+   "url": "https://artisanpackui.dev/blog/this-week-in-artisanpack-ui-nov-20-2026",
+   "category": "resources",
+   "type": "article",
+   "accessed": "2026-11-28",
+   "notes": "Design system 1.0 release notes: shared foundation across Livewire, React and Vue libraries, tokens rebuilt on the W3C Design Tokens format, and upgrade tools for the breaking changes in each companion major release."
   }
  ]
 }

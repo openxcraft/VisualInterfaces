@@ -7,6 +7,211 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Resources: new ArtisanPack UI entry in
+  `resources/libraries.md` — a design-system line (1.0, November
+  2026) shared by three component libraries, with one markup, one
+  API, and one set of styles, and tokens rebuilt on the W3C Design
+  Tokens format. 1 new source record (1306 total).
+
+- Resources: new Industrial Experience entry in
+  `resources/libraries.md` — an industrial design-system line
+  (v6.0.0, November 2026) adding List and Info page components and a
+  shared status vocabulary whose square information icon keeps status
+  readable without relying on colour alone. 1 new source record
+  (1305 total).
+
+- Trends: new "Agent–user event stream" section in
+  `trends/2026/agentic-ux.md` — one ordered stream of structured
+  events between the agent and the watching surface, rendered by the
+  host as steps, progress, and approval requests, with the AG-UI
+  protocol named as one open implementation; distinct from
+  agent-described screens, which describe a surface for the host to
+  draw, and from server-supplied interfaces, where the server draws
+  the surface itself. 1 new source record (1304 total).
+
+- Roadmap: three new improvement actions added (489 meal kit
+  delivery subscription, 490 council tax payment and discount
+  application, 491 home EV charger scheduling), ordered by coverage
+  impact, each a genuine gap with its source position stated; the
+  meal kit action rests on a research-institute study (950+ hours
+  of testing, 128 sessions across six leading services, 350+
+  guidelines), the council tax action on central-government tax
+  pages and five council service pages with convergent rules, and
+  the EV charger action on five vendor and app pages with
+  convergent rules. Implementation of the new actions is left to
+  the deep cycle. Coverage matrix unchanged (all three name gaps
+  already listed; 506 pattern rows; Full 517; Gap 62). 8 new source
+  records (1303 total).
+
+- Roadmap: eight duplicate pattern-row actions merged into their keeper
+  actions this review (328 school lunch ordering into 476, 279 university
+  admissions application into 477, 294 home cleaning service booking into
+  485, 370 restaurant table reservation into 478, 359 salon and spa
+  appointment booking into 471, 285 wedding registry and gift list into
+  484, 458 volunteer shift signup into 332, 291 timed cart-hold into 483),
+  each merged note carrying the outgoing action's unique rules so nothing
+  is lost; the connected-device prompt name collision resolved by renaming
+  action 439 to connected-device action offer, now listed as a gap;
+  partial implementation recorded for actions 297 (multiplayer game lobby
+  and matchmaking) and 333 (peer-to-peer payment), whose rows cover the
+  core flow but not the remaining rules; three new improvement actions
+  added (486 pet adoption application trial-adoption, transfer and reply
+  rules, 487 school lunch ordering one-checkout, provider-list, balance
+  and eligibility rules, 488 water utility bill payment autopay, paperless
+  and shutoff-notice rules), each extending a row specified by an open
+  action with rules drawn from this review's convergent sources. Roadmap
+  source positions strengthened: action 304 (pet adoption application)
+  gains five records (a rescue-platform guide, shelter-portal
+  documentation, a form-template guide, and two shelter process pages);
+  action 476 (school lunch ordering) gains four vendor ordering-platform
+  records (the fifth platform already recorded); action 373 (water utility
+  bill payment) gains five records (three utility provider pages and two
+  vendor billing guides); action 477 (university admissions application)
+  gains two records (a vendor applicant-portal page and a single-university
+  admissions guide, regional concentration remaining); action 462 (home
+  care coordinator rostering) gains three vendor rostering records; action
+  308 (vehicle registration renewal and car tax payment) gains three
+  official government service pages with convergent rules. Coverage matrix
+  updated (one new gap name, Connected-device action offer; 506 pattern
+  rows; Full 517; Gap 62). 26 new source records (1295 total): the 22
+  from this review plus two primary platform records for the Android 17
+  resizability rule already stated in `layouts/tablet.md`, closing the
+  item held pending a primary platform source, and two records for the
+  airport self-service bag drop pair (actions 448/480) — a standards
+  handbook and an industry guide — which stays inventoried as a live
+  duplicate pair for a later cycle.
+
+- Delivery slot picker row in `catalog/patterns.md`: where a delivery
+  window closes the same day, the time left before the cut-off is shown
+  as a live countdown, not only as a clock time, so the person can tell
+  at a glance whether the window is still reachable; drawn from a 2026
+  checkout usability benchmark covering 44,000+ scored flows, which
+  found 83% of the leading sites show no countdown. No new source
+  record: the benchmark is already recorded in
+  `resources/sources.json`.
+
+- Roadmap: three new improvement actions added (483 timed
+  cart-hold, 484 wedding registry and gift list, 485 home cleaning
+  service booking), ordered by coverage impact, each a genuine gap
+  with its source position stated; the cart-hold action rests on a
+  platform help page for reserved carts and countdown timers, two
+  vendor guides on cart reservation, and a storefront guide on
+  honest timer wording, the registry action on a vendor wishlist
+  guide, an agency registry-planning case study, and a
+  single-designer registry redesign with convergent rules, and the
+  cleaning action on a single-author design study, a vendor build
+  guide, a single-designer case study of package drop-offs, and an
+  agency guide with convergent rules. Implementation of the new
+  actions is left to the deep cycle. Coverage matrix updated (one
+  new row to Full; 506 pattern rows; Full 517; Gap 61). 9 new source
+  records (1269 total).
+
+- Roadmap source positions strengthened: action 290 (online will
+  creation) gains a fifth convergent case study — a guided
+  will-creation application with a plain-language,
+  one-question-at-a-time flow, progress indicators, and trust
+  signals — and still awaits a platform or standards source.
+
+- Form flow row in `catalog/patterns.md`: every field is marked as
+  required or as optional, in words beside its label, so the person
+  never has to guess which fields must be filled; drawn from a 2026
+  checkout usability benchmark covering 44,000+ scored flows, which
+  found half of the leading sites mark neither side or only one. No
+  new source record: the benchmark is already recorded in
+  `resources/sources.json` (1260 total).
+
+- Cross-border transfer cost disclosure row added to
+  `catalog/patterns.md`: send and receive amounts shown side by side
+  before confirmation, with every fee as its own line, the exchange
+  rate and the time it was set, the expected arrival window, and the
+  recipient visible beside the amounts; a fresh confirmation of the
+  full summary is required before the money moves. One new source
+  record added to `resources/sources.json` (1260 total).
+
+- Roadmap: three new improvement actions added (480 airport
+  self-service bag drop, 481 home broadband installation and router
+  setup, 482 energy supplier account), ordered by coverage impact,
+  each a genuine gap with its source position stated; the bag-drop
+  action rests on a vendor design-firm case study and three
+  single-designer case studies with in-airport testing and
+  convergent rules, the broadband action on a practitioner
+  out-of-box study with in-home testing and three setup guides with
+  convergent rules, and the energy action on two vendor app listings
+  with convergent feature sets. Implementation of the new actions is
+  left to the deep cycle. Coverage matrix unchanged (the three names
+  already sit in the Gap column; 505 pattern rows; Full 516; Gap 61).
+  17 new source records (1259 total).
+
+- Roadmap source positions strengthened: action 362 (conversational
+  companion safeguards for minors) now has regulator-backed sources
+  behind it — recommendations for business on chatbots and
+  companions (May 2026) and the KIDS Act Article 14 obligations for
+  companion systems, covering memory off by default, no emotional-
+  dependency design, guardian-controlled access below age 13,
+  pre-deployment evaluation, post-market monitoring, and no
+  automatic activation inside social, video, or game services —
+  closing the "no platform or standards source" gap recorded when
+  the action was written; action 290 (online will creation) gains
+  four further convergent case studies and reviews (start without
+  an account, one question per page in plain language, progress
+  checklist, skipped-question recovery, answers changeable) and
+  still awaits a platform or standards source. Both re-checks are
+  left to the deep cycle.
+
+- Automotive layout: one new rule in `layouts/automotive.md` — never
+  present a data-consent decision while the vehicle is moving; defer
+  consent, data-sharing, and privacy-setting decisions to a parked
+  state, and audit in-vehicle consent flows as built against the
+  deceptive design patterns row, since subtler steering is the hardest
+  to notice. 1 new source record (1242 total).
+
+- Roadmap: three new improvement actions added (477 university
+  admissions application, 478 restaurant table reservation, 479 car
+  insurance quote and purchase), ordered by coverage impact, each a
+  genuine gap with its source position stated; the admissions action
+  rests on two vendor research articles, a vendor application-process
+  guide, and a 187-university admission-page study with convergent
+  rules, the reservation action on vendor booking guides and a design
+  guide with convergent rules, and the insurance action on three
+  single-designer case studies and a vendor quote-flow guide with
+  convergent rules. Implementation of the new actions is left to the
+  deep cycle. Coverage matrix unchanged (the three names already sit
+  in the Gap column; 505 pattern rows; Full 516; Gap 61). 12 new source
+  records (1241 total).
+
+- Mobile navigation layout: two new rules in `layouts/mobile-nav.md` — pinned tab-bar destinations chosen by the person, within the fixed capacity and persisting across sessions, and keeping a destination where people learned to find it, never moving a top-level destination into a nested menu or onto another navigation layer. 2 new source records (1229 total).
+
+- Roadmap: three new improvement actions added (474 university
+  student portal dashboard, 475 streaming household viewer profiles,
+  476 school lunch ordering), ordered by coverage impact, each a
+  genuine gap with its source position stated; the portal action rests
+  on a single-author usability critique, a vendor best-practice guide,
+  and two single-designer case studies with convergent rules, the
+  profiles action on a platform feature guide, a vendor
+  parental-controls page, and a family-media guide with per-service
+  lockdown steps, and the lunch action on vendor ordering guides and
+  a case study with convergent rules. Implementation of the new actions
+  is left to the deep cycle. Coverage matrix unchanged (the three names
+  already sit in the Gap column; 505 pattern rows; Full 516; Gap 61).
+  11 new source records (1227 total).
+
+- Two new pattern rows added to `catalog/patterns.md` — Smartwatch
+  sensitive-notification reveal and Connected-device prompt —
+  completing roadmap actions 388 and 459. The watch row keeps
+  notification content hidden until a deliberate tap, with locked
+  and wrist-down summaries and per-app choice; the device-prompt row
+  shows device, place, and time on the trusted device, with a
+  matching-number check, equally visible approve and deny, expiry,
+  and a plain-words scope statement.
+
+- Roadmap: three new improvement actions added (471 salon and spa
+  appointment booking, 472 video doorbell visitor interface, 473
+  cloud device recovery), ordered by coverage impact, each a genuine
+  gap with its source position stated; the coverage matrix moves the
+  two completed rows from Gap to Full (505 pattern rows; Full 516;
+  Gap 61). 15 new source records added to
+  `resources/sources.json` (1216 total).
+
 - Time picker row in `catalog/patterns.md` extended with a scrolling
   picker variant: hours and minutes chosen by vertical scroll, suited
   to inline placement among other fields, with typed entry kept
@@ -758,6 +963,10 @@ version, with Added, Changed, and Fixed sections where they apply.
   Gap 49). No new source records.
 
 ### Fixed
+
+- Source records: the accessibility-standard tracker page appeared
+  twice in `resources/sources.json` with different notes and now
+  appears once, keeping the newer record.
 
 - Loyalty rewards: fixed a missing closing table cell in
   `catalog/patterns.md` — the row ended without its final pipe.

@@ -71,6 +71,19 @@ Stable information zones (speed, warnings, navigation each in a fixed place); gl
 - Suppress distraction while moving: restrict games and browsing, mark
   unavailable features visually rather than hiding them, never use video
   or auto-scrolling text, and pause notifications mid-manoeuvre.
+- Never present a data-consent decision while the vehicle is moving:
+  privacy and data-sharing choices need reading and comparison, and a
+  driver working to a two-second glance budget cannot give them that
+  attention. Defer every consent, data-sharing, and privacy-setting
+  decision to a parked state, and keep a plain route to the data
+  settings from the parked screen. Check in-vehicle consent flows
+  against the deceptive design patterns row as well as this layout:
+  steering that is subtle — a pre-selected sharing option, a refusal
+  buried a level deeper than acceptance, a prompt timed to appear
+  mid-journey — is the hardest to notice and the most likely to be
+  accepted without reading, so audit the flow as built rather than as
+  specified, and treat a prompt that appears while driving as a defect
+  even when its wording is neutral.
 - Adapt to the driver's state without moving anything while driving:
   under higher cognitive load, touchscreen selections slow by about a
   fifth and glances get shorter and more frequent, so the interface

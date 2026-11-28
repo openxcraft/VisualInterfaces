@@ -219,6 +219,17 @@ A connected server can answer a tool call with an interactive interface — a fo
 - Anything the interface writes back into the conversation — a message, a value, a change to what the agent carries forward — is shown to the person as coming from that server, and is recorded in the step trace.
 - Distinct from agent-described screens above, where the agent describes the surface and the app draws it with its own native components: here the server draws the surface itself, and the host only contains it.
 
+## Agent–user event stream
+
+A long delegated run needs a live channel between the agent and the surface the person watches, separate from the chat transcript: one ordered stream of structured events that the host turns into steps, progress, and approval requests.
+
+- Each event carries one fact: a step started or finished, a tool call with its inputs, outputs, and elapsed time, a progress update, a confidence signal, or a request for approval.
+- The host renders each event in its own control — the step trace, the activity view, the approval card — rather than showing the raw stream, so the person reads state, not a log.
+- Events arrive in order and the stream survives long sessions, so a run that takes minutes or hours can be paused, resumed, and reviewed without losing its place.
+- An approval request travels as an event with the exact action attached, and the run waits at that event until the person answers; nothing irreversible proceeds while the answer is pending.
+- The AG-UI protocol is one open implementation of this pattern: a bidirectional event channel between agent backends and frontends, with implementations across agent frameworks and interface toolkits.
+- Distinct from agent-described screens above, which describe a surface for the host to draw, and from server-supplied interfaces above, where the server draws the surface itself: here the stream carries the run's events, and the host decides how each one is shown.
+
 ## States
 
 Every screen in this group defines all seven states. Missing states are treated as incomplete work.

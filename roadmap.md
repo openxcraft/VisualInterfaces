@@ -49,7 +49,7 @@ defined without an example; gap = named but not yet defined.
 | Platform | Web, mobile, tablet, kiosk, television, embedded, wearable, desktop | — | — |
 | Device input | Touch, pointer, keyboard, voice, gesture-only, remote | — | — |
 | Interface type | Web app, mobile app, kiosk, conversational, embedded, spatial, automotive, game | — | — |
-| Page pattern | Dashboard, mobile navigation, data table, checkout variants, onboarding, comparison, permission request, search results, command palette, notification escalation, offline-first sync, sync-conflict resolution, file upload, chat and messaging, map comparison, list navigation, machine-composed content disclosure, agent checkpoint, voice hybrid flows, stepper, landing, authentication, settings, commerce, consent, notification digest, personalized-content disclosure, calendar and scheduling, keyboard shortcut reference, undo and trash recovery, session-expiry warning, data export, account deletion, in-product help, share link, second-factor sign-in, saved-item collection, bulk action, rating and review submission, payment failure recovery, content reporting and blocking, language and locale selection, scheduled action, breadcrumb navigation, annotation and comment thread, theme selection, profile and account menu, recently viewed, invitation response, modal dialog, guest checkout, time-zone picker, accessibility preferences, long-document navigation, in-app update prompt, pull-to-refresh, scrolling tab bar, system share sheet, find-in-page, collaborative editing presence, draft autosave and recovery, saved-filter view, toast feedback, list reorder, date-range picker, accordion disclosure, carousel, passkey sign-in, low-bandwidth mode, what's-new announcement, version history and restore, external-link departure, described media, saved-cart recovery, colour picker, guest-to-account conversion, sensitive-content preview, order tracking, order cancellation, time picker, verification-code entry, background-task progress, automated-to-human support handoff, subscription plan change, promo-code entry, master-detail, threaded message reply, gift option, saved address selection, delivery slot picker, product variant selection, home-screen widget, deep-link landing, progressive disclosure, return and exchange request, back-in-stock alert request, contact picker, primary navigation, bypass link, search, filtering and sorting, data table density, inline editing, bulk selection, data visualisation, guided tour, setup checklist, inline assistant actions, form flow, character count, wizard, detail view, notification list, notification preferences, Email list unsubscribe, activity feed, confirmation, sensitive-action re-confirmation, install prompt, offline download, multi-device handoff, paywall and upgrade prompt, subscription cancellation, restore purchases, account switcher, in-product feedback and problem report, account recovery, consent choice, granular consent, media viewer, code scanner, simplified view, location selection, voice message, message reaction, pinned message, message edit and delete, swipe-to-reveal actions, poll, conversation branching, sticky section headers, appointment management, review prompt, rating distribution summary, limited-time offer countdown, age verification gate, suggestion review, image gallery viewer, reading progress indicator, print-friendly view, text-selection action menu, picture-in-picture, reorder past order, live broadcast chat overlay, kanban board, gift card and stored-credit redemption, address entry, delivery instructions, saved payment method selection, split payment, media chapters, waitlist, loyalty rewards, link preview, live activity, billing overview, usage allowance, password strength meter, emoji picker, seat selection, selecting an option from a list, home control map, follow, payment instalment plan, subscribe-and-save purchase option, pickup point selection, expandable table row, pass and ticket display, shared cart, stored payment method expiry warning, workspace switcher, undo send, view switcher, tree view, timeline view, quote reply, product configurator, referral invitation, live captions, route planning, pass or ticket transfer, document signing, transcript editing, meeting and event creation, shared resource booking, backup payment method, household member management, checkout price-change confirmation, split shipment display, price-drop alert, guest order lookup, signed-in device management, service status notice, order substitution choice, commercial content disclosure, Trial-end reminder, Subscription pause, Data import, In-app survey, Document scanner, Delivery address validation, Shared expense splitting, In-store availability check, Guided route navigation, Saved search alert, Magic link sign-in, Preorder purchase, Tip selection, Live call controls, Device pairing, Hands-busy step guidance, Guardian approval request, Live poll, Delivery photo proof, Warranty claim, Overflow menu, Translated content, scheduled message send, saved reply, order receipt, subscription billing-date change, card freeze, travel disruption rebooking, size guide and fit recommendation, shared item access, app lock, transaction dispute, habit streak, contactless payment confirmation, profile photo upload and crop, playback queue, security incident notice, file preview, search history, download manager, voice message transcript, product recall notice, account merge, loyalty points expiry warning, QR sign-in, high-demand queue, group checkout, gift receipt, store pickup, reduced-motion preference, archive conversation, in-conversation message search, expiring payment method replacement, dual approval, stored payment method label, conversation export, appointment reminder, shoppable video, appointment check-in, travel check-in, stored payment method removal, aggregate rating display, recurring appointment series, travel document checklist, travel itinerary view, bill explanation, appointment late-cancellation and no-show policy, emergency assistance request, shared trip itinerary, ride booking, bottom sheet choice, trigger-character suggestion menu, booking deposit, appointment standby list, medication reminder, verified account badge, virtual background in video calls, world clock, expense claim submission, read receipt, typing indicator, video-call waiting room, focus mode schedule, sticker and GIF picker, product questions and answers, shared whiteboard, raise hand in video calls, screen sharing in video calls, disappearing messages, call recording notice, incoming call, missed call, scan-to-pay, launch screen, call waiting, outgoing call, agent-placed call, call quality and reconnection, in-app browser, visual voicemail, safety check-in, breakout rooms in video calls, call transfer, conference call, suspected spam call warning, digital identity wallet presentation, call screening, reading view, add people to a live call, call history, transaction history, deceptive design patterns, accessibility labels on a store listing, PIN entry, cookie consent banner, parking session payment, screenshot markup, group chat administration, call forwarding, voicemail greeting, hotel booking, electric vehicle charging session, smart home dashboard, sleep and rest data, telehealth video consultation, museum audio guide, QR code payment at a till, crowdfunding campaign page, shared bike and scooter rental, digital car key sharing, parcel locker pickup, mobile plan setup (eSIM), voice dictation input, guest mode, live auction bidding, Back to top, Saved collection sharing, Identity verification onboarding, Broadcast emergency alert, Lightweight app entry, Receipt capture, Gated feature entry, Subscription gifting, Neuro-inclusive design, Live location sharing, Read-along narration, Group scheduling poll, Page not found, Order editing after placement, Human verification challenge, Gift card purchase, Message forwarding, Conversation catch-up summary, Conversation mute, Pinned conversation, Group conversation participant management, Sleep timer, System-mediated snippet, Return label and drop-off, Recording consent, Turn-by-turn guidance, Shared shopping list, Shared subscription plan, Donation at checkout, Checkout upsell and cross-sell offer, Shared presentation control, Paired handover record, Message translation, Converted price display, Fare-capped transit payment, Automation routine builder, Price history display, Delivery reschedule, Loyalty tier progress, Recipe serving scaling, Supervised usage limits, Appointment preparation checklist, Deposit refund status, Medication refill request, Recurring payment setup, Transit card top-up, In-flight entertainment, Hotel self check-in, Tenant portal, QR table ordering, Screen time dashboard, Health record sharing, E-reader and reading app, Ballot, Flight disruption compensation claim, Flight search and booking, Keyless shared-car pickup, Self-checkout grocery kiosk, School parent portal, Live translated captions, Real-time departure board, Care decision card, Recurring donation, Indoor wayfinding, Hotel room controls, University course registration, Veterinary appointment booking, Rental property viewing and tenancy application, Insurance claim submission, Tax filing and self-assessment, Temporary home access code, Car rental and car sharing booking, Cooking mode, Government document application, Mortgage application, Smartwatch fall detection and emergency SOS, Virtual try-on, Pension dashboard, Visa application, Parking fine payment and appeal, Phone voice menu, Mobile cheque deposit, Home energy usage dashboard, Benefits claim application, Blood donation appointment booking, Virtual court hearing, Remote online notarization, Proctored exam, Restaurant online ordering, Virtual museum tour, Job application portal, Waste collection schedule and missed bin reporting, Smart TV programme guide, Vaccination appointment booking and digital certificate, Contact a GP surgery online, Live-viewing app, Passport renewal, Meal planning, Online course lesson player and progress, Online voter registration and mail-in ballot tracking, Jury duty summons response, Smartwatch workout tracking, Personal budgeting dashboard, Board game app interface, Language learning lesson, Digital wallet add-card and tap-to-pay setup, Music streaming playlist and queue, Banking fraud alert, Digital health record patient portal, Podcast app playback interface, Audiobook library app, Student accommodation booking, Train ticket booking, Public transport ticket purchase, Mental health journaling and mood tracking, Period and fertility tracking, Airport lounge access, Smart thermostat heating schedule, Shared family calendar, Peer-to-peer marketplace selling, Self-service food ordering kiosk, Personalised news feed, Kids' launcher / curated home screen, Real estate property search, Smart lock guest access, Carpool coordination, Phone-side fitness workout logging, Digital loyalty card wallet pass, Online therapy booking, Museum timed-entry ticket booking, Age assurance flow, Appliance remote control, Civic issue reporting, Freelancer invoicing, Stock trading and investing, Food delivery courier/driver app, Grocery price comparison, Public transport season ticket purchase, Peer-to-peer payment, Smart-display voice screen, Hotel room service ordering, Concert and festival ticket booking, Appliance and device repair booking, ATM interface, Mobile banking app, Energy tariff comparison and switching, Digital parking permit application, Parcel sending and courier booking, Video streaming player interface, School admissions application portal, Childcare booking, Gym and fitness class booking, Public library borrowing, Laundry pickup and delivery, Dating app profile and matching, Hot-desk and co-working booking, Drive-through and curbside pickup, Government citizen services portal, Weather app interface, Smart home security camera, Theme park virtual queue reservation, Road toll and congestion charge payment, Agent-described interface, Cinema ticket booking, Driving licence renewal, Ferry booking, Student loan application, Travel insurance purchase, Food rescue and surplus food pickup, Multiplayer game lobby and matchmaking, Agent run controls, Recommendation feedback (two-intent dismissal), Note-taking app, Job search discovery | — | University admissions application, Wedding registry and gift list, Driving test booking, Home broadband installation and router setup, Online will creation, Timed cart-hold, Home cleaning service booking, University student portal dashboard, Airport self-service bag drop, Online prize draw and raffle entry, Streaming household viewer profiles, Pet adoption application, Lost property reporting, Video doorbell visitor interface, Community sports league team registration, Vehicle registration renewal and car tax payment, Wedding planning app, Pet grooming appointment booking, School lunch ordering, Home solar energy monitoring, Council tax payment and discount application, Meal kit delivery subscription, Volunteer shift signup, Neighbourhood noticeboard, Digital business card sharing, Home EV charger scheduling, Smart fridge and food inventory, Smart baby monitor, Smart garden and plant care, Salon and spa appointment booking, Meditation and mindfulness app, Smartwatch sensitive-notification reveal, Conversational companion safeguards for minors, Spending controls for minors, Car wash booking and membership, Fantasy sports app, House moving and removals booking, Baby feeding and sleep tracking, Children's pocket money and allowance, Tradesperson and plumber booking, Restaurant table reservation, Wedding invitation RSVP, Water utility bill payment, Pregnancy tracking, Restaurant waitlist management, School homework assignment tracking, Cruise booking, Service-provider booking intake, Multi-role availability, Book on behalf, Volunteer shift cover and substitute request, Cruise embarkation and onboard check-in, Sensitive lifecycle change in a health tracker, Guardian falling-behind alert, Bounded neighbourhood noticeboard, Recipient-side agent action, Free-agent pool placement, Multi-pet appointment booking, Connected-device prompt, Cloud device recovery, Energy supplier account, Car insurance quote and purchase, Home care coordinator rostering |
+| Page pattern | Dashboard, mobile navigation, data table, checkout variants, onboarding, comparison, permission request, search results, command palette, notification escalation, offline-first sync, sync-conflict resolution, file upload, chat and messaging, map comparison, list navigation, machine-composed content disclosure, agent checkpoint, voice hybrid flows, stepper, landing, authentication, settings, commerce, consent, notification digest, personalized-content disclosure, calendar and scheduling, keyboard shortcut reference, undo and trash recovery, session-expiry warning, data export, account deletion, in-product help, share link, second-factor sign-in, saved-item collection, bulk action, rating and review submission, payment failure recovery, content reporting and blocking, language and locale selection, scheduled action, breadcrumb navigation, annotation and comment thread, theme selection, profile and account menu, recently viewed, invitation response, modal dialog, guest checkout, time-zone picker, accessibility preferences, long-document navigation, in-app update prompt, pull-to-refresh, scrolling tab bar, system share sheet, find-in-page, collaborative editing presence, draft autosave and recovery, saved-filter view, toast feedback, list reorder, date-range picker, accordion disclosure, carousel, passkey sign-in, low-bandwidth mode, what's-new announcement, version history and restore, external-link departure, described media, saved-cart recovery, colour picker, guest-to-account conversion, sensitive-content preview, order tracking, order cancellation, time picker, verification-code entry, background-task progress, automated-to-human support handoff, subscription plan change, promo-code entry, master-detail, threaded message reply, gift option, saved address selection, delivery slot picker, product variant selection, home-screen widget, deep-link landing, progressive disclosure, return and exchange request, back-in-stock alert request, contact picker, primary navigation, bypass link, search, filtering and sorting, data table density, inline editing, bulk selection, data visualisation, guided tour, setup checklist, inline assistant actions, form flow, character count, wizard, detail view, notification list, notification preferences, Email list unsubscribe, activity feed, confirmation, sensitive-action re-confirmation, install prompt, offline download, multi-device handoff, paywall and upgrade prompt, subscription cancellation, restore purchases, account switcher, in-product feedback and problem report, account recovery, consent choice, granular consent, media viewer, code scanner, simplified view, location selection, voice message, message reaction, pinned message, message edit and delete, swipe-to-reveal actions, poll, conversation branching, sticky section headers, appointment management, review prompt, rating distribution summary, limited-time offer countdown, age verification gate, suggestion review, image gallery viewer, reading progress indicator, print-friendly view, text-selection action menu, picture-in-picture, reorder past order, live broadcast chat overlay, kanban board, gift card and stored-credit redemption, address entry, delivery instructions, saved payment method selection, split payment, media chapters, waitlist, loyalty rewards, link preview, live activity, billing overview, usage allowance, password strength meter, emoji picker, seat selection, selecting an option from a list, home control map, follow, payment instalment plan, subscribe-and-save purchase option, pickup point selection, expandable table row, pass and ticket display, shared cart, stored payment method expiry warning, workspace switcher, undo send, view switcher, tree view, timeline view, quote reply, product configurator, referral invitation, live captions, route planning, pass or ticket transfer, document signing, transcript editing, meeting and event creation, shared resource booking, backup payment method, household member management, checkout price-change confirmation, split shipment display, price-drop alert, guest order lookup, signed-in device management, service status notice, order substitution choice, commercial content disclosure, Trial-end reminder, Subscription pause, Data import, In-app survey, Document scanner, Delivery address validation, Shared expense splitting, In-store availability check, Guided route navigation, Saved search alert, Magic link sign-in, Preorder purchase, Tip selection, Live call controls, Device pairing, Hands-busy step guidance, Guardian approval request, Live poll, Delivery photo proof, Warranty claim, Overflow menu, Translated content, scheduled message send, saved reply, order receipt, subscription billing-date change, card freeze, travel disruption rebooking, size guide and fit recommendation, shared item access, app lock, transaction dispute, habit streak, contactless payment confirmation, profile photo upload and crop, playback queue, security incident notice, file preview, search history, download manager, voice message transcript, product recall notice, account merge, loyalty points expiry warning, QR sign-in, high-demand queue, group checkout, gift receipt, store pickup, reduced-motion preference, archive conversation, in-conversation message search, expiring payment method replacement, dual approval, stored payment method label, conversation export, appointment reminder, shoppable video, appointment check-in, travel check-in, stored payment method removal, aggregate rating display, recurring appointment series, travel document checklist, travel itinerary view, bill explanation, appointment late-cancellation and no-show policy, emergency assistance request, shared trip itinerary, ride booking, bottom sheet choice, trigger-character suggestion menu, booking deposit, appointment standby list, medication reminder, verified account badge, virtual background in video calls, world clock, expense claim submission, read receipt, typing indicator, video-call waiting room, focus mode schedule, sticker and GIF picker, product questions and answers, shared whiteboard, raise hand in video calls, screen sharing in video calls, disappearing messages, call recording notice, incoming call, missed call, scan-to-pay, launch screen, call waiting, outgoing call, agent-placed call, call quality and reconnection, in-app browser, visual voicemail, safety check-in, breakout rooms in video calls, call transfer, conference call, suspected spam call warning, digital identity wallet presentation, call screening, reading view, add people to a live call, call history, transaction history, deceptive design patterns, accessibility labels on a store listing, PIN entry, cookie consent banner, parking session payment, screenshot markup, group chat administration, call forwarding, voicemail greeting, hotel booking, electric vehicle charging session, smart home dashboard, sleep and rest data, telehealth video consultation, museum audio guide, QR code payment at a till, crowdfunding campaign page, shared bike and scooter rental, digital car key sharing, parcel locker pickup, mobile plan setup (eSIM), voice dictation input, guest mode, live auction bidding, Back to top, Saved collection sharing, Identity verification onboarding, Broadcast emergency alert, Lightweight app entry, Receipt capture, Gated feature entry, Subscription gifting, Neuro-inclusive design, Live location sharing, Read-along narration, Group scheduling poll, Page not found, Order editing after placement, Human verification challenge, Gift card purchase, Message forwarding, Conversation catch-up summary, Conversation mute, Pinned conversation, Group conversation participant management, Sleep timer, System-mediated snippet, Return label and drop-off, Recording consent, Turn-by-turn guidance, Shared shopping list, Shared subscription plan, Donation at checkout, Checkout upsell and cross-sell offer, Shared presentation control, Paired handover record, Message translation, Converted price display, Fare-capped transit payment, Automation routine builder, Price history display, Delivery reschedule, Loyalty tier progress, Recipe serving scaling, Supervised usage limits, Appointment preparation checklist, Deposit refund status, Medication refill request, Recurring payment setup, Transit card top-up, In-flight entertainment, Hotel self check-in, Tenant portal, QR table ordering, Screen time dashboard, Health record sharing, E-reader and reading app, Ballot, Flight disruption compensation claim, Flight search and booking, Keyless shared-car pickup, Self-checkout grocery kiosk, School parent portal, Live translated captions, Real-time departure board, Care decision card, Recurring donation, Indoor wayfinding, Hotel room controls, University course registration, Veterinary appointment booking, Rental property viewing and tenancy application, Insurance claim submission, Tax filing and self-assessment, Temporary home access code, Car rental and car sharing booking, Cooking mode, Government document application, Mortgage application, Smartwatch fall detection and emergency SOS, Virtual try-on, Pension dashboard, Visa application, Parking fine payment and appeal, Phone voice menu, Mobile cheque deposit, Home energy usage dashboard, Benefits claim application, Blood donation appointment booking, Virtual court hearing, Remote online notarization, Proctored exam, Restaurant online ordering, Virtual museum tour, Job application portal, Waste collection schedule and missed bin reporting, Smart TV programme guide, Vaccination appointment booking and digital certificate, Contact a GP surgery online, Live-viewing app, Passport renewal, Meal planning, Online course lesson player and progress, Online voter registration and mail-in ballot tracking, Jury duty summons response, Smartwatch workout tracking, Personal budgeting dashboard, Board game app interface, Language learning lesson, Digital wallet add-card and tap-to-pay setup, Music streaming playlist and queue, Banking fraud alert, Digital health record patient portal, Podcast app playback interface, Audiobook library app, Student accommodation booking, Train ticket booking, Public transport ticket purchase, Mental health journaling and mood tracking, Period and fertility tracking, Airport lounge access, Smart thermostat heating schedule, Shared family calendar, Peer-to-peer marketplace selling, Self-service food ordering kiosk, Personalised news feed, Kids' launcher / curated home screen, Real estate property search, Smart lock guest access, Carpool coordination, Phone-side fitness workout logging, Digital loyalty card wallet pass, Online therapy booking, Museum timed-entry ticket booking, Age assurance flow, Appliance remote control, Civic issue reporting, Freelancer invoicing, Stock trading and investing, Food delivery courier/driver app, Grocery price comparison, Public transport season ticket purchase, Peer-to-peer payment, Smart-display voice screen, Hotel room service ordering, Concert and festival ticket booking, Appliance and device repair booking, ATM interface, Mobile banking app, Energy tariff comparison and switching, Digital parking permit application, Parcel sending and courier booking, Video streaming player interface, School admissions application portal, Childcare booking, Gym and fitness class booking, Public library borrowing, Laundry pickup and delivery, Dating app profile and matching, Hot-desk and co-working booking, Drive-through and curbside pickup, Government citizen services portal, Weather app interface, Smart home security camera, Theme park virtual queue reservation, Road toll and congestion charge payment, Agent-described interface, Cinema ticket booking, Driving licence renewal, Ferry booking, Student loan application, Travel insurance purchase, Food rescue and surplus food pickup, Multiplayer game lobby and matchmaking, Agent run controls, Recommendation feedback (two-intent dismissal), Note-taking app, Job search discovery, Smartwatch sensitive-notification reveal, Connected-device prompt, Cross-border transfer cost disclosure | — | University admissions application, Wedding registry and gift list, Driving test booking, Home broadband installation and router setup, Online will creation, Timed cart-hold, Home cleaning service booking, University student portal dashboard, Airport self-service bag drop, Online prize draw and raffle entry, Streaming household viewer profiles, Pet adoption application, Lost property reporting, Video doorbell visitor interface, Community sports league team registration, Vehicle registration renewal and car tax payment, Wedding planning app, Pet grooming appointment booking, School lunch ordering, Home solar energy monitoring, Council tax payment and discount application, Meal kit delivery subscription, Volunteer shift signup, Neighbourhood noticeboard, Digital business card sharing, Home EV charger scheduling, Smart fridge and food inventory, Smart baby monitor, Smart garden and plant care, Salon and spa appointment booking, Meditation and mindfulness app, Conversational companion safeguards for minors, Spending controls for minors, Car wash booking and membership, Fantasy sports app, House moving and removals booking, Baby feeding and sleep tracking, Children's pocket money and allowance, Tradesperson and plumber booking, Restaurant table reservation, Wedding invitation RSVP, Water utility bill payment, Pregnancy tracking, Restaurant waitlist management, School homework assignment tracking, Cruise booking, Service-provider booking intake, Multi-role availability, Book on behalf, Volunteer shift cover and substitute request, Cruise embarkation and onboard check-in, Sensitive lifecycle change in a health tracker, Guardian falling-behind alert, Bounded neighbourhood noticeboard, Recipient-side agent action, Free-agent pool placement, Multi-pet appointment booking, Cloud device recovery, Energy supplier account, Car insurance quote and purchase, Home care coordinator rostering, Connected-device action offer |
 | State | All seven in catalog; offline, read-only, permission-denied; loading variants; error-state groups | — | — |
 | Worked examples | Dashboard, mobile navigation, onboarding, watch, kiosk, television, desktop, checkout, authentication, settings, tablet, landing, automotive — each demonstrating the rules it documents with all seven states | — | — |
 | Localization | Right-to-left mirroring rules, what-not-to-mirror list, logical properties, text-expansion budgets, locale-aware date/number/currency formatting and sorting, mixed-direction text | — | — |
@@ -4413,7 +4413,7 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    a sector admissions-service adviser guide that is staff-facing, a
    single-institution internal wiki, and a single-designer portfolio
    only; a platform or standards source is still needed before the row
-   is written. Done when the row passes all quality gates. Re-checked
+   is written. Done when the row passes all quality gates. Merged into action 477 this review: the substance of this action — a reply deadline with the consequence of missing it stated, references requested directly from the referee, a personal statement with a stated length and a plain-language guide, and the offer types explained in the decision window — is carried by 477's specification; the row is specified once. Re-checked
    this run (deep editorial 2026-11-20): agency and content-site
    guides restate the same portal guidance — progress indicators,
    mobile-first forms, pre-filled data, staged communication — with
@@ -4528,7 +4528,7 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    a vendor plugin page, app listings, a single-service guide, and
    a single-designer project brief only; a platform or standards
    source is still needed before the row is written. Done when the
-   row passes all quality gates.
+   row passes all quality gates. Merged into action 484 this review: the substance of this action — items added from any store with a note on each, and the buyer's name hidden from the list owner until after the occasion — is carried by 484's specification; the row is specified once.
 
 286. Add a hot-desk and co-working booking pattern row to
    `catalog/patterns.md`: book a desk in a shared workplace — a
@@ -4639,7 +4639,7 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    truly held, persist the countdown, let it expire visibly —
    still single-vendor class, so the row stays open; a platform or
    standards source is still needed before the row is written.
-   Done when the row passes all quality gates.
+   Done when the row passes all quality gates. Merged into action 483 this review: the substance of this action — the held price kept with the hold, one extension where offered, and a countdown from a server-held expiry — is carried by 483's specification; the row is specified once.
 
 292. Add a digital parking permit application pattern row to
    `catalog/patterns.md`: apply for a permit to park in a zone —
@@ -4695,7 +4695,7 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    Sources so far are single-designer case studies, agency blogs, and
    a single-vendor scheduling blog only; a platform or standards
    source is still needed before the row is written. Done when the row
-   passes all quality gates.
+   passes all quality gates. Merged into action 485 this review: the substance of this action — a verified provider with trust signals shown before booking, the duration for the job type with a travel buffer, deposit rules stated up front, recurring work offered as a stated choice, named booking states from booked to done, access notes carried forward to each visit, and a cancellation cutoff with the fee shown — is carried by 485's specification; the row is specified once.
 
 295. Add a smart TV programme guide pattern row to
    `catalog/patterns.md`: find what is on live television and plan
@@ -4746,7 +4746,7 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    code-documentation page, a system-design article, and
    single-platform vendor docs only; a platform or standards
    source is still needed before the row is written. Done when the
-   row passes all quality gates.
+   row passes all quality gates. Partly implemented: the lobby state machine, readiness confirmation, invites, join codes, queue position and expected wait, and return to the lobby are in `catalog/patterns.md`; role or character selection with contention visible, constraint widening as the wait grows, and wait milestones with an updating estimate are still open.
 
 298. Add a smartwatch workout tracking pattern row to
    `catalog/patterns.md`: follow a workout on a watch — three or
@@ -5283,7 +5283,7 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    product pages, app-store listings, and a single-designer
    portfolio only; a platform or standards source is still
    needed before the row is written. Done when the row passes
-   all quality gates.
+   all quality gates. Merged into action 476 this review: the substance of this action — cancellation before the deadline with automatic credit — is carried by 476's specification; the row is specified once.
 
 329. Add a home solar energy monitoring pattern row to
    `catalog/patterns.md`: production first, with live generation
@@ -5382,7 +5382,7 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    article on one product, a single-designer case study, a
    personal post, an agency portfolio, and an agency guide only;
    a platform or standards source is still needed before the row
-   is written. Done when the row passes all quality gates.
+   is written. Done when the row passes all quality gates. Partly implemented: recipient choice with name check, fee stated before approval, device-check authorisation, receipt with state, and sending limits are in `catalog/patterns.md`; send and request as two plain choices, the available balance visible while typing, cancelling a pending payment, and reporting a payment sent to the wrong person are still open.
 
 334. Add a parcel sending and courier booking pattern row to
    `catalog/patterns.md`: pickup and drop-off addresses first
@@ -5793,7 +5793,7 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    Sources so far are an agency blog, a wireframe template traced from
    one booking app, a vendor blog, and UI-kit listings only; a
    platform or standards source is still needed before the row is
-   written. Done when the row passes all quality gates.
+   written. Done when the row passes all quality gates. Merged into action 471 this review: the substance of this action — only slots that fit the total duration offered, a stated free-cancellation window with late and no-show fees, and a review step naming price, payment timing, and cancellation rules — is carried by 471's specification; the row is specified once.
 
 360. Add a meditation and mindfulness app pattern row to
    `catalog/patterns.md`: a first session reachable within a
@@ -5951,7 +5951,7 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    agency guide, and a single-author guide citing store payment
    policies for deposits only; no platform or standards source for the
    reservation flow has been found. Done when the row passes all
-   quality gates.
+   quality gates. Merged into action 478 this review: the substance of this action — bookable slots on every result, a confirmation that states the hold length, and a no-show rule stated before booking — is carried by 478's specification; the row is specified once.
 
 371. Add a food delivery courier/driver app pattern row to
    `catalog/patterns.md`: an offer card showing payout, distance,
@@ -6285,7 +6285,7 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    per-app sensitivity, and nothing shown on wrist-down — and the
    rules in this action already state them; a platform or standards
    source is still needed before the row is written. Done when the
-   row passes all quality gates.
+   row passes all quality gates. (Implemented deep editorial 2026-11-23.)
 
 389. Extend the order tracking row in `catalog/patterns.md` with
    pickup wait-time rules: a pickup order states its expected
@@ -7030,7 +7030,7 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    preview update, corroborated by hands-on tests of the November 2026
    update. Done when the extended row passes all quality gates.
 
-439. Add a connected-device prompt pattern row to
+439. Add a connected-device action offer pattern row to
    `catalog/patterns.md`: when a device such as a phone, camera, or
    removable drive is connected, offer the actions that fit that
    device in one dialog, keep the dialog usable with dark mode and
@@ -7345,7 +7345,7 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    rather than filling shifts with named volunteers. Sources so far are
    two commissioned comparisons, a tool-builder page, and a vendor page
    only; a platform or standards source is still needed before the row is
-   written. Done when the row passes all quality gates.
+   written. Done when the row passes all quality gates. Merged into action 332 this review: the substance of this action — a waitlist that opens when the last place goes, signup without an account through one link, and swaps that keep capacity enforced — is carried by 332's specification; the row is specified once.
 
 459. Add a connected-device prompt pattern row to
    `catalog/patterns.md`: when a new device asks to sign in, the trusted
@@ -7360,7 +7360,7 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    sign-in row, which proves identity with a code, and from the device
    pairing row, which links two devices for use. Sources so far are the
    device authorisation standard and several vendor help pages with
-   convergent rules. Done when the row passes all quality gates.
+   convergent rules. Done when the row passes all quality gates. (Implemented deep editorial 2026-11-23.)
 
 460. Add a multi-pet appointment booking pattern row to
    `catalog/patterns.md`: one booking with one invoice and one payment,
@@ -7541,6 +7541,422 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    the standards trackers already recorded in
    `resources/sources.json`. Done when the updated outlook passes
    all quality gates.
+
+471. Add a salon and spa appointment booking pattern row to
+   `catalog/patterns.md`: choose a category, a service and its
+   duration, then add-ons, then a time and date beside an available
+   staff member, with a note for the therapist; accept the
+   cancellation and prepayment policies before paying — full
+   prepayment, a card on file, or payment at the time of service —
+   and end on a confirmed page with the booking added to a calendar;
+   state the deposit and its refund window up front, shorten the
+   session where the person arrives late past a stated grace period,
+   and require intake forms before the appointment time; where an
+   online request is only a request, say so and confirm it by message
+   rather than treating the request as a booking — distinct from the
+   pet grooming appointment booking action, which books care for one
+   animal, from the appointment management row, which manages
+   bookings already made, and from the book on behalf action, which
+   books for another person. Sources so far are booking-platform
+   help pages and spa policy pages with convergent rules; a platform
+   or standards source is still needed before the row is written.
+   Done when the row passes all quality gates.
+
+472. Add a video doorbell visitor interface pattern row to
+   `catalog/patterns.md`: answer the door from anywhere with a live
+   view and two-way talk, with a doorbell-press alert that reads
+   like a call rather than another notification; show a short
+   preview of what triggered a motion alert inside the notification
+   itself; offer quick replies that answer for the person when they
+   cannot, and a route to unlock a compatible lock from the same
+   view; sort alerts by person, package, or motion, and let the
+   person limit alerts to people only; keep the live view reachable
+   at any time and state plainly which features need a subscription
+   — distinct from the smart home security camera row, which watches
+   a property rather than answering its door, from the incoming call
+   row, which covers a phone call rather than a doorbell press, and
+   from the smart lock guest access row, which grants door access
+   rather than answering the door. Sources so far are single-vendor
+   product pages, a retailer listing, and a device review with
+   convergent rules; a platform or standards source is still needed
+   before the row is written. Done when the row passes all quality
+   gates.
+
+473. Add a cloud device recovery pattern row to
+   `catalog/patterns.md`: when a phone, tablet, or computer is lost
+   or stolen, offer remote actions in one place — ring it, locate it
+   on a map, lock it with a message for whoever finds it, sign the
+   account out of it, and erase it only as a last resort with a plain
+   statement that erasing may end tracking; after securing the
+   device, change the account password and the saved passwords that
+   lived on it; where the lost device held the only second factor,
+   offer a saved single-use recovery code as the way back in, then
+   delete the lost device and register the replacement; on the
+   replacement, restore from the cloud backup made before the loss —
+   distinct from the signed-in device management row, which reviews
+   sessions on devices already trusted, from the account recovery
+   row, which recovers an account rather than a device, and from the
+   app lock row, which locks one app rather than the whole device.
+   Sources so far are platform help pages for locking and erasing a
+   lost device, identity-platform recovery documentation, and
+   convergent guides. Done when the row passes all quality gates.
+
+474. Add a university student portal dashboard pattern row to
+   `catalog/patterns.md`: one signed-in dashboard for everything a
+   student does — identity and standing (programme, status, semester,
+   credits chosen against the credit limit) fixed at the top on every
+   tab; navigation organised around tasks ("Pay my bill", "Register
+   for classes", "Check my grades") rather than the offices that run
+   them; urgent items in one slim banner at the top; grades, deadlines,
+   timetable, fees, and learning resources as modular panels the
+   student can choose; eligibility stated beside each course row rather
+   than in a separate rulebook; every selection resolving to a visible
+   saved state; one sign-on across the portal, mail, learning system,
+   and library; mobile-first, since most use is on a phone — distinct
+   from the university course registration row, which registers for
+   courses, from the school parent portal row, which shows a parent a
+   child's schooling, and from the dashboard layout, which describes a
+   page shape rather than a student portal. Sources so far are a
+   single-author usability critique of student portals, a vendor
+   best-practice guide, and two single-designer case studies with
+   convergent rules; a platform or standards source is still needed
+   before the row is written. Done when the row passes all quality
+   gates.
+
+475. Add a streaming household viewer profiles pattern row to
+   `catalog/patterns.md`: one subscription, one profile per viewer —
+   each profile keeps its own watch history, continue-watching state,
+   recommendations, and language; a picker asks who is watching on
+   launch; adult profiles locked behind a PIN so a child cannot switch
+   into one; a child profile shows only the content explicitly allowed
+   for it, with new content staying hidden until allowed; PIN
+   protection also covering settings and profile creation; a stated
+   limit on the number of profiles per subscription tier; profile
+   changes never mixing one viewer's history into another's — distinct
+   from the video streaming player interface row, which covers controls
+   during playback, from the shared subscription plan row, which covers
+   sharing the subscription itself, and from the age assurance flow
+   row, which verifies age at entry rather than separating viewers.
+   Sources so far are a platform feature guide, a vendor
+   parental-controls page, and a family-media guide with per-service
+   lockdown steps; a platform or standards source is still needed
+   before the row is written. Done when the row passes all quality
+   gates.
+
+476. Add a school lunch ordering pattern row to
+   `catalog/patterns.md`: parents order ahead for each child from a
+   calendar by day, week, or month, starting from the child (name,
+   class, grade, teacher) rather than the meal; allergens recorded once
+   on the child's record filter the menu automatically and are flagged
+   at ordering, not caught later in the kitchen; a stated cut-off time
+   after which the day's numbers are final, with closure and holiday
+   dates blocked entirely; recurring weekly preferences so a regular
+   order needs no weekly re-entry; a credit balance checked before
+   payment with the balance shown in real time; an order confirmation
+   naming the child, the day, and the meal; secondary students ordering
+   for themselves within daily and per-transaction limits set on their
+   account — distinct from the restaurant online ordering row, which
+   orders a meal for immediate delivery, from the meal kit delivery
+   subscription action, which covers a recurring box rather than a
+   school-day meal, and from the food delivery courier and driver app
+   row, which covers courier work rather than ordering. Sources so far
+   are vendor ordering guides and a case study with convergent rules; a
+   platform or standards source is still needed before the row is
+   written. Done when the row passes all quality gates.
+
+477. Add a university admissions application pattern row to
+   `catalog/patterns.md`: one authoritative admission hub holding the
+   canonical fees, deadlines, eligibility rules, and application link,
+   with each of those reachable within two clicks of the hub; a
+   step-by-step application guide beside the form; short forms that ask
+   only for what is needed, grouped in topic order rather than jumping
+   between topics; document requirements stated up front with the
+   accepted formats and a plain route to fix a failed upload; the
+   application fee stated beside the form with a fee-waiver route where
+   one exists; a stated preview of how long the form takes and what it
+   needs before starting; mobile-first entry with a save-and-resume
+   route for finishing on another device; stage-by-stage status updates
+   after submitting — received, under review, decision — with a plain
+   statement of what happens next at each stage — distinct from the
+   university course registration row, which registers for courses once
+   admitted, from the university student portal dashboard action, which
+   covers the signed-in dashboard after admission, and from the job
+   application portal row, which applies for work rather than study.
+   Sources so far are two vendor research articles, a vendor
+   application-process guide, and a 187-university admission-page study
+   with convergent rules; a platform or standards source is still needed
+   before the row is written. Done when the row passes all quality
+   gates.
+
+478. Add a restaurant table reservation pattern row to
+   `catalog/patterns.md`: one reservation entry point in the same fixed
+   position on every page, labelled the same everywhere; the booking
+   step embedded in the page where the platform allows it rather than a
+   jump to an outbound link mid-decision; shown times treated as
+   candidates until the service confirms a compatible table for the full
+   seating and cleanup window, with only a returned reservation ID
+   meaning the table is booked; a failed last check keeping the chosen
+   time visible, explaining the conflict, and offering nearby times; a
+   fully-booked state that offers a waitlist place, nearby times, and
+   the walk-in policy in the same view; a waitlist offer giving a
+   limited chance to claim newly available capacity, never silently
+   becoming a booking; a short form asking only for name, contact,
+   party size, date, time, seating preference, and any special request;
+   confirmation on screen and by message at once, a reminder a day or
+   two ahead, and a direct modify-or-cancel link that needs no call;
+   card deposits reserved for large parties or peak slots — distinct
+   from the restaurant online ordering row, which orders a meal for
+   delivery, from the restaurant waitlist management gap, which runs a
+   waitlist from the venue side, and from the appointment management
+   row, which manages bookings already made. Sources so far are vendor
+   booking guides and a design guide with convergent rules; a platform
+   or standards source is still needed before the row is written. Done
+   when the row passes all quality gates.
+
+479. Add a car insurance quote and purchase pattern row to
+   `catalog/patterns.md`: one question at a time in named stages,
+   starting with the vehicle and asking personal questions only later,
+   with the most valuable asks last; a stated reason beside every
+   sensitive question; answers by tapping a choice where a choice fits,
+   rather than typing; a stated preview of the journey — how long it
+   takes and what is needed — before starting; cover options explained
+   in plain words with each limit stated against the legal minimum and
+   typical cover; a review step showing every answer before submitting,
+   with each answer editable in place; save and resume by message; a
+   plain statement of what happens after submitting and when the quote
+   arrives — distinct from the insurance claim submission row, which
+   claims on a policy already held, from the travel insurance purchase
+   row, which covers a trip rather than a vehicle, and from the
+   mortgage application row, which applies for a loan through a long
+   regulated form. Sources so far are three single-designer case
+   studies and a vendor quote-flow guide with convergent rules; a
+   platform or regulator source is still needed before the row is
+   written. Done when the row passes all quality gates.
+
+480. Add an airport self-service bag drop pattern row to
+   `catalog/patterns.md`: the kiosk proceeds by itself through
+   itinerary check, bag tagging, and loading, asking the traveller
+   to act only to change language or where a bag is overweight;
+   legible at standing distance with large type and high contrast,
+   and multilingual with the local language always shown beside
+   the chosen language; bag placement taught by illustration
+   rather than photography; an overweight bag stated with the
+   charge and the choices — pay, remove items, or take a staff
+   route — before the bag is accepted; first-time users guided
+   step by step while repeat users get a short path; a plain staff
+   route at every step, never a dead end; confirmation naming
+   flight, bag count, and weight with a receipt — distinct from
+   the travel check-in row, which confirms travel and issues a
+   pass, from the self-checkout grocery kiosk row, which checks
+   out retail goods rather than handing over baggage, and from
+   the pass and ticket display row, which presents a pass already
+   held. Sources so far are a vendor design-firm case study and
+   three single-designer case studies with in-airport testing and
+   convergent rules; a platform or standards source is still
+   needed before the row is written. Done when the row passes all
+   quality gates.
+
+481. Add a home broadband installation and router setup pattern row
+   to `catalog/patterns.md`: one flow across box, printed guide,
+   and app, with each channel naming the same next step; the
+   existing equipment identified for the person rather than asking
+   them to name it; the default administrator password changed
+   before anything else; a unique network name and strong password
+   with the strongest security the devices support; placement
+   guidance before purchase or install — central, elevated, away
+   from metal — with dead zones documented rather than discovered
+   later; a guest network with an expiry; a stated check that the
+   connection works before setup is called finished, with a plain
+   fault route — distinct from the device pairing row, which pairs
+   one device, from the smart home dashboard row, which controls
+   devices already on the network, and from the home EV charger
+   scheduling action, which schedules charging rather than
+   setting up the connection itself. Sources so far are a
+   practitioner out-of-box study with in-home testing and three
+   setup guides with convergent rules; a platform or standards
+   source is still needed before the row is written. Done when the
+   row passes all quality gates.
+
+482. Add an energy supplier account pattern row to
+   `catalog/patterns.md`: a balance-first home with the next action
+   beside it; meter reading entry that accepts typed digits,
+   ignores red digits and anything after the decimal point, and
+   states whether the bill is estimated or actual, with dual-rate
+   day and night readings kept separate; a direct debit manager
+   showing amount, date, and the usage behind a change, with the
+   effect stated before confirming; tariff comparison and change
+   stating the new rate and start date before committing; pay-as-
+   you-go top-up with auto top-up limits and history; multiple
+   properties toggled without signing in again; usage broken down
+   by rate and by use, with short-interval detail where the meter
+   supplies it — distinct from the energy tariff comparison and
+   switching row, which compares tariffs across suppliers, from
+   the home energy usage dashboard row, which shows usage figures
+   only, and from the bill explanation row, which explains one
+   bill. Sources so far are two vendor app listings with convergent
+   feature sets; a platform or standards source is still needed
+   before the row is written. Done when the row passes all quality
+   gates.
+
+483. Add a timed cart-hold pattern row to
+   `catalog/patterns.md`: when items are held for a person while
+   they finish checkout, state plainly what is held and for how
+   long, with the remaining time shown as a live countdown beside
+   the held items; never claim a hold the system does not make —
+   where adding to a cart holds nothing, say the cart expires
+   rather than that the items are reserved; the timer never
+   restarts when items are added, removed, or changed; at expiry
+   the held items return to general availability and the person is
+   told what happened, with a one-action route to re-add them; the
+   hold length fits the checkout it protects, roughly two to three
+   times the usual checkout time and longer for higher-value or
+   considered purchases; the timer shown only where a hold is
+   real, never as pressure on an ordinary cart — distinct from the
+   limited-time offer countdown row, which states an offer
+   deadline, from the session-expiry warning row, which ends a
+   session, and from the saved-cart recovery row, which revisits a
+   cart after the person returns. Sources so far are a platform
+   help page for reserved carts and countdown timers, two vendor
+   guides on cart reservation with convergent rules, and a
+   storefront guide on honest timer wording; a platform or
+   standards source is still needed before the row is written.
+   Done when the row passes all quality gates.
+
+484. Add a wedding registry and gift list pattern row to
+   `catalog/patterns.md`: one shared list the couple curates and
+   guests browse, with each gift showing its price, where to buy
+   it, and whether it is still wanted, already claimed, or already
+   bought; a claim control that marks a gift as taken so no two
+   guests buy the same item, with a stated rule for whether a
+   claim can be undone; group contributions for gifts above what
+   one guest would spend, with each contribution and the remaining
+   amount stated; cash funds and experiences listed beside
+   physical gifts with the same claim state; a single shareable
+   link that opens the list without signing in; a thank-you record
+   naming who gave what, kept for the couple after the event —
+   distinct from the gift option row, which marks one order as a
+   gift, from the saved-item collection row, which keeps items for
+   one person, and from the shared cart row, which shares one cart
+   among several buyers. Sources so far are a vendor wishlist
+   guide, an agency registry-planning case study, and a
+   single-designer registry redesign with convergent rules; a
+   platform or standards source is still needed before the row is
+   written. Done when the row passes all quality gates.
+
+485. Add a home cleaning service booking pattern row to
+   `catalog/patterns.md`: booking starts with one plain question
+   about what needs doing rather than a list of categories; the
+   service recommends a package only after learning the home —
+   size, rooms, and condition — rather than pre-selecting one
+   blind; each package states what it includes and excludes, with
+   the price effect of every choice shown before confirming; the
+   booking itself runs in three or four steps — service, home,
+   time, payment — with the chosen professional named beside
+   their rating, next opening, and price; a live status from
+   booking to arrival, with a plain route where the cleaner is
+   late or cannot come; a review step after completion that feeds
+   back into the professional's rating — distinct from the
+   tradesperson and plumber booking gap, which covers repair
+   visits, from the appointment management row, which manages
+   bookings already made, and from the restaurant online ordering
+   row, which orders a meal for delivery. Sources so far are a
+   single-author home-services design study, a vendor build guide,
+   a single-designer case study of package drop-offs, and an
+   agency guide with convergent rules; a platform or standards
+   source is still needed before the row is written. Done when the
+   row passes all quality gates.
+486. Extend the pet adoption application pattern row (action 304) in
+   `catalog/patterns.md` with trial-adoption, transfer, and reply rules:
+   a trial adoption with a stated end date and reminders while the
+   animal settles in; where the animal applied for is already taken, the
+   application moves to another animal with the answers carried over and
+   the applicant told; only one adopter is approved for each animal; the
+   adoption fee is collected only after approval, never with the
+   application; and every applicant receives a reply, including a decline
+   with a kind reason and a suggestion of another animal, with each
+   application showing its status — submitted, under review, approved,
+   declined, or withdrawn — and the answers readable again after sending.
+   Sources are a rescue-platform guide, a shelter-portal documentation
+   page, a form-template guide, and shelter process pages with convergent
+   rules; a platform or standards source is still needed before the row is
+   written. Done when the row passes all quality gates.
+
+487. Extend the school lunch ordering pattern row (action 476) in
+   `catalog/patterns.md` with one-checkout, provider-list, balance, and
+   eligibility rules: one checkout for all children across the week;
+   kitchen and classroom lists for the provider stating quantities of each
+   item for each date; a low-balance alert with an auto-replenish route on
+   a saved payment method; and free and reduced meal eligibility handled
+   without singling out the child. Sources are five vendor ordering
+   platforms with convergent rules; a platform or standards source is
+   still needed before the row is written. Done when the row passes all
+   quality gates.
+
+488. Extend the water utility bill payment pattern row (action 373) in
+   `catalog/patterns.md` with autopay, paperless, and shutoff-notice rules:
+   automatic payment with the amount and date stated before confirming, and
+   a stated route to change or stop it; paperless billing where the email
+   states the amount due, the due date, and a link to the bill; shutoff and
+   delinquency notices with a clear timeline and a stated route to avoid
+   shutoff; multiple accounts or properties under one login; and account
+   lookup by an access code from the paper bill. Sources are utility
+   provider pages and vendor billing guides with convergent rules; a
+   platform or standards source is still needed before the row is written.
+   Done when the row passes all quality gates.
+
+489. Add a meal kit delivery subscription pattern row to
+   `catalog/patterns.md`: plans, recipes, and prices are browsable
+   before any account is created; the primary call to action names
+   the next step — choosing a plan — rather than opening a signup
+   form; a plain how-it-works explanation comes before the plan
+   choice; plans compare by meals per week, servings, and price per
+   serving; recipes are browsable with dietary filters and full
+   recipe detail before signup; the delivery day is chosen with the
+   weekly cut-off stated; and skip, pause, and cancel are stated
+   before payment, with the next delivery and charge date always
+   visible — distinct from the subscribe-and-save purchase option
+   row, which repeats one product at a discount, and from the
+   grocery price comparison row, which compares prices across
+   sellers. Sources are a research institute's meal kit study —
+   950+ hours of testing, 128 sessions across six leading
+   services, 350+ guidelines — with two single-author case studies
+   agreeing on the browsing and card rules. Done when the row
+   passes all quality gates.
+
+490. Add a council tax payment and discount application pattern row
+   to `catalog/patterns.md`: the account is found by account number
+   with an email address; balance, bills, and recent payments sit
+   in one place; direct debit is set up and changed from the
+   account; discount and exemption applications state eligibility
+   up front, take evidence uploads, and end with a revised bill and
+   a refund where the application succeeds; paperless billing is
+   offered; a difficulty-in-paying route rearranges instalments;
+   and a change of address is reported inside the same account,
+   with the tax band checkable beside the bill — distinct from the
+   benefits claim application row, which claims support rather
+   than managing a tax account, and from the water utility bill
+   payment row (action 373), which covers a commercial bill.
+   Sources are central-government tax pages and five council
+   service pages with convergent rules, three of them already
+   recorded. Done when the row passes all quality gates.
+
+491. Add a home EV charger scheduling pattern row to
+   `catalog/patterns.md`: the charge is set by a ready-by time and
+   a target charge level, not by a start time; the plan previews
+   the scheduled periods and the estimated cost before the task is
+   created, and states whether the target will be reached in time;
+   a price cap keeps charging to the cheapest hours; a one-tap
+   override charges at once; each vehicle keeps its own target and
+   schedule where more than one is charged at home; and session
+   history shows energy, time, and cost — distinct from the
+   electric vehicle charging session row, which covers a public
+   charging session, and from the home energy usage dashboard row,
+   which monitors use rather than scheduling it. Sources are a
+   charger maker's app guide, two smart-charging apps, a
+   charger-sharing platform, and an energy-management guide already
+   recorded, with convergent rules; a platform or standards source
+   is still needed before the row is written. Done when the row
+   passes all quality gates.
 
 - Completed this review (deep editorial 2026-11-16): two new
   pattern rows in `catalog/patterns.md` — Age assurance flow and
@@ -9436,3 +9852,165 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
   426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438, 439,
   440, 441, 442, 444, 445, 446, 448, 449, 453, 456, 457, 458, 459,
   460, 461, 462, 467, 468, 469, 470.
+
+- Completed this review (deep editorial 2026-11-23): two new
+  pattern rows in `catalog/patterns.md` — Smartwatch
+  sensitive-notification reveal and Connected-device prompt —
+  completing roadmap actions 388 and 459; the watch row rests on
+  platform support pages for watch notification settings with
+  convergent guides, and the device-prompt row on a platform help
+  page for sign-in prompts with a device authorisation standard and
+  convergent vendor help pages. One duplicate source record
+  consolidated: the accessibility-standard tracker page appeared
+  twice in `resources/sources.json` and now appears once. Three new
+  improvement actions added (471 salon and spa appointment booking,
+  472 video doorbell visitor interface, 473 cloud device recovery),
+  ordered by coverage impact, each a genuine gap with its source
+  position stated. Coverage matrix updated (two Gap items to Full;
+  505 pattern rows; Full 516; Gap 61). 15 new source records (1216
+  total). Re-checked: multi-pet appointment booking (460) stays open
+  — the four booking-platform help pages are now recorded, with two
+  new records added, and still no platform or standards source
+  stands behind them; the EN 301 549 citation date (470) stays open
+  and disputed — one tracker expects 16 December 2026 and another
+  now expects 22 January 2027. Actions 462, 467, 468, and 469 stay
+  open with no new evidence this run. Open actions after this
+  review: 279, 285, 287, 288, 290, 291, 294, 297, 299, 301, 302, 303,
+  304, 305, 307, 308, 309, 310, 313, 314, 315, 318, 327, 328, 329,
+  330, 331, 332, 333, 336, 343, 344, 349, 350, 352, 355, 356, 357,
+  358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370,
+  372, 373, 374, 375, 377, 378, 381, 382, 384, 385, 386, 387, 389,
+  390, 391, 392, 393, 413, 423, 424, 425, 426, 427, 428, 429, 430,
+  431, 432, 433, 434, 436, 437, 438, 439, 440, 441, 442, 444, 445,
+  446, 448, 449, 453, 456, 457, 458, 460, 461, 462, 467, 468, 469,
+  470, 471, 472, 473.
+
+- Completed this review (daily planning 2026-11-27): since the last
+  daily run, the deep cycle added the required-or-optional marking
+  rule to the Form flow row and a cross-border transfer cost
+  disclosure row to `catalog/patterns.md`; both outcomes are already
+  recorded in `CHANGELOG.md` and neither completes a numbered
+  roadmap action. The two standing searches returned no new rule:
+  the November 2026 vendor releases are single-vendor changelogs of
+  covered component classes, and the platform update stays closed
+  with the context-menu pruning rule in `layouts/desktop.md`.
+  Re-checked: online will creation (290) gains a fifth convergent
+  case study and still awaits a platform or standards source. Three
+  new improvement actions added (483 timed cart-hold, 484 wedding
+  registry and gift list, 485 home cleaning service booking),
+  ordered by coverage impact, each a genuine gap with its source
+  position stated. Implementation of the new actions is left to the
+  deep cycle. Coverage matrix updated (one new row to Full; 506
+  pattern rows; Full 517; Gap 61). 9 new source records (1269
+  total). Open actions after this review: 279, 285, 287, 288, 290,
+  291, 294, 297, 299, 301, 302, 303, 304, 305, 307, 308, 309, 310,
+  313, 314, 315, 318, 327, 328, 329, 330, 331, 332, 333, 336, 343,
+  344, 349, 350, 352, 355, 356, 357, 358, 359, 360, 361, 362, 363,
+  364, 365, 366, 367, 368, 369, 370, 372, 373, 374, 375, 377, 378,
+  381, 382, 384, 385, 386, 387, 389, 390, 391, 392, 393, 413, 423,
+  424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437,
+  438, 439, 440, 441, 442, 444, 445, 446, 448, 449, 453, 456, 457,
+  458, 460, 461, 462, 467, 468, 469, 470, 471, 472, 473, 474, 475,
+  476, 477, 478, 479, 480, 481, 482, 483, 484, 485.
+
+- Completed this review (deep editorial 2026-11-27): six searches, all
+  assessed. Pet adoption application rests on a rescue-platform guide,
+  shelter-portal documentation, a form-template guide, and two shelter
+  process pages with convergent rules (trial adoption, application
+  transfer with answers kept, one approved adopter per animal, fee after
+  approval, status tracking, reply to every applicant). School lunch
+  ordering rests on five vendor ordering platforms with convergent rules
+  (one checkout for all children, provider kitchen and classroom lists,
+  low-balance alert with auto-replenish, discreet free and reduced
+  handling). Water utility bill payment rests on three utility provider
+  pages and two vendor billing guides with convergent rules (autopay with
+  amount and date stated, paperless email with amount and due date,
+  shutoff-notice timeline, multiple accounts, access-code lookup). Vehicle
+  registration renewal rests on three official government service pages
+  with convergent rules (reference-number lookup, combined tax and fee
+  total before paying, eligibility limits stated up front, receipt and
+  digital record). University admissions application rests on a vendor
+  applicant-portal page and a single-university admissions guide (ordered
+  choices, save-and-resume, milestone status, one-shot confirmation),
+  with regional concentration remaining. Home care coordinator rostering
+  rests on three vendor rostering pages with convergent rules (visit runs
+  with travel, skill and distance matching, absence cover, phone check-in
+  feeding pay, credential expiry warnings). Held: the WebAIM Million
+  February 2026 figures are a single secondary-sourced statistic with no
+  new rule; the dashboard trend pieces restate covered dashboard and
+  monitoring rows; the empathetic-wellness piece is a single-author
+  proposal with no platform, standards, or regulator guidance; the
+  fitness-trend pieces restate covered onboarding and habit rows — no new
+  rule and no new source record for any of them. Three new improvement
+  actions added (486 pet adoption application extension, 487 school lunch
+  ordering extension, 488 water utility bill payment extension), each
+  extending a row specified by an open action with rules drawn from this
+  review's convergent sources. Eight duplicate pattern-row actions merged
+  into their keeper actions (328 into 476, 279 into 477, 294 into 485,
+  370 into 478, 359 into 471, 285 into 484, 458 into 332, 291 into 483),
+  each merged note carrying the outgoing action's unique rules. The
+  connected-device prompt name collision resolved: the row in
+  `catalog/patterns.md` follows action 459 (sign-in approval on a trusted
+  device), so action 439 (offering actions for a connected device) is
+  renamed to connected-device action offer and added to the Gap column.
+  Partial implementation recorded for actions 297 and 333, whose rows
+  cover the core flow but not the remaining rules. Eleven live duplicate
+  pairs remain inventoried for later cycles (448/480 airport self-service
+  bag drop, 442/479 car insurance quote and purchase, 440/473 cloud
+  device recovery, 413/456 cruise booking, 441/482 energy supplier
+  account, 288/449/481 home broadband installation and router setup,
+  434/460 multi-pet appointment booking, 327/457 pet grooming appointment
+  booking, 303/475 streaming household viewer profiles, 299/474
+  university student portal dashboard, 381/472 video doorbell visitor
+  interface). Coverage matrix updated (one new gap name,
+  Connected-device action offer; 506 pattern rows; Full 517; Gap 62).
+  26 new source records (1295 total): the 22 from this review plus two
+  primary platform records for the Android 17 resizability rule already
+  stated in `layouts/tablet.md`, closing the item held pending a primary
+  platform source, and two records for the airport self-service bag drop
+  pair (actions 448/480) — a standards handbook and an industry guide —
+  which stays inventoried as a live duplicate pair for a later cycle.
+  Fresh research at apply time (2026-11-28): the European Accessibility
+  Act enforcement reports (first court order, June 2026) are single-author
+  and agency pieces with no new interface rule — held, no new source
+  record. Open actions after this review:
+  287, 288, 290, 297, 299, 301, 302, 303, 304, 305, 307, 308, 309, 310,
+  313, 314, 315, 318, 327, 329, 330, 331, 332, 333, 336, 343, 344, 349,
+  350, 352, 355, 356, 357, 358, 360, 361, 362, 363, 364, 365, 366, 367,
+  368, 369, 372, 373, 374, 375, 377, 378, 381, 382, 384, 385, 386, 387,
+  389, 390, 391, 392, 393, 413, 423, 424, 425, 426, 427, 428, 429, 430,
+  431, 432, 433, 434, 436, 437, 438, 439, 440, 441, 442, 444, 445, 446,
+  448, 449, 453, 456, 457, 460, 461, 462, 467, 468, 469, 470, 471, 472,
+  473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486,
+  487, 488.
+
+- Completed this review (daily planning 2026-11-28): since the last
+  daily run, the deep cycle added actions 486-488, merged eight
+  duplicate pattern-row actions into their keeper actions, renamed
+  action 439 to connected-device action offer, recorded partial
+  implementation for actions 297 and 333, and added the delivery
+  slot picker row with a live countdown; all of those outcomes are
+  already recorded in `CHANGELOG.md`, and the merged actions are
+  closed as merged notes in their keeper actions. The standing
+  searches returned no new rule: the November 2026 trend roundups
+  restate covered classes, and the vendor releases are
+  single-vendor changelogs of covered component classes; the
+  single-vendor energy-flow component is a showcase of a covered
+  energy-dashboard class, held as a deep-cycle candidate at most.
+  Three new improvement actions added (489 meal kit delivery
+  subscription, 490 council tax payment and discount application,
+  491 home EV charger scheduling), ordered by coverage impact, each
+  a genuine gap with its source position stated. Implementation of
+  the new actions is left to the deep cycle. Coverage matrix
+  unchanged (all three name gaps already listed; 506 pattern rows;
+  Full 517; Gap 62). 8 new source records (1303 total). Open
+  actions after this review: 287, 288, 290, 297, 299, 301, 302,
+  303, 304, 305, 307, 308, 309, 310, 313, 314, 315, 318, 327, 329,
+  330, 331, 332, 333, 336, 343, 344, 349, 350, 352, 355, 356, 357,
+  358, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 372, 373,
+  374, 375, 377, 378, 381, 382, 384, 385, 386, 387, 389, 390, 391,
+  392, 393, 413, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432,
+  433, 434, 436, 437, 438, 439, 440, 441, 442, 444, 445, 446, 448,
+  449, 453, 456, 457, 460, 461, 462, 467, 468, 469, 470, 471, 472,
+  473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485,
+  486, 487, 488, 489, 490, 491.
