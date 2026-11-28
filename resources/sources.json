@@ -10449,6 +10449,278 @@
    "type": "article",
    "accessed": "2026-11-28",
    "notes": "Design system 1.0 release notes: shared foundation across Livewire, React and Vue libraries, tokens rebuilt on the W3C Design Tokens format, and upgrade tools for the breaking changes in each companion major release."
+  },
+  {
+   "title": "Lost and Found: What to Do if You Left Something on a Plane",
+   "url": "https://www.flightright.com/blog/lost-and-found-at-the-airport-and-on-the-airplane",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Airport lost property is collected centrally and stored, usually for three months; many airports offer online forms or search portals; items left on a plane go to the airline's lost and found at the arrival airport; report with flight number, seat number, a description of the item, and contact details."
+  },
+  {
+   "title": "Lost property | Submit a form for your request | Help and Support | Emirates",
+   "url": "https://www.emirates.com/vn/english/help/forms/lost-property/",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-11-28",
+   "notes": "An airline lost-property form: report only after leaving the airport; the form covers items left on the airline's own aircraft, with a ticket-number scope; other operators' aircraft are directed to that operator."
+  },
+  {
+   "title": "Lost Property // Contact Us",
+   "url": "https://www.lostproperty.org/contact-us.php",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "A lost-property registry: register the item as lost through the online form with full details to prove ownership; matching cannot begin until the item is registered; release needs identification, proof of ownership, and a management charge; estimated reunion times are stated by route."
+  },
+  {
+   "title": "How Airport Lost-and-Found Tracking Works: Reports, Matching, and Returns",
+   "url": "http://umatechnology.org/how-airport-lost-and-found-tracking-systems-work/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Airport lost and found is a local operating process, not one shared database: identify where the item disappeared first, since terminal, cabin, checked baggage, and security checkpoint each have a different operator; a report filed with one operator does not search another's records; found items are photographed and described for matching."
+  },
+  {
+   "title": "Are Online Wills Legal & How Do You Make One? – Policygenius",
+   "url": "https://www.policygenius.com/wills/online-wills/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "An online will is valid where it meets the local requirements: a declaration of intent and capacity, the maker's signature, and two witnesses who are preferably not beneficiaries; the guided flow covers personal details, assets and beneficiaries, executor, and guardian, then signing, witnessing, notarisation, and storage."
+  },
+  {
+   "title": "Do Online Wills Hold Up in Court: Validity and Risks",
+   "url": "https://legalclarity.org/will-an-online-will-hold-up-in-court/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "A will made online holds up where it was properly signed, witnessed, and stored; generating the document is the easy part and validity turns on execution: print, read, sign first with two witnesses present, then consider a self-proving affidavit so witnesses need not testify later."
+  },
+  {
+   "title": "Make a Will Online - 4 Steps, 20 Minutes, Only £49.95",
+   "url": "https://www.legalwills.co.uk/blog/make-a-will-online/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Four steps: choose a service, work through guided questions across ten sections with save and return, print the finished will, and sign it in front of two witnesses present at the same time, over 18 and not beneficiaries; store the original somewhere safe and accessible and tell the executor where it is kept; updates are included."
+  },
+  {
+   "title": "Online Will Creator for Easy Estate Management | airSlate SignNow",
+   "url": "https://www.signnow.com/features/online-will-creator",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-11-28",
+   "notes": "A will-creator feature guide: template-driven drafting, identity verification, witness and notary support including remote notarisation where permitted, a full audit trail of signer actions and timestamps, and long-term secure storage with retention metadata and export."
+  },
+  {
+   "title": "TeamIO - Sports League Management",
+   "url": "https://www.getteamio.com/",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-11-28",
+   "notes": "League management: online registration with custom forms, guardian info and digital waivers; roster and team management with jersey numbers and spreadsheet import; constraint-based scheduling with field blackouts and weather cancellations; standings, stats, and tournament brackets."
+  },
+  {
+   "title": "League Registration Software With Online Payments | GameGrid",
+   "url": "https://gamegridtech.com/league-registration-software",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-11-28",
+   "notes": "League registration in one link: join a team, create a team and become captain, or sign up as a free agent; registration fee and team fee; add-ons such as jerseys with size and number; waiver agreement before registering; team and player limits; discount codes; payment in full, on a plan, or later."
+  },
+  {
+   "title": "Online Registration Software - Free League Registration Software",
+   "url": "https://playpass.com/sports-software/online-registration",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-11-28",
+   "notes": "Sports registration: players choose a price, answer questions, sign waivers, and pay; instalment plans; early-bird and late pricing by date; spot limits and waitlists with a 24-hour hold on invited spots; team and free-agent entries; every registration in one searchable, filterable table with receipts and export."
+  },
+  {
+   "title": "Sports Club and League Software Features | Play 2 Earn Sports",
+   "url": "https://www.play2earnsports.com/features",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-11-28",
+   "notes": "Club and league software: online registration programs that can be published, paused, archived, and copied for the next season; card payments, deposits and payment plans, offline payments; team dues and fee tracking; team chat with guardians included in chats with minors; schedule import and round-robin generation."
+  },
+  {
+   "title": "Getting Your Driver's Licence: Tests, Fees, and Preparation",
+   "url": "https://searchandhelp.com/getting-your-drivers-licence-tests-fees-and-preparation/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Booking a driving test: theory and practical are separate bookings, and the theory pass is normally required before the practical can be booked; gather permit number, identification, and payment first; choose a centre and date from live availability, pay to hold the slot, and keep the booking reference for rescheduling."
+  },
+  {
+   "title": "How to Book a Driving Test in Simple Steps",
+   "url": "https://pharezdrivingschool.com/how-to-book-a-driving-test/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Booking through the official service needs a valid provisional licence, a theory pass certificate number, and a payment card; the theory pass lasts two years; new slots are released weekly on Monday morning up to 24 weeks ahead; peak times use a virtual queue; since May 2026 only the learner may book."
+  },
+  {
+   "title": "How to Book Your Driving Test",
+   "url": "https://stayroadlegal.co.uk/how-to-book-driving-test",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Booking needs a valid theory pass certificate number and a provisional licence; book only through the official service; the system checks details against its records and blocks the booking on a mismatch; the certificate stays valid for two years from issue."
+  },
+  {
+   "title": "How To Book A Driving Test",
+   "url": "https://www.driving-test-cancellations-4all.co.uk/how-to-book-a-driving-test.htm/?id=2",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Book online or by phone; booking runs up to 24 weeks ahead with no waiting list, and once booked the person can check for earlier appointments; the practical test lasts about 40 minutes and covers general driving, reversing, and independent driving."
+  },
+  {
+   "title": "How to Book a Driving Test: Step-by-Step Guide for 2026",
+   "url": "https://slotbrowser.co.uk/blog/how-to-book-a-driving-test-step-by-step",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Eight steps: check readiness and theory-pass validity, gather licence number, theory certificate number and a card, use the official service, enter details and choose manual or automatic, pick a centre, date and time, pay and confirm, and save the confirmation with the booking reference, the refund deadline, and the theory-pass expiry date."
+  },
+  {
+   "title": "Solar Panel Monitoring System: How To Track Your Solar Production (Complete Guide)",
+   "url": "https://www.thegreenwatt.com/solar-panel-monitoring-system/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Solar monitoring records production in real time and presents it in charts: current output, daily, monthly, and yearly totals; panel-level data shows exactly which panel underperforms; inverter platforms include free monitoring, and add-on monitors show production beside home consumption."
+  },
+  {
+   "title": "Home Assistant energy dashboard: 4 flows, solar, and battery tracking",
+   "url": "https://botmonster.com/smart-home/home-assistant-energy-dashboard-track-solar-battery/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "An energy dashboard tracks four flows — grid consumption, grid return, solar production, and battery in and out — with per-device breakdowns; each flow needs a running energy counter, and wrong sensor types produce blank graphs or wrong numbers."
+  },
+  {
+   "title": "Contactless business card: how it works and why it matters",
+   "url": "https://lynkle.com/resources/contactless-business-card",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "A contactless card guide: share by QR code, NFC tap, or personal link with the recipient needing no app; one-tap save; edit once and every shared tag and code shows the new details."
+  },
+  {
+   "title": "Contactless Business Cards: How to Share Without Paper",
+   "url": "https://www.kobexa.com/blog/contactless-business-cards",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "Six sharing methods compared: NFC tap, QR code, direct link, wallet pass, email signature, and device-to-device sharing, with when to use each and a setup checklist."
+  },
+  {
+   "title": "Digital Business Card App",
+   "url": "https://nfc.cool/business-card/",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-11-28",
+   "notes": "A digital card as a link shared by NFC tap or QR code, saved in one tap with no app needed by the recipient; edit once and every tag and code updates; lead capture back; PIN protection option."
+  },
+  {
+   "title": "What Is an NFC Digital Business Card? Tap to Share",
+   "url": "https://zapped.to/blog/what-is-an-nfc-digital-business-card-how-to-create-and-share-it/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "An NFC chip stores a URL and the online profile holds the details; a QR code as a backup; the profile carries a save-contact action, links, and booking options; cites platform NFC documentation."
+  },
+  {
+   "title": "How booking a clean works",
+   "url": "https://mopgoblin.com/guide/customers",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "A booking-platform customer guide: fixed-price booking in four steps (what, where and when, contact, review), quote requests held while priced, regular cleans weekly or fortnightly, entry instructions carried to each visit, and cancellation any time before the cleaner starts."
+  },
+  {
+   "title": "How to create a booking",
+   "url": "https://help.sweepsouth.com/hc/en-us/articles/14771674819986-How-to-create-a-booking",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-11-28",
+   "notes": "A marketplace booking guide: rooms and extras set the estimate shown in a live summary, one-off or recurring cadence with day and time choice, cleaner profiles with ratings shown before choosing, and address checked against a map before payment."
+  },
+  {
+   "title": "Recurring House Cleaning & Maid Service",
+   "url": "https://prohousekeepers.com/service/residential/regular-cleaning/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "A cleaning-service booking page: package by bedrooms and home size, weekly to monthly cadence with frequency discounts, same-cleaner requests, entry by lockbox or smart lock, and free cancellation 48 hours ahead with a stated fee inside that window."
+  },
+  {
+   "title": "Booking widget for your website",
+   "url": "https://doc.smarton.app/p/en/dineq/booking-widget-for-your-website",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-11-28",
+   "notes": "Reservation platform documentation: an embedded booking form on the restaurant's own site offers only times within working hours when a table with enough seats is free; guests choose day, party size, and time, then leave contact details; closed days are greyed out."
+  },
+  {
+   "title": "Fill Your Tables Automatically: Guide to the NX Reservations Widget",
+   "url": "https://help.joinnx.com/hc/en-us/articles/55076177577620-Fill-Your-Tables-Automatically-Guide-to-the-NX-Reservations-Widget",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-11-28",
+   "notes": "Reservation platform documentation: guests check real-time availability, pick party size, date, and time, and receive an instant booking code; reservations can be looked up and cancelled online with the code; maximum party size and advance booking window are settings."
+  },
+  {
+   "title": "How to run restaurant bookings: no-shows, deposits",
+   "url": "https://dishment.com/en/blog/how-to-run-restaurant-bookings",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "A restaurant bookings guide: every booking in one journal with date, time, length, party size, contact, table, and occasion notes; hold durations by party size with a cleanup buffer; written confirmation and a day reminder; deposits where a no-show costs most."
+  },
+  {
+   "title": "Full tables, fewer no-shows: a practical table bookings guide for restaurants and cafés",
+   "url": "https://neplay.colvy.com/blog/restaurant-reservations-guide",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "A table bookings guide: hold length set by party size with clearing time included; book seating times rather than opening hours; deposits for larger groups; a fully-booked state offers a waitlist place."
+  },
+  {
+   "title": "Services Feed | Google Actions Center",
+   "url": "https://developers.google.cn/actions-center/verticals/reservations/waitlists/reference/feeds/services-feed?hl=en",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-11-28",
+   "notes": "The platform feed specification defines a dining-reservation service type with scheduling rules, deposits, no-show fees, a cancellation policy and waitlist rules, and availability slots carrying party size and room."
+  },
+  {
+   "title": "Availability Feed Samples and Definitions | Google Actions Center",
+   "url": "https://developers.google.cn/actions-center/verticals/reservations/e2e/integration-steps/feeds/availability-feed/samples-definitions?hl=en&authuser=00",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-11-28",
+   "notes": "The companion availability specification defines bookable slots with party size, room, total and open spots, and last bookable and last cancellable times."
+  },
+  {
+   "title": "Restaurant Reservation Management: A Practical Guide",
+   "url": "https://www.nomiagent.com/blog/restaurant-reservation-management",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "A restaurant operations guide covering written booking rules with numbers, one master record across channels, a three-message confirmation and reminder sequence with a cancel link, and day-of control by party size with a waitlist."
+  },
+  {
+   "title": "How to manage table reservations without empty tables or turned-away walk-ins",
+   "url": "https://kazeer.ai/en/blog/managing-table-reservations/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-28",
+   "notes": "A small-venue guide covering stated booking rules before payment, one list for every reservation, recorded occasion and seating notes, and confirmation the day before with the hold length and deposit terms."
   }
  ]
 }

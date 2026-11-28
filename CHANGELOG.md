@@ -20,6 +20,52 @@ version, with Added, Changed, and Fixed sections where they apply.
   readable without relying on colour alone. 1 new source record
   (1305 total).
 
+- Roadmap source positions strengthened: action 350 (digital
+  business card sharing) gains four records — a contactless card
+  guide, a six-method sharing comparison, a digital card product
+  page, and an NFC card guide citing platform NFC documentation,
+  all converging on QR code, NFC tap, link, and wallet pass sharing
+  with no app needed by the recipient, one-tap save, and edit-once
+  updates; a direct platform or standards record is still needed
+  before the row is written. Action 478 (restaurant table
+  reservation) gains eight records — a platform reservation feed
+  specification and its companion availability specification, two
+  reservation-platform widget documentation sources, and four
+  booking guides converging on hold lengths, deposits, and waitlist
+  offers — clearing its platform-source requirement, so the row is
+  ready to be written. Action 485 (home cleaning service booking)
+  gains three records — a booking-platform customer guide, a
+  marketplace booking guide, and a cleaning-service booking page
+  converging on price shown before confirming, recurring cadence,
+  a named cleaner with rating, entry instructions carried forward,
+  and a stated cancellation cutoff; a platform or standards source
+  is still needed before the row is written. Three researched topics
+  added no new action: meal kit delivery subscription is already
+  covered by actions 330, 417 (superseded by 330), and 489; home
+  cleaning service booking by actions 294 (merged into 485), 402,
+  and 485; restaurant table reservation by actions 370 (merged
+  into 478), 418 (superseded by 370), and 478. Coverage matrix
+  unchanged. 15 new source records (1340 total).
+
+- Roadmap: three new improvement actions added (492 lost property
+  reporting, 493 online will creation, 494 community sports league
+  team registration), ordered by coverage impact, each a genuine gap
+  with its source position stated; the lost property action rests
+  on an airline's lost-property form, a lost-property registry's
+  reporting guide, a travel guide, and a tracking guide comparing
+  airport procedures; the will action on two legal guides to
+  validity and execution, a step-by-step will-making guide, and a
+  will-creator feature guide; the league action on four league
+  registration platforms with convergent rules. Roadmap source
+  positions strengthened: action 287 (driving test booking) gains
+  five records (five convergent booking guides, including the
+  self-booking-only rule in force since May 2026 and the weekly
+  slot release) and action 329 (home solar energy monitoring)
+  gains two records (a solar monitoring guide and an
+  energy-dashboard setup guide). Coverage matrix unchanged (all
+  three new action names already listed as gaps; 506 pattern rows;
+  Full 517; Gap 62). 19 new source records (1325 total).
+
 - Trends: new "Agent–user event stream" section in
   `trends/2026/agentic-ux.md` — one ordered stream of structured
   events between the agent and the watching surface, rendered by the

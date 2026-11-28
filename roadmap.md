@@ -5657,9 +5657,14 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    and from the contact picker row, which chooses a contact rather
    than sharing one's own details. Sources so far are a vendor
    marketing page, a vendor guide, a vendor comparison blog, and
-   app-store listings only; a platform or standards source is
-   still needed before the row is written. Done when the row
-   passes all quality gates.
+   app-store listings, now joined by four convergent sharing guides
+   — a contactless card guide, a six-method comparison, a digital
+   card product page, and an NFC card guide that cites platform NFC
+   documentation; the four guides agree on QR code, NFC tap, link,
+   and wallet pass sharing with no app needed by the recipient,
+   one-tap save, and edit-once updates — and a direct platform or
+   standards record is still needed before the row is written. Done
+   when the row passes all quality gates.
 
 351. Add a carpool coordination pattern row to
    `catalog/patterns.md`: drivers publish a route with pickup
@@ -7709,9 +7714,14 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    delivery, from the restaurant waitlist management gap, which runs a
    waitlist from the venue side, and from the appointment management
    row, which manages bookings already made. Sources so far are vendor
-   booking guides and a design guide with convergent rules; a platform
-   or standards source is still needed before the row is written. Done
-   when the row passes all quality gates.
+   booking guides and a design guide with convergent rules, now joined
+   by a platform reservation feed specification and its companion
+   availability specification, two reservation-platform widget
+   documentation sources, and four booking guides converging on hold
+   lengths by party size, deposits for larger groups, and waitlist
+   offers when fully booked; the platform specification clears the
+   platform-source requirement, and the row is ready to be written.
+   Done when the row passes all quality gates.
 
 479. Add a car insurance quote and purchase pattern row to
    `catalog/patterns.md`: one question at a time in named stages,
@@ -7862,9 +7872,15 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    row, which orders a meal for delivery. Sources so far are a
    single-author home-services design study, a vendor build guide,
    a single-designer case study of package drop-offs, and an
-   agency guide with convergent rules; a platform or standards
-   source is still needed before the row is written. Done when the
-   row passes all quality gates.
+   agency guide with convergent rules, now joined by three
+   convergent booking guides — a booking-platform customer guide,
+   a marketplace booking guide, and a cleaning-service booking
+   page — agreeing on price shown before confirming, one-off vs
+   recurring cadence, a named cleaner with rating shown before
+   choosing, entry instructions carried to each visit, and a stated
+   cancellation cutoff with fee; a platform or standards source is
+   still needed before the row is written. Done when the row
+   passes all quality gates.
 486. Extend the pet adoption application pattern row (action 304) in
    `catalog/patterns.md` with trial-adoption, transfer, and reply rules:
    a trial adoption with a stated end date and reminders while the
@@ -7957,6 +7973,71 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    recorded, with convergent rules; a platform or standards source
    is still needed before the row is written. Done when the row
    passes all quality gates.
+492. Add a lost property reporting pattern row to
+   `catalog/patterns.md`: the report is routed by where the item
+   was lost — terminal, aircraft cabin, checked baggage, or
+   security checkpoint — each with its own responsible operator,
+   and the form states that routing up front rather than taking
+   one report for all cases; the report asks for the flight or
+   journey details (number, date, seat or route), a precise
+   description of the item, and contact details, with a photo
+   upload where one is available; the report states the expected
+   matching time for the route and that a report filed with one
+   operator does not search another operator's records; a
+   found-item match is confirmed against proof of ownership
+   before release, with a stated collection or delivery route and
+   any charge; and the report stays trackable, with the person
+   told when a match is found rather than left to ask again —
+   distinct from the order tracking row, which follows a placed
+   order, and from the parcel locker pickup row, which collects a
+   parcel already addressed to the person. Sources are an
+   airline's lost-property form, a lost-property registry's
+   reporting guide, a travel guide to airport lost property, and
+   a tracking guide comparing airport procedures, with convergent
+   rules. Done when the row passes all quality gates.
+
+493. Add an online will creation pattern row to
+   `catalog/patterns.md`: a guided questionnaire gathers personal
+   details, assets and beneficiaries, an executor, and
+   guardianship instructions, saving progress so the person can
+   return; each section states why it is asked before the
+   question; signing is kept separate from drafting — the
+   finished document is printed, signed by the person, and
+   witnessed by two adults who are not beneficiaries, with a
+   self-proving affidavit or notarisation offered as a final
+   step; the flow states plainly that the will is not valid until
+   signed and witnessed, and never presents the downloaded
+   document as finished; storage is offered with encrypted
+   access for the executor, the person is told where the original
+   is kept, and updates are free within the account period —
+   distinct from the document signing row, which captures a
+   signature on a ready document, and from the government
+   document application row, which files a form with an
+   authority. Sources are two legal guides to online will
+   validity and execution, a step-by-step will-making guide, and
+   a will-creator feature guide, with convergent rules. Done
+   when the row passes all quality gates.
+
+494. Add a community sports league team registration pattern row
+   to `catalog/patterns.md`: the person joins an existing team,
+   creates a team and becomes its captain, or signs up as a free
+   agent for the league to place, with team and player limits
+   stated before signup; the form gathers guardian and
+   emergency-contact details for minors, collects digital waivers
+   as part of registration, and takes payment in the same step —
+   in full, on a payment plan, or later where offered — with
+   early-bird and late pricing stated by date; spot limits are
+   shown per price, and when a price is full the person joins a
+   waitlist with a stated hold time on any invited spot; captains
+   can import a roster from a spreadsheet, and every registration
+   lands in one table the organiser can search, filter, and
+   export — distinct from the concert and festival ticket booking
+   row, which sells entry to one event rather than placing a
+   person on a team for a season, and from the meeting and event
+   creation row, which schedules a gathering rather than
+   registering players with waivers and fees. Sources are four
+   league registration platforms with convergent rules. Done
+   when the row passes all quality gates.
 
 - Completed this review (deep editorial 2026-11-16): two new
   pattern rows in `catalog/patterns.md` — Age assurance flow and
@@ -10014,3 +10095,64 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
   449, 453, 456, 457, 460, 461, 462, 467, 468, 469, 470, 471, 472,
   473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485,
   486, 487, 488, 489, 490, 491.
+
+- Completed this review (deep editorial 2026-11-28): six searches,
+  all assessed; three new improvement actions added (492 lost
+  property reporting, 493 online will creation, 494 community
+  sports league team registration), ordered by coverage impact,
+  each a genuine gap with its source position stated; the lost
+  property action rests on an airline's lost-property form, a
+  lost-property registry's reporting guide, a travel guide, and a
+  tracking guide comparing airport procedures; the will action on
+  two legal guides to validity and execution, a step-by-step
+  will-making guide, and a will-creator feature guide; the league
+  action on four league registration platforms with convergent
+  rules. Roadmap source positions strengthened: action 287
+  (driving test booking) gains five records and action 329 (home
+  solar energy monitoring) gains two records. Digital business
+  card sharing held for the next cycle (four convergent guides;
+  three new actions is the limit). Coverage matrix unchanged (all
+  three new action names already listed as gaps; 506 pattern rows;
+  Full 517; Gap 62). Eleven live duplicate pairs remain inventoried
+  for later cycles; no consolidation this run, while sibling pushes
+  are in flight. 19 new source records (1325 total). Open actions
+  after this review: 287, 288, 290, 297, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 327, 329, 330, 331,
+  332, 333, 336, 343, 344, 349, 350, 352, 355, 356, 357, 358, 360,
+  361, 362, 363, 364, 365, 366, 367, 368, 369, 372, 373, 374, 375,
+  377, 378, 381, 382, 384, 385, 386, 387, 389, 390, 391, 392, 393,
+  413, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434,
+  436, 437, 438, 439, 440, 441, 442, 444, 445, 446, 448, 449, 453,
+  456, 457, 460, 461, 462, 467, 468, 469, 470, 471, 472, 473, 474,
+  475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487,
+  488, 489, 490, 491, 492, 493, 494.
+
+- Completed this review (deep editorial 2026-11-28, evening): no new
+  actions — the three topics researched this cycle were all
+  duplicates already covered in the roadmap: meal kit delivery
+  subscription (330, 417 superseded by 330, 489), home cleaning
+  service booking (294 merged into 485, 402, 485), and restaurant
+  table reservation (370 merged into 478, 418 superseded by 370,
+  478). Roadmap source positions strengthened instead: action 350
+  (digital business card sharing) gains four records — a
+  contactless card guide, a six-method sharing comparison, a
+  digital card product page, and an NFC card guide citing platform
+  NFC documentation, all converging on QR code, NFC tap, link, and
+  wallet pass sharing with no app needed by the recipient, one-tap
+  save, and edit-once updates; a direct platform or standards
+  record is still needed before the row is written. Action 478
+  (restaurant table reservation) gains eight records — a platform
+  reservation feed specification and its companion availability
+  specification, two reservation-platform widget documentation
+  sources, and four booking guides converging on hold lengths,
+  deposits, and waitlist offers — clearing its platform-source
+  requirement, so the row is ready to be written. Action 485 (home
+  cleaning service booking) gains three records — a booking-platform
+  customer guide, a marketplace booking guide, and a cleaning-service
+  booking page converging on price shown before confirming,
+  recurring cadence, a named cleaner with rating, entry instructions
+  carried forward, and a stated cancellation cutoff; a platform or
+  standards source is still needed before the row is written.
+  Coverage matrix unchanged. 15 new source records (1340 total).
+  Open actions after this review: unchanged from the morning review
+  (287–494 as listed there).
