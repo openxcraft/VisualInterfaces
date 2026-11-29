@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Roadmap: actions 501 and 502 strengthened with further sources.
+  The ski pass purchase action (501) gains five records — a
+  pass-type comparison guide, a resort-area lift-ticket guide, a
+  resort-area pass guide, and two resort pass-shop and FAQ pages —
+  clearing its platform-source requirement, so the row is ready to
+  be written; the earlier statement that it had no platform or
+  standards source is corrected. The online tutoring session
+  booking action (502) gains four records — a trial-booking guide,
+  a lesson-management policy, a tutoring pricing page, and an
+  operator policy page — adding lesson balances and parent booking
+  for a child to its rules. 9 new source records (1430 total).
+
 - Roadmap: three new improvement actions added — 501 ski pass
   purchase, 502 online tutoring session booking, and 503 driving
   lesson booking — ordered by coverage impact, each a genuine gap

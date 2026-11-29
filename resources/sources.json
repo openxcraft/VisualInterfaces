@@ -11369,6 +11369,78 @@
    "type": "documentation",
    "accessed": "2026-11-29",
    "notes": "A health-service pharmacy directory entry: online service or app to manage repeat prescriptions, home delivery of prescription medicines, and repeat-prescription reminders by text message."
+  },
+  {
+   "title": "Ski pass types compared",
+   "url": "https://www.jsqytz.com/content/635750",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-29",
+   "notes": "Guide comparing day, multi-day, season and multi-resort passes, with blackout dates and early-bird pricing."
+  },
+  {
+   "title": "Telluride lift tickets guide",
+   "url": "https://www.lodgingintelluride.com/blog/telluride-lift-tickets",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-29",
+   "notes": "Resort-area guide covering season-pass tiers, blackout dates, multi-day cards, and advance day tickets against window prices."
+  },
+  {
+   "title": "Crans-Montana ski pass 2026/27",
+   "url": "https://www.crans-montana.com/en/ski-pass",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-29",
+   "notes": "Resort-area pass guide (independent, not affiliated with the lift company): season dates, pass prices by age band bought online against at the ticket office, keycard reuse, and multi-resort pass access."
+  },
+  {
+   "title": "Ski pass cancellation and refunds",
+   "url": "https://skipass.alpedhuez.com/en/ski-pass-cancellation-refunds/",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-11-29",
+   "notes": "Resort pass-shop page: free cancellation up to 7 days before the first day for multi-day passes, a flexible cancellation option for a small fee until midnight the day before, and unused days non-refundable."
+  },
+  {
+   "title": "Ski pass FAQ and refund",
+   "url": "https://www.soelden.com/en/activities/winter/skiing-snowboarding/skipasses-prices/faq-refund",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-11-29",
+   "notes": "Resort FAQ: pass validity and flexible-day passes, personalisation at first use, cancellation protection, accident refunds, and lost-pass replacement."
+  },
+  {
+   "title": "Book a free trial lesson",
+   "url": "https://www.tutopiya.com/tools/knowledge-base/for-students/book-free-trial/",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-11-29",
+   "notes": "Platform trial-booking guide: browse tutors by subject and curriculum, pick a slot from the tutor's availability calendar, and receive a confirmation email and meeting link."
+  },
+  {
+   "title": "Lesson management policy",
+   "url": "https://gostudentsuccesscentre.helpjuice.com/gostudent-regels-voor-lessenmanagement/gostudent-policy-managing-lessons",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-11-29",
+   "notes": "Platform help: direct booking from tutor availability, one-off or weekly recurring lessons, reschedule or cancel up to one hour before start with tutor approval, and credits expiring monthly."
+  },
+  {
+   "title": "Tutoring pricing",
+   "url": "https://www.igcsetutoring.com/pricing",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-11-29",
+   "notes": "Platform pricing page: single lesson against 10- and 20-lesson packages with a falling per-lesson price, payment before the first lesson, the same tutor throughout with free re-match, and free rescheduling up to 3 hours before."
+  },
+  {
+   "title": "Tutoring policies",
+   "url": "https://bloomingreaderstutoring.com/policies",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-11-29",
+   "notes": "Operator policy page: weekly sessions booked a month at a time with automatic recurring monthly payment, cancellation at least 5 days before renewal, rescheduling with 24 hours' notice limited to once a month, and no refunds for billed sessions."
   }
  ]
 }

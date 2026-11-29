@@ -2639,57 +2639,69 @@ defined without an example; gap = named but not yet defined.
    `catalog/patterns.md`: offer day, multi-day, and season
    passes, with the price per day falling as days are added and
    a season pass paying for itself after roughly a week of
-   skiing; price by date band and by age, with reduced child,
-   youth, and senior passes and free access for very young
-   children where offered; sell online in advance below the
-   ticket-office price, with dynamic pricing where the day's
-   price moves with demand and the purchase date; state the
-   season validity dates and which areas the pass covers,
-   including multi-resort passes that span a linked area or a
-   network; offer beginner passes limited to the nursery slopes
-   and family passes at a combined price; and state refund and
-   date-change rules before payment, with identity proof asked
-   for age-based reductions — distinct from the national park
-   pass purchase row, which buys entry to a park rather than
-   lift access, from the concert and festival ticket booking
-   row, which books a dated event rather than a season of
-   access, and from the gift card purchase row, which buys
-   stored value rather than entry. Sources are a lift-pass
+   skiing; state multi-day passes as consecutive days or as
+   flexible days within a longer window, and season passes with
+   any blackout dates and age bands; price by date band and by
+   age, with reduced child, youth, and senior passes and free
+   access for very young children where offered; sell online in
+   advance below the ticket-office price, with dynamic pricing
+   where the day's price moves with demand and the purchase
+   date; state the season validity dates and which areas the
+   pass covers, including multi-resort passes that span a linked
+   area or a network; issue a reusable resort card collected on
+   arrival, personalised at first use and not transferable;
+   offer beginner passes limited to the nursery slopes and
+   family passes at a combined price; and state before payment
+   the cancellation deadline and any optional cancellation
+   cover and its cost, with unused days not refundable, and ask
+   for identity proof for age-based reductions — distinct from
+   the national park pass purchase row, which buys entry to a
+   park rather than lift access, from the concert and festival
+   ticket booking row, which books a dated event rather than a
+   season of access, and from the gift card purchase row, which
+   buys stored value rather than entry. Sources are a lift-pass
    price guide, a lift-pass savings guide, a resort
-   dynamic-pricing guide, and a resort price list converging
+   dynamic-pricing guide, a resort price list, a resort-area
+   pass guide, and two resort pass-shop and FAQ pages converging
    on pass types, advance-purchase savings, dynamic pricing,
-   and season validity; no platform or standards source yet.
-   Done when the row passes all quality gates.
+   season validity, flexible-day passes, reusable resort cards,
+   and cancellation cover; the resort pass-shop and FAQ pages
+   clear the platform-source requirement, so the row is ready to
+   be written. Done when the row passes all quality gates.
 
 502. Add an online tutoring session booking pattern row to
    `catalog/patterns.md`: let the person choose a tutor by
    subject, level, and availability, with a short introductory
    meeting or a free trial lesson before any payment where
    offered; book one lesson or a recurring weekly series in a
-   single step, keeping the same day and time each week, and
-   allow a single session in a series to move without breaking
-   the series; state the price per lesson and the plan — per
-   lesson, weekly, or monthly — with credits that expire at the
-   end of the month where they do not roll over; let the person
-   switch tutor and rebook the remaining lessons at no extra
-   charge; cancel or reschedule a lesson free of charge up to a
-   stated notice period, commonly twenty-four to forty-eight
-   hours, with a full charge inside it; confirm at once and
-   remind the person before the session; and state the
-   money-back window for a new plan before the first paid
-   lesson — distinct from the language learning lesson row,
-   which teaches a lesson rather than booking one, from the
-   proctored exam row, which supervises an exam rather than a
-   lesson, and from the online course lesson player row, which
-   plays recorded lessons rather than booking a live tutor.
-   Sources are a tutoring service's terms, a tutoring
-   provider's enrolment agreement, two tutoring platform
-   booking guides, and a booking guide for tutors converging
-   on trial lessons, recurring weekly series, twenty-four to
-   forty-eight hour cancellation windows, and credit expiry;
-   the service terms clear the platform-source requirement, so
-   the row is ready to be written. Done when the row passes all
-   quality gates.
+   single step, keeping the same day and time each week, and allow
+   a single session in a series to move without breaking the
+   series; state the price per lesson and the plan — per lesson,
+   weekly, or monthly — with credits that expire at the end of the
+   month where they do not roll over; show a lesson balance of
+   what is paid and what remains, and let a parent book and manage
+   sessions for a child through the parent's own account without
+   the child needing a separate account; let the person switch
+   tutor and rebook the remaining lessons at no extra charge;
+   cancel or reschedule a lesson free of charge up to a stated
+   notice period, commonly twenty-four to forty-eight hours, with
+   a full charge inside it; confirm at once and remind the person
+   before the session; and state the money-back window for a new
+   plan before the first paid lesson — distinct from the language
+   learning lesson row, which teaches a lesson rather than booking
+   one, from the proctored exam row, which supervises an exam
+   rather than a lesson, and from the online course lesson player
+   row, which plays recorded lessons rather than booking a live
+   tutor. Sources are a tutoring service's terms, a tutoring
+   provider's enrolment agreement, two tutoring platform booking
+   guides, a booking guide for tutors, a trial-booking guide, a
+   lesson-management policy, a tutoring pricing page, and an
+   operator policy page converging on trial lessons, recurring
+   weekly series, twenty-four to forty-eight hour cancellation
+   windows, credit expiry, lesson balances, and parent booking for
+   a child; the service terms clear the platform-source
+   requirement, so the row is ready to be written. Done when the
+   row passes all quality gates.
 
 503. Add a driving lesson booking pattern row to
    `catalog/patterns.md`: let the person choose an instructor
@@ -10625,15 +10637,9 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
   ordered by coverage impact, each a genuine gap with its source
   position stated: the ski pass action rests on a lift-pass price
   guide, a lift-pass savings guide, a resort dynamic-pricing guide,
-  and a resort price list converging on pass types,
-  advance-purchase savings, dynamic pricing, and season validity,
-  with no platform or standards source yet; the tutoring action on
+  a resort price list, a resort-area pass guide, and two resort pass-shop and FAQ pages converging on pass types, advance-purchase savings, dynamic pricing, season validity, flexible-day passes, reusable resort cards, and cancellation cover, with the resort pages clearing the platform-source requirement; the tutoring action on
   a tutoring service's terms, a tutoring provider's enrolment
-  agreement, two tutoring platform booking guides, and a booking
-  guide for tutors converging on trial lessons, recurring weekly
-  series, twenty-four to forty-eight hour cancellation windows, and
-  credit expiry, with the service terms clearing the
-  platform-source requirement; the driving lesson action on a
+  agreement, two tutoring platform booking guides, a booking guide for tutors, a trial-booking guide, a lesson-management policy, a tutoring pricing page, and an operator policy page converging on trial lessons, recurring weekly series, twenty-four to forty-eight hour cancellation windows, credit expiry, lesson balances, and parent booking for a child, with the service terms clearing the platform-source requirement; the driving lesson action on a
   driving school's terms, a driving school's booking questions, a
   booking guide for driving schools, and an intensive-course terms
   document converging on instructor and car choice, block bookings,
