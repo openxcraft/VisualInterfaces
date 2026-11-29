@@ -7,6 +7,36 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Roadmap: three new improvement actions added — 504 car insurance
+  quote and purchase, 505 pregnancy tracking, and 506 cruise
+  booking — each a genuine gap already named in the coverage-matrix
+  Gap cell, with its source position stated. Action 504 rests on an
+  insurer's own quotation journey guidance (opened and verified), an
+  online buying guide, a cover-level comparison guide, a
+  plain-language price-factor guide, and a cancellation and refund
+  guide, clearing its platform-source requirement; it supersedes
+  actions 442 and 479, which specified the same row without a
+  platform source. Action 505 rests on two health-service antenatal
+  appointment guides (one opened and verified), a pregnancy-app
+  feature guide, a store listing, and a health-data privacy guide,
+  clearing its platform-source requirement; it supersedes action
+  374. Action 506 rests on a cruise line's own booking help page
+  (opened and verified), two booking guides, a final-payment and
+  cancellation guide, a payment and refund rules guide, and a
+  booking advice page, clearing its platform-source requirement.
+  Coverage matrix unchanged (510 pattern rows; Full 521; Gap 66).
+  16 new source records (1449 total).
+
+- Patterns: the Install prompt row now records the Web Install API —
+  the browser-owned install element, preferred when the standard
+  label and presentation fit because the browser renders it, and the
+  scripted install method called from the click handler, with the
+  older prompt event as fallback where the newer entry points are
+  absent. Both are desktop-only in the browser that ships them
+  (stable November 2026), need a web app manifest, and complete
+  installation only through browser-controlled consent. 2 new source
+  records (1433 total).
+
 - Primitives: the Dialog row now records invoker commands — a button
   wires to a dialog or popover declaratively with commandfor and
   command (show-modal, close, and request-close for dialogs;

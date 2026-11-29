@@ -2732,6 +2732,160 @@ defined without an example; gap = named but not yet defined.
    platform-source requirement, so the row is ready to be
    written. Done when the row passes all quality gates.
 
+504. Add a car insurance quote and purchase pattern row to
+`catalog/patterns.md`: ask for the vehicle first — registration,
+make, variant, and value — then the drivers, their history, and
+how the car is used, with a stated reason beside every sensitive
+question and a visible stage count with a time estimate; show the
+quote with the annual price, what each cover level includes, and
+the price factors behind it stated plainly — driver age and
+experience, claims and convictions, where the car is kept,
+mileage, and the car itself — so the same details entered
+everywhere give comparable quotes; compare cover levels side by
+side in plain words — third party only, third party with fire and
+theft, and comprehensive — each with its limits stated against the
+legal minimum, and never let the cheapest price hide a high
+excess; state the compulsory and voluntary excess together as one
+total per claim, with separate excesses for windscreen or young
+drivers shown where they apply; list exclusions in plain words —
+use not covered, undeclared modifications, keys left in the car —
+and offer add-ons only as named extras with their own price —
+courtesy car, windscreen cover, breakdown cover, legal expenses,
+protected no-claims record — so each can be refused without
+losing the quote; state the documents needed before starting —
+licence details, vehicle identification number, previous policy
+details, and claims history — and keep a save-and-resume route so
+an unfinished quote is not lost; offer payment annually or by
+monthly instalments with the total cost of each stated, including
+any interest or fees, before payment; show a review step with
+every answer editable in place, then a confirmation with the
+policy number, the policy documents, and the exact cover start
+date and time, so cover is never assumed to start at purchase;
+state the cooling-off period, commonly 14 days, with the refund
+terms and how to cancel, before payment, and keep the
+cancellation route visible in the policy documents area; at
+renewal, show the new price against last year's price and prompt
+a fresh comparison a few weeks before the renewal date rather
+than renewing silently — distinct from the car rental and car
+sharing booking row, which books a vehicle for a stated period
+with handover terms rather than insuring one, from the travel
+insurance purchase row, which buys cover for one trip with
+medical disclosure rather than quoting a vehicle policy, from
+the flight search and booking row, which books air travel and
+offers insurance only as an add-on, and from the insurance claim
+submission row, which claims on a policy already held rather
+than buying cover. Sources are an insurer's own quotation
+journey guidance, an online buying guide, a cover-level
+comparison guide, a plain-language guide to price factors and
+cover levels, and a cancellation and refund guide, converging on
+vehicle-first questions, plain cover comparisons, the total excess
+stated up front, documents listed before starting, and the 14-day
+cooling-off period; the insurer's own guidance clears the
+platform-source requirement, and this action supersedes 442 and
+479, which specified the same row without a platform source. Done
+when the row passes all quality gates.
+
+505. Add a pregnancy tracking pattern row to
+`catalog/patterns.md`: a week-by-week timeline from the
+estimated due date, with the current week and day, the
+trimester, and a countdown stated as an estimate that moves
+when a scan revises the date; symptom and measurement
+logging — symptoms, mood, weight, blood pressure, and bump
+size — kept to one screen with every entry optional and
+skippable; appointment and test reminders built from the
+standard antenatal schedule — booking by 10 weeks, dating
+scan at 11 to 14 weeks, anomaly scan at 20 to 22 weeks,
+then checks every few weeks to 41 weeks — each reminder
+naming the appointment, what it covers, and what to bring
+or ask; a kick counter that times movement sessions and
+shows the recent pattern rather than a single count; a
+contraction timer for timing duration, frequency, and
+intervals as birth approaches; preparation checklists for
+the birth plan and the hospital bag; privacy and data
+control throughout — data kept on the device unless the
+person chooses otherwise, no account needed to track, no
+health data used for advertising or passed to third parties
+for that purpose, and a plain statement of what is kept,
+where, and for how long; partner sharing that starts only
+with the pregnant person's approval, shows the partner a
+bounded shared view — week, due date, shared checklists —
+and never shows mood notes, screening results, weight, or
+blood pressure; a fixed escalation route that names the
+warning signs and offers a direct call to the clinician or
+midwife, with reduced movement, bleeding, and severe pain
+always routed to urgent care rather than to a tip or an
+article; and a plain not-medical statement on the home
+screen and at onboarding that the app supports tracking and
+does not diagnose, treat, or replace professional care, with
+predictions shown as estimates and never as promises; data
+export that sends the log with its limits, and deletion of
+all entries and the account from inside the app in one step
+— distinct from the period and fertility tracking row,
+which tracks cycles and fertility windows rather than a
+pregnancy already under way, from the sleep and rest data
+row, which records rest rather than pregnancy progress,
+and from the mental health journaling and mood tracking
+row, which covers self-guided mood tracking rather than
+the pregnancy timeline, appointments, and movements. A
+graceful path when a pregnancy ends belongs to action 428.
+Sources are a health service's antenatal appointments and
+screening guide, a second health service's antenatal
+appointments guide, a pregnancy-app feature guide, a
+pregnancy-app store listing, and a health-data privacy
+guide; the convergent rules are the week-by-week timeline
+from an estimated due date, the standard antenatal
+appointment schedule as the reminder set, kick counting
+and contraction timing as the two movement tools, on-device
+data with no health data for advertising, bounded partner
+sharing approved by the pregnant person, and not-medical
+framing with a direct route to a clinician. The
+platform-source requirement is cleared: the two health
+service guides are pregnancy-specific platform sources.
+Supersedes action 374, which stayed open for want of such
+a source. Done when the row passes all quality gates.
+
+506. Add a cruise booking pattern row to
+`catalog/patterns.md`: start with the itinerary and sailing —
+destination, ports of call, ship, departure date and length —
+then the cabin: inside, ocean view, balcony or suite, with deck
+and position on the ship stated before the choice is made, and
+accessible cabins offered through a staff route where the online
+flow cannot confirm the fit; name each fare type by what it
+includes — meals, drinks, Wi-Fi, gratuities, excursions — and
+show the total price with taxes, port fees and gratuities beside
+the headline fare, so the cheapest fare is never chosen by
+mistake; take a deposit to hold the cabin, state the
+final-payment date in the confirmation and in the account, and
+warn before that date, since missing it can cancel the booking;
+collect passenger details exactly as they appear on the travel
+documents, with passport validity and visa needs stated before
+payment, and keep the document checklist visible until sailing;
+offer dining times and seating, dietary needs and accessibility
+requests at booking, with gratuities and extras — drinks, Wi-Fi,
+specialty dining, excursions — priced and optional before
+payment; state the cancellation terms as a stepped schedule tied
+to the final-payment date, with what is refunded at each step;
+and finish with pre-cruise check-in — documents uploaded, a
+payment method registered for the onboard account, an arrival
+time chosen, and the boarding pass issued — distinct from the
+flight search and booking row, which books air travel with fare
+inclusions and add-ons and no cabin, deck or sailing; from the
+hotel booking row, which chooses a stay by room and rate with no
+itinerary, ports or embarkation; from the ferry booking row,
+which buys a crossing rather than a multi-night sailing with
+cabin and fare types; from the travel insurance purchase row,
+which buys cover for a trip rather than booking it; and from the
+cruise embarkation and onboard check-in entry, which is a gap
+only with no row yet and covers arrival and boarding rather than
+choosing and paying for the sailing. Sources are a cruise line's
+own booking help page, two cruise booking guides, a
+final-payment and cancellation guide, a payment and refund rules
+guide, and a cruise booking advice page, with convergent rules
+on cabin choice, fare inclusions, deposit and final-payment
+dates, documents, and stepped cancellation; the platform-source
+requirement is cleared by the cruise line's own booking help
+page. Done when the row passes all quality gates.
+
 ## Review notes
 
 - Completed this review (deep editorial 2026-11-18): three new
@@ -6292,7 +6446,7 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    generic health-app assessment frameworks, and single-app
    product pages only; a pregnancy-specific platform or standards
    source is still needed before the row is written. Done when the
-   row passes all quality gates. Re-checked this run (deep editorial
+   row passes all quality gates. Superseded by action 505 this review: the pregnancy-specific platform sources this action waited for are now recorded in 505, which specifies the row once with the fuller rule set; this action is closed. Re-checked this run (deep editorial
    2026-11-20): a single-designer case study restates the
    week-by-week structure and adds one finding — the absence of a
    graceful path when a pregnancy ends — which belongs to new action
@@ -7384,7 +7538,7 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    studies only, two of them corroborating the one-question-at-a-time
    flow with tap-to-advance answers and easy-first ordering; a
    platform, standards, or regulator source is still needed before
-   the row is written. Done when the row passes all quality gates.
+   the row is written. Done when the row passes all quality gates. Superseded by action 504 this review: the platform source this action waited for is now recorded in 504, which specifies the row once with the fuller rule set; this action is closed.
 
 443. Add a water utility bill payment pattern row to
    `catalog/patterns.md`: the account balance with the amount due and
@@ -8030,7 +8184,7 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    regulated form. Sources so far are three single-designer case
    studies and a vendor quote-flow guide with convergent rules; a
    platform or regulator source is still needed before the row is
-   written. Done when the row passes all quality gates.
+   written. Done when the row passes all quality gates. Superseded by action 504 this review: the platform source this action waited for is now recorded in 504, which specifies the row once with the fuller rule set; this action is closed.
 
 480. Add an airport self-service bag drop pattern row to
    `catalog/patterns.md`: the kiosk proceeds by itself through
@@ -10663,3 +10817,50 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
   469, 470, 471, 472, 473, 474, 475, 476, 477, 479, 480, 481, 482, 484,
   485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498,
   499, 500, 501, 502, 503.
+
+- Completed this review (deep editorial 2026-11-29): three searches,
+  all assessed; three genuine gaps, no duplicates. Car insurance
+  quote and purchase, pregnancy tracking, and cruise booking are
+  genuine gaps, each already named in the coverage-matrix Gap cell.
+  Three new improvement actions added (504 car insurance quote and
+  purchase, 505 pregnancy tracking, 506 cruise booking), ordered by
+  coverage impact, each a genuine gap with its source position
+  stated: the car insurance action rests on an insurer's own
+  quotation journey guidance — opened and verified live, a four-step
+  journey from first questions through indicative price to cover
+  choice and payment — an online buying guide, a cover-level
+  comparison guide, a plain-language guide to price factors and
+  cover levels, and a cancellation and refund guide, converging on
+  vehicle-first questions, plain cover comparisons, the total excess
+  stated up front, documents listed before starting, and the 14-day
+  cooling-off period, with the insurer's guidance clearing the
+  platform-source requirement; it supersedes actions 442 and 479,
+  which specified the same row without a platform source; the
+  pregnancy action on two health-service antenatal appointment
+  guides — the first opened and verified live — a pregnancy-app
+  feature guide, a pregnancy-app store listing, and a health-data
+  privacy guide, converging on the week-by-week timeline, the
+  standard antenatal schedule as the reminder set, kick counting
+  and contraction timing, on-device data, bounded partner sharing,
+  and not-medical framing, with the two health-service guides
+  clearing the platform-source requirement; it supersedes action
+  374, which stayed open for want of such a source; the cruise
+  action on a cruise line's own booking help page — opened and
+  verified live — two cruise booking guides, a final-payment and
+  cancellation guide, a payment and refund rules guide, and a cruise
+  booking advice page, converging on cabin choice, fare inclusions,
+  deposit and final-payment dates, documents, and stepped
+  cancellation, with the cruise line's page clearing the
+  platform-source requirement. Coverage matrix unchanged (all three
+  items were already listed as Gap; 510 pattern rows; Full 521; Gap
+  66). 16 new source records (1449 total).
+  Open actions after this review: 287, 288, 290, 297, 299, 301, 302,
+  303, 304, 305, 307, 308, 309, 310, 313, 314, 315, 318, 327, 329, 330,
+  331, 332, 333, 336, 343, 344, 349, 350, 352, 355, 356, 357, 358, 361,
+  362, 363, 364, 365, 366, 367, 368, 369, 372, 373, 377, 378, 381, 382,
+  384, 385, 386, 387, 389, 390, 391, 392, 393, 413, 423, 424, 425, 426,
+  427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438, 439, 440, 441,
+  445, 446, 448, 449, 453, 456, 457, 460, 461, 462, 467, 468, 469, 470,
+  471, 472, 473, 474, 475, 476, 477, 480, 481, 482, 484, 485, 486, 487,
+  488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501,
+  502, 503, 504, 505, 506.
