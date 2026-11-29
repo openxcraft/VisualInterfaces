@@ -7,6 +7,44 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Patterns: three new pattern rows in `catalog/patterns.md` —
+  Meditation and mindfulness app, Restaurant waitlist
+  management, and Timed cart-hold — completing roadmap actions
+  360, 375, and 483, all ready to be written from earlier
+  reviews. Roadmap: three new improvement actions added — 498
+  golf tee time booking, 499 national park pass purchase, and
+  500 salon and spa appointment booking — ordered by coverage
+  impact, each a genuine gap with its source position stated;
+  the golf and park pass actions clear their platform-source
+  requirements, the salon and spa action has five converging
+  policy pages and no platform source yet. Coverage matrix
+  updated (509 pattern rows; Full 521; Gap 63). 12 new source
+  records (1401 total).
+
+- Roadmap: three new improvement actions added — 495 birth
+  registration and birth certificate, 496 divorce application,
+  and 497 pet insurance claim — ordered by coverage impact, each
+  a genuine gap with its source position stated: the birth
+  registration action rests on three council registration pages
+  and a provincial government newborn-bundle page; the divorce
+  action on two legal guides to filing online, a regional
+  online-filing guide, and an online-divorce guide; the pet
+  insurance claim action on two insurer claim pages, two claim
+  guides, and an insurer claim walkthrough. Two further topics
+  researched this run — golf tee time booking and national park
+  pass purchase — are held as next-cycle candidates. Coverage
+  matrix gains three new Gap items (Gap 64). 13 new source
+  records (1389 total).
+
+- Standards outlook: November 2026 cross-browser additions in
+  `trends/2026/standards-outlook.md` — media element
+  pseudo-classes for playback-state styling, `:state()` for
+  custom-element states, `light-dark()` for scheme-aware colour
+  in one declaration, `text-wrap: balance` for headline line
+  lengths, and layout-affecting `zoom`; with the practical
+  stance of keeping a fallback for older engines and keeping
+  state visible in the markup.
+
 - Patterns: new restaurant table reservation row in
   `catalog/patterns.md` (action 478 implemented): one reservation
   entry point in a fixed position on every page, shown times as

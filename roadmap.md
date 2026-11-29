@@ -49,7 +49,7 @@ defined without an example; gap = named but not yet defined.
 | Platform | Web, mobile, tablet, kiosk, television, embedded, wearable, desktop | — | — |
 | Device input | Touch, pointer, keyboard, voice, gesture-only, remote | — | — |
 | Interface type | Web app, mobile app, kiosk, conversational, embedded, spatial, automotive, game | — | — |
-| Page pattern | Dashboard, mobile navigation, data table, checkout variants, onboarding, comparison, permission request, search results, command palette, notification escalation, offline-first sync, sync-conflict resolution, file upload, chat and messaging, map comparison, list navigation, machine-composed content disclosure, agent checkpoint, voice hybrid flows, stepper, landing, authentication, settings, commerce, consent, notification digest, personalized-content disclosure, calendar and scheduling, keyboard shortcut reference, undo and trash recovery, session-expiry warning, data export, account deletion, in-product help, share link, second-factor sign-in, saved-item collection, bulk action, rating and review submission, payment failure recovery, content reporting and blocking, language and locale selection, scheduled action, breadcrumb navigation, annotation and comment thread, theme selection, profile and account menu, recently viewed, invitation response, modal dialog, guest checkout, time-zone picker, accessibility preferences, long-document navigation, in-app update prompt, pull-to-refresh, scrolling tab bar, system share sheet, find-in-page, collaborative editing presence, draft autosave and recovery, saved-filter view, toast feedback, list reorder, date-range picker, accordion disclosure, carousel, passkey sign-in, low-bandwidth mode, what's-new announcement, version history and restore, external-link departure, described media, saved-cart recovery, colour picker, guest-to-account conversion, sensitive-content preview, order tracking, order cancellation, time picker, verification-code entry, background-task progress, automated-to-human support handoff, subscription plan change, promo-code entry, master-detail, threaded message reply, gift option, saved address selection, delivery slot picker, product variant selection, home-screen widget, deep-link landing, progressive disclosure, return and exchange request, back-in-stock alert request, contact picker, primary navigation, bypass link, search, filtering and sorting, data table density, inline editing, bulk selection, data visualisation, guided tour, setup checklist, inline assistant actions, form flow, character count, wizard, detail view, notification list, notification preferences, Email list unsubscribe, activity feed, confirmation, sensitive-action re-confirmation, install prompt, offline download, multi-device handoff, paywall and upgrade prompt, subscription cancellation, restore purchases, account switcher, in-product feedback and problem report, account recovery, consent choice, granular consent, media viewer, code scanner, simplified view, location selection, voice message, message reaction, pinned message, message edit and delete, swipe-to-reveal actions, poll, conversation branching, sticky section headers, appointment management, review prompt, rating distribution summary, limited-time offer countdown, age verification gate, suggestion review, image gallery viewer, reading progress indicator, print-friendly view, text-selection action menu, picture-in-picture, reorder past order, live broadcast chat overlay, kanban board, gift card and stored-credit redemption, address entry, delivery instructions, saved payment method selection, split payment, media chapters, waitlist, loyalty rewards, link preview, live activity, billing overview, usage allowance, password strength meter, emoji picker, seat selection, selecting an option from a list, home control map, follow, payment instalment plan, subscribe-and-save purchase option, pickup point selection, expandable table row, pass and ticket display, shared cart, stored payment method expiry warning, workspace switcher, undo send, view switcher, tree view, timeline view, quote reply, product configurator, referral invitation, live captions, route planning, pass or ticket transfer, document signing, transcript editing, meeting and event creation, shared resource booking, backup payment method, household member management, checkout price-change confirmation, split shipment display, price-drop alert, guest order lookup, signed-in device management, service status notice, order substitution choice, commercial content disclosure, Trial-end reminder, Subscription pause, Data import, In-app survey, Document scanner, Delivery address validation, Shared expense splitting, In-store availability check, Guided route navigation, Saved search alert, Magic link sign-in, Preorder purchase, Tip selection, Live call controls, Device pairing, Hands-busy step guidance, Guardian approval request, Live poll, Delivery photo proof, Warranty claim, Overflow menu, Translated content, scheduled message send, saved reply, order receipt, subscription billing-date change, card freeze, travel disruption rebooking, size guide and fit recommendation, shared item access, app lock, transaction dispute, habit streak, contactless payment confirmation, profile photo upload and crop, playback queue, security incident notice, file preview, search history, download manager, voice message transcript, product recall notice, account merge, loyalty points expiry warning, QR sign-in, high-demand queue, group checkout, gift receipt, store pickup, reduced-motion preference, archive conversation, in-conversation message search, expiring payment method replacement, dual approval, stored payment method label, conversation export, appointment reminder, shoppable video, appointment check-in, travel check-in, stored payment method removal, aggregate rating display, recurring appointment series, travel document checklist, travel itinerary view, bill explanation, appointment late-cancellation and no-show policy, emergency assistance request, shared trip itinerary, ride booking, bottom sheet choice, trigger-character suggestion menu, booking deposit, appointment standby list, medication reminder, verified account badge, virtual background in video calls, world clock, expense claim submission, read receipt, typing indicator, video-call waiting room, focus mode schedule, sticker and GIF picker, product questions and answers, shared whiteboard, raise hand in video calls, screen sharing in video calls, disappearing messages, call recording notice, incoming call, missed call, scan-to-pay, launch screen, call waiting, outgoing call, agent-placed call, call quality and reconnection, in-app browser, visual voicemail, safety check-in, breakout rooms in video calls, call transfer, conference call, suspected spam call warning, digital identity wallet presentation, call screening, reading view, add people to a live call, call history, transaction history, deceptive design patterns, accessibility labels on a store listing, PIN entry, cookie consent banner, parking session payment, screenshot markup, group chat administration, call forwarding, voicemail greeting, hotel booking, electric vehicle charging session, smart home dashboard, sleep and rest data, telehealth video consultation, museum audio guide, QR code payment at a till, crowdfunding campaign page, shared bike and scooter rental, digital car key sharing, parcel locker pickup, mobile plan setup (eSIM), voice dictation input, guest mode, live auction bidding, Back to top, Saved collection sharing, Identity verification onboarding, Broadcast emergency alert, Lightweight app entry, Receipt capture, Gated feature entry, Subscription gifting, Neuro-inclusive design, Live location sharing, Read-along narration, Group scheduling poll, Page not found, Order editing after placement, Human verification challenge, Gift card purchase, Message forwarding, Conversation catch-up summary, Conversation mute, Pinned conversation, Group conversation participant management, Sleep timer, System-mediated snippet, Return label and drop-off, Recording consent, Turn-by-turn guidance, Shared shopping list, Shared subscription plan, Donation at checkout, Checkout upsell and cross-sell offer, Shared presentation control, Paired handover record, Message translation, Converted price display, Fare-capped transit payment, Automation routine builder, Price history display, Delivery reschedule, Loyalty tier progress, Recipe serving scaling, Supervised usage limits, Appointment preparation checklist, Deposit refund status, Medication refill request, Recurring payment setup, Transit card top-up, In-flight entertainment, Hotel self check-in, Tenant portal, QR table ordering, Screen time dashboard, Health record sharing, E-reader and reading app, Ballot, Flight disruption compensation claim, Flight search and booking, Keyless shared-car pickup, Self-checkout grocery kiosk, School parent portal, Live translated captions, Real-time departure board, Care decision card, Recurring donation, Indoor wayfinding, Hotel room controls, University course registration, Veterinary appointment booking, Rental property viewing and tenancy application, Insurance claim submission, Tax filing and self-assessment, Temporary home access code, Car rental and car sharing booking, Cooking mode, Government document application, Mortgage application, Smartwatch fall detection and emergency SOS, Virtual try-on, Pension dashboard, Visa application, Parking fine payment and appeal, Phone voice menu, Mobile cheque deposit, Home energy usage dashboard, Benefits claim application, Blood donation appointment booking, Virtual court hearing, Remote online notarization, Proctored exam, Restaurant online ordering, Restaurant table reservation, Virtual museum tour, Job application portal, Waste collection schedule and missed bin reporting, Smart TV programme guide, Vaccination appointment booking and digital certificate, Contact a GP surgery online, Live-viewing app, Passport renewal, Meal planning, Online course lesson player and progress, Online voter registration and mail-in ballot tracking, Jury duty summons response, Smartwatch workout tracking, Personal budgeting dashboard, Board game app interface, Language learning lesson, Digital wallet add-card and tap-to-pay setup, Music streaming playlist and queue, Banking fraud alert, Digital health record patient portal, Podcast app playback interface, Audiobook library app, Student accommodation booking, Train ticket booking, Public transport ticket purchase, Mental health journaling and mood tracking, Period and fertility tracking, Airport lounge access, Smart thermostat heating schedule, Shared family calendar, Peer-to-peer marketplace selling, Self-service food ordering kiosk, Personalised news feed, Kids' launcher / curated home screen, Real estate property search, Smart lock guest access, Carpool coordination, Phone-side fitness workout logging, Digital loyalty card wallet pass, Online therapy booking, Museum timed-entry ticket booking, Age assurance flow, Appliance remote control, Civic issue reporting, Freelancer invoicing, Stock trading and investing, Food delivery courier/driver app, Grocery price comparison, Public transport season ticket purchase, Peer-to-peer payment, Smart-display voice screen, Hotel room service ordering, Concert and festival ticket booking, Appliance and device repair booking, ATM interface, Mobile banking app, Energy tariff comparison and switching, Digital parking permit application, Parcel sending and courier booking, Video streaming player interface, School admissions application portal, Childcare booking, Gym and fitness class booking, Public library borrowing, Laundry pickup and delivery, Dating app profile and matching, Hot-desk and co-working booking, Drive-through and curbside pickup, Government citizen services portal, Weather app interface, Smart home security camera, Theme park virtual queue reservation, Road toll and congestion charge payment, Agent-described interface, Cinema ticket booking, Driving licence renewal, Ferry booking, Student loan application, Travel insurance purchase, Food rescue and surplus food pickup, Multiplayer game lobby and matchmaking, Agent run controls, Recommendation feedback (two-intent dismissal), Note-taking app, Job search discovery, Smartwatch sensitive-notification reveal, Connected-device prompt, Cross-border transfer cost disclosure | — | University admissions application, Wedding registry and gift list, Driving test booking, Home broadband installation and router setup, Online will creation, Timed cart-hold, Home cleaning service booking, University student portal dashboard, Airport self-service bag drop, Online prize draw and raffle entry, Streaming household viewer profiles, Pet adoption application, Lost property reporting, Video doorbell visitor interface, Community sports league team registration, Vehicle registration renewal and car tax payment, Wedding planning app, Pet grooming appointment booking, School lunch ordering, Home solar energy monitoring, Council tax payment and discount application, Meal kit delivery subscription, Volunteer shift signup, Neighbourhood noticeboard, Digital business card sharing, Home EV charger scheduling, Smart fridge and food inventory, Smart baby monitor, Smart garden and plant care, Salon and spa appointment booking, Meditation and mindfulness app, Conversational companion safeguards for minors, Spending controls for minors, Car wash booking and membership, Fantasy sports app, House moving and removals booking, Baby feeding and sleep tracking, Children's pocket money and allowance, Tradesperson and plumber booking, Wedding invitation RSVP, Water utility bill payment, Pregnancy tracking, Restaurant waitlist management, School homework assignment tracking, Cruise booking, Service-provider booking intake, Multi-role availability, Book on behalf, Volunteer shift cover and substitute request, Cruise embarkation and onboard check-in, Sensitive lifecycle change in a health tracker, Guardian falling-behind alert, Bounded neighbourhood noticeboard, Recipient-side agent action, Free-agent pool placement, Multi-pet appointment booking, Cloud device recovery, Energy supplier account, Car insurance quote and purchase, Home care coordinator rostering, Connected-device action offer |
+| Page pattern | Dashboard, mobile navigation, data table, checkout variants, onboarding, comparison, permission request, search results, command palette, notification escalation, offline-first sync, sync-conflict resolution, file upload, chat and messaging, map comparison, list navigation, machine-composed content disclosure, agent checkpoint, voice hybrid flows, stepper, landing, authentication, settings, commerce, consent, notification digest, personalized-content disclosure, calendar and scheduling, keyboard shortcut reference, undo and trash recovery, session-expiry warning, data export, account deletion, in-product help, share link, second-factor sign-in, saved-item collection, bulk action, rating and review submission, payment failure recovery, content reporting and blocking, language and locale selection, scheduled action, breadcrumb navigation, annotation and comment thread, theme selection, profile and account menu, recently viewed, invitation response, modal dialog, guest checkout, time-zone picker, accessibility preferences, long-document navigation, in-app update prompt, pull-to-refresh, scrolling tab bar, system share sheet, find-in-page, collaborative editing presence, draft autosave and recovery, saved-filter view, toast feedback, list reorder, date-range picker, accordion disclosure, carousel, passkey sign-in, low-bandwidth mode, what's-new announcement, version history and restore, external-link departure, described media, saved-cart recovery, colour picker, guest-to-account conversion, sensitive-content preview, order tracking, order cancellation, time picker, verification-code entry, background-task progress, automated-to-human support handoff, subscription plan change, promo-code entry, master-detail, threaded message reply, gift option, saved address selection, delivery slot picker, product variant selection, home-screen widget, deep-link landing, progressive disclosure, return and exchange request, back-in-stock alert request, contact picker, primary navigation, bypass link, search, filtering and sorting, data table density, inline editing, bulk selection, data visualisation, guided tour, setup checklist, inline assistant actions, form flow, character count, wizard, detail view, notification list, notification preferences, Email list unsubscribe, activity feed, confirmation, sensitive-action re-confirmation, install prompt, offline download, multi-device handoff, paywall and upgrade prompt, subscription cancellation, restore purchases, account switcher, in-product feedback and problem report, account recovery, consent choice, granular consent, media viewer, code scanner, simplified view, location selection, voice message, message reaction, pinned message, message edit and delete, swipe-to-reveal actions, poll, conversation branching, sticky section headers, appointment management, review prompt, rating distribution summary, limited-time offer countdown, age verification gate, suggestion review, image gallery viewer, reading progress indicator, print-friendly view, text-selection action menu, picture-in-picture, reorder past order, live broadcast chat overlay, kanban board, gift card and stored-credit redemption, address entry, delivery instructions, saved payment method selection, split payment, media chapters, waitlist, loyalty rewards, link preview, live activity, billing overview, usage allowance, password strength meter, emoji picker, seat selection, selecting an option from a list, home control map, follow, payment instalment plan, subscribe-and-save purchase option, pickup point selection, expandable table row, pass and ticket display, shared cart, stored payment method expiry warning, workspace switcher, undo send, view switcher, tree view, timeline view, quote reply, product configurator, referral invitation, live captions, route planning, pass or ticket transfer, document signing, transcript editing, meeting and event creation, shared resource booking, backup payment method, household member management, checkout price-change confirmation, split shipment display, price-drop alert, guest order lookup, signed-in device management, service status notice, order substitution choice, commercial content disclosure, Trial-end reminder, Subscription pause, Data import, In-app survey, Document scanner, Delivery address validation, Shared expense splitting, In-store availability check, Guided route navigation, Saved search alert, Magic link sign-in, Preorder purchase, Tip selection, Live call controls, Device pairing, Hands-busy step guidance, Guardian approval request, Live poll, Delivery photo proof, Warranty claim, Overflow menu, Translated content, scheduled message send, saved reply, order receipt, subscription billing-date change, card freeze, travel disruption rebooking, size guide and fit recommendation, shared item access, app lock, transaction dispute, habit streak, contactless payment confirmation, profile photo upload and crop, playback queue, security incident notice, file preview, search history, download manager, voice message transcript, product recall notice, account merge, loyalty points expiry warning, QR sign-in, high-demand queue, group checkout, gift receipt, store pickup, reduced-motion preference, archive conversation, in-conversation message search, expiring payment method replacement, dual approval, stored payment method label, conversation export, appointment reminder, shoppable video, appointment check-in, travel check-in, stored payment method removal, aggregate rating display, recurring appointment series, travel document checklist, travel itinerary view, bill explanation, appointment late-cancellation and no-show policy, emergency assistance request, shared trip itinerary, ride booking, bottom sheet choice, trigger-character suggestion menu, booking deposit, appointment standby list, medication reminder, verified account badge, virtual background in video calls, world clock, expense claim submission, read receipt, typing indicator, video-call waiting room, focus mode schedule, sticker and GIF picker, product questions and answers, shared whiteboard, raise hand in video calls, screen sharing in video calls, disappearing messages, call recording notice, incoming call, missed call, scan-to-pay, launch screen, call waiting, outgoing call, agent-placed call, call quality and reconnection, in-app browser, visual voicemail, safety check-in, breakout rooms in video calls, call transfer, conference call, suspected spam call warning, digital identity wallet presentation, call screening, reading view, add people to a live call, call history, transaction history, deceptive design patterns, accessibility labels on a store listing, PIN entry, cookie consent banner, parking session payment, screenshot markup, group chat administration, call forwarding, voicemail greeting, hotel booking, electric vehicle charging session, smart home dashboard, sleep and rest data, telehealth video consultation, museum audio guide, QR code payment at a till, crowdfunding campaign page, shared bike and scooter rental, digital car key sharing, parcel locker pickup, mobile plan setup (eSIM), voice dictation input, guest mode, live auction bidding, Back to top, Saved collection sharing, Identity verification onboarding, Broadcast emergency alert, Lightweight app entry, Receipt capture, Gated feature entry, Subscription gifting, Neuro-inclusive design, Live location sharing, Read-along narration, Group scheduling poll, Page not found, Order editing after placement, Human verification challenge, Gift card purchase, Message forwarding, Conversation catch-up summary, Conversation mute, Pinned conversation, Group conversation participant management, Sleep timer, System-mediated snippet, Return label and drop-off, Recording consent, Turn-by-turn guidance, Shared shopping list, Shared subscription plan, Donation at checkout, Checkout upsell and cross-sell offer, Shared presentation control, Paired handover record, Message translation, Converted price display, Fare-capped transit payment, Automation routine builder, Price history display, Delivery reschedule, Loyalty tier progress, Recipe serving scaling, Supervised usage limits, Appointment preparation checklist, Deposit refund status, Medication refill request, Recurring payment setup, Transit card top-up, In-flight entertainment, Hotel self check-in, Tenant portal, QR table ordering, Screen time dashboard, Health record sharing, E-reader and reading app, Ballot, Flight disruption compensation claim, Flight search and booking, Keyless shared-car pickup, Self-checkout grocery kiosk, School parent portal, Live translated captions, Real-time departure board, Care decision card, Recurring donation, Indoor wayfinding, Hotel room controls, University course registration, Veterinary appointment booking, Rental property viewing and tenancy application, Insurance claim submission, Tax filing and self-assessment, Temporary home access code, Car rental and car sharing booking, Cooking mode, Government document application, Mortgage application, Smartwatch fall detection and emergency SOS, Virtual try-on, Pension dashboard, Visa application, Parking fine payment and appeal, Phone voice menu, Mobile cheque deposit, Home energy usage dashboard, Benefits claim application, Blood donation appointment booking, Virtual court hearing, Remote online notarization, Proctored exam, Restaurant online ordering, Restaurant table reservation, Virtual museum tour, Job application portal, Waste collection schedule and missed bin reporting, Smart TV programme guide, Vaccination appointment booking and digital certificate, Contact a GP surgery online, Live-viewing app, Passport renewal, Meal planning, Online course lesson player and progress, Online voter registration and mail-in ballot tracking, Jury duty summons response, Smartwatch workout tracking, Personal budgeting dashboard, Board game app interface, Language learning lesson, Digital wallet add-card and tap-to-pay setup, Music streaming playlist and queue, Banking fraud alert, Digital health record patient portal, Podcast app playback interface, Audiobook library app, Student accommodation booking, Train ticket booking, Public transport ticket purchase, Mental health journaling and mood tracking, Period and fertility tracking, Airport lounge access, Smart thermostat heating schedule, Shared family calendar, Peer-to-peer marketplace selling, Self-service food ordering kiosk, Personalised news feed, Kids' launcher / curated home screen, Real estate property search, Smart lock guest access, Carpool coordination, Phone-side fitness workout logging, Digital loyalty card wallet pass, Online therapy booking, Museum timed-entry ticket booking, Age assurance flow, Appliance remote control, Civic issue reporting, Freelancer invoicing, Stock trading and investing, Food delivery courier/driver app, Grocery price comparison, Public transport season ticket purchase, Peer-to-peer payment, Smart-display voice screen, Hotel room service ordering, Concert and festival ticket booking, Appliance and device repair booking, ATM interface, Mobile banking app, Energy tariff comparison and switching, Digital parking permit application, Parcel sending and courier booking, Video streaming player interface, School admissions application portal, Childcare booking, Gym and fitness class booking, Public library borrowing, Laundry pickup and delivery, Dating app profile and matching, Hot-desk and co-working booking, Drive-through and curbside pickup, Government citizen services portal, Weather app interface, Smart home security camera, Theme park virtual queue reservation, Road toll and congestion charge payment, Agent-described interface, Cinema ticket booking, Driving licence renewal, Ferry booking, Student loan application, Travel insurance purchase, Food rescue and surplus food pickup, Multiplayer game lobby and matchmaking, Agent run controls, Recommendation feedback (two-intent dismissal), Note-taking app, Job search discovery, Smartwatch sensitive-notification reveal, Connected-device prompt, Cross-border transfer cost disclosure, Timed cart-hold, Meditation and mindfulness app, Restaurant waitlist management | — | University admissions application, Wedding registry and gift list, Driving test booking, Home broadband installation and router setup, Online will creation, Home cleaning service booking, University student portal dashboard, Airport self-service bag drop, Online prize draw and raffle entry, Streaming household viewer profiles, Pet adoption application, Lost property reporting, Video doorbell visitor interface, Community sports league team registration, Vehicle registration renewal and car tax payment, Wedding planning app, Pet grooming appointment booking, School lunch ordering, Home solar energy monitoring, Council tax payment and discount application, Meal kit delivery subscription, Volunteer shift signup, Neighbourhood noticeboard, Digital business card sharing, Home EV charger scheduling, Smart fridge and food inventory, Smart baby monitor, Smart garden and plant care, Salon and spa appointment booking, Conversational companion safeguards for minors, Spending controls for minors, Car wash booking and membership, Fantasy sports app, House moving and removals booking, Baby feeding and sleep tracking, Children's pocket money and allowance, Tradesperson and plumber booking, Wedding invitation RSVP, Water utility bill payment, Pregnancy tracking, School homework assignment tracking, Cruise booking, Service-provider booking intake, Multi-role availability, Book on behalf, Volunteer shift cover and substitute request, Cruise embarkation and onboard check-in, Sensitive lifecycle change in a health tracker, Guardian falling-behind alert, Bounded neighbourhood noticeboard, Recipient-side agent action, Free-agent pool placement, Multi-pet appointment booking, Cloud device recovery, Energy supplier account, Car insurance quote and purchase, Home care coordinator rostering, Connected-device action offer, Birth registration and birth certificate, Divorce application, Pet insurance claim, Golf tee time booking, National park pass purchase |
 | State | All seven in catalog; offline, read-only, permission-denied; loading variants; error-state groups | — | — |
 | Worked examples | Dashboard, mobile navigation, onboarding, watch, kiosk, television, desktop, checkout, authentication, settings, tablet, landing, automotive — each demonstrating the rules it documents with all seven states | — | — |
 | Localization | Right-to-left mirroring rules, what-not-to-mirror list, logical properties, text-expansion budgets, locale-aware date/number/currency formatting and sorting, mixed-direction text | — | — |
@@ -2555,6 +2555,85 @@ defined without an example; gap = named but not yet defined.
    lists, and from the device pairing row, which connects a
    new device rather than controlling the home. Done when the
    row passes all quality gates. (Implemented this run.)
+
+498. Add a golf tee time booking pattern row to
+   `catalog/patterns.md`: state the booking window up front —
+   commonly seven to fourteen days ahead for public courses,
+   thirty to ninety days at resorts, longer for members and
+   hotel guests — with times in eight- to ten-minute slots for
+   up to four players; larger groups book by phone as
+   back-to-back times rather than through the standard form;
+   keep one live sheet across online, phone, and counter
+   channels, so a time sold in one channel cannot be sold again
+   in another; take a card to guarantee the booking, with any
+   fee stated before payment; confirm by message at once, and
+   allow online change and cancellation inside a stated window,
+   reopening the slot for someone else; hold a missed time for
+   a few minutes past the start, then release it to standby
+   players; and show green fees and cart fees before payment —
+   distinct from the appointment management row, which manages
+   bookings already made, and from the hotel booking row, which
+   books a stay rather than a start time. Sources are a booking
+   guide, a step-by-step booking guide, a tee-sheet software
+   operator guide, and a course booking guide converging on
+   release windows, four-player slots, one live sheet across
+   channels, and short holds past the start time; the operator
+   guide clears the platform-source requirement, so the row is
+   ready to be written. Done when the row passes all quality
+   gates.
+
+499. Add a national park pass purchase pattern row to
+   `catalog/patterns.md`: offer the digital pass bought online
+   through the central booking service, with a code shown on
+   arrival and downloaded before arrival where cell service is
+   limited; one pass covers a private vehicle and all its
+   passengers, or up to four people where per-person fees
+   apply; an annual pass is valid for twelve months from
+   purchase, and a standard pass for seven consecutive days
+   including the date of purchase; passes are non-transferable,
+   non-refundable, and not replaceable if lost or stolen, stated
+   before payment; a physical pass ordered by post takes up to
+   three weeks, or is bought in person at the site; concession
+   passes for seniors, military personnel, and young people ask
+   for eligibility proof at purchase or at the gate — distinct
+   from the pass and ticket display row, which shows a pass
+   already owned, from the gift card purchase row, which buys
+   stored value rather than entry, and from the travel document
+   checklist row, which tracks documents for a trip rather than
+   buying entry. Sources are two park-service fees and passes
+   pages and a forest-service passes page converging on digital
+   passes with a code shown offline, per-vehicle and per-person
+   coverage, and non-transferable annual passes; the
+   park-service pages clear the platform-source requirement, so
+   the row is ready to be written. Done when the row passes all
+   quality gates.
+
+500. Add a salon and spa appointment booking pattern row to
+   `catalog/patterns.md`: book online, by phone, or in person,
+   choosing service, practitioner, date, and time, with
+   duration and price stated before booking; take a deposit for
+   longer or higher-value services, commonly forty to fifty
+   percent, applied to the total and refunded or transferred on
+   timely cancellation; keep a card on file to guarantee the
+   booking, charged only when the cancellation terms are
+   broken; state the cancellation and rescheduling notice
+   plainly, commonly twenty-four hours and longer in peak
+   periods, with the fee for late cancellation stated; include
+   one reschedule per deposit, with further reschedules asking
+   for a new deposit; state a late-arrival grace period,
+   commonly ten to fifteen minutes, with the service shortened
+   or charged in full beyond it; support booking on behalf of
+   someone else; and ask for a consultation form before
+   treatment where one is required — distinct from the
+   appointment management row, which manages bookings already
+   made, from the gym and fitness class booking row, which
+   books a class place rather than a practitioner, and from the
+   booking deposit row, which covers the deposit alone rather
+   than the whole booking. Sources so far are five salon and
+   spa policy pages converging on deposits for longer services,
+   card-on-file guarantees, stated notice periods, and
+   late-arrival grace periods; no platform or standards source
+   yet. Done when the row passes all quality gates.
 
 ## Review notes
 
@@ -5836,7 +5915,7 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    calm wellbeing interfaces, and a planning guide for
    meditation apps; the reference guide clears the
    platform-or-standards requirement, so the row is ready to be
-   written. Done when the row passes all quality gates.
+   written. Done when the row passes all quality gates. (Implemented this run.)
 
 361. Extend the Wearable interfaces row in
    `catalog/interfaces.md` with sensitive-notification reveal
@@ -6153,8 +6232,7 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    waitlist guides converging on quoted waits, text claim windows,
    table matching, and no-show logging, and a host-stand workflow
    document; the platform-source requirement is cleared and the
-   row is ready to be written. Done when the row passes all
-   quality gates.
+   row is ready to be written. Done when the row passes all quality gates. (Implemented this run.)
 
 376. Add a concert and festival ticket booking pattern row to
    `catalog/patterns.md`: a choice of seating arrangement —
@@ -7948,8 +8026,7 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    confirms, duration chosen from checkout behaviour, and expiry
    recovery that keeps checkout information; the platform
    document clears the platform-source requirement, so the row
-   is ready to be written. Done when the row passes all quality
-   gates.
+   is ready to be written. Done when the row passes all quality gates. (Implemented this run.)
 
 484. Add a wedding registry and gift list pattern row to
    `catalog/patterns.md`: one shared list the couple curates and
@@ -8162,6 +8239,72 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    registering players with waivers and fees. Sources are four
    league registration platforms with convergent rules. Done
    when the row passes all quality gates.
+
+495. Add a birth registration and birth certificate pattern row
+   to `catalog/patterns.md`: registration is deadline-driven,
+   with the limit stated up front (six weeks in one jurisdiction,
+   thirty days in another) and the clock starting at the birth
+   date; booking an in-person appointment is the main route, with
+   the documents to bring listed before booking and proof of
+   identity required at the appointment; certificates are
+   pre-ordered and paid for at booking or ordered after the
+   appointment, with the fee per certificate stated and collection
+   at the appointment or delivery by post; where the birth took
+   place elsewhere, the form routes the person to the right office
+   or takes a declaration; and a bundled route lets one application
+   register the birth, order the certificate, and apply for the
+   child's identification number, child benefits, and an education
+   savings referral together, with each part's state shown —
+   distinct from the passport renewal row, which renews a document
+   for an existing person, and from the government document
+   application row, which files one form with an authority.
+   Sources are three council registration pages and a provincial
+   government newborn-bundle page, with convergent rules. Done
+   when the row passes all quality gates.
+
+496. Add a divorce application pattern row to `catalog/patterns.md`:
+   the person chooses a sole application or a joint application
+   with the other party, with the difference stated before
+   choosing — a joint application needs both parties to stay
+   involved, and a joint application that one party continues
+   alone cannot switch back; the application asks for the
+   marriage details and a copy of the marriage certificate, states
+   the court fee before payment, and names who pays where the fee
+   cannot be split; after issue, the other party confirms receipt
+   within a stated number of days; a fixed waiting period follows
+   issue before the first order can be requested, and a second
+   fixed wait follows that order before the final order; at each
+   stage the person can continue alone or together, with the other
+   party told when the route changes; and the final order states
+   plainly that the marriage is over — distinct from the document
+   signing row, which captures a signature on a ready document,
+   and from the online will creation row (action 493), which
+   prepares a document rather than filing a case with a court.
+   Sources are two legal guides to filing online, a regional
+   online-filing guide, and an online-divorce guide, with
+   convergent rules. Done when the row passes all quality gates.
+
+497. Add a pet insurance claim pattern row to
+   `catalog/patterns.md`: the person pays the vet first and claims
+   the cost back, with the reimbursement share and the deductible
+   stated before the claim starts; the claim asks for an itemised
+   invoice, the vet's medical notes, lab and imaging results, and
+   proof of payment, and says up front which of these the insurer
+   will fetch from the vet directly; planned treatment can be
+   pre-authorised before the visit; the claim must be filed within
+   a stated window after the visit, and each pet keeps its own
+   deductible and annual limit; the claim is filed in the insurer's
+   app or portal, or through the vet where the vet submits
+   directly, and its state is shown throughout — received, waiting
+   on the vet, decided — with the reimbursement route and timing
+   stated; and a request for more documents names exactly what is
+   missing and the time to supply it — distinct from the insurance
+   claim submission row, which covers a loss with an assessor
+   visit, and from the veterinary appointment booking row, which
+   books the visit rather than claiming its cost. Sources are two
+   insurer claim pages, two claim guides, and an insurer claim
+   walkthrough, with convergent rules. Done when the row passes
+   all quality gates.
 
 - Completed this review (deep editorial 2026-11-16): two new
   pattern rows in `catalog/patterns.md` — Age assurance flow and
@@ -10319,3 +10462,66 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
   439, 440, 441, 442, 444, 445, 446, 448, 449, 453, 456, 457, 460, 461,
   462, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 479, 480,
   481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494.
+
+- Completed this review (daily planning 2026-11-29): five searches,
+  all assessed; three new improvement actions added (495 birth
+  registration and birth certificate, 496 divorce application, 497
+  pet insurance claim), ordered by coverage impact, each a genuine
+  gap with its source position stated; the birth registration
+  action rests on three council registration pages and a
+  provincial government newborn-bundle page converging on a stated
+  registration deadline, an in-person appointment with listed
+  documents, certificates pre-ordered at booking or ordered after,
+  and a bundled route covering the certificate, the child's
+  identification number, benefits, and a savings referral; the
+  divorce action on two legal guides to filing online, a regional
+  online-filing guide, and an online-divorce guide converging on
+  sole versus joint applications, fixed waiting periods before
+  each order, and a final order that states the marriage is over;
+  the pet insurance claim action on two insurer claim pages, two
+  claim guides, and an insurer claim walkthrough converging on
+  pay-first reimbursement, an itemised invoice with medical notes
+  and proof of payment, a stated filing window, and per-pet
+  deductible and limit tracking. Two further topics researched this
+  run are held as next-cycle candidates: golf tee time booking (a
+  booking-platform help page, a booking guide, a booking-software
+  page, and a city tee-time page converging on release windows,
+  four-player slots, and non-transferable times) and national park
+  pass purchase (a park service fees page, a pass guide, a buying
+  guide, and a visitor-fee guide converging on digital passes with
+  a code shown offline, per-vehicle and per-person coverage, and
+  non-transferable annual passes). Implementation of the new
+  actions is left to the deep cycle. Coverage matrix updated
+  (three new Gap items; 507 pattern rows; Full 518; Gap 64). 13 new
+  source records (1389 total). Open actions after this review: 287, 288, 290, 297, 299, 301, 302, 303, 304, 305, 307, 308, 309, 310, 313, 314, 315, 318, 327, 329, 330, 331, 332, 333, 336, 343, 344, 349, 350, 352, 355, 356, 357, 358, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 372, 373, 374, 375, 377, 378, 381, 382, 384, 385, 386, 387, 389, 390, 391, 392, 393, 413, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438, 439, 440, 441, 442, 444, 445, 446, 448, 449, 453, 456, 457, 460, 461, 462, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497.
+
+- Completed this review (deep editorial 2026-11-29): three new
+  pattern rows in `catalog/patterns.md` — Meditation and
+  mindfulness app, Restaurant waitlist management, and Timed
+  cart-hold — completing roadmap actions 360, 375, and 483;
+  all three rows were ready to be written, with platform or
+  standards requirements already cleared in earlier reviews.
+  Coverage matrix updated with the three new rows (509 pattern rows; Full 521; Gap 63 — the salon and spa item was already listed as a gap). Three new improvement actions added
+  (498 golf tee time booking, 499 national park pass purchase,
+  500 salon and spa appointment booking), ordered by coverage
+  impact, each a genuine gap with its source position stated:
+  the golf action rests on a booking guide, a step-by-step
+  booking guide, a tee-sheet software operator guide, and a
+  course booking guide converging on release windows,
+  four-player slots, one live sheet across channels, and short
+  holds past the start time, with the operator guide clearing
+  the platform-source requirement; the park pass action on two
+  park-service fees and passes pages and a forest-service
+  passes page converging on digital passes with a code shown
+  offline, per-vehicle and per-person coverage, and
+  non-transferable annual passes, with the park-service pages
+  clearing the platform-source requirement; the salon and spa
+  action on five salon and spa policy pages converging on
+  deposits for longer services, card-on-file guarantees, stated
+  notice periods, and late-arrival grace periods, with no
+  platform or standards source yet. This run also carries the
+  publish of the working-tree changes from the 04:12 light
+  cycle (November 2026 cross-browser additions in
+  standards-outlook.md), whose push was interrupted by service
+  restarts. 12 new source records (1401 total). Open actions
+  after this review: 287, 288, 290, 297, 299, 301, 302, 303, 304, 305, 307, 308, 309, 310, 313, 314, 315, 318, 327, 329, 330, 331, 332, 333, 336, 343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364, 365, 366, 367, 368, 369, 372, 373, 374, 377, 378, 381, 382, 384, 385, 386, 387, 389, 390, 391, 392, 393, 413, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438, 439, 440, 441, 442, 444, 445, 446, 448, 449, 453, 456, 457, 460, 461, 462, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 479, 480, 481, 482, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500.
