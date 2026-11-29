@@ -7,6 +7,12 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Conversational interfaces: assistant-app navigation in
+  `trends/2026/conversational-interfaces.md` — a bottom tab bar
+  for multi-destination assistant apps, with pinnable tool
+  shortcuts, long-press recents, and history kept behind a menu.
+  2 new source records (1403 total).
+
 - Patterns: three new pattern rows in `catalog/patterns.md` —
   Meditation and mindfulness app, Restaurant waitlist
   management, and Timed cart-hold — completing roadmap actions

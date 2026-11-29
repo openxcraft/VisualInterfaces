@@ -84,6 +84,7 @@ person reads the work without losing the thread that produced it.
 - Confirmations for costly actions are shown as a summary card, not only as text.
 - Long answers are chunked with headings; actions sit with the chunk they affect.
 - Compact and expanded layouts keep the composer fixed at the bottom of the view.
+- Assistant apps that grow beyond a single conversation now show their destinations in a bottom tab bar instead of hiding them behind a menu: chat beside the app's other workspaces — projects, code sessions, and saved outputs — each as one tab, with a directory of further tools behind a single entry. Keep the bar to three to five destinations, let the person pin the tools they use most to it and replace a pinned shortcut when the bar is full, and offer recent items for a destination on a long press, so returning to ongoing work takes one gesture. Keep chat history behind a menu rather than a tab, since a long list is not a destination, and keep the composer reachable from every tab so starting a new conversation never needs a return to the home tab first.
 
 ## When chat is the wrong surface
 

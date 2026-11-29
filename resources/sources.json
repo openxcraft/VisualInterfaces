@@ -11209,6 +11209,22 @@
       "type": "guide",
       "accessed": "2026-11-29",
       "notes": "A spa policy page: a deposit of 50 percent is taken at booking, cancellation at least 24 hours before earns a full refund of the deposit, a no-show is charged 100 percent, and arriving more than 15 minutes late is charged in full."
+    },
+    {
+      "title": "Assistant apps add tab bars",
+      "url": "https://www.ayoubka.com/post/chatgpt-new-design-claude-mobile-tab-bar",
+      "category": "trends",
+      "type": "article",
+      "accessed": "2026-11-29",
+      "notes": "Two assistant apps rolled out bottom tab bars in the same week in November 2026: one opens on Home and Explore with a tab for background agents and pinnable tool shortcuts, the other on Chat, Projects, Code, and Artifacts, with long-press recents on each tab."
+    },
+    {
+      "title": "Assistant app mobile redesign with bottom tab bar",
+      "url": "https://emergent.sh/news/claude-mobile-app-gets-new-tab-bar-code",
+      "category": "trends",
+      "type": "article",
+      "accessed": "2026-11-29",
+      "notes": "A redesigned assistant mobile app rolling out from 20 November 2026 adds a persistent bottom tab bar for Chat, Projects, Code, and Artifacts, with long-press tabs for recent items and direct entry to code sessions from the home screen."
     }
   ]
 }
