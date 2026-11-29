@@ -7,6 +7,39 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Roadmap: three new improvement actions added — 501 ski pass
+  purchase, 502 online tutoring session booking, and 503 driving
+  lesson booking — ordered by coverage impact, each a genuine gap
+  with its source position stated: the ski pass action rests on a
+  lift-pass price guide, a lift-pass savings guide, a resort
+  dynamic-pricing guide, and a resort price list converging on pass
+  types, advance-purchase savings, dynamic pricing, and season
+  validity, with no platform or standards source yet; the tutoring
+  action on a tutoring service's terms, a tutoring provider's
+  enrolment agreement, two tutoring platform booking guides, and a
+  booking guide for tutors converging on trial lessons, recurring
+  weekly series, twenty-four to forty-eight hour cancellation
+  windows, and credit expiry, with the service terms clearing the
+  platform-source requirement; the driving lesson action on a
+  driving school's terms, a driving school's booking questions, a
+  booking guide for driving schools, and an intensive-course terms
+  document converging on instructor and car choice, block bookings,
+  twenty-four to forty-eight hour cancellation windows, and test-day
+  car hire, with the school terms clearing the platform-source
+  requirement. Coverage matrix updated (three new Gap items; 510
+  pattern rows; Full 521; Gap 66).
+
+- Patterns: the Medication refill request row in
+  `catalog/patterns.md` gains eligibility-before-button rules —
+  one plain eligibility state per prescription, no primary refill
+  action on a blocked prescription, secondary actions instead, and
+  blocked prescriptions kept visible on their cards — completing
+  roadmap action 444, whose platform-source requirement is cleared
+  by a repeat-prescription service page, a surgery
+  repeat-prescription page, a health-service pharmacy services
+  page, an online refill guide, and an online pharmacy guide. 18
+  new source records (1421 total).
+
 - Conversational interfaces: assistant-app navigation in
   `trends/2026/conversational-interfaces.md` — a bottom tab bar
   for multi-destination assistant apps, with pinnable tool
