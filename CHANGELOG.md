@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Primitives: the Dialog row now records invoker commands — a button
+  wires to a dialog or popover declaratively with commandfor and
+  command (show-modal, close, and request-close for dialogs;
+  show-popover, hide-popover, and toggle-popover for popovers), so
+  opening and closing need no script and the browser keeps the focus
+  and state handling. Only a button can be an invoker, and older
+  browsers need a script fallback. 1 new source record (1431 total).
+
 - Roadmap: actions 501 and 502 strengthened with further sources.
   The ski pass purchase action (501) gains five records — a
   pass-type comparison guide, a resort-area lift-ticket guide, a
