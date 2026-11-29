@@ -7,6 +7,56 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Patterns: new restaurant table reservation row in
+  `catalog/patterns.md` (action 478 implemented): one reservation
+  entry point in a fixed position on every page, shown times as
+  candidates until the service confirms a compatible table, a
+  failed last check keeping the chosen time visible with nearby
+  times offered, a fully-booked state offering a waitlist place,
+  nearby times and the walk-in policy, confirmation on screen and
+  by message at once, a reminder a day or two ahead, and a direct
+  modify-or-cancel link. Coverage matrix updated (507 pattern
+  rows; Full 518; Gap 61).
+
+- Roadmap source positions strengthened: action 360 (meditation
+  and mindfulness app) gains four records — a reference guide
+  and encyclopedia entry, a product guide on calm wellbeing
+  interfaces, and a planning guide — clearing its
+  platform-or-standards requirement, so the row is ready to be
+  written. Action 365 (fantasy sports app) gains five records —
+  two draft-room walkthroughs, an official game-guidelines page,
+  a league beginner guide, and a rules guide. Action 366 (house
+  moving and removals booking) gains five records — a
+  quote-accuracy guide, a step-by-step move-process guide, a
+  transit-cover and waiver guide, a fixed-price-versus-hourly
+  comparison, and a moving FAQ. Action 369 (tradesperson and
+  plumber booking) gains five records — a booking-platform
+  customer guide, a quote-comparison guide, two pricing guides,
+  and a booking-platform terms document — clearing its
+  platform-source requirement. Action 372 (wedding invitation
+  RSVP) gains five records — an RSVP wording guide, a guest-side
+  reply guide, platform help documentation for reply tracking
+  and changes, a reply-tracking guide, and a meal-choice guide.
+  Action 375 (restaurant waitlist management) gains five
+  records — a platform waitlist integration overview and
+  entry-creation method documentation, a platform feed
+  specification, two waitlist guides, and a host-stand workflow
+  document — clearing its platform-source requirement, so the
+  row is ready to be written. Action 483 (timed cart-hold) gains
+  three records — a cart-reservation guide, a platform
+  reservation document, and a backend reservation guide —
+  clearing its platform-source requirement, so the row is ready
+  to be written. Action 484 (wedding registry and gift list)
+  gains three records — three registry guides converging on
+  universal versus single-store lists, price tiers, group
+  gifting, cash funds and experiences, a single shareable link,
+  and tracking of what arrives. Six researched topics added no
+  new action: meditation and mindfulness app, fantasy sports app,
+  house moving and removals booking, tradesperson and plumber
+  booking, wedding invitation RSVP, and restaurant waitlist
+  management are all already tracked by open actions 360, 365,
+  366, 369, 372, and 375. 35 new source records (1375 total).
+
 - Resources: new ArtisanPack UI entry in
   `resources/libraries.md` — a design-system line (1.0, November
   2026) shared by three component libraries, with one markup, one

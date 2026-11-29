@@ -1,6 +1,6 @@
 {
  "version": "0.1.0",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "sources": [
   {
    "title": "Design trends overview for 2026",
@@ -10721,6 +10721,286 @@
    "type": "guide",
    "accessed": "2026-11-28",
    "notes": "A small-venue guide covering stated booking rules before payment, one list for every reservation, recorded occasion and seating notes, and confirmation the day before with the hold length and deposit terms."
+  },
+  {
+   "title": "Overview | Google Actions Center",
+   "url": "https://developers.google.com/actions-center/verticals/reservations/waitlists/integration-steps/overview",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-11-29",
+   "notes": "The platform waitlist integration overview requires text updates for joining, table-ready and cancellation, each with a link to view waitlist status, and defines entry states with timestamps."
+  },
+  {
+   "title": "Restaurant Waitlist Management: How to Improve It",
+   "url": "https://www.nineguides.com/operations/waitlist-management/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-29",
+   "notes": "A ten-step guide that derives quotes from turn times by party size and live table status, sets a stated table-hold window in the first message, and tracks quote accuracy and walk-away rate weekly."
+  },
+  {
+   "title": "How to manage your restaurant waitlist",
+   "url": "https://restaurantbookingsystem.com/academy/waitlist-management/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-29",
+   "notes": "A step-by-step guide covering capture of name, party size and phone number, buffered quotes from historical waits, a four-message text sequence, and no-response and partial-party protocols."
+  },
+  {
+   "title": "Waitlist and reservations",
+   "url": "https://docs.openship.org/docs/openfront/restaurant/waitlist",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-11-29",
+   "notes": "Host-stand documentation with a waitlist status lifecycle of waiting, notified, seated, cancelled and no show, and a seat dialog listing free tables with enough seats, smallest first."
+  },
+  {
+   "title": "CreateWaitlistEntry method | Google Actions Center",
+   "url": "https://developers.google.com/actions-center/verticals/reservations/waitlists/reference/booking-server-api-rest/e2e-methods/createwaitlistentry-method",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-11-29",
+   "notes": "The platform entry-creation method takes merchant, service, party size and guest details with an idempotency token, so a retried join never creates a second entry."
+  },
+  {
+   "title": "How to Word an RSVP Card (and Set the Right Deadline)",
+   "url": "https://www.replied.app/blog/2019/06/23/how-to-nail-your-rsvp-card-wording/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-29",
+   "notes": "States the five parts of a reply card, a deadline three to four weeks before the event, reserved-seat wording for plus-ones, and reminders plus personal follow-up for non-responders."
+  },
+  {
+   "title": "How to RSVP to a Wedding: Guest Guide",
+   "url": "https://www.theperfectwedding.com/articles/6402/how-to-rsvp-to-a-wedding",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-29",
+   "notes": "Guest-side guide stating one reply method only, a meal choice per named guest, allergies listed clearly, plus-ones named in full, and direct contact for any change of reply."
+  },
+  {
+   "title": "Managing Your RSVP Event & Guest List",
+   "url": "https://help.greetingsisland.com/hc/en-us/articles/25208605745426-Managing-Your-RSVP-Event-Guest-List",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-11-29",
+   "notes": "Platform help documentation for reply statuses, changing an answer through the same link until the deadline, filtering non-responders, and messaging guests by reply state."
+  },
+  {
+   "title": "How to track RSVP responses on a wedding website",
+   "url": "https://www.jotform.com/blog/how-to-track-rsvp-responses-on-wedding-website/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-29",
+   "notes": "Lists the reply details to track — attendance, plus-one name, meal choice, dietary needs, and response status — and the steps to set up the form and reminders."
+  },
+  {
+   "title": "Wedding Guest Meal Choice RSVPs: How to Collect, Track & Manage Dinner Selections",
+   "url": "https://plana.wedding/guides/wedding-guest-meal-choice-rsvp-guide/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-29",
+   "notes": "Meal-choice guide stating two to three confirmed entrees, one selection per guest tied to a name, a separate free-text field for allergies, and final counts sent to the caterer."
+  },
+  {
+   "title": "A Complete Guide to Booking Local Services Online Without the Risk",
+   "url": "https://professnow.com/blog/a-complete-guide-to-booking-local-services-online-without-the-risk/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-29",
+   "notes": "Booking journey from search to confirmation: define the job scope, check credentials and reviews, confirm the full price and arrival window in writing, and agree cancellation and guarantee terms before work starts."
+  },
+  {
+   "title": "Beginner's Guide to Hiring Local Trades for Your First Home Project",
+   "url": "http://tradesmenquote.co.uk/blog/beginner-s-guide-to-hiring-local-trades-for-your-first-home-project/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-29",
+   "notes": "Brief the job with photos, compare several itemised written quotes on scope and guarantees, and agree variations and staged payments in writing."
+  },
+  {
+   "title": "Terms and Conditions",
+   "url": "https://www.tapatradie.app/terms",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-11-29",
+   "notes": "Platform booking terms: total price and arrival window shown before confirming, qualifications checked on arrival, cancellation charges shown before cancelling, and a stated complaint route."
+  },
+  {
+   "title": "Plumber Hourly Rate vs Fixed Quote Explained",
+   "url": "https://www.gumtree.com:443/guides/g/hourly-rate-or-fixed-quote.html",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-29",
+   "notes": "Fixed quotes suit defined work and hourly rates suit diagnosis and open-ended jobs; either way the agreed price, scope, parts and guarantees belong in writing before work starts."
+  },
+  {
+   "title": "Should You Get a Fixed Price or an Hourly Rate? A Real-World Guide to Hiring a Tradesperson",
+   "url": "https://www.trusted-pros24.com/guides/should-you-get-a-fixed-price-or-an-hourly-rate-a-real-ceworld-guide-to-hiring-a-tradesperson.html",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-29",
+   "notes": "Fixed prices need a firm scope and hourly work needs caps and phase approvals, with every change agreed before the cost moves."
+  },
+  {
+   "title": "How to get an accurate house removals quote",
+   "url": "https://www.bournemouth-removals.co.uk/2021/01/27/how-much-do-house-removals-cost/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-29",
+   "notes": "Build a room-by-room item list including lofts, garages and gardens, use a video walkthrough or photos, and compare written quotes line by line on crew, vehicles, packing and cancellation terms."
+  },
+  {
+   "title": "Moving house with a professional removal company",
+   "url": "https://www.bournesmoves.com/uk-moves-process",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-29",
+   "notes": "A pre-move survey of volume, access and special items leads to a tailored move plan and quotation, followed by signed acceptance, insurance and waiver options, and a move-day walk-through with the crew lead."
+  },
+  {
+   "title": "Removal and Storage Insurance",
+   "url": "https://www.clockworkremovals.co.uk/about/insurance/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-29",
+   "notes": "Transit cover is offered as an add-on at quote time while limited liability is capped per item, with separate waivers for cancellation or postponement and for waiting time when keys are late."
+  },
+  {
+   "title": "Fixed-Price vs Hourly Removalists",
+   "url": "https://palmersrelocations.com.au/moving-house-fixed-rates-vs-hourly-rates/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-11-29",
+   "notes": "A fixed price covers an agreed scope based on volume, access and services, an hourly price depends on time taken, and either price can change when the surveyed scope changes."
+  },
+  {
+   "title": "Frequently asked questions about moving house",
+   "url": "https://movivanremovals.co.uk/frequently-asked-questions/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-29",
+   "notes": "Fixed-price quotes follow an on-site or video survey, a deposit secures the moving date, and surveys are arranged several weeks before the move."
+  },
+  {
+   "title": "WSIT Reference Guide — Meditation Guidance Apps",
+   "url": "https://worldsleep.com/guides/WSIT-RG-1358",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-11-29",
+   "notes": "Reference guide defining practice methods, playback controls and exit routes, sleep-timer and fade-out rules, offline playback handling, and practice-record rules for meditation guidance apps."
+  },
+  {
+   "title": "Meditation Guidance Apps",
+   "url": "https://worldsleep.com/categories/meditation-guidance-apps",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-11-29",
+   "notes": "Encyclopedia entry covering content method labelling, bedtime use, streak handling without punishment, privacy, and subscription terms for meditation guidance apps."
+  },
+  {
+   "title": "How to Build a Mental Health App: Calm UX, Safe AI, Privacy",
+   "url": "https://kreatorz.co/blog/how-to-build-a-mental-health-app",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-29",
+   "notes": "Product guide on calm interface design, offline downloads, background audio, guilt-free retention, and honest trial and paywall handling for meditation and wellbeing apps."
+  },
+  {
+   "title": "How to Create a Mobile App for Meditation and Mental Health",
+   "url": "https://koder.ai/blog/create-mobile-app-meditation-mental-health",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-29",
+   "notes": "Planning and design guide covering session discovery, guided player controls, breathing exercises, offline downloads, and gentle progress tracking for meditation apps."
+  },
+  {
+   "title": "Snake Draft Rules: How Snake Draft Order Works",
+   "url": "https://www.fanpoolhq.com/help/en/snake-draft-walkthrough",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-29",
+   "notes": "Walkthrough of a live draft room covering the board, the available-player list, the pick clock, snake order, the draft queue and the automatic pick on a missed turn."
+  },
+  {
+   "title": "How to Run an Online Draft",
+   "url": "https://www.getdraftednow.com/how-to-run-a-draft",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-29",
+   "notes": "Step-by-step draft guide covering league setup, draft formats, pick timer, automatic pick options and draft order."
+  },
+  {
+   "title": "Fantasy EFL - Game guidelines",
+   "url": "https://fantasy.efl.com/help",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-11-29",
+   "notes": "Game guidelines covering squad building, captain and vice-captain choice, scoring by position, rolling lockout, leaderboards and mini-leagues."
+  },
+  {
+   "title": "Fantasy SPFL: Beginners Guide",
+   "url": "https://spfl.co.uk/news/fantasy-spfl-beginners-guide",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-29",
+   "notes": "Beginner guide covering squad budget, starting lineup and bench scoring, captain choice, deadlines, transfers and scoring categories."
+  },
+  {
+   "title": "How FPL Works",
+   "url": "https://www.fplquant.co.uk/guide",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-29",
+   "notes": "Rules guide covering squad budget, weekly lineup, captain choice, transfers and points costs, scoring table, chips and injury flags before the deadline."
+  },
+  {
+   "title": "Ecommerce Cart Reservation: Protect Stock and Trust",
+   "url": "https://ecomdesignpro.com/ecommerce-cart-reservation/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-29",
+   "notes": "A reservation guide covering server-side enforcement, a timer shown only after the server confirms the hold, duration chosen from checkout behaviour, and expiry recovery that keeps checkout information."
+  },
+  {
+   "title": "Reserve Inventory in Cart",
+   "url": "https://docs.kibocommerce.com/pages/reserve-inventory-in-cart",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-11-29",
+   "notes": "Platform documentation for reserving inventory in a cart for a set time, with allocation at the fulfilment location, release on expiry, and updated allocations when the cart changes."
+  },
+  {
+   "title": "Inventory Reservation Without Overselling: Ecommerce Backend Guide (2026)",
+   "url": "https://encore.dev/articles/ecommerce-inventory-reservation-backend",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-29",
+   "notes": "A backend guide building a reservation on one hold per cart with an absolute expiry, release on payment failure or timeout, and no overselling even when checkouts run at once."
+  },
+  {
+   "title": "Wedding Registry Strategy: What to Register For, Where, and How Much",
+   "url": "https://plana.wedding/guides/wedding-registry-strategy-guide/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-29",
+   "notes": "A registry strategy guide covering two to three stores with deliberate price tiers, group gifting on high-ticket items, and cash funds and experiences framed as specific goals."
+  },
+  {
+   "title": "How to Set Up a Wedding Gift Registry (Step-by-Step Guide)",
+   "url": "https://giftlist.com/blog/how-to-set-up-a-wedding-gift-registry-step-by-step-guide",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-29",
+   "notes": "A step-by-step registry guide comparing single-store and universal lists, price tiers with about two gifts per guest, sharing through the wedding website, and tracking what arrives."
+  },
+  {
+   "title": "Best Wedding Registry Stores: 3 Questions Before You Pick",
+   "url": "https://wedistry.com/best-wedding-registry-stores/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-29",
+   "notes": "A registry comparison guide covering single-store, universal and cash registries, fees on cash gifts, and one list that guests can reach without signing in."
   }
  ]
 }
