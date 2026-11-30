@@ -11593,6 +11593,14 @@
    "type": "guide",
    "accessed": "2026-11-29",
    "notes": "Travel advice page: single-cabin booking, fare and gratuity inclusions, deposit or full-payment options, and travel documents sent after booking."
+  },
+  {
+   "title": "What you can ship now, November 2026",
+   "url": "https://preetsuthar.me/writing/what-you-can-ship-now-november-2026",
+   "category": "trends",
+   "type": "article",
+   "accessed": "2026-11-29",
+   "notes": "Cross-browser status as of November 2026 for six platform features, with first-version support from compatibility data: scroll-driven animations, text-box, sibling-index() and sibling-count(), container style queries, shape(), and command/commandfor; scroll-driven animations and invoker commands are already recorded in the atlas."
   }
  ]
 }

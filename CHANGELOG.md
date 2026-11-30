@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Standards outlook: the November 2026 cross-browser additions now
+  also record four further features that completed the cross-browser
+  set during 2026 — `text-box` for trimming the space around text so
+  a label sits evenly in a button or chip, `sibling-index()` and
+  `sibling-count()` for styling an item by its position among its
+  siblings, container style queries for restyling children from a
+  custom property value on their container, and `shape()` for
+  responsive clip paths with percentages and calculated lengths.
+  1 new source record (1450 total).
+
 - Roadmap: three new improvement actions added — 504 car insurance
   quote and purchase, 505 pregnancy tracking, and 506 cruise
   booking — each a genuine gap already named in the coverage-matrix
