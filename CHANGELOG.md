@@ -7,6 +7,50 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Roadmap: three new improvement actions added — 510 home
+  cleaning service booking, 511 driving test booking, and 512
+  pet grooming appointment booking — each a genuine gap already
+  named in the coverage-matrix Gap cell, with its source
+  position stated. Action 510 rests on a cleaning platform's
+  own how-it-works page, a second platform's own how-it-works
+  page, a cleaning service's own page, a cleaning app's own
+  booking guide, and an hourly cleaning provider's own page,
+  converging on service then size, a fixed price shown up
+  front, a named cleaner who accepts the booking, payment held
+  or taken only after the clean, free cancellation before a
+  stated notice period, and the same cleaner on repeat visits,
+  with the platforms' own pages clearing the platform-source
+  requirement. Action 511 rests on the official booking
+  service's own page, a state government booking page, an
+  official-test booking guide, a driving school's step-by-step
+  guide, and a government online-services page, converging on
+  booking it yourself, licence and theory numbers first,
+  centre then date, the fee shown before payment, a 24-week
+  window with Monday releases, change or cancel up to 3 working
+  days before, and the official service as the only route, with
+  the official service's own page clearing the platform-source
+  requirement. Action 512 rests on a pet-care platform's own
+  booking guide, a grooming booking platform's own customer
+  guide, a salon booking platform's own page, a step-by-step
+  booking guide, and a doorstep services help page, converging
+  on service then size, a pet profile before booking, free slots
+  only, a request the salon approves, a deposit stated before
+  payment, and early arrival with handling notes, with the
+  platforms' own pages clearing the platform-source
+  requirement. Coverage matrix unchanged (all three items were
+  already listed as Gap; 510 pattern rows; Full 521; Gap 69).
+  15 new source records (1482 total).
+
+- Agentic interfaces: behaviour primitives with an agent bridge — a
+  public-beta library from November 2026 splits interaction behaviour
+  (popup, selection, typeahead, roving focus, focus recovery, reordering,
+  resizing, listbox, virtualised list) from rendered markup into more
+  than 50 reusable functions, rendered through adapters for five
+  frameworks; its agent bridge lets an agent read live component state
+  and invoke actions through snapshot, act, and query tools, with change
+  callbacks marking agent-sourced changes so the host can inspect or
+  cancel them. 1 new source record (1467 total).
+
 - Roadmap: three new improvement actions added — 507 luggage
   storage booking, 508 escape room booking, and 509 pet sitting
   and dog walking booking — each a genuine gap not previously

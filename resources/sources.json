@@ -11729,6 +11729,134 @@
    "type": "guide",
    "accessed": "2026-11-30",
    "notes": "A professional sitting service's step-by-step guide: set up a client account with the pet's details, a video meet and greet to review the profile together, GPS-tracked visits with a note and photos after each one, and booking through the app for routine or ad-hoc visits."
+  },
+  {
+   "title": "Behaviour-primitive library with an agent bridge",
+   "url": "https://blogs.techbytes.app/posts/vercel-releases-ui-sdk-for-agents-to-compose-ui-from/",
+   "category": "trends",
+   "type": "article",
+   "accessed": "2026-11-30",
+   "notes": "An open-source TypeScript library in public beta since 18 November 2026: more than 50 reusable behaviour functions decoupled from rendered markup, adapters for five frameworks, an unstyled starter catalogue of more than 50 components, and an agent bridge with snapshot, act, and query tools; change callbacks mark agent-sourced changes and controls can be exposed through site-registered tools."
+  },
+  {
+   "title": "Home cleaning booking: service, size, and price in minutes",
+   "url": "https://erranday.com/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A cleaning service's own page: tell the service about the home and get a price estimate in seconds, pick a service type and size, choose a date and time, review the full price before paying, cancel free up to 24 hours before, and come home to a clean home with a satisfaction guarantee."
+  },
+  {
+   "title": "Home cleaning booking with a fixed price and a named cleaner",
+   "url": "https://cleannestapp.com/how-it-works",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A cleaning platform's own how-it-works page: pick home size and an arrival window with the price fixed up front, the booking confirmed only when a named cleaner accepts it, nothing charged at booking, confirm after the clean and then pay, repeat plans at a lower price, and a person following through when something goes wrong."
+  },
+  {
+   "title": "House cleaning app booking: service, rooms, estimate, and assignment",
+   "url": "https://www.thecobuilders.com/cleaning-tips/the-cobuilders-worlds-first-true-house-cleaning-delivery-app",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A cleaning app's own booking guide: choose the cleaning type, select rooms and extras, review a personalised estimate before confirming, pick a date and time, and follow booking status and cleaner assignment updates in the app."
+  },
+  {
+   "title": "Home cleaning booking with an instant price and the same cleaner",
+   "url": "https://cleanmyplace.com/how-it-works",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A cleaning platform's own how-it-works page: enter a postcode and property size for an instant price with no hidden fees, see available cleaners and time slots in real time, keep the same cleaner each visit, payment held securely and released after the clean, and reschedule or skip with 24 hours' notice."
+  },
+  {
+   "title": "Hourly cleaning booking: hours, tasks, and a walkthrough",
+   "url": "https://innovationcleaningservices.pro/ecoflex-cleaning-san-carlos-ca/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "An hourly cleaning provider's own page: choose the hours and the number of cleaners, hand over a priority list of rooms and tasks, see the estimate before sending the request, a walkthrough of the checklist before the team leaves, payment only after the service is complete, and a return visit within 24 hours if anything was missed."
+  },
+  {
+   "title": "Book a practical driving test",
+   "url": "https://DRIVERPRACTICALTEST.DIRECT.GOV.UK/driving-lessons-learning-to-drive?step-by-step-nav=e01e924b-9c7c-4c71-8241-66a575c2f61f",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "The official booking service's own page: book the practical test yourself, choose the test type and centre, appointments released 24 weeks in advance at 6am on Mondays, a queue at busy times, service hours 6am to 11:40pm, licence number and card needed, and the fee checked before starting."
+  },
+  {
+   "title": "Book a driver or rider licence test",
+   "url": "https://www.service.nsw.gov.au/transaction/book-a-driver-or-rider-licence-test",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A state government booking page: book a driver or rider licence test online, choose the existing-customer or first-time-customer route, bookings up to 8 weeks ahead updated weekly, check a different time, date or centre when the first choice is full, and a warning against third-party sites that add fees."
+  },
+  {
+   "title": "Book an official practical driving or riding test",
+   "url": "https://heygrowthhub.com/business-information/book-your-official-practical-driving-or-riding-test/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A guide to the official test booking service: book online between 6am and 11:40pm, theory test passed first, licence number and card needed, phone booking for upgrade tests, and booking support hours stated."
+  },
+  {
+   "title": "How to book a practical driving test",
+   "url": "https://www.thamesschoolofmotoring.com/uploads/1/5/5/5/155593486/how_to_book_your_driving_test.pdf",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A driving school's step-by-step guide: book through the official service, the instructor cannot book it for you, choose manual or automatic, enter licence and theory pass numbers, book up to 24 weeks ahead, weekday and evening or weekend fees, and change or cancel online up to 3 working days before."
+  },
+  {
+   "title": "Online services for driving licences and driving tests",
+   "url": "https://www.gov.hk/en/residents/transport/drivinglicense/onlineservices.htm",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A government online-services page: book a driving test online for a written test, a road test, or a taxi written test, with the booking link and a 24-hour helpdesk for assistance."
+  },
+  {
+   "title": "How to book a pet service on the web",
+   "url": "https://www.pawspet.it/publications/prenotare-servizio-animale-sito-pawspet-senza-app/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A pet-care platform's own booking guide: tap book online, choose an option with price and duration, pick a day and time, select the pet, check the summary and confirm, create an account on the spot, and the amount charged when the professional accepts."
+  },
+  {
+   "title": "How to book pet grooming appointments online",
+   "url": "https://www.unpackedguide.com/en/pets/learn/how-to-book-pet-grooming-appointments-online/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A step-by-step booking guide: book through a multi-service platform or directly with a salon, check services, ratings and real-time availability, enter the pet's details, confirm and pay, and arrive 5 to 10 minutes early."
+  },
+  {
+   "title": "Customer guide to booking a groom",
+   "url": "https://www.doggybookins.com/help/customers",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A grooming booking platform's own customer guide: find the salon by name and area, choose a service with prices by dog size, pick the first free time or another date, request the booking, confirmation by a second email once the salon approves, and a deposit shown before payment where one is taken."
+  },
+  {
+   "title": "Online booking for dog grooming salons",
+   "url": "https://groomi.ca/en/dog-grooming-booking.html",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A salon booking platform's own page: each salon has its own booking page, clients identify by phone number, choose the pet, service, date and time from free slots, nothing confirmed until the salon approves, no deposit taken, and slots that respect each groomer's working hours."
+  },
+  {
+   "title": "How to book a pet grooming service",
+   "url": "https://doorstephub.com/help-center/pet-care-services/book-pet-grooming-service",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A doorstep-services help page: open the pet care category, choose the grooming service, review what it includes, give accurate pet details and coat condition, choose a provider and time, and review the displayed price before confirming."
   }
  ]
 }

@@ -208,6 +208,32 @@ A page can register named tools that an agent running in the browser can discove
 - Keep each tool description short, plain, and honest about what the tool does and what it needs; a tool that claims more than it does will be called for the wrong job.
 - Some storefront platforms switch the tools on by default for their stores, and a desktop chat application also reads the registered tools — the page still owns what it exposes, and nothing about the listing changes for people who never use an agent.
 
+## Behaviour primitives with an agent bridge
+
+A headless library can split interaction behaviour from rendered markup:
+instead of shipping whole components, it ships small behaviour functions —
+popup, selection, typeahead, roving focus, focus recovery, reordering,
+resizing, listbox, virtualised list — that a component definition combines
+into one contract of state, methods, and rendering slots. The same contract
+renders through adapters for several frameworks, so the behaviour, slot
+names, and unstyled parts stay identical across them.
+
+- One open-source library released in public beta in November 2026
+  packages more than 50 such behaviour functions, with adapters for five
+  frameworks and an unstyled starter catalogue of more than 50 components
+  built on them.
+- The same library adds a programmatic agent bridge: an agent reads live
+  component state and invokes component actions through snapshot, act,
+  and query tools, instead of driving the surface by simulating pointer
+  input or reading screenshots.
+- Change callbacks mark agent-sourced changes, so the host can inspect or
+  cancel a mutation the agent triggered, and the controls can be exposed
+  to browser agents through the site-registered tools pattern above.
+- Treat the bridge as a beta surface: interfaces and behaviour are still
+  subject to change before general availability, so depend on the
+  contract, not on any single method name, and keep the checkpoint rules
+  above in force for every consequential action the bridge performs.
+
 ## Server-supplied interfaces in the conversation
 
 A connected server can answer a tool call with an interactive interface — a form, a chart, a table, a dashboard — that the host renders inside the conversation, instead of plain text. The server supplies the interface as a document; the host renders it in a sandboxed frame and mediates every message between the interface and the host. The open protocol extension that defines this is MCP Apps; its stable version shipped in January 2026.

@@ -3011,6 +3011,136 @@ photos, and one review per booking; the platform-source
 requirement is cleared by the two platforms' own pages. Done
 when the row passes all quality gates.
 
+510. Add a home cleaning service booking pattern row to
+`catalog/patterns.md`: start with the service — standard, deep,
+move-out, or after-event — and the size of the home in bedrooms
+and bathrooms or floor area, with rooms and extras such as the
+fridge or inside windows chosen before any price is shown; show
+a fixed price up front, estimated in seconds from the home
+details, with the full price visible before booking and no fee
+added at payment; pick a date and an arrival window, morning or
+afternoon, with the notice a one-off clean needs stated beside
+the window; confirm the booking only when a named cleaner
+accepts it, and show the cleaner's name, with the same cleaner
+on repeat visits where offered and cleaners checked and
+identity-verified before they can take jobs; state who supplies
+the products and equipment before booking, and take the access
+instructions and the priority list of rooms and tasks at
+booking, so the cleaner arrives knowing what matters most;
+charge nothing at booking — hold the card payment and release
+it after the clean, or take confirmation after the clean and
+then charge — with tipping in the app and a rating and a
+one-tap rebooking of the same cleaner after each visit; let the
+booking be cancelled or moved free of charge up to a stated
+notice period, commonly 24 hours, with the fee inside that
+period stated beside the price, and let a repeat plan be paused
+or cancelled at any time with no penalty; where something was
+missed, let it be reported within 24 hours and send the team
+back to fix it, with a named person following the problem
+through until it is fixed — distinct from the laundry pickup
+and delivery row, which collects laundry rather than cleaning
+the home, from the tradesperson and plumber booking entry,
+which is a gap only and covers a repair visit rather than a
+recurring clean, from the home care coordinator rostering
+entry, which is a gap only and covers staffing care visits,
+from the hotel room service ordering row, which orders food
+and drink to a room rather than booking a clean, and from the
+house moving and removals booking entry, which is a gap only
+and covers moving belongings rather than cleaning a home.
+Sources are a cleaning platform's own how-it-works page, a
+second platform's own how-it-works page, a cleaning service's
+own page, a cleaning app's own booking guide, and an hourly
+cleaning provider's own page, converging on service then size,
+a fixed price shown up front, a named cleaner who accepts the
+booking, payment held or taken only after the clean, free
+cancellation before a stated notice period, and the same
+cleaner on repeat visits; the platform-source requirement is
+cleared by the platforms' own pages. Done when the row passes
+all quality gates.
+
+511. Add a driving test booking pattern row to
+`catalog/patterns.md`: book the test yourself — the instructor
+cannot book it for you — and start with the test type: car
+manual or automatic, motorcycle, lorry or bus, or an instructor
+test; ask for the licence number and the theory test pass
+number first, with the residency and licence conditions checked
+before the date is offered, and take a card for payment with
+the fee shown before it is taken — a weekday fee and a higher
+evening, weekend, or bank-holiday fee; offer test centres by
+place, with appointments released 24 weeks ahead and new
+appointments added at 6am on Mondays, and show only bookable
+times, with a queue at busy times that states the wait once
+booking starts; where the first choice is full, offer nearby
+centres and dates, and let the learner check back for earlier
+appointments released whenever another learner changes or
+cancels; let the booking be changed or cancelled online up to
+3 working days before the test, and route upgrade tests, such
+as automatic to manual, to phone booking with the support hours
+stated; state what to bring — the licence and the theory pass
+certificate — and warn plainly against third-party booking
+sites that charge extra fees on top of the official fee, so the
+official service is the only route offered; keep the service
+hours visible, 6am to 11:40pm, and keep the booking reference
+visible on every step — distinct from the driving lesson
+booking entry, which is a gap only and covers lessons rather
+than the test itself, from the driving licence renewal row,
+which renews a licence rather than booking a test, from the
+vehicle registration renewal and car tax payment entry, which
+is a gap only and covers renewing a vehicle record, and from
+the appointment management row, which manages bookings already
+made. Sources are the official booking service's own page, a
+state government booking page, an official-test booking guide,
+a driving school's step-by-step guide, and a government
+online-services page, converging on booking it yourself,
+licence and theory numbers first, centre then date, the fee
+shown before payment, a 24-week window with Monday releases,
+change or cancel up to 3 working days before, and the official
+service as the only route; the platform-source requirement is
+cleared by the official service's own page. Done when the row
+passes all quality gates.
+
+512. Add a pet grooming appointment booking pattern row to
+`catalog/patterns.md`: choose the service first — bath,
+haircut, nail trim, or de-shedding — since each prices
+differently, by the dog's size, with toy, small, medium,
+large, and giant bands and the breed filling the size in for
+you, and show the duration and the guide price for extras
+before any date is offered; find the salon by name and area,
+with each salon keeping its own booking page, or book through
+a booking platform that lists salons with services, ratings,
+and free slots; pick the pet from saved profiles — name,
+species, date of birth, and sex — with pets the service does
+not suit listed as excluded, and add a new pet in the form
+where none is saved; show only genuinely free times, with the
+first free day offered first and a choice of groomer or no
+preference, and state that same-day slots are not offered
+online where the salon takes them by phone only; treat the
+booking as a request, not a confirmation — the salon approves
+each request, and the booking is confirmed only by the second
+message, so the received message never reads as a confirmed
+booking; where a deposit is taken, show a set amount or a
+percentage before payment, and take it by card or wallet;
+state the arrival time, commonly 5 to 10 minutes early, take
+the coat condition and handling notes at booking, and for a
+new client take the details and signed documents first, with
+known clients found by phone number — distinct from the pet
+sitting and dog walking booking entry, which is a gap only and
+covers daily care rather than a salon visit, from the
+veterinary appointment booking row, which covers clinical care
+rather than grooming, from the pet adoption application entry,
+which is a gap only and covers taking a pet home, and from the
+multi-pet appointment booking entry, which is a gap only and
+covers several pets at one appointment. Sources are a
+pet-care platform's own booking guide, a grooming booking
+platform's own customer guide, a salon booking platform's own
+page, a step-by-step booking guide, and a doorstep services
+help page, converging on service then size, a pet profile
+before booking, free slots only, a request the salon approves,
+a deposit stated before payment, and early arrival with
+handling notes; the platform-source requirement is cleared by
+the platforms' own pages. Done when the row passes all quality
+gates.
+
 ## Review notes
 
 - Completed this review (deep editorial 2026-11-18): three new
@@ -11041,3 +11171,60 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
   471, 472, 473, 474, 475, 476, 477, 480, 481, 482, 484, 485, 486, 487,
   488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501,
   502, 503, 504, 505, 506, 507, 508, 509.
+
+- Completed this review (daily planning 2026-11-30): five
+  searches, all assessed; three genuine gaps, no duplicates.
+  Home cleaning service booking, driving test booking, and pet
+  grooming appointment booking are genuine gaps, each already
+  named in the coverage-matrix Gap cell. Three new improvement
+  actions added (510 home cleaning service booking, 511 driving
+  test booking, 512 pet grooming appointment booking), ordered
+  by coverage impact, each a genuine gap with its source
+  position stated: the home cleaning action rests on a cleaning
+  platform's own how-it-works page, a second platform's own
+  how-it-works page, a cleaning service's own page, a cleaning
+  app's own booking guide, and an hourly cleaning provider's
+  own page, converging on service then size, a fixed price
+  shown up front, a named cleaner who accepts the booking,
+  payment held or taken only after the clean, free cancellation
+  before a stated notice period, and the same cleaner on repeat
+  visits, with the platforms' own pages clearing the
+  platform-source requirement; the driving test action on the
+  official booking service's own page, a state government
+  booking page, an official-test booking guide, a driving
+  school's step-by-step guide, and a government online-services
+  page, converging on booking it yourself, licence and theory
+  numbers first, centre then date, the fee shown before
+  payment, a 24-week window with Monday releases, change or
+  cancel up to 3 working days before, and the official service
+  as the only route, with the official service's own page
+  clearing the platform-source requirement; the pet grooming
+  action on a pet-care platform's own booking guide, a grooming
+  booking platform's own customer guide, a salon booking
+  platform's own page, a step-by-step booking guide, and a
+  doorstep services help page, converging on service then size,
+  a pet profile before booking, free slots only, a request the
+  salon approves, a deposit stated before payment, and early
+  arrival with handling notes, with the platforms' own pages
+  clearing the platform-source requirement. Coverage matrix
+  unchanged (all three items were already listed as Gap; 510
+  pattern rows; Full 521; Gap 69). 15 new source records (1482
+  total). This run also carries the publish of an unpublished
+  working-tree edit (the behaviour-primitive library entry in
+  CHANGELOG.md, 1467th source) whose publish never completed:
+  a passing quality report timestamped 03:13Z and no log entry
+  after 03:10Z, with the sync record still at 72 entries. Two
+  further topics researched this run (wedding registry and gift
+  list, online will creation) were held as next-cycle
+  candidates. Implementation of the three new actions is left
+  to the deep cycle.
+  Open actions after this review: 287, 288, 290, 297, 299, 301, 302,
+  303, 304, 305, 307, 308, 309, 310, 313, 314, 315, 318, 327, 329, 330,
+  331, 332, 333, 336, 343, 344, 349, 350, 352, 355, 356, 357, 358, 361,
+  362, 363, 364, 365, 366, 367, 368, 369, 372, 373, 377, 378, 381, 382,
+  384, 385, 386, 387, 389, 390, 391, 392, 393, 413, 423, 424, 425, 426,
+  427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438, 439, 440, 441,
+  445, 446, 448, 449, 453, 456, 457, 460, 461, 462, 467, 468, 469, 470,
+  471, 472, 473, 474, 475, 476, 477, 480, 481, 482, 484, 485, 486, 487,
+  488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501,
+  502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512.
