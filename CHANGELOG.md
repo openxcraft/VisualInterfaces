@@ -7,6 +7,12 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Standards outlook: June 2026 single-engine additions — `focusgroup`
+  for declarative arrow-key navigation in composite widgets,
+  `text-fit` for font sizing that fills its containing box, and
+  `background-clip: border-area` for native gradient borders —
+  recorded with a one-engine caution and fallback guidance.
+
 - Pattern rows: tradesperson and plumber booking, ski pass
   purchase, and online tutoring session booking — completing
   roadmap actions 369, 501, and 502. The tradesperson row
