@@ -7,6 +7,32 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Roadmap: three new improvement actions added — 507 luggage
+  storage booking, 508 escape room booking, and 509 pet sitting
+  and dog walking booking — each a genuine gap not previously
+  named in the atlas, with its source position stated. Action 507
+  rests on a luggage service's own page (opened and verified),
+  a storage-network review, a comparison guide, a station storage
+  guide, and a four-platform comparison, clearing its
+  platform-source requirement. Action 508 rests on a venue
+  operator's own FAQ, two further venue FAQs, a fourth venue's
+  FAQ, and a step-by-step booking guide, clearing its
+  platform-source requirement. Action 509 rests on a care
+  platform's own booking page, a second platform's own
+  how-it-works page, a sitter-app feature guide, a store listing,
+  and a professional sitting service's step-by-step guide,
+  clearing its platform-source requirement. Coverage matrix
+  updated (three new Gap items; 510 pattern rows; Full 521;
+  Gap 69). 15 new source records (1466 total).
+
+- Standards outlook: the 2026 cross-browser set gains a fifth feature
+  — the CSS Custom Highlight API, Baseline newly available since
+  March 2026 (Firefox 149 completing the set), which paints search
+  matches and annotations from ranges registered in script, styled
+  with `::highlight()`, without inserting wrapper elements into the
+  document; presentation only, never the sole carrier of meaning.
+  1 new source record (1451 total).
+
 - Standards outlook: the November 2026 cross-browser additions now
   also record four further features that completed the cross-browser
   set during 2026 — `text-box` for trimming the space around text so

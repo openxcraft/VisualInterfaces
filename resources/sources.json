@@ -1,6 +1,6 @@
 {
  "version": "0.1.0",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "sources": [
   {
    "title": "Design trends overview for 2026",
@@ -11601,6 +11601,134 @@
    "type": "article",
    "accessed": "2026-11-29",
    "notes": "Cross-browser status as of November 2026 for six platform features, with first-version support from compatibility data: scroll-driven animations, text-box, sibling-index() and sibling-count(), container style queries, shape(), and command/commandfor; scroll-driven animations and invoker commands are already recorded in the atlas."
+  },
+  {
+   "title": "::highlight() CSS pseudo-element",
+   "url": "https://css.dev/selectors/highlight",
+   "category": "trends",
+   "type": "article",
+   "accessed": "2026-11-30",
+   "notes": "CSS Custom Highlight API: Baseline newly available since March 2026 (Firefox 149 completing the set; Chrome 105, Safari 17.2); script registers text ranges under a name and ::highlight() styles them without wrapper elements; use for search matches and annotations, presentation only."
+  },
+  {
+   "title": "Luggage storage in a city district: lockers and prices",
+   "url": "https://luggit.app/blog/luggage-storage-lisbon-alfama",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A luggage service's own page describing its driver-meet storage: book online, meet the driver, each bag sealed with a numbered tag, delivery at the time set, cover limits stated, and the final price shown before payment, plus a comparison of lockers and storage-app shops with prices, hours and cover."
+  },
+  {
+   "title": "Luggage storage service review",
+   "url": "https://appsavvytraveller.com/stasher-review/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A review guide to a storage network: search for a destination, choose a location by hours, reviews, price and distance, pick drop-off and collection times, pay online, show the confirmation on arrival, and bag protection included with every booking."
+  },
+  {
+   "title": "Luggage storage, lockers and forwarding compared",
+   "url": "https://luggageconnect.co/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A comparison guide to luggage storage: three steps from search to drop-off, staffed shops versus official lockers, price ranges per bag per day, excluded items, a photo of the bag at drop-off, and a claim window after collection."
+  },
+  {
+   "title": "Luggage storage at major train stations",
+   "url": "https://myeurotrain.com/the-ultimate-guide-to-luggage-storage-at-major-european-train-stations/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A station storage guide: traditional lockers disappearing from major stations, app-based networks in hotels and shops as the replacement, flat per-bag pricing, built-in cover, and booking ahead in peak periods."
+  },
+  {
+   "title": "Luggage storage apps compared",
+   "url": "https://dmcfinder.com/best-luggage-storage-app-2026-stasher-vs-bounce-vs-radical-vs-luggagehero/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A four-platform comparison: flat price for a rolling 24 hours shown up front, cover included as standard with a stated per-bag limit, free cancellation before drop-off, ID-checked handover with numbered tags, and 24-hour human support."
+  },
+  {
+   "title": "Escape room frequently asked questions",
+   "url": "https://escapehouse.se/en/faq",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A venue operator's own FAQ: rooms suit 2 to 6 players and some up to 8, the game runs 60 minutes with about 90 minutes in total, book a city, room and slot in the calendar, pay on site, free cancellation up to 48 hours before, and larger groups booking several rooms at the same start time."
+  },
+  {
+   "title": "Escape room frequently asked questions",
+   "url": "https://www.noescapelondon.co.uk/faq",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A venue's own FAQ: all games run as private sessions, most rooms take 2 to 6 players, book through the booking system by choosing a time slot and team size, pay by card at checkout, and all sales final with no refunds for cancelled bookings."
+  },
+  {
+   "title": "Escape room frequently asked questions",
+   "url": "https://sherlocksescaperooms.com/faqs",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A venue's own FAQ: every game is private, a minimum of 2 players, book online or by phone, arrive 15 minutes early, a late arrival shortens the game because the end time does not change, and a waiver signed by every player before play."
+  },
+  {
+   "title": "Escape room frequently asked questions",
+   "url": "https://escaperoompsl.com/faq/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A venue's own FAQ: public slots let others join remaining places while private slots need an access code, one person books first and becomes the group organiser, a digital waiver comes with the confirmation, and more than 15 minutes late can forfeit the room."
+  },
+  {
+   "title": "How to make reservations for an escape room",
+   "url": "https://unlockedescapewoo.com/2026/08/13/how-do-i-make-reservations-for-a-room-at-unlocked-escape-room-wooster/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A step-by-step booking guide: pick a room, choose a date on the calendar, pick a time slot, see how many places are left, rooms take 2 to 10 players, and a private-room option reserves the slot for one group alone."
+  },
+  {
+   "title": "Book dog boarding, dog walking and more",
+   "url": "https://www.rover.com/ch/en/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A care platform's own booking page: search by address, read verified reviews, choose a sitter, meet and greet before booking, book and pay on the platform, with a guarantee covering eligible vet care and photo updates during the stay."
+  },
+  {
+   "title": "How a pet care platform works",
+   "url": "https://www.petwalking.net/how-it-works",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A care platform's own how-it-works page: book a sitter directly or post a job and compare bids, requests checked against the sitter's calendar, payment held until the care is done, live updates on walks, meals and mood, confirm completion, then one review per booking."
+  },
+  {
+   "title": "Pet sitter app features guide",
+   "url": "https://pawtel.app/blog/pet-sitter-app/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A sitter-app feature guide: browse sitters on a map, compare services, prices and reviews, message before booking, arrange a meet and greet before any money moves, pay securely in the app, and receive updates and photos during the care."
+  },
+  {
+   "title": "Pet sitting and walking app listing",
+   "url": "https://play.google.com/store/apps/details?id=com.zerosgroup.petme&pli=1",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A sitter-app store listing: dog walking, boarding, house sitting, daycare and drop-in visits, every sitter identity-verified and background-checked, meet in person for free, book and pay securely, and follow the pet's day through updates."
+  },
+  {
+   "title": "What to expect from a pet sitting service",
+   "url": "https://yorkprofessionalpetsitting.com/what-to-expect/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A professional sitting service's step-by-step guide: set up a client account with the pet's details, a video meet and greet to review the profile together, GPS-tracked visits with a note and photos after each one, and booking through the app for routine or ad-hoc visits."
   }
  ]
 }
