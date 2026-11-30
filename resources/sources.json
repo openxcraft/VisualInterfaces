@@ -11857,6 +11857,334 @@
    "type": "guide",
    "accessed": "2026-11-30",
    "notes": "A doorstep-services help page: open the pet care category, choose the grooming service, review what it includes, give accurate pet details and coat condition, choose a provider and time, and review the displayed price before confirming."
+  },
+  {
+   "title": "Baseline 2026: 4 APIs That Replaced My Dependencies",
+   "url": "https://morello.dev/blog/baseline-2026-web-platform-apis",
+   "category": "trends",
+   "type": "article",
+   "accessed": "2026-11-30",
+   "notes": "A 2026 roundup of four platform features that reached Baseline newly available status: the Navigation API, container style queries, the :open pseudo-class, and precise summation. The :open entry records that the pseudo-class matches dialog, details, select, and open pickers, and became newly available in May 2026 when the last engine shipped it."
+  },
+  {
+   "title": "Court booking for courts, lanes and lounge",
+   "url": "https://univents.app/en/features/court-booking",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A court booking platform's own page: guests book padel, tennis, a bowling lane or the lounge from the venue's website, choosing court, duration and time, with a price per court hour or per booking, cancellation tiers for refunds, and opening hours with exceptions and blocks per court."
+  },
+  {
+   "title": "Court booking system for tennis and padel clubs",
+   "url": "https://calidiary.com/industries/courts-and-sports-clubs",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A club court booking system's own page: each tennis, padel or squash court is a resource with its own hours and prices, players book a free time by the hour, coaching and club sessions sit on the same site, lessons need a court and a coach free at the same time, and players cancel online up to 24 hours before."
+  },
+  {
+   "title": "Book padel and tennis courts in seconds",
+   "url": "https://app.courtscity.com/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A court booking platform's own page, opened and verified live: find a venue by city and sport, pick a time from the venue's real opening hours, the venue confirms the booking and payment is taken at the venue, with bookings listed in one place and cancellations following the venue's rules."
+  },
+  {
+   "title": "Book padel, tennis and pickleball courts",
+   "url": "https://allracketsport.com/en",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A racket-sport booking platform's own page: players find a club and book a court in two taps, each club sets its slot length, singles or doubles, indoor courts and a sport on every court, with live free slots, one-tap cancellation, and a booking grid, members, prices and rankings."
+  },
+  {
+   "title": "Padel and tennis court booking system",
+   "url": "https://randevumonline.com/en/padel-tennis-court-booking",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A court booking system's own page: hourly bookings per court with a set player-count range, players pick the day, the time and the number of players, confirm the court rules while booking, coaching groups with capacity on the same panel, preparation time between bookings, and a cancellation cutoff after which the court opens again."
+  },
+  {
+   "title": "How do storage units work?",
+   "url": "https://www.consumeraffairs.com/movers/how-do-storage-units-work.html",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A guide to how storage units work: choose a facility and unit size and reserve online, sign the rental agreement digitally, pay the first month plus a small administrative fee with autopay, move in the same day during access hours with a gate code, and month-to-month leasing with notice to leave."
+  },
+  {
+   "title": "Storage unit FAQs: costs and sizes",
+   "url": "https://www.storageunits.com/faq/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A storage comparison platform's own FAQ: search by city or postcode, compare facilities by price, distance, reviews and features, reserve online free with no card, lock in the online price, bring photo identification and pay the first month and any fee on move-in day, and change the move-in date or cancel from the reservation page."
+  },
+  {
+   "title": "Contact free storage rental",
+   "url": "https://www.cubesmart.com/contact-free-rental/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A storage operator's own online rental page, opened and verified live: find a unit, complete the rental agreement online and sign the lease electronically, pay the first month at the time, receive a gate code, unit number and directions by email, and move in without visiting an office, with month-to-month billing and a one-time administrative fee."
+  },
+  {
+   "title": "What is self storage and how it works",
+   "url": "https://www.woodburnboatrvstorage.com/blogs/what-is-self-storage-how-it-works-woodburn",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A storage facility's own guide: choose a facility and unit size, reserve or rent online, move in during gate access hours, access the unit with a code whenever needed, pay monthly with autopay, and move out when ready, with reservations up to 14 days ahead and no card needed to reserve."
+  },
+  {
+   "title": "How does self storage work? Rent a unit in 5 steps",
+   "url": "https://www.storo.be/en/about-self-storage-units/how-self-storage-works/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A storage provider's own guide: choose a location and unit size with live availability, register online with identification documents, sign the agreement electronically, receive access through a unique code or a phone app, and manage booking, payment and access digitally."
+  },
+  {
+   "title": "How does RV rental work?",
+   "url": "https://gbtimes.com/how-does-rv-rental-work/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A guide to how RV rental works: choose the type of vehicle, search rental platforms, send a booking request the owner reviews, pay a deposit to secure the reservation, inspect the vehicle and record existing damage at pick-up, follow an orientation on the appliances, plumbing and electrical systems, and return it refuelled and clean with waste tanks emptied."
+  },
+  {
+   "title": "How it works",
+   "url": "https://www.outdoorsy.com/how-it-works",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A peer-to-peer rental platform's own page, opened and verified live: search for vehicles near the destination, send the host a booking request, arrange pick-up or delivery with a key exchange and walkthrough, with insurance cover and 24/7 roadside assistance, and return the vehicle in the same condition it was received."
+  },
+  {
+   "title": "How campervan rentals work",
+   "url": "https://www.glampmobile.com/how-it-works/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A campervan rental company's own page: choose the vehicle by layout, features and capacity, pick travel dates with a two-night minimum, plan the route, collect with a handover, and return with fuel and mileage reviewed and the security deposit processed, with a cleaning fee and a refundable deposit on each trip."
+  },
+  {
+   "title": "Campervan hire frequently asked questions",
+   "url": "https://campervanhireperth.net.au/frequently-asked-questions-about-hiring-camper-perth/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A hire operator's own FAQ: book through the rental platform where payment, insurance and the agreement are handled, a deposit holds the dates with the balance charged before pick-up, stepped cancellation credit, bring the physical licence to pick-up, allow 30 to 45 minutes at handover, and return with a full tank and a clean interior."
+  },
+  {
+   "title": "Motorhome hire frequently asked questions",
+   "url": "https://edinburghmotorhomehire.studio-ng.co.uk/faq/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A hire operator's own FAQ: browse vehicles with floor plans and rates, check availability, pay 30% on booking with the balance taken automatically 42 days before hire, complete an online check-in with licence images two weeks before travel, and allow time at pick-up for a handover and a video record of the vehicle's condition."
+  },
+  {
+   "title": "Reserve a charter yacht online",
+   "url": "https://iyc.com/reserve-charter-yacht/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "An operator's own online-reserve page, opened and verified live: live availability, a 5% authorisation hold with nothing charged until the contract is signed, a 50% deposit, and the balance four weeks before sailing."
+  },
+  {
+   "title": "How charter booking works",
+   "url": "https://yachtco.net/how-it-works",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A platform booking guide: seven steps, live-checked availability, a free time-limited hold, the full cost laid out, and boarding details after full payment."
+  },
+  {
+   "title": "How to book a charter",
+   "url": "https://allinclusivecharters.com/how-to-book-a-charter/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A broker booking guide: shortlist, complimentary hold, 50% deposit, balance 60 days before, funds held until shortly before the charter."
+  },
+  {
+   "title": "Charter booking",
+   "url": "https://www.epicyachtcharters.com/booking/?include_category=yacht-charter-cost",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "An operator booking page: five steps, deposit with agreement, preference sheets, and staged regional payment terms."
+  },
+  {
+   "title": "Charter frequently asked questions",
+   "url": "https://tailwindyachting.com/en/faq/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "An operator FAQ: a staged payment plan, extras payable at the base, and stepped cancellation fees including separate crew fees."
+  },
+  {
+   "title": "Charter terms and conditions",
+   "url": "https://skippercity.com/about-skippercity/terms-and-conditions",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "Platform terms: free hold, contract with the operator rather than the platform, refundable security deposit at check-in, and stepped cancellation."
+  },
+  {
+   "title": "Charter frequently asked questions",
+   "url": "https://www.cavoyachting.com/frequently-asked-questions",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "An operator FAQ: bareboat versus skippered versus crewed, a three-day hold, staged payments, and stepped cancellation."
+  },
+  {
+   "title": "Charter frequently asked questions",
+   "url": "https://sailyourmyth.com/frequently-asked-questions/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "An operator FAQ: offer process, free hold for a few days, signed contract, staged payments, and stepped cancellation."
+  },
+  {
+   "title": "Charter terms",
+   "url": "https://www.aegeansailroute.com/terms",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "Operator terms: check-in and disembarkation times, crew priced per day, security deposit amount, licence requirement, and stepped cancellation."
+  },
+  {
+   "title": "Venue frequently asked questions",
+   "url": "https://www.movidaevents.com/faq",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A venue operator's own FAQ: date confirmed on proposal, capacity to 500, packages with proposal, a 30-day hold without payment, 50% deposit, reschedule or cancel up to 30 days before."
+  },
+  {
+   "title": "Venue frequently asked questions",
+   "url": "https://www.lifesfinermoments.com/faqs",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A venue operator's own FAQ: capacity by room and setup, a non-refundable deposit, staged payments, a refundable security deposit, tour request, and first-requested date allocation."
+  },
+  {
+   "title": "Find and book wedding venues with live availability",
+   "url": "https://swoon.wedding/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A venue-booking platform's own page, opened and verified live: live real-time calendars, search by date and guest count, transparent pricing and deposit rules, and an instant refundable hold deposit."
+  },
+  {
+   "title": "Venue frequently asked questions",
+   "url": "https://thevenue.us/faqs/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A venue operator's own FAQ: 50% retainer, balance 60 days before, non-refundable retainer with date-change handling, and tour booking."
+  },
+  {
+   "title": "Wedding venue listing",
+   "url": "https://www.zola.com/wedding-vendors/wedding-venues/dobbin-st?inquiry-step=inquiry-note",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A marketplace venue listing: capacity by setup, 50% deposit plus a refundable security deposit, tiered cancellation by days before the event, and tour scheduling."
+  },
+  {
+   "title": "How to book a wedding venue",
+   "url": "https://pelazzio.com/how-to-book-a-wedding-venue/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A venue operator's own step-by-step guide: a 12 to 18 month lead, tour then written quote, per-guest packages, an initial payment, interest-free instalments, and final payment 30 days before."
+  },
+  {
+   "title": "How to book a wedding venue step by step",
+   "url": "https://weddingvenuebooking.vyncedigitalwiki.com/blog/how-book-wedding-venue-step-step",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A step-by-step guide: shortlist, tour, questions on capacity, pricing, deposit and cancellation, contract, and a 25 to 50% deposit."
+  },
+  {
+   "title": "Wedding venue booking guide",
+   "url": "https://www.weddingbot.ai/guides/wedding-venue-how-to/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A step-by-step guide: a six-step process, shortlist, tour, full quote in writing, a 25 to 50% deposit, and booking 12 to 18 months out."
+  },
+  {
+   "title": "How to book a wedding venue",
+   "url": "https://jabwewed.com/wedding-guide/how-to-book-a-wedding-venue",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A marketplace guide: a courtesy hold of 3 to 7 days, right of first refusal, three figures settled before signing, and a 12 to 18 month lead."
+  },
+  {
+   "title": "Online music lessons",
+   "url": "https://tunezin.com/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A music-lesson platform's own page, opened and verified live: find a teacher by instrument, view the calendar, book a trial lesson, payment reserved until the tutor confirms, and a full refund on cancellation with 24 hours' notice."
+  },
+  {
+   "title": "Find a music teacher",
+   "url": "https://www.tunelark.com/?instrument=voice&genre=Any&skill=Beginner&age=Any&length=30+minutes&duration=30&teaching_area_id=52",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A music-lesson platform's own teacher-browse page: instrument, skill, age and lesson-length filters, first lesson discounted, rate shown before booking, and free reschedule or cancellation with 24 hours' notice."
+  },
+  {
+   "title": "Music lessons",
+   "url": "https://www.lessonface.com/music-lessons/music-0?hideWaitlistInstructors=1&timeOfDay=any&pageSize=10",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A music-lesson platform's own listing page: vetted teachers, trial or first lesson, book one at a time, in packages, or by subscription, with lesson links, reminders, recordings and notes."
+  },
+  {
+   "title": "Music schools",
+   "url": "https://keinaufwand.com/en/music-schools",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A music-school software page: trial lesson with the right teacher, per-instrument offers, each teacher's own hours, recurring weekly sessions, subscription billing, and rescheduling within stated deadlines."
+  },
+  {
+   "title": "Music school software",
+   "url": "https://atelierdigital.co/music-school-software/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A music-school software page: recurring weekly private lessons per teacher, booking widget, recurring tuition, lesson packs, waitlists and cancellations."
+  },
+  {
+   "title": "Scheduling software for music teachers",
+   "url": "https://schedulingkit.com/hub/scheduling/best-scheduling-software-for-music-teachers",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "A 2026 guide comparing scheduling software for music teachers: trial lessons, recurring weekly series, packages, and client portal rescheduling within the cancellation window."
+  },
+  {
+   "title": "Private lessons contract",
+   "url": "https://38a3737a-ec7f-48d1-a8fa-a0c6b892d077.filesusr.com/ugd/b8ed32_95f83aa384c6488b857fc1b31bc72fe1.pdf",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-11-30",
+   "notes": "An operator policy document: 30, 45 and 60-minute weekly lessons, free trial up to 30 minutes, cancellation with 24 hours' notice, no-show charged, up to two make-up lessons in three months, and monthly or per-lesson payment."
   }
  ]
 }

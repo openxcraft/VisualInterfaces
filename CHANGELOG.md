@@ -7,6 +7,87 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Pattern rows: tradesperson and plumber booking, ski pass
+  purchase, and online tutoring session booking — completing
+  roadmap actions 369, 501, and 502. The tradesperson row
+  covers finding a verified local tradesperson, describing the
+  job with photos, comparing written quotes, credentials checked
+  before booking and again on arrival, the agreed price in
+  writing, and payment only after sign-off. The ski pass row
+  covers day, multi-day, and season passes, price by date band
+  and age, advance-purchase savings, a reusable resort card, and
+  the cancellation deadline and cover stated before payment. The
+  tutoring row covers choosing a tutor by subject, level, and
+  availability, a trial lesson, a recurring weekly series, price
+  per lesson and plan, a lesson balance, parent booking for a
+  child, and free cancellation up to a stated notice period.
+
+- Roadmap: three new improvement actions added — 516 yacht and
+  boat charter booking, 517 wedding venue booking, and 518 music
+  lesson booking — each a genuine gap not previously named in the
+  atlas, with its source position stated. Action 516 rests on an
+  operator's own online-reserve page (opened and verified), a
+  platform booking guide, a broker booking guide, an operator
+  booking page, an operator FAQ, platform terms, two operator
+  FAQs, and operator terms, clearing its platform-source
+  requirement. Action 517 rests on two venue operators' own FAQs,
+  a venue-booking platform's own page (opened and verified), a
+  venue operator's own FAQ, a marketplace venue listing, a venue
+  operator's own step-by-step guide, two step-by-step guides, and
+  a marketplace guide, clearing its platform-source requirement.
+  Action 518 rests on three music-lesson platforms' own pages
+  (the first opened and verified), two music-school software
+  pages, a guide comparing scheduling software for music
+  teachers, and an operator policy document, clearing its
+  platform-source requirement. Coverage matrix updated (three rows
+  to Full; three new Gap items; 516 pattern rows; Full 527;
+  Gap 69). 25 new source records (1523 total).
+
+- Pattern rows: home cleaning service booking, driving test
+  booking, and pet grooming appointment booking — completing
+  roadmap actions 510, 511, and 512. The home cleaning row
+  covers service then size, a fixed price up front, a named
+  cleaner who accepts the booking, payment held or taken only
+  after the clean, free cancellation before a stated notice
+  period, and a missed-item report within 24 hours. The driving
+  test row covers booking it yourself, licence and theory
+  numbers first, centre then date, the fee shown before payment,
+  a 24-week window with Monday releases, change or cancel up to
+  3 working days before, and the official service as the only
+  route. The pet grooming row covers service then size, a pet
+  profile before booking, free slots only, a request the salon
+  approves, a deposit stated before payment, and early arrival
+  with handling notes.
+
+- Roadmap: three new improvement actions added — 513 tennis
+  and padel court booking, 514 self-storage unit rental
+  booking, and 515 campervan rental booking — each a genuine
+  gap not previously named in the atlas, with its source
+  position stated. Action 513 rests on a court booking
+  platform's own page, a club court booking system's own page,
+  a court booking platform's own page (opened and verified),
+  a racket-sport booking platform's own page, and a court
+  booking system's own page, clearing its platform-source
+  requirement. Action 514 rests on a guide to how storage
+  units work, a storage comparison platform's own FAQ, a
+  storage operator's own online rental page (opened and
+  verified), a storage facility's own guide, and a storage
+  provider's own guide, clearing its platform-source
+  requirement. Action 515 rests on a guide to how RV rental
+  works, a peer-to-peer rental platform's own page (opened and
+  verified), a campervan rental company's own page, and two
+  hire operators' own FAQs, clearing its platform-source
+  requirement. Coverage matrix updated (three rows to Full;
+  three new Gap items; 513 pattern rows; Full 524; Gap 69).
+  15 new source records (1498 total).
+
+- Standards outlook: the `:open` pseudo-class completed the
+  cross-browser set in May 2026, when the last engine shipped it —
+  it matches any element with an open semantic state (a dialog, a
+  disclosure, a select, or an open picker), so an open state can
+  restyle its trigger, its label, or the page itself without a
+  script toggling classes. 1 new source record (1483 total).
+
 - Roadmap: three new improvement actions added — 510 home
   cleaning service booking, 511 driving test booking, and 512
   pet grooming appointment booking — each a genuine gap already
