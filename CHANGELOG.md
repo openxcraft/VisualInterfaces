@@ -7,6 +7,51 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- - Pattern rows: luggage storage booking, escape room booking, and pet
+  sitting and dog walking booking — completing roadmap actions 507, 508,
+  and 509. The luggage storage row covers map search with hours and
+  price, the full price before booking, cover with stated limits and
+  exclusions, an identification-checked tagged handover, collection
+  inside opening hours, and free cancellation before drop-off. The
+  escape room row covers room then slot from a live calendar, private or
+  shared stated before payment, per-person price with the group total, a
+  digital waiver before arrival, early arrival with a fixed end time,
+  and 48-hour cancellation or final-sale terms. The pet sitting and dog
+  walking row covers service-first choice with per-unit pricing,
+  profiles with a calendar before contact, a free meet and greet before
+  payment, payment held until confirmed, live updates with photos, and
+  one review per booking. Two stale 'gap only' references fixed in
+  `catalog/patterns.md` (tradesperson in the home cleaning row; pet
+  sitting in the pet grooming row). Coverage matrix updated (three rows
+  to Full; three new Gap items; 519 pattern rows; Full 530; Gap 69).
+
+- - Roadmap: three new improvement actions added — 519 cooking class
+  booking, 520 dance class booking, and 521 ski lesson booking — each a
+  genuine gap not previously named in the atlas, with its source
+  position stated. Action 519 rests on a class-booking platform's own
+  page (opened and verified), a cookery school's own booking guide
+  (opened and verified), two cookery schools' own class pages, a virtual
+  class platform's own page, a regional booking platform's own page, a
+  cookery school's own terms page, and a booking-software guide,
+  clearing its platform-source requirement. Action 520 rests on a dance
+  school's own how-it-works page (opened and verified), two dance
+  schools' own class and pricing pages, a class-booking platform's own
+  user guide, a dance-school booking software page, a dance school's own
+  rules, a first-lesson guide, and a dance school's own FAQ, clearing
+  its platform-source requirement. Action 521 rests on a platform's own
+  how-to-book page (opened and verified), a platform booking guide, two
+  resort lesson pages (the second opened and verified), two ski-school
+  pages, an operator's own lesson page, and a resort lesson guide,
+  clearing its platform-source requirement. 24 new source records (1549
+  total).
+
+- Standards outlook: `field-sizing: content` recorded as the seventh
+  feature to complete the cross-browser set during 2026 — a text field
+  sizes itself to its content, so a composer or comment box grows as the
+  person types without a resize script, with a minimum and maximum height
+  to bound growth and the script kept only as a fallback behind a feature
+  query.
+
 - Standards outlook: June 2026 single-engine additions — `focusgroup`
   for declarative arrow-key navigation in composite widgets,
   `text-fit` for font sizing that fills its containing box, and
