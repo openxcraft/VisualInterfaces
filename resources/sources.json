@@ -13217,6 +13217,190 @@
    "type": "guide",
    "accessed": "2026-12-01",
    "notes": "A guide comparing operators' own rules: weight limits commonly between 220 and 240 pounds, children riding on their own horse commonly from 6 to 8 years, helmets provided, and riders weighed at check-in."
+  },
+  {
+   "title": "Introducing Effect UI: frontend library in public preview",
+   "url": "https://ui.effect.website/",
+   "category": "resources",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "Frontend library built on the Elm Architecture: self-contained components with explicit state transitions and side effects as values; the same components target web and terminal hosts; a headless kit of 41 components (dialog, menu, form controls, navigation, feedback); in public preview since November 2026, not yet published to the package registry, under the MIT licence."
+  },
+  {
+   "title": "Spa appointment booking with therapist selection, couples treatments, and packages",
+   "url": "https://www.zenoti.com/en-uk/spa-management-software/spa-appointment-app",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Spa booking flow: treatment menu with descriptions, durations and prices by category; therapist selection with specialty and live availability; couples treatments booked in parallel with two therapists and two rooms; multi-treatment spa day packages scheduled in sequence; deposit or full prepayment for premium treatments; confirmation at once, reminder 48 hours before, preparation reminder on the day."
+  },
+  {
+   "title": "Booking salon appointments online: a step-by-step guide",
+   "url": "https://hairsalon.store/booking-your-salon-appointment-tips-for-a-seamless-experienc",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Step-by-step guide to booking salon appointments online: account or login, service choice from categorised menus with duration and price, stylist profiles and reviews, payment options, cancellation flexibility, and automated reminders."
+  },
+  {
+   "title": "At-home spa booking: service, time, and therapist choice",
+   "url": "https://prscloudtech.com/portfolio/balmbell-at-home-spa-booking-app/live",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "At-home spa service: pick a service with starting price and length, choose a day and time with uncovered times greyed out, see the therapist before the visit with years of work, rating and a verified badge; packages give several visits at a lower price with visits left and a one-tap rebook."
+  },
+  {
+   "title": "Mobile cruise booking steps for first-timers",
+   "url": "https://www.choose-cruise.com/blogs/mobile-cruise-booking-steps-for-first-timers-in-2026/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Step-by-step mobile cruise booking: account setup, search and filter sailings by dates, port and region, compare itineraries by port stops and sea days, choose cabin category and dining, pay a deposit, final balance commonly due 90 days before sailing, online check-in opening about 45 days before sailing, and shore excursions booked through the line's app with a ship-wait guarantee."
+  },
+  {
+   "title": "How to book a cruise in seven steps",
+   "url": "https://www.travelonli.com/en/how-to-book-a-cruise/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Seven-step cruise booking guide: departure port and dates, itinerary search, comparison by total price including fare, service charge and port fees, cabin and drinks package choice, stepped cancellation terms read before payment, e-ticket kept for boarding, and online check-in with personal details and a photo."
+  },
+  {
+   "title": "How to book a cruise: cabin, fares, and payment",
+   "url": "https://www.cruisebite.com/blog/how-can-i-book-a-royal-caribbean-cruise",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Step-by-step cruise booking: official website, travel agents, online platforms and phone; itinerary choice; cabin categories from interior to suite; fare inclusions and extras not included; deposit with balance due around 60 to 90 days before sailing; beverage and dining packages as optional add-ons."
+  },
+  {
+   "title": "How flexible meal subscriptions work: skip, swap, pause, and cancel",
+   "url": "https://blog.blueapron.com/guides/fresh-food-delivery-with-flexible-subscriptions",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Flexible meal subscription: skip any week with a couple of clicks and no fee, swap meals before the order locks, change plan size as the household changes, pause the whole account and resume later, cancel anytime; weekly cutoff usually a few days before the box ships, after which the order locks in as it stands."
+  },
+  {
+   "title": "Skipping, pausing, and cancelling a meal plan",
+   "url": "https://support.tovala.com/hc/en-us/articles/115009553468-What-s-the-difference-between-skipping-pausing-canceling",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-12-01",
+   "notes": "Support page distinguishing skip, pause and cancel: skipping opts out of one week and resumes automatically; pausing stops deliveries for 4 to 8 weeks with a chosen return date; cancelling stops all future deliveries and removes plan settings; no penalty outside a meal commitment, with pausing unavailable during a commitment."
+  },
+  {
+   "title": "How meal delivery services work: plans, pricing, and what to expect",
+   "url": "https://www.consumervoice.org/articles/how-meal-delivery-services-work",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Meal delivery guide: kits versus ready-to-eat meals; plans built on meals per week and servings per meal with per-serving prices commonly 7 to 12; opt-out weekly renewal; skip, pause and cancel levers with a weekly cutoff deadline after which the order locks and the card is charged."
+  },
+  {
+   "title": "How a meal prep subscription works, week by week",
+   "url": "https://www.themealpreps.com/blog/how-meal-prep-subscriptions-work",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Weekly meal prep cycle in five steps: choose a plan size, pick meals, hit the cutoff, receive the delivery, repeat or adjust; skip any week, change plan size or cancel anytime with no contracts; the cutoff is the date that matters most and deserves a repeating reminder."
+  },
+  {
+   "title": "How meal kits work: plan, recipes, and delivery day",
+   "url": "https://kitchenhands.com/how-it-works/",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-12-01",
+   "notes": "Meal kit service's own how-it-works page: choose a plan and delivery day, choose recipes, unbox, cook and enjoy; change meals or skip any week before the cut-off day and time with no change in the bill; no commitments, pay only for what is needed; default selections where no meals are chosen."
+  },
+  {
+   "title": "What to know before booking a home rental",
+   "url": "https://www.nerdwallet.com/travel/learn/airbnb-guide?trk_location=ssrp&trk_page=1&trk_position=1&trk_query=airbnb",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Guide to booking a home rental: account and identity checks, search filters by dates, guests and amenities, reading listing descriptions and reviews, inconsistent check-in processes from in-person key exchange to remote unlock, and cancellation policies that vary by listing."
+  },
+  {
+   "title": "What vacation rental by owner is and how booking works",
+   "url": "https://www.emeraldcoastbyowner.com/blog/What-Is-Vacation-Rental-by-Owner-A-2026-Guide",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Vacation rental by owner guide: owners list with photos, pricing, availability calendars, house rules and amenities; travellers search and filter by destination, dates, group size and pet policy; direct owner communication before booking; payment held in escrow and released after check-in; cleaning fees adding 15 to 20 percent to the total cost."
+  },
+  {
+   "title": "Getting started as a guest in holiday homes",
+   "url": "https://support.dubizzle.com/hc/en-us/articles/31679815809426-Getting-started-as-a-Guest-in-Holiday-Homes",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-12-01",
+   "notes": "Holiday-home platform's own guest guide: search and filter by dates, location, guests and price; read the listing, photos, amenities and map; message the host; request to book or instant book; cancellation policies from flexible to non-refundable; confirm check-in plans and house rules before arrival."
+  },
+  {
+   "title": "How to book an airport transfer in five steps",
+   "url": "https://www2.taxi2airport.com/blog/how-to-book-an-airport-transfer",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Transfer platform's own booking guide: five details cover almost every booking, pickup point, drop-off address, date and time, passengers and luggage, flight number for tracking; compare vehicles side by side with fixed per-ride prices; add child seats, meet-and-greet and extra stops; pay at confirmation; voucher with driver name, vehicle, meet point and support number."
+  },
+  {
+   "title": "Private airport transfers and meet and greet: how it works",
+   "url": "https://airportpickups.com/",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-12-01",
+   "notes": "Transfer service's own how-it-works page: enter pickup, destination, date, time and passengers; compare vehicles with a fixed price before committing; add flight number so the driver follows the arrival; driver waits in arrivals with a name sign and helps with bags; return ride bookable in the same booking."
+  },
+  {
+   "title": "Airport transfers with flight tracking and fixed prices",
+   "url": "https://transferhood.com/airport-transfers/",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-12-01",
+   "notes": "Transfer service's own page: private transfers across 100+ airports at one fixed price with no surge; flight tracked in real time with pickup adjusted for early or late arrival; meet and greet with a name sign inside arrivals; free waiting on delays; book, track, modify or cancel from the app."
+  },
+  {
+   "title": "Airport transfers: fixed pricing and meet and greet",
+   "url": "https://transfers.crisfix.com/airport-transfers",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Transfer service's own page: private pre-booked ride between airport and destination; price fixed at booking and covering the whole vehicle, not per passenger; flight tracked in real time with the driver adjusting for delays at no extra charge; up to 60 minutes of free waiting time for airport pickups."
+  },
+  {
+   "title": "Group dog training classes: levels and pricing",
+   "url": "https://thedogwizard.com/programs/group-training/?no_redirect=true",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Training school's own group classes page: small-group obedience with real-world practice; puppy class from 10 weeks to 5 months, foundation class of 5 to 7 dogs, freedom class off leash after foundation; start with a free evaluation; transparent prices and lifetime support lessons."
+  },
+  {
+   "title": "What to expect at a first group dog training class",
+   "url": "https://www.mysticpawsacademy.com/post/what-can-you-expect-from-a-group-dog-training-class",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Guide to a first group dog training class: arrival and settling in, review, demonstration, practice in short rounds with coaching, breaks, and homework; levels programme of four levels from beginner basics to advanced mastery, each course 7 to 8 weeks; small classes so the trainer coaches every team; what to bring and what to leave at home."
+  },
+  {
+   "title": "Group dog training classes: registration and prerequisites",
+   "url": "https://canineinitiative.com/classes",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Training school's own classes page: classes run 6 weeks with 1-hour sessions; spots limited and filling quickly; reserve by registration form with payment online; prerequisite classes or approval required before advanced classes; disruptive dogs may be asked to leave with 50 percent credited to another programme; registrations non-refundable."
+  },
+  {
+   "title": "Group dog training classes: schedule, registration, and vaccination rules",
+   "url": "https://www.goplaypetcare.com/group-dog-training.html",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Training school's own group classes page: class schedule by day with prices and spots available; register by form and pay in full to secure a spot; no refunds and no make-up sessions for missed classes, with homework provided instead; vaccination records required before the start date; most classes limited to four dogs with two people per dog."
   }
  ]
 }

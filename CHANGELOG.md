@@ -7,6 +7,59 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- - Pattern rows: salon and spa appointment booking, cruise booking,
+  and meal kit delivery subscription — completing roadmap actions
+  471, 500, 506, 330, and 489. The salon and spa row completes the
+  duplicate pair 471 and 500 with one row, and the meal kit row
+  completes the duplicate pair 330 and 489 with one row; action 417
+  stays superseded by 330. The salon row covers location then service
+  with duration and price, practitioner choice or no preference, only
+  genuinely free times, couples treatments and spa day packages,
+  deposits of commonly forty to fifty percent with the refund window
+  stated, card on file charged only when the cancellation terms are
+  broken, a twenty-four hour change notice and a ten to fifteen minute
+  late-arrival grace period, and bookings that confirm at once versus
+  requests the salon reviews first. The cruise row covers itinerary
+  then cabin by category with deck and position stated, fare types
+  named by what they include with the total price beside the headline
+  fare, a deposit with the final-payment date stated and warned
+  before, passenger details as on the travel documents, dining and
+  extras priced and optional, a stepped cancellation schedule tied to
+  the final-payment date, and pre-cruise check-in with documents,
+  onboard account payment, arrival time, and boarding pass. The meal
+  kit row covers plans, recipes, and prices browsable before any
+  account, plan choice by meals per week, servings, and price per
+  serving, a weekly menu with a stated cutoff and a save
+  confirmation, skipping a week with the cutoff stated, pausing
+  without losing credits or settings, cancelling online through the
+  same channel with the last delivery date shown, and the opt-out
+  weekly renewal stated plainly at signup.
+
+- - Roadmap: three new improvement actions added — 533 vacation
+  rental booking, 534 airport transfer booking, and 535 dog training
+  class booking — each a genuine gap not previously named in the
+  atlas, with its source position stated. Action 533 rests on a
+  home-rental platform's own guest guide (a holiday-home platform's
+  own help page), a rental-by-owner guide, and a finance guide to
+  booking a home rental, converging on whole-home choice, fees and
+  deposit shown before payment, staged payment, and self check-in.
+  Action 534 rests on a transfer platform's own five-step booking
+  guide and three transfer services' own pages, converging on route
+  then vehicle then flight details, fixed per-ride prices, flight
+  tracking, meet-and-greet, and free waiting on delays. Action 535
+  rests on three training schools' own class pages and a school's own
+  first-class guide, converging on level then schedule, small groups,
+  vaccination records, payment in full, and no-refund and no-make-up
+  rules. 22 new source records (1675 total).
+
+- - Component libraries: Effect UI recorded — a frontend library in public
+  preview since November 2026, built on the Elm Architecture with
+  self-contained components, explicit state transitions, and side effects
+  handled as values; the same components target web and terminal hosts, and
+  the headless kit covers 41 components. Not yet published to the package
+  registry, under the MIT licence; the entry states the preview status and
+  the need to check the current version and preview terms before adopting.
+
 - - Pattern rows: cooking class booking, dance class booking, and ski
   lesson booking — completing roadmap actions 519, 520, and 521. The
   cooking row covers class then date, the full price per person or per
