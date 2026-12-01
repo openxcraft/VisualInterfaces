@@ -12537,6 +12537,22 @@
    "type": "documentation",
    "accessed": "2026-12-01",
    "notes": "Make-up vouchers for lessons cancelled with at least two hours' notice, expiry within four weeks, class holds for holidays, and two weeks' notice to end enrolment."
+  },
+  {
+   "title": "Web features explorer - March 2026 release notes",
+   "url": "https://web-platform-dx.github.io/web-features-explorer/release-notes/march-2026/",
+   "category": "trends",
+   "type": "article",
+   "accessed": "2026-12-01",
+   "notes": "@scope is listed as newly available: the at-rule scopes a group of rules to part of the document, with an optional lower boundary. The same notes list baseline-shift, devicePixelRatio, Math font family, custom highlights, text-indent each-line and hanging as newly available, and contain-intrinsic-size, @counter-style, hyphenation and image-set() as widely available."
+  },
+  {
+   "title": "What's New in CSS in 2026: What You Can Use Now",
+   "url": "https://harshal-ladhe.vercel.app/post/css/whats-new-in-css-2026",
+   "category": "trends",
+   "type": "article",
+   "accessed": "2026-12-01",
+   "notes": "Roundup of 2026 CSS features by support as of November 2026 (Chrome and Edge 157, Firefox 160, Safari 27.2): @scope in all three engines (Chrome 118, Firefox 146, Safari 26.4); anchor positioning, scroll-driven animations, contrast-color() and shape() also complete; Chromium-only and Safari-first features listed separately."
   }
  ]
 }

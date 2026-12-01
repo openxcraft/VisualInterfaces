@@ -7,6 +7,12 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- - Standards outlook: `@scope` cross-browser completion recorded — the
+  at-rule limits a block of rules to part of the document with an
+  optional lower boundary, so component styles stay inside their own
+  subtree; completed in Safari 26.4 (24 March 2026) after Chrome 118 and
+  Firefox 146. Two new source records (March 2026 release notes; 2026 CSS
+  roundup).
 - - Pattern rows: tennis and padel court booking, self-storage unit
   rental booking, and campervan rental booking — completing roadmap
   actions 513, 514, and 515. The court row covers court then slot from a
