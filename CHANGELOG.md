@@ -7,6 +7,48 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- - Pattern rows: tennis and padel court booking, self-storage unit
+  rental booking, and campervan rental booking — completing roadmap
+  actions 513, 514, and 515. The court row covers court then slot from a
+  live grid, price per court hour with peak and off-peak rates, slot
+  length and player count, lessons only when coach and court are both
+  free, court rules confirmed at booking, and 24-hour cancellation with
+  a refund tier. The storage row covers facility then size with a size
+  guide, the full first payment before booking, free reservation or full
+  online rental with electronic signing, a gate code and unit number by
+  email, same-day move-in during access hours, and month-to-month
+  billing with notice to leave. The campervan row covers vehicle then
+  dates, the total with minimum hire and mileage stated before payment,
+  deposit or full payment with a security bond, driver rules and
+  physical documents at pick-up, a handover walkthrough with the
+  condition recorded, and stepped cancellation with no refund for early
+  return. Three stale 'gap only' references fixed in the new rows
+  (escape room in the court row; luggage storage in the storage and
+  campervan rows). The peer-to-peer rental platform page behind action
+  515 was opened and verified live again this cycle and matches its
+  existing record. Coverage matrix updated (three rows to Full; three
+  new Gap items; 522 pattern rows; Full 533; Gap 69).
+
+- - Roadmap: three new improvement actions added — 522 theatre ticket
+  booking, 523 campsite pitch booking, and 524 swimming lesson booking —
+  each a genuine gap not previously named in the atlas, with its source
+  position stated. Action 522 rests on a ticketing platform's own page
+  (opened and verified), a production's own box-office page (opened and
+  verified), a ticketing platform's step-by-step booking guide, a
+  theatre operator's own online booking guide, and a theatre operator's
+  own terms page, clearing its platform-source requirement. Action 523
+  rests on a campsite operator's own pitch page (opened and verified), a
+  booking platform's own pitch listing page, a campsite operator's own
+  booking FAQ, a campsite operator's own booking terms, and a second
+  campsite operator's own FAQ, clearing its platform-source requirement.
+  Action 524 rests on a swim school's own enrolment page (opened and
+  verified), a leisure centre's own swim school page, a lesson-booking
+  platform's own page for swim schools, a guide to swim school booking
+  software, and a swim school's own terms page, clearing its
+  platform-source requirement. 15 new source records (1567 total).
+
+- - Standards outlook: `display: grid-lanes` added to the single-engine additions — the declaration gives masonry-style layouts in pure CSS, placing each item in the shortest column, and shipped in Safari 26.4 (24 March 2026), with Chrome, Edge, and Firefox still behind a flag; `fit-tolerance` controls how strictly items stay in source order, renamed from `flow-tolerance` in Safari 27.2 (October 2026). Practical stance: progressive enhancement behind `@supports (display: grid-lanes)` with a CSS-columns fallback, verifying keyboard order where item order matters.
+
 - - Standards outlook: `contrast-color()` added to the 2026 cross-browser list — the function completed the cross-browser set in 2026 (Chrome 147, Firefox 146, Safari 26), picking a text colour with guaranteed contrast against any background, so a badge or chip keeps readable text without a hand-picked pair for each background.
 
 - - Standards outlook: `random()` added to the 2026 cross-browser list — the function completed the cross-browser set in 2026 (Chrome 156, Safari 26.2, Firefox 161, 24 November 2026), picking a value inside a range directly in the stylesheet, so scattered cards, varied sizes, or jittered rotation need no script; each element keeps its own value, and a shared key keeps one value across elements.

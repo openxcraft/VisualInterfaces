@@ -12409,6 +12409,134 @@
    "type": "article",
    "accessed": "2026-12-01",
    "notes": "Firefox 161 (24 November 2026) enables random() by default; Chrome 156 and Safari 26.2 already shipped it, so the function now works in all three current engines. random() returns a value inside a given range, with an optional step and an optional key that controls which uses share a value; older releases need a fixed-value fallback or a feature query."
+  },
+  {
+   "title": "Web features explorer - October 2026 release notes",
+   "url": "https://web-platform-dx.github.io/web-features-explorer/release-notes/october-2026/",
+   "category": "trends",
+   "type": "article",
+   "accessed": "2026-12-01",
+   "notes": "Grid lanes (display: grid-lanes) are new in Safari: the declaration creates a layout where items are tightly packed in parallel lanes, also known as masonry. Safari 26.4 ships it; Chrome and Firefox keep it behind a flag. The same notes list ::field-content as new in Safari and scroll-snap-type: pair, :navigation-source and random() as new in Chrome."
+  },
+  {
+   "title": "London theatre tickets - ticketing platform's own page",
+   "url": "https://officiallondontheatre.com/theatre-tickets/?coming_soon=1",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "The platform's own page lists productions with dates, venues and starting prices, offers direct online booking, and lets buyers filter for assisted performances."
+  },
+  {
+   "title": "Buy tickets - production's own box-office page",
+   "url": "https://uk.matildathemusical.com/tickets/",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "The production's own page shows price bands by seating area with peak and off-peak rates, a weekly matinee and evening schedule, and group, education, concession and lottery rates."
+  },
+  {
+   "title": "How to book tickets online - ticketing platform help guide",
+   "url": "https://help.atgtickets.com/hc/en-gb/articles/360015871660-How-to-book-tickets-online",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "The step-by-step guide walks through finding a show, choosing a date and seats on a colour-coded map, a timed basket hold, and e-tickets sent by email after payment."
+  },
+  {
+   "title": "Online booking guide - theatre operator's own guide",
+   "url": "https://sc-cft.files.svdcdn.com/production/Visit-Us/Booking-info/CFT-online-booking-guide-2025.pdf?dm=1756395852",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "The operator's own guide explains choosing a date, picking seats from the plan or by best-available search, viewing the full price-band list, and a queue during busy periods."
+  },
+  {
+   "title": "Terms and conditions - theatre operator's own terms",
+   "url": "https://help.sadlerswells.com/hc/en-gb/articles/5923226209951-Terms-Conditions",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-12-01",
+   "notes": "The operator's own terms state that tickets are issued as e-tickets, that refunds apply only where a performance is cancelled or cut short, and that exchanges to another date are possible within a stated deadline."
+  },
+  {
+   "title": "Campsite pitch page with zones, sizes and hook-up details",
+   "url": "https://www.pavillon-royal.com/en/campsite/",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "A campsite operator's own page lists pitch zones by vehicle and tent type, with size, hook-up, water and parking stated per zone and equipment dimensions requested at booking."
+  },
+  {
+   "title": "Pitch listing with size, ground type and hook-up features",
+   "url": "https://www.pitchup.com/campsites/italy/veneto/venezia/cinto-caomaggiore/agriturismo-podere-ai-laghi/?pitchtype=81736",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "A booking platform's own listing page shows pitch size, ground type, suitable vehicle types, hook-up details and arrival and departure times beside availability."
+  },
+  {
+   "title": "Campsite booking FAQ on pitch choice, holds and cancellation",
+   "url": "https://campingamsee.com/en/faq/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "A campsite operator's own FAQ explains choosing a pitch by number, a short checkout hold, minimum-stay rules and a stepped cancellation scale."
+  },
+  {
+   "title": "Campsite booking terms on payment, arrival and cancellation",
+   "url": "https://drymencamping.co.uk/terms/",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-12-01",
+   "notes": "A campsite operator's own terms state deposit and balance timing, arrival and departure windows, and stepped cancellation with a rebooking option."
+  },
+  {
+   "title": "Campsite FAQ on pitches, hook-up and arrival times",
+   "url": "https://strandcampingdoonbeg.com/frequently-asked-questions/",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "A campsite operator's own FAQ covers pitch types and counts, hook-up supply, check-in and departure times, and which pitch fits each setup."
+  },
+  {
+   "title": "A swim school's own enrolment and booking page",
+   "url": "https://www.cityfit.fitness/cityfit-swim-school/",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "Ten skill levels from babies to squads, term contracts with weekly payment, private lessons with a reserved weekly time, and a two-step flow of finding the level then registering and booking."
+  },
+  {
+   "title": "A leisure centre's own swim school page",
+   "url": "https://www.wollongong.nsw.gov.au/leisurecentres/swimming/swim-school",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "Online enrolment through a portal where a parent manages each swimmer, views level progression, and changes class day or time subject to availability."
+  },
+  {
+   "title": "A lesson-booking platform's own page for swim schools",
+   "url": "https://www.bookify.com/swim-school-software",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "Levels with skills marked poolside, weekly places by term or until notice, make-up credits, report cards, move-ups, waitlists by level, and one payer per family."
+  },
+  {
+   "title": "A guide to swim school booking software",
+   "url": "https://allsquads.com.au/sports/swimming",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Lane capacity set by swimmer-to-teacher ratio, term blocks with pro-rata charges for mid-term joiners, ordered waitlists for busy after-school slots, and moves between levels mid-term."
+  },
+  {
+   "title": "A swim school's own terms and conditions page",
+   "url": "https://www.goodlife.org.au/ss-termsandconditions",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-12-01",
+   "notes": "Make-up vouchers for lessons cancelled with at least two hours' notice, expiry within four weeks, class holds for holidays, and two weeks' notice to end enrolment."
   }
  ]
 }
