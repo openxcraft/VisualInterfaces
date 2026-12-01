@@ -13009,6 +13009,214 @@
    "type": "article",
    "accessed": "2026-12-01",
    "notes": "progress() is Baseline newly available: Chrome 138 (24 June 2025), Firefox 155 (1 September 2026), Safari 26 (15 September 2025); the function returns a ratio for the relative position of one value between two other values, clamped between 0 and 1, for interpolating values in calculations. alpha() is Baseline newly available: Chrome 152 (25 August 2026), Firefox 155 (1 September 2026), Safari 27 (14 September 2026); the function computes a relative colour by adjusting the opacity of an origin colour. Both completed the cross-browser set during 2026."
+  },
+  {
+   "title": "Zoo tickets: age bands, concessions, group rates and membership",
+   "url": "https://perthzoo.wa.gov.au/buy-tickets",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "Opened live. A zoo's own tickets page. Ticket types with quantities: adult, concession, senior, child, under-4s free, carers free, a group ticket for two adults and two children; members admitted free with a valid card; group booking rate for parties of 30 or more by enquiry; membership gives free entry for a full year."
+  },
+  {
+   "title": "Zoo admission ticket: timed entry, mobile ticket and cancellation terms",
+   "url": "https://www.viator.com/en-ZA/tours/New-York-City/Total-Experience-Tickets/d687-156679P1",
+   "category": "patterns",
+   "type": "listing",
+   "accessed": "2026-12-01",
+   "notes": "Opened live. A ticketing platform's own entry-ticket page. Official timed-entry tickets; ticket valid at any time on the chosen date; mobile ticket; children aged 2 and under free; last entry 45 minutes before closing; cancel up to 24 hours in advance for a full refund."
+  },
+  {
+   "title": "Zoo tickets: timed entry, e-tickets and reduced rates",
+   "url": "https://apollonaut.com/attractions/usa/sandiegozoo/",
+   "category": "patterns",
+   "type": "listing",
+   "accessed": "2026-12-01",
+   "notes": "A ticketing platform's own entry-ticket page. Timed entry with a date and entry time; e-tickets by email; reduced rates for children with under-3s free; total shown before payment with the service fee included; booking steps are experience, then ticket types and quantities, then date and time."
+  },
+  {
+   "title": "Zoo tickets: date-based prices, concessions and discounts",
+   "url": "https://www.londontravelgeek.co.uk/articles/london-zoo-guide/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-01",
+   "notes": "A visitor guide. Prices vary by date across four bands; online tickets bought before a stated morning cutoff cost less than at the gate; concessions for over-65s, students and disabled visitors; one essential carer free; under-16s must come with an adult; last entry stated."
+  },
+  {
+   "title": "Zoo opening times, prices, annual pass and group rates",
+   "url": "https://ferienwohnungen-muenchen.com/en/guide/hellabrunn-zoo/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-01",
+   "notes": "A visitor guide. Day ticket and annual pass prices; child, concession and family tickets; severely disabled visitors free; groups of 20 or more pay the concession price without registering; annual pass for adults, children, families and concessions."
+  },
+  {
+   "title": "Zoo guide: dated tickets, shows, feedings and tram",
+   "url": "https://ohmypark.com/attractions/singapore-zoo/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-01",
+   "notes": "A visitor guide. Dated ticket bought online; payment non-refundable; up to ten tickets per age group in one order; shows included in admission; paid feeding sessions with limited slots booked online with the ticket; feeding times listed with a minimum height for some feedings."
+  },
+  {
+   "title": "Zoo tickets: entry time slots, re-entry and flexible tickets",
+   "url": "https://www.berlin-tickets.com/berlin-zoo/",
+   "category": "patterns",
+   "type": "listing",
+   "accessed": "2026-12-01",
+   "notes": "A ticketing platform's own entry-ticket page. Flexible day ticket; selected time slot controls arrival, not visit duration; no re-entry after exiting; public feedings included; same-day tickets usually available if the date has not sold out."
+  },
+  {
+   "title": "Zoo price list: admission, annual membership and group rates",
+   "url": "https://www.jerusalemzoo.org.il/en/info/biblical-animals?a4236371_page=2",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "A zoo's own price list. Admission by age band with concessions; annual membership for individuals, couples and families with single-parent options; group rates for groups of 25 or more by prior arrangement; guided tour as a priced extra; membership purchasable online."
+  },
+  {
+   "title": "Tattoo booking, deposit and aftercare questions — a studio's own FAQ page",
+   "url": "https://deez.ink/faq",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "A studio's own booking page: submit the idea, design approval, pick a date, pay a deposit to hold the slot; deposit returned or moved with at least 48 hours' notice; nobody under 18 accepted and photo identification required; aftercare products and instructions provided at the session; free touch-ups for up to one year where aftercare was followed."
+  },
+  {
+   "title": "Tattoo booking form — a studio's own booking page",
+   "url": "https://www.kingafa.com/booking-polynesian-tattoo-los-angeles",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "A studio's own booking page: idea, exact placement, photographs of the body area, measurements, reference images, preferred dates and budget; a booking retainer normally equal to 30% of the quoted price; half-day and full-day sessions for large pieces; estimates are not fixed completion prices."
+  },
+  {
+   "title": "Tattoo shops near a place — a booking platform's own tattoo page",
+   "url": "https://www.fresha.com/lp/en/tt/tattoo-shops/in/nz-whangārei/kensington",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "A booking platform's own tattoo page: studios listed with services, prices and reviews; filter by style, location, price and availability; book and pay online; a consultation is advised before committing; preparation guidance given before the session."
+  },
+  {
+   "title": "Booking and deposit policy — a studio's own policy page",
+   "url": "https://www.triedandtruetattoocompany.com/appointment-deposit-policy.html",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "A studio's own booking and deposit policy: non-refundable deposit set by the artist from the size and length of the project, valid for 12 months from payment, held towards the last session; five days' notice to move or cancel without paying a new deposit; deposit forfeited on a no-show, late arrival, repeated rescheduling, arriving under the influence, without identification, or with a skin condition in the area; drawings not previewed before the appointment."
+  },
+  {
+   "title": "Tattoo appointment scheduling — a studio's own appointment page on a scheduling platform",
+   "url": "https://app.acuityscheduling.com/schedule/af9246fb",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "A studio's own appointment page on a scheduling platform: consultation types of 15 or 30 minutes, virtual or in person, then tattoo appointments by artist and length with prices shown per slot; touch-up appointments listed separately."
+  },
+  {
+   "title": "Booking policy — a studio's own booking and deposit policy page",
+   "url": "https://www.kimkimtattoo.com/booking-policy",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "A studio's own booking policy: online consultation first, in-person consultation for larger pieces; a non-refundable deposit is required to book and is taken off the final price; deposit forfeited on cancellation, no-show, rescheduling less than a week before, or more than one reschedule; confirmation email sent once the deposit is received."
+  },
+  {
+   "title": "Policies and booking questions — a studio's own FAQ page",
+   "url": "https://www.bleuink.studio/faqs",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "A studio's own policies page: tattoos for clients aged 18 and over with identification shown on the day; a non-refundable deposit to book, counted towards the total, with the appointment unconfirmed until the deposit is received; free 45-minute consultations; one reschedule allowed with at least 72 hours' notice before a new deposit is needed; a late-arrival rule with a stated grace period."
+  },
+  {
+   "title": "Tattoo aftercare instructions and healing guide",
+   "url": "https://health.clevelandclinic.org/tattoo-aftercare",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "An aftercare guide: healing timeline with the first week, weeks two to four, and week five onwards; wash gently twice a day with mild fragrance-free soap, moisturise, wear loose clothing, do not pick or scratch, avoid sun and soaking while healing; larger tattoos can take a few months to fully heal."
+  },
+  {
+   "title": "Terms and conditions — a studio's own terms page",
+   "url": "https://www.lizvenom.com/pages/terms-and-conditions",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "A studio's own terms page: clients must be at least 18 years of age to book a tattoo, and anyone under 18 at the time of booking is treated as a minor and may not attend tattoo appointments; an appointment cancelled for being under age forfeits the deposit."
+  },
+  {
+   "title": "Riding school horse riding lessons page",
+   "url": "https://ferringcountrycentre.org/horse-riding-lessons/",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "A riding school's own booking page, opened and verified live: levels from beginner to advanced, private and group lessons, a 30-minute private assessment for riders with prior experience, a rider information form at registration, prices by lesson length, payment at booking, hat hire, a weight limit, all-weather riding with postponement in extreme weather, and a 48-hour cancellation rule with credit returned to the account."
+  },
+  {
+   "title": "Riding school lessons page on a lesson booking platform",
+   "url": "https://widbrook-ec.ecpro.co.uk/lessons",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "A lesson platform's own riding page for a riding school, opened and verified live: account and rider registration with a waiting list, beginners offered private lessons only, group lessons of up to 8 riders, bookings closing 24 hours beforehand, a weight limit, hat hire, dress rules with refusal to ride where gear is unsuitable, and a 24-hour cancellation rule giving account credit rather than a refund."
+  },
+  {
+   "title": "Riding school lesson booking page",
+   "url": "https://www.cossentineequestrian.com/riding-lessons",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "A riding school's own booking page: lesson choice by discipline, a longer first lesson for new riders covering grooming and tacking as well as riding, one-hour lessons on a school horse, lessons on the rider's own horse, and a deposit taken at booking with prices shown per lesson type."
+  },
+  {
+   "title": "Riding school lesson pricing and cancellation page",
+   "url": "https://www.bridgeequestrian.com/pricing",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "A riding school's own pricing page: introductory, per-lesson, and monthly lesson plans, lesson lengths, cancellation with full credit beyond a stated deadline and full charge inside 24 hours, and rescheduling at no extra cost in extreme weather."
+  },
+  {
+   "title": "Riding school terms and conditions",
+   "url": "https://www.flyingcrossranch.com/terms-conditions",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "A riding school's own terms page: monthly lesson pricing, payment before participation, 24 hours' notice to reschedule, missed lessons without notice non-refundable, packages non-transferable, and instructor-led rescheduling in unsafe weather with a make-up session or credit."
+  },
+  {
+   "title": "Riding school policies document",
+   "url": "https://www.woodlandsridinglessons.com/_files/ugd/badfca_6734c7acb244467dabeb3bbc68bbdd0d.pdf",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "A riding school's own policy document: signed liability release, lessons cancelled only in extreme weather with a free make-up lesson, and a 24-hour cancellation rule with one make-up per month."
+  },
+  {
+   "title": "Riding centre rules and regulations",
+   "url": "https://res.klook.com/image/upload/STCRC_Rules_and_Regulations-_Beginner_Riding_Classes_and_Indemnity_Form_ilvkim.pdf",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "A riding centre's own rules document: dress code with approved helmet standards, helmet and boots available to hire, minimum age and weight limits, height restrictions, arrival at least 10 minutes before the lesson, and safety instructions for the arena."
+  },
+  {
+   "title": "Riding school barn rules page",
+   "url": "https://www.flyingchangesridingschool.com/barn-rules/",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "A riding school's own rules page: 24 hours' notice to cancel or reschedule, full refund or free reschedule beyond that, a 50% fee inside it, full charge for no-shows, and school-led cancellation in bad weather with no fee."
+  },
+  {
+   "title": "Horseback riding weight limit, age, and cost guide",
+   "url": "https://thrillgrounds.com/en/guides/horseback-riding/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "A guide comparing operators' own rules: weight limits commonly between 220 and 240 pounds, children riding on their own horse commonly from 6 to 8 years, helmets provided, and riders weighed at check-in."
   }
  ]
 }

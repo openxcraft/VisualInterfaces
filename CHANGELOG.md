@@ -7,6 +7,47 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- - Pattern rows: cooking class booking, dance class booking, and ski
+  lesson booking — completing roadmap actions 519, 520, and 521. The
+  cooking row covers class then date, the full price per person or per
+  group, dietary needs declared at booking, payment in full or on host
+  acceptance, stated cancellation cutoffs, gift vouchers, and multi-week
+  courses sold as one booking. The dance row covers style then level then
+  format, term versus drop-in with class cards between them, live
+  timetables with capacity and waitlists, trial or first classes, age
+  bands with guardian booking for under-18s, what to wear and bring, a
+  stated cancellation cutoff, and make-up within a stated window rather
+  than a refund. The ski row covers resort and dates then level then
+  lesson type, group versus private lessons, the lift pass stated as
+  separate, equipment as an add-on, the meeting point on the
+  confirmation, children's age limits, booking ahead, and stepped
+  cancellation.
+
+- - Roadmap: three new improvement actions added — 530 zoo ticket booking,
+  531 tattoo appointment booking, and 532 horse riding lesson booking —
+  each a genuine gap not previously named in the atlas, with its source
+  position stated. Action 530 rests on a zoo's own tickets page (opened
+  and verified), a zoo's own price list, three ticketing platforms' own
+  entry-ticket pages (one opened and verified), and three visitor guides
+  covering timed slots, date-based pricing, concession bands, change and
+  refund terms, re-entry rules, and encounters and feeding times,
+  clearing its platform-source requirement. Action 531 rests on a studio's
+  own booking, deposit and aftercare page (opened and verified), a
+  studio's own booking page (opened and verified), a booking platform's
+  own tattoo page (opened and verified), a studio's own booking and
+  deposit policy page (opened and verified), a studio's own appointment
+  page on a scheduling platform, two studios' own booking policies, a
+  studio's own terms page, and an aftercare guide, clearing its
+  platform-source requirement. Action 532 rests on a riding school's own
+  booking page (opened and verified), a lesson platform's own riding page
+  (opened and verified), a second riding school's own booking page, a
+  third riding school's own pricing and cancellation page, a riding
+  school's own terms page, a riding school's own policy document, a
+  riding centre's own rules document, a riding school's own barn rules
+  page, and a guide comparing operators' own weight, age, and cost rules,
+  clearing its platform-source requirement. 26 new source records (1652
+  total).
+
 - - Standards outlook: two further 2026 cross-browser features recorded
   — `progress()` and `alpha()` — bringing the year’s completed set to
   eleven. `progress()` returns a ratio for one value’s position between
