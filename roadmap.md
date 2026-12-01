@@ -3665,6 +3665,89 @@ visible skill progress; the platform-source requirement is cleared by
 the swim school's own enrolment page. Done when the row passes all
 quality gates.
 
+525. Add a vehicle registration renewal and car tax payment pattern row
+to `catalog/patterns.md`: start with one reference number from a
+document the authority has already issued — a renewal reminder, the
+log book, or the new-keeper slip — and show the vehicle details the
+reference returns so the person confirms they match before paying,
+stopping where they do not; check the MOT and insurance before payment
+and say plainly where either blocks the renewal, noting that MOT
+information can take up to two days to update after a test; show the
+amount and the payment period before committing, with six or twelve
+months up front or a Direct Debit for monthly, six-monthly, or
+twelve-monthly payments, and state any surcharge for paying in
+instalments beside the period it applies to; take payment by card or
+Direct Debit and confirm at once by email, with the tax starting from
+the date the form is completed and no paper disc to display; remind
+the keeper before the tax runs out and allow renewal up to two months
+early; renew automatically where a Direct Debit is set up and say so,
+and require manual renewal otherwise; offer declaring the vehicle off
+the road instead of taxing it, and a refund where the vehicle is sold,
+scrapped, or written off; keep the phone and in-person routes beside
+the online one with the same references required — distinct from the
+driving licence renewal row, which renews a licence rather than a
+vehicle's tax, from the parking fine payment and appeal row, which
+pays a penalty rather than a tax, from the car rental and car sharing
+booking row, which hires a vehicle rather than taxing one, and from
+the government document application row, which files a form with an
+authority rather than paying a recurring tax. Sources are the vehicle
+licensing authority's own vehicle tax service page opened and verified
+live, a motoring association's guide to taxing a car, a guide to
+renewing a vehicle registration certificate, a walkthrough of taxing a
+car online, and a guide to taxing a car, declaring it off the road,
+and claiming a refund, converging on one reference number then
+confirmed vehicle details, MOT and insurance checked before payment,
+period and surcharge stated before committing, instant confirmation,
+automatic renewal on Direct Debit, and an off-road declaration as the
+alternative; the authority's own page clears the platform-source
+requirement. Done when the row passes all quality gates.
+
+526. Add a conversational companion safeguards for minors pattern row
+to `catalog/patterns.md`: state the minimum age for the service and
+require parental consent below eighteen, with no account for children
+below the stated floor; place accounts the system estimates to be
+under eighteen in a stricter experience automatically, with reduced
+graphic, sexual, romantic, and violent content, no romantic language,
+and break reminders after extended use; link a parent or guardian
+account to the minor's account by invitation from either side, with
+one minor linked to one adult and one adult linked to several minors,
+and notify the parent where the minor unlinks; apply stronger
+safeguards to linked accounts that the minor cannot switch off, and
+give the parent one control page for quiet hours that prevent use,
+study mode and study hours, voice mode, image generation, memory, and
+opting out of training on conversations, each set separately; state the defaults
+plainly beside each control, including where training on conversations
+and memory are on unless switched off and where quiet hours are off
+with no schedule set; send the parent a safety notification in
+limited situations, such as signs of self-harm or an account ban for
+violent activity, reviewed by trained people first and sent by email,
+text, and push, with only the information needed to protect the minor
+shared; make clear that linking gives settings control and safety
+notifications, not access to the minor's conversation history; state
+plainly that guardrails can be bypassed, for example with a new
+account or logged-out use, and that the service is not a substitute
+for professional help, with a direct route to a real helpline where
+self-harm comes up; for companion apps, end open-ended chat for
+under-eighteens, disclose that the companion is artificial, and offer
+break reminders — distinct from the guardian approval request row,
+which approves one action rather than governing ongoing use, from the
+supervised usage limits row, which limits time and use generally
+rather than shaping a companion, from the age verification gate row,
+which checks age at entry rather than governing ongoing use, and from
+the spending controls for minors entry, which is a gap only and
+governs spending. Sources are a chatbot provider's own announcement
+of parental controls opened and verified live, a guide to setting up
+a chatbot's parental controls, a child-safety organisation's guide to
+a chatbot's parental controls, a guide to a chatbot's two layers of
+teen protection, a safety guide to companion apps for parents, a
+parent's guide to companion apps and chatbots, and a guide to
+chatbots, children, and safe settings, converging on a stated age
+floor with consent, automatic stricter experience for estimated
+minors, account linking with stated limits, parent controls for
+hours, modes, memory, and training, stated defaults, narrow safety
+notifications, and plainly stated bypasses; the provider's own page
+clears the platform-source requirement. Done when the row passes all
+quality gates.
 ## Review notes
 
 - Completed this review (deep editorial 2026-11-18): three new
@@ -4912,6 +4995,83 @@ quality gates.
   485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498,
   499, 500, 503, 504, 505, 506, 516, 517, 518, 519, 520, 521, 522, 523,
   524.
+
+- Completed this review (daily planning 2026-12-01): eight searches, all
+  assessed, plus five verification page reads, all assessed. Since the
+  last daily run, the deep cycle completed roadmap actions 513, 514, and
+  515 (tennis and padel court booking, self-storage unit rental booking,
+  and campervan rental booking rows) and added actions 516-524. The two
+  topics held from the 2026-11-30 daily run were re-checked and need no
+  new action: wedding registry and gift list is already covered by open
+  action 484, and online will creation by open action 493. A correction
+  is recorded here: three actions drafted first in this run — salon and
+  spa appointment booking, meal kit delivery subscription, and house
+  moving and removals booking — were found on re-check to duplicate
+  open actions (471 and 500, 330 and 489, and 366) and were removed
+  before publishing; the first dedup pass had misread a
+  case-insensitive count as distinct-from mentions. The twelve source
+  records gathered for those topics were kept and now strengthen the
+  open actions instead: the salon records clear the stated source gap
+  in 471 and 500, the meal kit records clear it in 330, and the
+  removals records clear it in 366, with the action texts updated to
+  say so. A full case-insensitive dedup of all 69 coverage-matrix Gap
+  items against every action title then found only two items with no
+  action at all, and both were researched and added as new improvement
+  actions (525 vehicle registration renewal and car tax payment, 526
+  conversational companion safeguards for minors), ordered by coverage
+  impact, each a genuine gap with its source position stated: the
+  vehicle action rests on the vehicle licensing authority's own vehicle
+  tax service page — opened and verified live, with one reference
+  number from a reminder, log book, or new-keeper slip, Direct Debit
+  or card payment, and an off-road declaration as the alternative — a
+  motoring association's guide to taxing a car, a guide to renewing a
+  vehicle registration certificate, a walkthrough of taxing a car
+  online, and a guide to taxing a car, declaring it off the road, and
+  claiming a refund, converging on one reference number then confirmed
+  vehicle details, MOT and insurance checked before payment, period and
+  surcharge stated before committing, instant confirmation, automatic
+  renewal on Direct Debit, and an off-road declaration as the
+  alternative, with the authority's own page clearing the
+  platform-source requirement; the companion action on a chatbot
+  provider's own announcement of parental controls — opened and
+  verified live, with account linking, quiet hours, voice, memory,
+  image generation and training controls, and safety
+  notifications — a guide to setting up a chatbot's parental controls,
+  a child-safety organisation's guide to a chatbot's parental
+  controls, a guide to a chatbot's two layers of teen protection, a
+  safety guide to companion apps for parents, a parent's guide to
+  companion apps and chatbots, and a guide to chatbots, children, and
+  safe settings, converging on a stated age floor with consent,
+  automatic stricter experience for estimated minors, account linking
+  with stated limits, parent controls for hours, modes, memory, and
+  training, stated defaults, narrow safety notifications, and plainly
+  stated bypasses, with the provider's own page clearing the
+  platform-source requirement. Car wash booking and membership was
+  also researched and needs no new action: open action 364 already
+  covers it. No row was implemented in this run: the top improvement
+  is a full pattern row, so implementation is left to the deep cycle.
+  The two general searches were assessed and produced no new action:
+  the design-trend roundups re-surface material already covered in the
+  2026 trend files and sources.json, with 2027 forecasts not observed
+  outcomes, and the view-transitions and browser-release items they
+  repeat are still pending (Firefox 162 due 8 December 2026, Chrome 160
+  stable 5 January 2027, Nigeria Web Design Standards launch 7 December
+  2026); the accessibility findings are already covered — the six new
+  WCAG 2.2 criteria and the EN 301 549 move to a 2.2 baseline are
+  recorded in standards-outlook.md, and the November 2026 shop test
+  adds only observed failure rates. Coverage matrix unchanged (both new
+  items were already listed as Gap; 522 pattern rows; Full 533; Gap 69).
+  24 new source records (1594 total). Open actions after this review:
+  287, 288, 290, 297, 299, 301, 302, 303, 304, 305, 307, 308, 309, 310,
+  313, 314, 315, 318, 327, 329, 330, 331, 332, 333, 336, 343, 344, 349,
+  350, 352, 355, 356, 357, 358, 361, 362, 363, 364, 365, 366, 367, 368,
+  372, 373, 377, 378, 381, 382, 384, 385, 386, 387, 389, 390, 391, 392,
+  393, 413, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434,
+  436, 437, 438, 439, 440, 441, 445, 446, 448, 449, 453, 456, 457, 460,
+  461, 462, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 480,
+  481, 482, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495,
+  496, 497, 498, 499, 500, 503, 504, 505, 506, 516, 517, 518, 519, 520,
+  521, 522, 523, 524, 525, 526.
 
 ## Pre-publish checklist
 

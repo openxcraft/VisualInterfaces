@@ -12704,7 +12704,7 @@
    "category": "patterns",
    "type": "documentation",
    "accessed": "2026-12-01",
-   "notes": "A parent links their account to a teen's account by invite; linked teen accounts get reduced graphic, sexual, romantic and violent content and reduced viral challenges and extreme beauty ideals; the parent can set quiet hours, turn off voice mode, memory and image generation, and opt out of model training; safety notifications are sent on signs of self-harm, expanded in July 2026 to cover account bans for violent activity; the teen cannot change parent-managed settings, and unlinking notifies the parent."
+   "notes": "A parent links their account to a teen's account by invite; linked teen accounts get reduced graphic, sexual, romantic and violent content and reduced viral challenges and extreme beauty ideals; the parent can set quiet hours, turn off voice mode, memory and image generation, and opt out of training on conversations; safety notifications are sent on signs of self-harm, expanded in July 2026 to cover account bans for violent activity; the teen cannot change parent-managed settings, and unlinking notifies the parent."
   },
   {
    "title": "A guide to setting up a chatbot's parental controls",
@@ -12712,7 +12712,7 @@
    "category": "patterns",
    "type": "guide",
    "accessed": "2026-12-01",
-   "notes": "Link accounts from Settings, Parental controls, Add family member, by email or phone; one teen links to one adult, one adult to several teens; controls end at 18; defaults listed per setting, with model training and saved memories on by default and quiet hours off with no schedule set."
+   "notes": "Link accounts from Settings, Parental controls, Add family member, by email or phone; one teen links to one adult, one adult to several teens; controls end at 18; defaults listed per setting, with training on conversations and saved memories on by default and quiet hours off with no schedule set."
   },
   {
    "title": "A child-safety organisation's guide to a chatbot's parental controls",
@@ -12752,7 +12752,7 @@
    "category": "patterns",
    "type": "guide",
    "accessed": "2026-12-01",
-   "notes": "Seven safe settings: the right account type and minimum age, linking with its limits, turning off model training, deciding about persistent memory, setting quiet hours, deciding voice and image generation separately, and knowing what a safety notification contains; linking does not give access to conversation history, and either side can unlink at any time."
+   "notes": "Seven safe settings: the right account type and minimum age, linking with its limits, turning off training on conversations, deciding about persistent memory, setting quiet hours, deciding voice and image generation separately, and knowing what a safety notification contains; linking does not give access to conversation history, and either side can unlink at any time."
   }
  ]
 }

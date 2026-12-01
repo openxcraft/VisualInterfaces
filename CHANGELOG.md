@@ -16,25 +16,27 @@ version, with Added, Changed, and Fixed sections where they apply.
   effect stays decorative and never carries meaning, and it switches off
   under reduced motion. One new source record (1582 total).
 
-- - Roadmap: three new improvement actions added — 525 salon and spa
-  appointment booking, 526 meal kit delivery subscription, and 527 house
-  moving and removals booking — each a genuine gap not previously named
-  in the atlas, with its source position stated. Action 525 rests on a
-  salon booking platform's own help page (opened and verified), a guide
-  to booking a salon appointment online, a salon booking platform's own
-  how-it-works page, and a salon booking marketplace's own booking page,
-  clearing its platform-source requirement. Action 526 rests on a meal
-  kit service's own how-it-works page (opened and verified), a guide to
-  how a recipe subscription box works, a meal kit service's own
-  beginner's guide to ordering, and a second meal kit service's own
-  how-it-works page, clearing its platform-source requirement. Action
-  527 rests on a removals platform's own removals page (opened and
-  verified), a removals marketplace's own house removals page, a
-  removals company's own booking page, and a home services platform's
-  own removals page, clearing its platform-source requirement. No row was
-  implemented in this run: the top improvement is a full pattern row, so
-  implementation is left to the deep cycle. 12 new source records (1581
-  total).
+- - Roadmap: two new improvement actions added — 525 vehicle registration
+  renewal and car tax payment and 526 conversational companion safeguards
+  for minors — each a genuine gap not previously named in the atlas, with
+  its source position stated. Action 525 rests on the vehicle licensing
+  authority's own vehicle tax service page (opened and verified), a
+  motoring association's guide to taxing a car, a guide to renewing a
+  vehicle registration certificate, a walkthrough of taxing a car online,
+  and a guide to taxing a car, declaring it off the road, and claiming a
+  refund, clearing its platform-source requirement. Action 526 rests on a
+  chatbot provider's own announcement of parental controls (opened and
+  verified), a guide to setting up a chatbot's parental controls, a
+  child-safety organisation's guide to a chatbot's parental controls, a
+  guide to a chatbot's two layers of teen protection, a safety guide to
+  companion apps for parents, a parent's guide to companion apps and
+  chatbots, and a guide to chatbots, children, and safe settings, clearing
+  its platform-source requirement. Three open actions are unblocked by new
+  platform sources recorded this run: 330 meal kit delivery subscription,
+  366 house moving and removals booking, and 471 and 500 salon and spa
+  appointment booking. No row was implemented in this run: the top
+  improvement is a full pattern row, so implementation is left to the deep
+  cycle. 24 new source records (1594 total).
 
 - - Standards outlook: `@scope` cross-browser completion recorded — the
   at-rule limits a block of rules to part of the document with an
