@@ -12400,7 +12400,15 @@
    "category": "trends",
    "type": "article",
    "accessed": "2026-12-01",
-   "notes": "contrast-color() is Baseline newly available: Chrome 147 (7 April 2026), Firefox 146 (9 December 2025), Safari 26 (15 September 2025); the function picks a colour with guaranteed contrast against a given foreground or background colour. The same page lists random() as still limited availability (Safari not supported), so it stays out of the cross-browser list."
+   "notes": "contrast-color() is Baseline newly available: Chrome 147 (7 April 2026), Firefox 146 (9 December 2025), Safari 26 (15 September 2025); the function picks a colour with guaranteed contrast against a given foreground or background colour. The same page listed random() as still limited availability when checked on 2026-12-01; Firefox 161 (24 November 2026) completed the cross-browser set, so random() is now in the list — see the separate Firefox 161 entry."
+  },
+  {
+   "title": "Firefox 161 finishes cross-browser support for CSS random()",
+   "url": "https://azeemhassni.com/blog/wire-firefox-161-css-random-function/",
+   "category": "trends",
+   "type": "article",
+   "accessed": "2026-12-01",
+   "notes": "Firefox 161 (24 November 2026) enables random() by default; Chrome 156 and Safari 26.2 already shipped it, so the function now works in all three current engines. random() returns a value inside a given range, with an optional step and an optional key that controls which uses share a value; older releases need a fixed-value fallback or a feature query."
   }
  ]
 }
