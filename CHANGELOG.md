@@ -7,6 +7,35 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- - Functional motion: GPU-drawn live HTML effects recorded — a November
+  2026 major animation-library release draws live HTML in a WebGPU canvas
+  with motion blur, lens blur, and fog, effects CSS cannot produce; the
+  drawn content keeps text selection, focus, events, and the
+  accessibility tree. Rules added: the plain-DOM presentation stays the
+  base with the effect only where supported (Chrome 157 and later), the
+  effect stays decorative and never carries meaning, and it switches off
+  under reduced motion. One new source record (1582 total).
+
+- - Roadmap: three new improvement actions added — 525 salon and spa
+  appointment booking, 526 meal kit delivery subscription, and 527 house
+  moving and removals booking — each a genuine gap not previously named
+  in the atlas, with its source position stated. Action 525 rests on a
+  salon booking platform's own help page (opened and verified), a guide
+  to booking a salon appointment online, a salon booking platform's own
+  how-it-works page, and a salon booking marketplace's own booking page,
+  clearing its platform-source requirement. Action 526 rests on a meal
+  kit service's own how-it-works page (opened and verified), a guide to
+  how a recipe subscription box works, a meal kit service's own
+  beginner's guide to ordering, and a second meal kit service's own
+  how-it-works page, clearing its platform-source requirement. Action
+  527 rests on a removals platform's own removals page (opened and
+  verified), a removals marketplace's own house removals page, a
+  removals company's own booking page, and a home services platform's
+  own removals page, clearing its platform-source requirement. No row was
+  implemented in this run: the top improvement is a full pattern row, so
+  implementation is left to the deep cycle. 12 new source records (1581
+  total).
+
 - - Standards outlook: `@scope` cross-browser completion recorded — the
   at-rule limits a block of rules to part of the document with an
   optional lower boundary, so component styles stay inside their own

@@ -69,6 +69,25 @@ design systems can drop scripted equivalents:
   action, a subordinate hint popover for tooltips, and keyboard handling that
   ships with the platform.
 
+## GPU-drawn live HTML effects
+
+A November 2026 major release of a widely used animation library draws
+live HTML in a WebGPU canvas, adding motion blur, lens blur (depth of
+field), and fog — effects CSS cannot produce. The drawn content keeps
+text selection, focus, events, and the accessibility tree.
+
+- Keep the plain-DOM presentation as the base: add the canvas effect
+  only where the underlying features are supported (Chrome 157 and
+  later; other engines do not ship them yet), so the interface stays
+  readable and interactive without it.
+- Keep the effect decorative: it must never carry meaning, and it must
+  never replace readable content or essential interaction.
+- Switch the effect off under the reduced-motion setting and ship the
+  resting state; blur and fog that follow movement stay off where motion
+  is reduced.
+- Keep blur and fog subtle so moving content stays legible; a focal
+  plane that moves with the content keeps the active element readable.
+
 ## Reduced motion: swap, do not delete
 
 Reduced motion is a substitution, not a removal: every effect ships a

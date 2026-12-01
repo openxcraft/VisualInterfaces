@@ -12553,6 +12553,206 @@
    "type": "article",
    "accessed": "2026-12-01",
    "notes": "Roundup of 2026 CSS features by support as of November 2026 (Chrome and Edge 157, Firefox 160, Safari 27.2): @scope in all three engines (Chrome 118, Firefox 146, Safari 26.4); anchor positioning, scroll-driven animations, contrast-color() and shape() also complete; Chromium-only and Safari-first features listed separately."
+  },
+  {
+   "title": "A salon booking platform's own help page for clients",
+   "url": "https://www.softalon.com/help/clients/book-an-appointment",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-12-01",
+   "notes": "Seven-step booking flow: location, service, team member, date and time, details, review and confirm; no account or password needed; only free times shown, grouped into morning, afternoon and evening; prices may be a starting price that changes by team member or location; pay online, at the salon, or a deposit; some salons confirm at once, others review requests first; bookings up to 30 days ahead."
+  },
+  {
+   "title": "A guide to booking a salon appointment online",
+   "url": "https://4appointments.net/ro/en/guides/book-salon-appointment-online",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Service, stylist and a free time are chosen on the salon's booking page; the request stays pending until the salon confirms it; no account needed; the cancel or reschedule link appears only on the final screen; payment is made at the salon."
+  },
+  {
+   "title": "A salon booking platform's own how-it-works page",
+   "url": "https://salonbook-web-theta.vercel.app",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-12-01",
+   "notes": "Service, stylist, date and time, review, then pay the deposit; real free times from hours, breaks and days off; a pending booking is held for 15 minutes while payment completes."
+  },
+  {
+   "title": "A salon booking marketplace's own booking page",
+   "url": "https://haal.in/booking/",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-12-01",
+   "notes": "Verified salons compared by service, with real-time availability; booking confirmed at once with a reminder before the appointment; no prepayment needed; reschedule or cancel subject to the salon's own notice period."
+  },
+  {
+   "title": "A meal kit service's own how-it-works page",
+   "url": "https://www.greenchef.com/about/how-it-works",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-12-01",
+   "notes": "Pick a plan and meals from an 80-plus weekly menu across eight plans; doorfront delivery of pre-measured ingredients with step-by-step recipes; changes, pause or cancellation up to five days before delivery; protein swaps and add-ons from a weekly market."
+  },
+  {
+   "title": "A guide to how a recipe subscription box works",
+   "url": "https://eathealthy365.com/an-explanation-of-a-recipe-subscription-box/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Choose a plan by diet, meals per week and household size, then pick recipes each week from a menu of twenty or more; a refrigerated box arrives on a set delivery day with ingredients bagged per meal and a recipe card; skip a week, pause or cancel online with no long-term commitment."
+  },
+  {
+   "title": "A meal kit service's own beginner's guide to ordering",
+   "url": "https://marleyspoon.com/blog/a-beginners-guide-ordering-a-food-subscription-box",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Five signup steps: plan, location, delivery details, payment, choose meals; two to six meals a week for two or four people; skip any week, pause and restart the subscription at any time."
+  },
+  {
+   "title": "A meal kit service's own how-it-works page",
+   "url": "https://sunbasket.com/how-it-works/",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-12-01",
+   "notes": "Two or more dinners from a weekly menu in two or four servings, as meal kits or pre-made meals; market items added for breakfast, snacks and lunch; skip before the weekly cutoff, forward a box to a temporary address, or cancel the subscription at any time."
+  },
+  {
+   "title": "A removals platform's own removals page",
+   "url": "https://www.anyvan.com/removals",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-12-01",
+   "notes": "Instant quote in about two minutes from start and end postcodes, property type and bedroom count, and an inventory of what moves; two prices depending on whether packing is included; book now with nothing to pay until three days before; edit or cancel up to 48 hours before; fire and theft cover included on every booking."
+  },
+  {
+   "title": "A removals marketplace's own house removals page",
+   "url": "https://www.smarttaurus.com/services/house-removals",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-12-01",
+   "notes": "Post a move free with property size, both addresses, moving date and awkward items; compare quotes and reviewed profiles; book, track in real time and pay in the app; fixed quotes for full house moves, hourly rates for small ones."
+  },
+  {
+   "title": "A removals company's own booking page",
+   "url": "https://greathousemove.co.uk/removals-birmingham",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-12-01",
+   "notes": "Price shown on screen from two postcodes and what moves, before any contact details are given; hourly pricing with a stated rate per mover and van; a 30 percent deposit holds the date, refunded in full when cancelling at least 14 days ahead."
+  },
+  {
+   "title": "A home services platform's own removals page",
+   "url": "https://housekeep.com/tradespeople/removals/regions-all/",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-12-01",
+   "notes": "Tell the platform about the job, get a clear price before booking, then pay to secure the slot; vetted movers matched to the job; available seven days a week."
+  },
+  {
+   "title": "Motion UI 5.0.0 changelog: FX component draws live HTML in a WebGPU canvas",
+   "url": "https://motion.dev/changelog?lib=plus",
+   "category": "trends",
+   "type": "changelog",
+   "accessed": "2026-12-01",
+   "notes": "Motion UI 5.0.0 (24 November 2026) adds the FX component and <motion-fx> element, drawing live HTML in a WebGPU canvas with motionBlur, fog, and lensBlur effects; requires Motion 14.14.0 or later and Chrome 157 or later. Children keep text selection, focus, events, and the accessibility tree; regular HTML is the fallback where unsupported. FX is covered by a paid membership licence; other APIs remain MIT. Motion UI 5.1.0 (25 November 2026) adds splitText and useSplitText helpers."
+  },
+  {
+   "title": "A vehicle licensing authority's own vehicle tax service page",
+   "url": "https://www.gov.uk/vehicle-tax",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-12-01",
+   "notes": "Tax a car, motorcycle or other vehicle with a reference number from a reminder letter, the V5C log book, or the green new-keeper slip; pay by Direct Debit or card; tax is required even where the vehicle is exempt; phone and Post Office routes stated; an off-road declaration offered instead of tax."
+  },
+  {
+   "title": "A motoring association's guide to taxing a car",
+   "url": "https://www.rac.co.uk/drive/advice/know-how/how-to-pay-road-tax-everything-you-need-to-know/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Enter a V5C or reminder reference, choose annual, six-monthly or monthly payment, and confirm; a valid MOT and insurance are checked; Direct Debit renews automatically, other methods need manual renewal; a 5 percent surcharge applies to monthly and six-monthly payments."
+  },
+  {
+   "title": "A guide to renewing a vehicle registration certificate",
+   "url": "https://www.acko.com/driving-licence/vehicle-rc-renewal/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Renewal through the transport portal by state, office, registration number and chassis number, with a vehicle inspection at a chosen office; road tax paid online by registration number with outstanding amounts shown; renewal fees vary by vehicle type; status checked online."
+  },
+  {
+   "title": "A walkthrough of taxing a car online",
+   "url": "https://www.kaeltripton.com/how-to-tax-your-car-online-uk-2026/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "One of three reference numbers is needed: a V11 reminder, V5C log book, or V5C/2 green slip; the service shows the vehicle details to confirm before payment; six or twelve months up front, or Direct Debit monthly, six-monthly or twelve-monthly; edge cases covered include no V5C, new keeper, and a reminder that never arrives."
+  },
+  {
+   "title": "A guide to taxing a car, declaring it off the road, and claiming a refund",
+   "url": "https://www.regit.cars/car-advice/electric/how-to-tax-your-car-online-make-a-sorn-and-get-a-road-tax-refund",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Tax online with a 16-digit reminder, 11-digit log book, or 12-digit new-keeper reference; the paper tax disc was abolished in 2014; an off-road declaration uses the same references; Direct Debit renews automatically when due."
+  },
+  {
+   "title": "A chatbot provider's own announcement of parental controls",
+   "url": "https://openai.com/index/introducing-parental-controls/?_bhlid=bb561b9efa06582f15c73e42fa64c1a76fd82c17",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-12-01",
+   "notes": "A parent links their account to a teen's account by invite; linked teen accounts get reduced graphic, sexual, romantic and violent content and reduced viral challenges and extreme beauty ideals; the parent can set quiet hours, turn off voice mode, memory and image generation, and opt out of model training; safety notifications are sent on signs of self-harm, expanded in July 2026 to cover account bans for violent activity; the teen cannot change parent-managed settings, and unlinking notifies the parent."
+  },
+  {
+   "title": "A guide to setting up a chatbot's parental controls",
+   "url": "https://www.engadget.com/2247843/how-to-set-up-chatgpt-parental-controls/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Link accounts from Settings, Parental controls, Add family member, by email or phone; one teen links to one adult, one adult to several teens; controls end at 18; defaults listed per setting, with model training and saved memories on by default and quiet hours off with no schedule set."
+  },
+  {
+   "title": "A child-safety organisation's guide to a chatbot's parental controls",
+   "url": "https://www.internetmatters.org/parental-controls/entertainment-search-engines/chatgpt-parental-controls/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Step-by-step linking, quiet hours, study hours, and per-setting toggles; a teen cannot change parent-managed settings; linking gives settings control and safety notifications, not access to conversation history."
+  },
+  {
+   "title": "A guide to a chatbot's two layers of teen protection",
+   "url": "https://www.refog.com/blog/chatgpt-parental-controls/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Since August 2026 an age-prediction system places estimated under-18s in a stricter teen experience automatically, reducing graphic, sexual, romantic and self-harm content and adding break reminders; linking accounts adds the parental controls and is the only route to safety notifications; controls can be bypassed with a new account or logged-out use."
+  },
+  {
+   "title": "A safety guide to companion apps for parents",
+   "url": "https://companionwise.com/guides/ai-companion-safety-guide-for-parents/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Eleven companion apps scored across 23 safety dimensions; only one scored above a D; parental controls vary from age gates and filters to nothing; most apps collect conversation data with vague retention terms; no companion app is a substitute for professional mental health support."
+  },
+  {
+   "title": "A parent's guide to companion apps and chatbots",
+   "url": "https://warningshots.ai/learn/ai-companions-parents-guide/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Risks named as emotional dependency, sexual content, poor self-harm handling, and oversharing; one companion operator ended open-ended chat for under-18s in November 2025; a regulator inquiry into seven companies began in September 2025; a state companion-chatbot law in force since January 2026 requires AI identity disclosure, break reminders for minors, and a block on sexually explicit images for minors."
+  },
+  {
+   "title": "A guide to chatbots, children, and safe settings",
+   "url": "https://informeek.com/ai-chatbots-and-children/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Seven safe settings: the right account type and minimum age, linking with its limits, turning off model training, deciding about persistent memory, setting quiet hours, deciding voice and image generation separately, and knowing what a safety notification contains; linking does not give access to conversation history, and either side can unlink at any time."
   }
  ]
 }

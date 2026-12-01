@@ -2629,11 +2629,13 @@ defined without an example; gap = named but not yet defined.
    made, from the gym and fitness class booking row, which
    books a class place rather than a practitioner, and from the
    booking deposit row, which covers the deposit alone rather
-   than the whole booking. Sources so far are five salon and
-   spa policy pages converging on deposits for longer services,
-   card-on-file guarantees, stated notice periods, and
-   late-arrival grace periods; no platform or standards source
-   yet. Done when the row passes all quality gates.
+   than the whole booking. Sources are five salon and spa policy pages
+   converging on deposits for longer services, card-on-file guarantees,
+   stated notice periods, and late-arrival grace periods, with platform
+   sources now recorded: a salon booking platform's own help page, a
+   salon booking platform's own how-it-works page, and a salon booking
+   marketplace's own booking page. Done when the row passes all quality
+   gates.
 
 501. Add a ski pass purchase pattern row to
    `catalog/patterns.md`: offer day, multi-day, and season
@@ -3662,6 +3664,7 @@ ratio capacity, ordered waitlists, make-up credits with expiry, and
 visible skill progress; the platform-source requirement is cleared by
 the swim school's own enrolment page. Done when the row passes all
 quality gates.
+
 ## Review notes
 
 - Completed this review (deep editorial 2026-11-18): three new
@@ -4909,6 +4912,7 @@ quality gates.
   485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498,
   499, 500, 503, 504, 505, 506, 516, 517, 518, 519, 520, 521, 522, 523,
   524.
+
 ## Pre-publish checklist
 
 The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below are specific to this file.
@@ -6554,10 +6558,12 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    the subscription pause row, which pauses any subscription
    without the weekly menu and cutoff, and from the order
    substitution choice row, which swaps one item rather than
-   skipping a whole week. Sources so far are vendor help pages
-   for five operators and summaries of consumer-protection law
-   on cancellation only; a platform or standards source is
-   still needed before the row is written. Done when the row
+   skipping a whole week. Sources are vendor help pages for five
+   operators and summaries of consumer-protection law on cancellation
+   only, with platform sources now recorded: a meal kit service's own
+   how-it-works page, a guide to how a recipe subscription box works, a
+   meal kit service's own beginner's guide to ordering, and a second meal
+   kit service's own how-it-works page. Done when the row
    passes all quality gates.
 
 331. Extend the pass or ticket transfer row in
@@ -7196,8 +7202,11 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    marketplace page, vendor software pages, an agency case study,
    a quote-accuracy guide, a step-by-step move-process guide, a
    transit-cover and waiver guide, a fixed-price-versus-hourly
-   comparison, and a moving FAQ; no platform or standards source
-   for the inventory-to-quote flow has been found. Done when the
+   comparison, and a moving FAQ; Platform sources for the
+   inventory-to-quote flow are now recorded: a removals platform's own
+   removals page, a removals marketplace's own house removals page, a
+   removals company's own booking page, and a home services platform's
+   own removals page. Done when the
    row passes all quality gates.
 
 367. Add a baby feeding and sleep tracking pattern row to
@@ -8911,9 +8920,11 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    pet grooming appointment booking action, which books care for one
    animal, from the appointment management row, which manages
    bookings already made, and from the book on behalf action, which
-   books for another person. Sources so far are booking-platform
-   help pages and spa policy pages with convergent rules; a platform
-   or standards source is still needed before the row is written.
+   books for another person. Sources are booking-platform help pages and
+   spa policy pages with convergent rules, with platform sources now
+   recorded: a salon booking platform's own help page, a salon booking
+   platform's own how-it-works page, and a salon booking marketplace's
+   own booking page.
    Done when the row passes all quality gates.
 
 472. Add a video doorbell visitor interface pattern row to
