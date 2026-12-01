@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- - Standards outlook: two further 2026 cross-browser features recorded
+  — `progress()` and `alpha()` — bringing the year’s completed set to
+  eleven. `progress()` returns a ratio for one value’s position between
+  two others, clamped between 0 and 1, so a fill, a colour, or a size can
+  follow a slider, a scroll position, or a meter value without a script.
+  `alpha()` adjusts the opacity of an origin colour, so a translucent
+  variant of a token colour needs no hand-computed copy. 1 new source
+  record (1626 total).
+
 - - Pattern rows: yacht and boat charter booking, wedding venue booking,
   music lesson booking, and dental appointment booking — completing
   roadmap actions 516, 517, 518, and 377. The charter row covers vessel

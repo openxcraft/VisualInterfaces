@@ -13001,6 +13001,14 @@
    "type": "guidance",
    "accessed": "2026-12-01",
    "notes": "A clinic's own policy page, from search result text. A minimum of 24 hours' notice is required to cancel or rearrange; inside 24 hours or on non-attendance up to 100% of the fee may be retained or charged. Payment links stay valid for 12 hours; packages are paid in full at purchase and valid for 12 months, with the standard 24-hour rule applying to package sessions and missed package sessions deducted from the remaining balance."
+  },
+  {
+   "title": "Web features explorer - Newly available",
+   "url": "https://web-platform-dx.github.io/web-features-explorer/newly-available/",
+   "category": "trends",
+   "type": "article",
+   "accessed": "2026-12-01",
+   "notes": "progress() is Baseline newly available: Chrome 138 (24 June 2025), Firefox 155 (1 September 2026), Safari 26 (15 September 2025); the function returns a ratio for the relative position of one value between two other values, clamped between 0 and 1, for interpolating values in calculations. alpha() is Baseline newly available: Chrome 152 (25 August 2026), Firefox 155 (1 September 2026), Safari 27 (14 September 2026); the function computes a relative colour by adjusting the opacity of an origin colour. Both completed the cross-browser set during 2026."
   }
  ]
 }
