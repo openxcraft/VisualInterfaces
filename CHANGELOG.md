@@ -7,6 +7,44 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- - Pattern rows: yacht and boat charter booking, wedding venue booking,
+  music lesson booking, and dental appointment booking — completing
+  roadmap actions 516, 517, 518, and 377. The charter row covers vessel
+  then dates, the full price with deposit and extras, a time-limited
+  hold, bareboat, skippered or crewed choice, staged deposit, stepped
+  cancellation, and the security deposit at check-in. The venue row
+  covers budget, guest count and dates, tours before booking, capacity
+  per setup, a written quote with the full total, a courtesy hold, a
+  deposit of commonly 25 to 50 percent, staged balance, and tiered
+  cancellation. The music row covers instrument then tutor then time,
+  trial or first-lesson offers, recurring series and packages, payment
+  reserved until the tutor confirms, 24 hours' notice to cancel or
+  reschedule, and recordings and materials afterwards. The dental row
+  covers patient type then treatment then dentist then time, live slots
+  only with the first available first, details after the slot, the
+  practice's own change rules, and reminders carrying a reschedule route;
+  it clears the platform-source requirement that has held action 377 open
+  since the 2026-11-16 review. 31 new source records (1625 total).
+
+- - Roadmap: three new improvement actions added — 527 MOT test booking,
+  528 aquarium ticket booking, and 529 physiotherapy appointment booking
+  — each a genuine gap not previously named in the atlas, with its source
+  position stated. Action 527 rests on a garage chain's own booking page
+  (opened and verified), a comparison platform's own booking page (opened
+  and verified), a second chain's booking terms and questions page, a cost
+  guide stating the maximum fees and retest rules, a failed-test guide,
+  and a due-date and reminder guide, clearing its platform-source
+  requirement. Action 528 rests on an aquarium's own questions page
+  (opened and verified), a ticketing platform's own entry-ticket page
+  (opened and verified), and six visitor guides covering timed slots,
+  date- and time-based pricing, concession bands, change and refund terms,
+  and re-entry rules, clearing its platform-source requirement. Action 529
+  rests on a booking platform's own patient guides (opened and verified),
+  a clinic's own appointments page, a clinic group's own questions page,
+  a clinic's own online booking page, a public health service's own
+  physiotherapy appointment page, and three clinics' own terms and
+  cancellation policies, clearing its platform-source requirement.
+
 - - Functional motion: GPU-drawn live HTML effects recorded — a November
   2026 major animation-library release draws live HTML in a WebGPU canvas
   with motion blur, lens blur, and fog, effects CSS cannot produce; the

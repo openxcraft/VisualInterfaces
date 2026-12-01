@@ -12753,6 +12753,254 @@
    "type": "guide",
    "accessed": "2026-12-01",
    "notes": "Seven safe settings: the right account type and minimum age, linking with its limits, turning off training on conversations, deciding about persistent memory, setting quiet hours, deciding voice and image generation separately, and knowing what a safety notification contains; linking does not give access to conversation history, and either side can unlink at any time."
+  },
+  {
+   "title": "Book a dentist online using live diary availability",
+   "url": "https://www.openwide.clinic/book-a-dentist-online",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "Opened and verified live. A booking platform's own page: appointment times read from clinics' diaries in real time, so only genuinely bookable slots are shown; search by postcode or town, compare practices by funding route, treatment, price, and verified reviews, pick a live slot, confirm online, and receive instant confirmation. Booking costs the patient nothing beyond the treatment fee; private fees are shown up front. The page shows which practices are accepting new patients, offers same-day and emergency slots, and states that some practices accept an online enquiry the practice confirms directly rather than an instantly confirmed slot."
+  },
+  {
+   "title": "Find a dentist and book dental clinics online",
+   "url": "https://dentistneed.com/",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "Opened and verified live. A booking platform's own page: compare clinics by specialty, fees, location, and verified patient reviews; pick a day and time on the profile, enter details, and the visit lands on the dentist's calendar; booking is free for patients and visit fees are set by the clinic. Email reminders before the appointment, with reschedule or cancel in one click; the booking confirmation carries a link to view, cancel, or reschedule. A booking request goes to the provider and the patient is notified when it is confirmed, and video visits are offered where a dentist provides them."
+  },
+  {
+   "title": "Patient self-scheduling platform guide for dental practices",
+   "url": "http://curvedental.zendesk.com/hc/en-us/articles/50239233556115-Understanding-the-Patient-Self-Scheduling-Platform",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Opened and verified live. A practice-software vendor's own guide to its patient self-scheduling platform: choose the clinic, then new patient or returning patient, then appointment type, then provider; the first available appointment for that provider is shown first, with morning, afternoon, and evening options for other times; details form (name, email, date of birth, mobile) and an insurance question follow the slot choice, a verification code is sent by text, and only then is the appointment confirmed and booked."
+  },
+  {
+   "title": "Dental practice online booking page with new and returning patient services",
+   "url": "https://book.gettimely.com/Booking/Location/11239?mobile=True&params=%253fclient-login%253dtrue%2526staff%253d342404&staffId=342404",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "Opened and verified live. A practice's own booking page: separate services for new and returning patients, each named in patient words with duration, included items, and price where set. A new-patient check-up and clean runs 45 minutes and includes examination, X-rays, clean, and fluoride treatment; the returning-patient check-up runs 30 minutes and is marked for existing patients only. Other listed services state their durations, including a two-hour first root-canal visit, a one-hour filling, and a ten-minute splint, mouthguard, or retainer appointment."
+  },
+  {
+   "title": "Dental appointment cancellation and no-show policy",
+   "url": "https://richmondtxdentists.com/cancellation-policy/",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "A practice's own policy page, from search result text. 24 hours' notice is asked for cancellation or rescheduling; cancelling with at least 24 hours' notice refunds a deposit in full, cancelling within 24 hours forfeits the deposit, and a missed appointment forfeits the deposit and carries a $50 no-show fee. Rescheduling with at least 24 hours' notice is free and the deposit carries forward to the new visit; rescheduling within 24 hours counts as a late cancellation. Cancellation and rescheduling are offered by phone, with the policy stated at booking."
+  },
+  {
+   "title": "Dental cancellation policy templates and no-show fee rules",
+   "url": "https://www.oriva.health/dental-cancellation-policy/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "A cancellation-policy guide, from search result text. Template policies ask for 48 hours' notice as the everyday default, or 24 hours with a lower fee; missed appointments may carry a fee that is the patient's responsibility and is not billed to insurance. The guide states that some patient groups cannot be charged a missed-appointment fee, that any fee must be disclosed in writing in advance, and that state rules on fees and on dismissing a patient vary."
+  },
+  {
+   "title": "Dental appointment reminder templates and timing",
+   "url": "https://www.elva-ai.com/articles/dental-appointment-reminders-templates-and-timing/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "A reminder guide, from search result text. Every reminder names the practice, the day, date, and time, the location, one action, and a phone number, with no unnecessary treatment or health detail. The recommended sequence sends the first confirmation request two to three days before the visit, follows up the day before where there is no reply, calls where there is still no reply, and uses a morning-of message for logistics; once confirmed, confirmation requests stop, and a rescheduled visit restarts the sequence for the new time. The guide cites sector-association guidance second-hand on confirming at least a day ahead by text, email, or phone."
+  },
+  {
+   "title": "Online booking overview and workflow for dental practices",
+   "url": "https://hsps.pro/DentrixAscend/Help/Online_booking_overview_and_workflow.htm?rhsearch=Online%20booking%20overview%20and%20workflow&rhhlterm=online%20booking%20book%20booked%20books%20overview%20workflow",
+   "category": "patterns",
+   "type": "documentation",
+   "accessed": "2026-12-01",
+   "notes": "A practice-software vendor's own help page, from search result text. Online booking covers new and existing patients: choose new or existing patient, whether the booking is for oneself or someone else, and adult or child, then the reason for the appointment, with the reasons available varying by patient type. Existing patients can book from a reminder by following a link, confirm the patient the appointment is for, and pick a date and time; a waitlist option holds a place for a sooner slot when one opens, and changes to an appointment are published to online booking within 30 seconds."
+  },
+  {
+   "title": "Book an MOT test online",
+   "url": "https://sit.protyre.co.uk/mot",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "Opened and verified live. Four booking steps: enter the registration to identify the vehicle, select a local garage with prices shown once a garage is chosen, add the MOT to a basket with an optional service, then choose a date and time including same-day slots and continue to checkout. First test due three years after first registration, then every 12 months; a test up to one month minus a day before expiry keeps the same renewal date; an expired certificate means the vehicle must not be driven except to a pre-booked test or to and from repairs. A free retest applies where the vehicle is left at the centre for repair and given a partial retest, or where listed items are brought back within 10 working days. A test typically takes about 45 minutes to an hour. Reminders are offered."
+  },
+  {
+   "title": "Compare MOT prices and book a test centre",
+   "url": "https://bookmygarage.com/mot/town/ipswich-east-of-england/",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "Opened and verified live. Free comparison and booking platform: enter the registration and postcode, compare garages by price, reviews, and location, sort by location, availability, ratings, and price, then book online with no upfront payment and pay the garage directly after the appointment. Average local prices and customer ratings shown per area; booking described as instant confirmation, available at any hour."
+  },
+  {
+   "title": "Booking terms and conditions for in-centre MOT and service bookings",
+   "url": "https://www.kwik-fit.com/about-us/terms-and-conditions",
+   "category": "patterns",
+   "type": "guidance",
+   "accessed": "2026-12-01",
+   "notes": "Search-result text only; not opened live. Specific times may be booked for MOTs and punctuality is required. Appointments can be rescheduled to another date, subject to availability, provided one clear working day is allowed between rescheduling and the original appointment. Orders are accepted when an acceptance email is sent. Contracts can be ended by phone, email, or the online manage-booking route."
+  },
+  {
+   "title": "Frequently asked questions on booking, changing, and cancelling",
+   "url": "https://www.kwik-fit.com/faq",
+   "category": "patterns",
+   "type": "guidance",
+   "accessed": "2026-12-01",
+   "notes": "Search-result text only; not opened live. A booking made online can be rescheduled or cancelled through the manage-booking route using the booking reference, vehicle registration, and email address from the confirmation email, with any payment made refunded automatically on cancellation. The self-service route is unavailable where the appointment is within the next 24 hours, in which case phone is the route. A failed MOT means the vehicle does not meet legal requirements and must be repaired; the failure report lists the failure reasons and advisory items."
+  },
+  {
+   "title": "How much an MOT costs: maximum fees, retest charges, and booking",
+   "url": "https://www.kaeltripton.com/mot-cost/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Search-result text only; not opened live. Maximum fee for a car £54.85, for a motorcycle £29.65, with no VAT; larger goods vehicles £58.60. A partial retest is free if the vehicle stays at the test centre and is retested within 10 working days, and free for listed items returned to the same centre before the end of the next working day; a partial retest fee may be charged where the vehicle is taken away and brought back within 10 working days; any other case needs a full test at the full fee. Figures stated as verified against official guidance on 23 October 2026."
+  },
+  {
+   "title": "Failed MOT: what happens next, retest rules, and driving the car",
+   "url": "https://carcheckup.co.uk/blog/what-to-do-after-failing-an-mot-test-your-top-questions-answered/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Search-result text only; not opened live. A car fails where the tester records a dangerous or major defect; minor and advisory items still pass. The car may be taken away only where the current certificate is still valid and no dangerous defect is listed. Driving with a dangerous defect can bring a fine of up to £2,500, a driving ban, and 3 penalty points; driving without a valid MOT can bring a fine of up to £1,000. Retest table matches the free, partial-fee, and full-fee rules in the cost guide. Rules stated for England, Scotland, and Wales, checked 14 November 2026."
+  },
+  {
+   "title": "When an MOT is due: how to check and how to get a reminder",
+   "url": "https://www.chorleygroup.co.uk/news/news-when-is-my-mot-due",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Search-result text only; not opened live. First MOT due by the third anniversary of registration, then every year. The free official history service needs only the registration number and shows the due date, past pass or fail results, recorded mileage, and minor problems noted. A free reminder service sends a text or email one month before the test is due. A test up to a month minus a day before expiry keeps the same renewal date; the maximum fee for a car is £54.85 with no VAT."
+  },
+  {
+   "title": "Aquarium frequently asked questions: tickets, prices, entry times and concessions",
+   "url": "https://oceanario.pt/en/faqs/",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "Opened live. Tickets sold through the venue's own online ticket office. Prices depend on visit time in three daily bands; age bands adult 13-64, child 3-12, senior 65 and over; babies up to 2 free; disability concession and companion discount; children under 12 accompanied by an adult; annual membership; last entry one hour before closing."
+  },
+  {
+   "title": "Aquarium entry ticket: timed entry, smartphone ticket and sales terms",
+   "url": "https://feverup.com/m/413995?seasonal=%25ffmfopcwyvyix%2525",
+   "category": "patterns",
+   "type": "listing",
+   "accessed": "2026-12-01",
+   "notes": "Opened live. Ticketing platform's own entry-ticket page. Choose visit date and entry time; smartphone ticket with QR code in the confirmation email or app, no printing needed; tickets timed and valid for the date and entry time shown; all sales final, cannot be refunded, exchanged or modified; children 3 and under free, reduced pricing ages 4-12; extras such as behind-the-scenes tours booked separately and cost extra."
+  },
+  {
+   "title": "Aquarium timed-entry tickets: date-based prices and e-ticket booking steps",
+   "url": "https://howtobookjp.com/en/tickets/osaka-aquarium-kaiyukan/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-01",
+   "notes": "Entry by date and time slot; prices vary by date with a daily calendar; e-tickets on sale up to 30 days before the visit; ticket office sells same-day tickets only; age bands adult 16 and over, child 7-15, young child 3-6, age 2 and under free."
+  },
+  {
+   "title": "Aquarium tickets compared: fixed-date, flexible and reseller options",
+   "url": "https://ThemeParks.travel/aquarium-genoa/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-01",
+   "notes": "Fixed-date ticket is the cheapest option and requires arrival in the chosen slot; flexible ticket valid a year with one date or time change up to two hours before entry; concession bands for children 4-12, seniors, and visitors with disabilities; under-4s free; last entry stated."
+  },
+  {
+   "title": "Aquarium tickets by age and date: prices, concessions and cancellation terms",
+   "url": "https://vancouvertripguide.com/vancouver-aquarium-tickets/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-01",
+   "notes": "Prices vary by date; age bands adult 13-64, child 3-12, senior 65 and over, student 19 and over; under-3s free; tickets bought direct are final and non-refundable; a cancellable ticket option cancels free up to 24 hours before; membership pays off from the second visit; family total shown as one figure."
+  },
+  {
+   "title": "Aquarium tickets and prices: online discounts, concessions and change fees",
+   "url": "https://parklandvoyage.com/en/articles/europe/aquarium-de-paris",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-01",
+   "notes": "Online ticket cheaper than the ticket office and tied to a date and time slot; undated ticket valid one year with priority access; concessions for students, visitors over 60, jobseekers, visitors with disabilities and large families; annual pass; no cancellations and a per-ticket fee to change the date; no re-entry; under-16s accompanied by an adult."
+  },
+  {
+   "title": "Aquarium official ticket booking: step-by-step guide and time-based prices",
+   "url": "https://thebettervacation.com/lisbon/oceanarium-official-website/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-01",
+   "notes": "Booking steps on the venue's own ticket site: choose a ticket card, pick date and time, enter numbers per age group, see the running total beside the continue control, pay by card or wallet; prices depend on entry time; flexible ticket valid for one visit within 7 days; tickets cannot be refunded, exchanged or extended; a cart timer runs during checkout."
+  },
+  {
+   "title": "Aquarium family tickets: entry slots, changing tickets and cancelling",
+   "url": "https://traveltojp.com/en-gb/guides/osaka-kaiyukan-family-tickets/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-01",
+   "notes": "Admission in 15-minute entry slots; e-tickets usually on sale 30 days before the visit; re-entry no longer allowed; child rate tied to school stage with free entry aged 2 and under; family totals compared across dates; typical visit about two hours."
+  },
+  {
+   "title": "How to book a physiotherapy appointment: patient guides",
+   "url": "https://bookphysio.in/guides/patients",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-01",
+   "notes": "Opened and verified live. A booking platform's own patient guides: search by city, then by condition or name, filter for a clinic visit or a home visit; compare profiles by specialty, checked credentials, consultation fee, and home-visit offer; pick a slot from live availability and send a booking request, which stays a request until the physiotherapist accepts, with the clinic address sent by email on acceptance. No referral needed; pay the physiotherapist directly at the session, with no payment collected online. Reschedule or cancel from the Visits screen; any notice period is set by the physiotherapist. Home visits need the area confirmed as covered, with the fee shown on the profile before booking."
+  },
+  {
+   "title": "Physiotherapy appointments: initial assessment and follow-up sessions",
+   "url": "https://helmphysiotherapy.com/appointments",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "A clinic's own appointments page, from search result text. Initial assessment 50 minutes, follow-up session 30 minutes; book online by appointment type and time; a short online health questionnaire is completed before the visit; confirmation and a reminder are sent ahead of the appointment; at least 24 hours' notice is asked to rearrange or cancel; payment is taken at the appointment by card, with a receipt for insurance or health-plan claims."
+  },
+  {
+   "title": "Physiotherapy frequently asked questions: booking, referral, and cost",
+   "url": "http://wellbeingcentres.co.uk/faqs",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "A clinic group's own questions page, from search result text. No GP referral is needed to book; book online, by phone, or by email; a standard physiotherapy appointment costs £60 for a 30-minute session, including initial consultations and follow-up appointments."
+  },
+  {
+   "title": "Book a physiotherapy appointment online",
+   "url": "https://painreliefclinic.co.uk/book-online/",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "A clinic's own online booking page, from search result text. Online booking is for existing clients being treated for an existing episode who know which therapist to book; new clients and existing clients with a new problem use a web form or phone instead. Choose the appointment type, practitioner, time of day, date, and time, then check the details and pay, with the booking completing only once payment is made."
+  },
+  {
+   "title": "Physiotherapy appointment service: self-referral and virtual appointments",
+   "url": "https://www.torbayandsouthdevon.nhs.uk/services/physiotherapy/physiotherapy-appointment-service/",
+   "category": "patterns",
+   "type": "reference",
+   "accessed": "2026-12-01",
+   "notes": "A public health service's own physiotherapy appointment page, from search result text. Self-refer online in two steps: sign up to the patient portal, then complete the online referral form; appointment details are sent to the portal within seven days. Initial appointments are held by secure video consultation, with the joining link sent the day before by text message, email, or through the portal."
+  },
+  {
+   "title": "Clinic policies: cancellations, package validity, and exchanges",
+   "url": "https://appiclinics.com/studio-policies/",
+   "category": "patterns",
+   "type": "guidance",
+   "accessed": "2026-12-01",
+   "notes": "A clinic group's own policies page, from search result text. A 24-hour cancellation policy for all bookings; cancellations or changes inside 24 hours are charged in full or taken from pre-paid credit, while earlier changes receive a full credit. Five-session packs valid 3 months, ten-session packs 6 months, twenty-session packs 6 months; all sales final, with exchanges for the same value as credit within 14 days of purchase."
+  },
+  {
+   "title": "Physiotherapy terms: cancellation, missed appointments, and treatment packs",
+   "url": "https://www.newcastlephysioclinic.com/terms/",
+   "category": "patterns",
+   "type": "guidance",
+   "accessed": "2026-12-01",
+   "notes": "A clinic's own terms page, from search result text. At least 24 hours' notice is asked to cancel or reschedule; cancellations inside 24 hours or missed appointments are charged at 50% of the appointment fee, with genuine emergencies accommodated. Six-session treatment packs are valid for 12 months from purchase, non-refundable once one or more sessions have been used, with unused sessions transferable to another named patient by agreement."
+  },
+  {
+   "title": "Physiotherapy booking, payment, cancellation, and refund policy",
+   "url": "https://handforthphysiotherapy.co.uk/booking-terms-and-conditions/",
+   "category": "patterns",
+   "type": "guidance",
+   "accessed": "2026-12-01",
+   "notes": "A clinic's own policy page, from search result text. A minimum of 24 hours' notice is required to cancel or rearrange; inside 24 hours or on non-attendance up to 100% of the fee may be retained or charged. Payment links stay valid for 12 hours; packages are paid in full at purchase and valid for 12 months, with the standard 24-hour rule applying to package sessions and missed package sessions deducted from the remaining balance."
   }
  ]
 }
