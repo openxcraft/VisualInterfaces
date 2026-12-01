@@ -7,6 +7,8 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- - Standards outlook: `contrast-color()` added to the 2026 cross-browser list — the function completed the cross-browser set in 2026 (Chrome 147, Firefox 146, Safari 26), picking a text colour with guaranteed contrast against any background, so a badge or chip keeps readable text without a hand-picked pair for each background.
+
 - - Pattern rows: luggage storage booking, escape room booking, and pet
   sitting and dog walking booking — completing roadmap actions 507, 508,
   and 509. The luggage storage row covers map search with hours and

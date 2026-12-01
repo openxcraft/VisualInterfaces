@@ -1,6 +1,6 @@
 {
  "version": "0.1.0",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "sources": [
   {
    "title": "Design trends overview for 2026",
@@ -12393,6 +12393,14 @@
    "type": "reference",
    "accessed": "2026-11-30",
    "notes": "A resort's own children's lesson page for ages 4-12, with reservations recommended and a deadline of 11:59pm the day before the lesson; a full refund for cancellations completed before that deadline and no refund or credit after it or for no-shows; date changes only by cancelling and rebooking; a lift ticket or season pass required for higher levels."
+  },
+  {
+   "title": "Web features explorer - Newly available",
+   "url": "https://web-platform-dx.github.io/web-features-explorer/newly-available/",
+   "category": "trends",
+   "type": "article",
+   "accessed": "2026-12-01",
+   "notes": "contrast-color() is Baseline newly available: Chrome 147 (7 April 2026), Firefox 146 (9 December 2025), Safari 26 (15 September 2025); the function picks a colour with guaranteed contrast against a given foreground or background colour. The same page lists random() as still limited availability (Safari not supported), so it stays out of the cross-browser list."
   }
  ]
 }
