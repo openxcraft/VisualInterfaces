@@ -13617,6 +13617,86 @@
       "type": "guide",
       "accessed": "2026-12-02",
       "notes": "A pharmacy app ordering page: prescription photo tidied before upload, a pharmacist checklist covering doctor, date, and dose, substitution offers where a brand is missing, cold items marked for a cool bag, and one-tap refills."
+    },
+    {
+      "title": "beUI changelog",
+      "url": "https://beui.dev/changelog",
+      "category": "resources",
+      "type": "changelog",
+      "accessed": "2026-12-02",
+      "notes": "December 2026: theme token picker; 48 interface sounds with a sound prop on buttons, menus, selects, sliders and micro-interactions, off by default with volume and mute controls; 22 micro-interaction controls; voice note, context meter, wave reveal and an animated QR code; slash commands in prompt input; documentation for automated agents with a public tool server and a plain-text index."
+    },
+    {
+      "title": "Send a prescription photo and talk to a pharmacist",
+      "url": "https://dalanypharmacy.com/en/app",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "A pharmacy's own app page: take a clear photo or upload a prescription, keep the medicine names and instructions readable, a pharmacist reviews the prescription and checks the items before the order is prepared, medicines supplied only after a pharmacist review, and questions handled in a conversation kept with the order details."
+    },
+    {
+      "title": "Submit a prescription photo through a pharmacy portal",
+      "url": "https://discoverypharmacy.utoronto.ca/prescriptions",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "A pharmacy's own prescriptions page: upload a photo of the prescription through the portal, and the pharmacy team reviews the prescription and finalises the details before preparing the medicines."
+    },
+    {
+      "title": "From prescription to doorstep: photo upload and pharmacist check",
+      "url": "https://www.rapidd.care/",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "A pharmacy delivery service's own page: upload a photo or PDF of the prescription, the app states what a valid prescription shows, a pharmacist reads the prescription and confirms the medicines before anything is packed, the person pays only for what is approved, and cold-chain medicines travel in a 2 to 8 °C cold box."
+    },
+    {
+      "title": "Kayak and paddleboard hire: sessions, prices and booking steps",
+      "url": "https://stokedwatersports.co.uk/locations/river-hamble-kayak-and-paddleboard-hire/",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "A watersports operator's own kayak and paddleboard hire page: single kayak or paddleboard hire for one hour, half-day pick up and go, group bookings, safety cover and buoyancy aids included, online booking by date and time, email confirmation, sign-in on arrival with emergency contact details, and late-arrival and operator-cancellation rules."
+    },
+    {
+      "title": "Self-service paddle board and kayak rentals",
+      "url": "https://elitewatersports.com/pages/sup-rentals",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "A watersports operator's own self-service rental page: book online, sign an e-waiver, receive a locker number and access code, day pass, overnight, long weekend and vacation week prices with the final price shown before paying, life jacket included, primary renter at least 18, and a 24-hour cancellation and rescheduling rule."
+    },
+    {
+      "title": "Buy a rod fishing licence",
+      "url": "https://www.gov.uk/fishing-licences/print",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "The licensing authority's own rod fishing licence page: who needs a licence and where it applies, trout and coarse and salmon and sea trout types with rod limits, 1-day, 8-day and 12-month durations with prices, junior and concession licences, buying for someone else, delivery by email, text or post, a phone route, and replacement, update and extension routes."
+    },
+    {
+      "title": "How to buy a fishing licence online: step-by-step guide",
+      "url": "https://www.fishinglicence.co.uk/how-to-buy-a-fishing-licence/",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "An independent step-by-step guide to buying a fishing licence: the only two official routes are the authority's online service and its phone service, Post Offices stopped selling rod licences in January 2023, date of birth first so the junior or concession price is worked out, start date up to 30 days ahead, and a warning against unofficial sites that add a fee."
+    },
+    {
+      "title": "Tool library FAQ: membership, borrowing and fees",
+      "url": "https://www.westphillytools.org/faq",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "A tool library's own FAQ page: sliding-scale yearly dues, no per-tool fees for most of the collection, late fees per tool per day the library is open, joining with photo ID, proof of address and two references, loans of up to seven days, renewals in person only with no renewal for power tools and ladders, and repair or replacement charges for damage or loss."
+    },
+    {
+      "title": "Tool library membership: plans and how borrowing works",
+      "url": "https://ottawatoollibrary.com/membership/",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "A tool library's own membership page: create an account, buy a membership online, sign waivers, confirm ID in person, monthly, individual, household and organisation plans, a one-week loan period renewable once where nobody is waiting, late fees, tool reservations, and hands-on help at pickup."
     }
   ]
 }

@@ -7,6 +7,70 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- - Pattern rows: funeral arrangement booking and prescription
+  glasses ordering — completing roadmap actions 539 and 540 — plus
+  an extension to the medication refill request row completing
+  action 541. The funeral row covers choosing the service type
+  first, burial, cremation, or direct cremation with no ceremony,
+  an itemised package price before committing with third-party fees
+  stated separately where they are charged separately, date, venue,
+  coffin or urn, flowers, music, readings, order of service, and
+  service leader chosen with the director, the same information
+  shared with family elsewhere, a webcast or recording where the
+  crematorium provides one, a plain statement of what can be done
+  online and what needs a visit or a call, a named contact and a
+  phone route beside the online flow, the death registration step
+  kept visible, and after-care support and help with paperwork
+  stated before confirmation. The glasses row covers saving the
+  prescription once by typing the numbers or uploading a photo or
+  PDF, frame first then lens type, lens material, coatings, and
+  light-adaptive options chosen separately with the full price of
+  the build shown before ordering, ordering now and sending the
+  prescription later with the lenses made only once it is on the
+  order and checked, frame measurements on the product page with the
+  fitting width from try-on, a virtual try-on from a photo with
+  pupillary distance, a validity window of commonly one to two years
+  with an eye-exam route where none is current, a ready time per
+  lens type with single-vision orders commonly ready within 5–7
+  business days, a stated returns window, and a full order review
+  before placing. The refill extension covers photographing a paper
+  prescription and uploading it with the request, clear-shot
+  guidance, a pharmacist reading the prescription and confirming
+  the medicines before anything is packed, charging only for what
+  the pharmacist approves, questions in the conversation kept with
+  the order, and cold items travelling in a cold box held at 2 to
+  8 °C.
+
+- - Roadmap: three new improvement actions added — 542 kayak and
+  paddleboard rental booking, 543 fishing licence purchase, and 544
+  tool library borrowing — each a genuine gap not previously named
+  in the atlas, with its source position stated. Action 542 rests on
+  two watersports operators' own hire and self-service rental pages,
+  converging on craft and duration first, price per hour or per pass
+  shown before payment, safety gear included, waiver before access,
+  and a stated late-return and cancellation rule. Action 543 rests
+  on the licensing authority's own rod fishing licence page and an
+  independent step-by-step buying guide, converging on licence type
+  and rod count first, duration and start date, price per duration,
+  buying for someone else, delivery by email, text or post, and a
+  warning against unofficial sites that add a fee. Action 544 rests
+  on two tool libraries' own membership and FAQ pages, converging on
+  membership first with identification and references, a one-week
+  loan period, renewal only where nobody is waiting, a late fee per
+  day, and return in the condition borrowed with repair or
+  replacement charged for damage or loss. 9 new source records
+  (1712 total).
+
+- - Library entry: beUI, an animated copy-in component set distributed
+  through a component registry, with a free core under a permissive
+  licence and a paid tier for extra components. Its December 2026 line
+  adds 48 interface sounds with a sound control on buttons, menus,
+  selects, sliders and micro-interactions — off by default, with volume
+  and mute controls — plus 22 micro-interaction controls, agent-interface
+  components such as prompt input, tool approval and voice orb, and a
+  companion set for native mobile. Keyboard focus and reduced-motion
+  support are included. 1 new source record (1703 total).
+
 - - Roadmap: three new improvement actions added — 539 funeral
   arrangement booking, 540 prescription glasses ordering, and 541
   prescription photo upload and pharmacist check for the medication
