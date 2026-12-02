@@ -7,6 +7,52 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- - Pattern rows: vacation rental booking, airport transfer booking,
+  and dog training class booking — completing roadmap actions
+  533, 534, and 535. The vacation rental row covers a whole home
+  chosen by destination, dates, and guest count, the full price with
+  cleaning and service fees shown before payment, cleaning fees
+  commonly adding 15 to 20 percent, request-to-book versus instant
+  booking, a cancellation policy that varies by property, a payment
+  plan or escrow, and check-in confirmed a day or two before arrival
+  with a lockbox code, a digital lock, or a host meeting the guest.
+  The airport transfer row covers the five booking details, vehicles
+  compared by size and fixed per-ride price, flight tracking with
+  free waiting of commonly up to 60 minutes after landing,
+  meet-and-greet, add-ons in the same booking, payment at
+  confirmation, and a voucher naming the driver, vehicle, meet point,
+  and support number. The dog training row covers class choice by
+  the dog's age and level, a course of commonly 6 weeks of 1-hour
+  sessions, small groups of commonly 4 to 7 dogs, vaccination records
+  before the start date, an evaluation where the dog is reactive or
+  the fit is unsure, payment in full, non-refundable registrations
+  with no make-up session in the group, and room rules stated before
+  booking.
+
+- - Roadmap: three new improvement actions added — 536 fuel payment
+  at the pump, 537 driverless ride booking, and 538 digital legacy
+  and memorialised account — each a genuine gap not previously named
+  in the atlas, with its source position stated. Action 536 rests on
+  a fuel-payment app's own in-car payment page, a fleet fuel app's
+  own guide, and a fuel retailer's own pay-in-app page, converging
+  on station detection, pump-number selection, pre-authorisation,
+  and an emailed receipt. Action 537 rests on an operator's own help
+  pages for a first trip and for unlocking the doors, the operator's
+  own city rides page, and an independent rider guide, converging on
+  designated pickup and drop-off points, fare shown before booking,
+  unlock from the app, and pull-over and support from the screen.
+  Action 538 rests on a social platform's own announcement of legacy
+  contacts, a guide to what happens to accounts when the owner dies,
+  a guide to setting up legacy contacts across three services, and a
+  guide to an inactivity-based legacy plan, converging on choosing in
+  advance, a caretaker contact who cannot log in, memorialisation or
+  deletion after death, and an inactivity timer with trusted contacts
+  and per-service data choice. 18 new source records (1693 total),
+  including three for action 344 (drone and robot delivery tracking)
+  and four for action 358 (smart garden and plant care app), whose
+  platform-source bars are now cleared by the operators' and apps'
+  own pages.
+
 - - Pattern rows: salon and spa appointment booking, cruise booking,
   and meal kit delivery subscription — completing roadmap actions
   471, 500, 506, 330, and 489. The salon and spa row completes the
