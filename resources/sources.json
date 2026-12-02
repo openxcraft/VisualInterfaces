@@ -13545,6 +13545,78 @@
       "type": "guide",
       "accessed": "2026-12-02",
       "notes": "Product documentation for a plant care app: add plants room by room, see what to water today with less watering in winter, keep a growth diary with photos, check possible causes when a plant looks unwell, and send a sitter a day-by-day list when away."
+    },
+    {
+      "title": "Can you arrange a funeral online?",
+      "url": "https://www.ottervalleyfunerals.co.uk/can-you-arrange-a-funeral-online/",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "A funeral director's own guide to arranging online: much can be done from home, with written estimates, a service-type choice, and personal details organised digitally; the death must be registered first where required, and a conversation beats a form where the family is unsure or costs are a concern."
+    },
+    {
+      "title": "Funeral home pricing",
+      "url": "https://fairfuneralhome.com/pricing.html",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "A funeral home's own pricing page: burial and cremation packages with itemised inclusions, direct cremation without ceremony, and third-party charges stated separately from the listed package prices."
+    },
+    {
+      "title": "Funeral directors pricing",
+      "url": "https://www.personalchoicefunerals.co.uk/pricing/",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "A funeral directors' own pricing page: packages from a simple unattended cremation to a full service, with coffin, hearse, and limousine inclusions stated and third-party fees excluded."
+    },
+    {
+      "title": "Prescription glasses online",
+      "url": "https://louveno.com/shop/category/scripts",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "An eyewear retailer's own prescription page: save the prescription once by typing the numbers or uploading a photo or PDF, choose single vision or progressive lenses on any frame, and send the prescription later where it is not to hand."
+    },
+    {
+      "title": "How to buy prescription glasses online",
+      "url": "https://rocketeyewear.com/blogs/news/how-to-buy-prescription-glasses-online",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "A retailer's own step-by-step guide to buying prescription glasses online: frame first, lens type next, prescription by upload or typed values, lens material and coatings chosen separately, and a review before ordering."
+    },
+    {
+      "title": "How to order your glasses online",
+      "url": "https://www.viewner.com/index.php?route=information/information&information_id=10",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "A retailer's own ordering guide: virtual try-on with a photo and pupillary distance, lens use first, prescription numbers and pupillary distance entered next, then lens technology chosen."
+    },
+    {
+      "title": "Prescription glasses",
+      "url": "https://dresden.vision/shop/prescription-glasses",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "An eyewear retailer's own prescription-glasses page: custom lenses for single vision or multifocal use, prescription by upload or typed details, blue-light and photochromic options, and a 30-day returns window."
+    },
+    {
+      "title": "How online medicine delivery apps work",
+      "url": "https://www.icoderzsolutions.com/blog/how-online-medicine-delivery-apps-work/",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "A guide to how online medicine delivery apps work: prescription by photo upload, e-prescription, or transfer; a pharmacist reviews every prescription item before dispensing; refill reminders count down the days left."
+    },
+    {
+      "title": "Order medicines with a prescription photo",
+      "url": "https://prscloudtech.com/portfolio/tabletly-medicine-ordering-app/live",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "A pharmacy app ordering page: prescription photo tidied before upload, a pharmacist checklist covering doctor, date, and dose, substitution offers where a brand is missing, cold items marked for a cool bag, and one-tap refills."
     }
   ]
 }

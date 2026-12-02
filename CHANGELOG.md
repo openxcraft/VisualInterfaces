@@ -7,6 +7,33 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- - Roadmap: three new improvement actions added — 539 funeral
+  arrangement booking, 540 prescription glasses ordering, and 541
+  prescription photo upload and pharmacist check for the medication
+  refill request row — each a genuine gap not previously named in
+  the atlas, with its source position stated. Action 539 rests on a
+  funeral director's own guide to arranging online, a funeral
+  home's own pricing page, and a funeral directors' own pricing
+  page, converging on service type first, itemised package prices
+  with third-party fees separate, date, venue, and coffin choices,
+  family sharing, webcasts for absent guests, and a phone route
+  beside the online flow. Action 540 rests on an eyewear retailer's
+  own prescription page, a second retailer's own step-by-step
+  ordering guide, a third retailer's own ordering guide, and a
+  fourth retailer's own prescription-glasses page, converging on
+  frame first, lens type next, prescription by upload or typed
+  numbers, production held until the prescription is checked,
+  measurements shown, virtual try-on offered, and a returns window.
+  Action 541 extends the medication refill request row with a
+  prescription photo upload and a pharmacist check before packing,
+  resting on a guide to how online medicine delivery apps work and
+  a pharmacy app vendor's ordering page; its platform-source
+  requirement is not yet cleared. 9 new source records (1702
+  total); coverage matrix updated (two new Gap items; Full 546;
+  Gap 71). No row was implemented in this run: the top improvement
+  is a full pattern row, so implementation is left to the deep
+  cycle.
+
 - - Pattern rows: vacation rental booking, airport transfer booking,
   and dog training class booking — completing roadmap actions
   533, 534, and 535. The vacation rental row covers a whole home
