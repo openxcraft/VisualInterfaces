@@ -13697,14 +13697,6 @@
       "type": "guide",
       "accessed": "2026-12-02",
       "notes": "A tool library's own membership page: create an account, buy a membership online, sign waivers, confirm ID in person, monthly, individual, household and organisation plans, a one-week loan period renewable once where nobody is waiting, late fees, tool reservations, and hands-on help at pickup."
-    },
-    {
-      "title": "ZK 11.0.0-Beta release notes",
-      "url": "https://www.zkoss.org/product/zk/releasenote/11.0.0-Beta",
-      "category": "resources",
-      "type": "release-notes",
-      "accessed": "2026-12-02",
-      "notes": "Major line 11.0.0-beta (December 2026): Material Design 3 theme made the default with configurable brand colours and compact or comfortable spacing, new avatar, badge, chip, breadcrumb, date-range picker and code-editor components, responsive grid and list views that adapt into labelled cards on narrow containers, accessibility support updated to WCAG 2.2 AA, and Content Security Policy nonce handling; beta terms apply."
     }
   ]
 }
