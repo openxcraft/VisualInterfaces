@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- - Library entry: ZK, a component set for Java web applications, whose
+  current major line (11.0.0-beta, December 2026) makes a Material Design
+  3 theme the default, with configurable brand colours and compact or
+  comfortable spacing, and adds avatar, badge, chip, breadcrumb,
+  date-range picker, and code-editor components; grid and list views now
+  adapt into labelled cards on narrow containers, and accessibility
+  support is updated to WCAG 2.2 AA. 1 new source record (1713 total).
+
 - - Pattern rows: funeral arrangement booking and prescription
   glasses ordering — completing roadmap actions 539 and 540 — plus
   an extension to the medication refill request row completing
