@@ -7,6 +7,30 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- - Pattern rows: boiler service booking, drain unblocking booking, and
+  oven cleaning booking — completing roadmap actions 554, 555, and
+  556. The boiler service row covers the postcode first, then the
+  boiler type with the fixed price beside it, a day from live
+  availability with a short arrival window texted on the day, a set
+  sequence of safety and efficiency checks with a flue gas test and a
+  dated written report, a fault quoted in writing before any extra
+  work, and a phone route beside the online flow. The drain
+  unblocking row covers what is blocked first with the fixed price
+  confirmed before the visit, the fastest arrival for emergencies,
+  the three stages of inspect, clear, and test, a camera survey
+  where a blockage keeps returning, and a phone route beside the
+  online flow. The oven cleaning row covers the oven first with the
+  fixed price beside it, a day from a live calendar with a set time,
+  the oven taken apart with the door glass cleaned on both sides,
+  fume-free products so the oven can be used the same evening, and
+  a phone route beside the online flow.
+  Roadmap: three new improvement actions added — 560 solar panel
+  cleaning booking, 561 driveway cleaning booking, and 562 fence
+  repair and installation booking — each a genuine gap with its
+  source position stated. 6 new source records (1758 total).
+  Coverage matrix updated (three rows to Full; three new Gap
+  items; 552 pattern rows; Full 563; Gap 75).
+
 - - Pattern rows: chimney sweep booking, gutter cleaning booking, and
   carpet cleaning booking — completing roadmap actions 551, 552, and
   553. The chimney sweep row covers the postcode first, then the
