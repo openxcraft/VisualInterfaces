@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "sources": [
     {
       "title": "Design trends overview for 2026",
@@ -13697,6 +13697,214 @@
       "type": "guide",
       "accessed": "2026-12-02",
       "notes": "A tool library's own membership page: create an account, buy a membership online, sign waivers, confirm ID in person, monthly, individual, household and organisation plans, a one-week loan period renewable once where nobody is waiting, late fees, tool reservations, and hands-on help at pickup."
+    },
+    {
+      "title": "All about your eyes",
+      "url": "https://scrivens.com/opticians/",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "Book an eye test online, by phone, or in person by choosing a branch, date, and time; test typically around 30 minutes; £30, free publicly funded tests for those who qualify; adults every two years, under-16s and over-70s every year; test checks vision and overall eye health."
+    },
+    {
+      "title": "Eye Test & Prescription",
+      "url": "https://www.aceandtate.com/pt/faq/eye-test-and-prescription",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "Book online or in store; test usually about 20 minutes; free with a glasses purchase, otherwise £25 reimbursed as a gift code; change or cancel at least 24 hours in advance via confirmation email or account overview; arrive 5 minutes early, more than 5 minutes late may mean rescheduling; remove soft lenses 30 minutes before, hard lenses 24 hours before; bring current glasses; minimum ages by country."
+    },
+    {
+      "title": "Book an eye test",
+      "url": "https://www.specsavers.co.uk/eye-test",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "Online appointment scheduler: find the nearest store, choose a date and time slot, fill in details; standard test £25; adults every two years, children every year; free tests for under-18s in full-time education, over-60s, and some medical conditions; child's test bookable online, family appointment by phone."
+    },
+    {
+      "title": "Your Store Visit Explained",
+      "url": "https://www.specsavers.co.uk/eye-test/your-store-visit-explained",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "Three parts to an eye test: history and symptoms (general health, medications, past eye treatment, family eye conditions), the tests (letter chart, visual field, puff-of-air pressure test, autorefractor, digital retinal photography), then summary and advice; prescription copy given at the end; possible referral to a specialist; bring current glasses and contact lenses with case and solution; bring proof for funded tests."
+    },
+    {
+      "title": "Children's Eye Tests",
+      "url": "https://www.specsavers.co.uk/eye-test/childrens-eye-test",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "Children's eye test about 20 minutes, checks eye health as well as vision, parent stays throughout; eye drops may be used and can cause blurring for about 24 hours; publicly funded tests free for all children under 16 and under-19s in full-time education."
+    },
+    {
+      "title": "Advanced Eye Examinations & Tests In Essex",
+      "url": "https://www.tiptree-opticians.co.uk/eye-examinations",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "Examination takes 30-40 minutes; history and symptoms first (general health, medication, headaches, family eye conditions; bring glasses or contact lenses); adults every two years, children annually until 16; dilating drops can blur vision briefly and make eyes sensitive to light, so driving immediately afterwards is not recommended; referral to a doctor where a condition is identified."
+    },
+    {
+      "title": "Garage services: booking a car service or MOT online",
+      "url": "https://www.blackcircles.com/garage-services",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "A garage network's own booking page: enter the registration to find approved local garages, compare price, ratings, distance and availability, pick interim, full or major service, choose a date and time from the live calendar, pay securely at checkout with nothing extra to pay on the day, free cancellation of a servicing booking before the work is due to start, email confirmation with date, time and garage, and service durations by level."
+    },
+    {
+      "title": "Book a car service, MOT or brake repair with a garage or mobile mechanic",
+      "url": "https://www.theaa.com/car-care/book/start",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "A motoring organisation's own booking page: registration number and postcode first, choose a garage or a mobile mechanic, select a date, extra work can be selected later, fixed prices up front with approval sought before any further work, and a 12-month or 12,000-mile guarantee on parts and labour."
+    },
+    {
+      "title": "Car servicing: interim, full and major service with online booking",
+      "url": "https://wombourneserviceltd.com/servicing/",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "An independent garage's own servicing page: enter the registration for accurate pricing by make and model, choose a service, transparent pricing before the day, a fair quote first where the service finds further work, free courtesy cars subject to availability, collection and delivery, a waiting area, and a 12-month parts and labour warranty on all work."
+    },
+    {
+      "title": "Car service prices compared: interim, full and major service",
+      "url": "https://www.yourgarage.net/services",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "A garage-comparison platform's own services page: real quotes built against the car's manufacturer service schedule, registration used to suggest the right service from the interval and what was done last time, interim, full and major tiers with inclusions and durations, no upfront payment with payment to the garage directly, free cancellation, extra work quoted before it is carried out, collection and delivery, courtesy cars or while-you-wait servicing, and a service history stamp or printed and digital record of the work."
+    },
+    {
+      "title": "Official Heathrow Airport Parking",
+      "url": "https://www.heathrow.com/transport-and-directions/heathrow-parking",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "Official airport parking products by terminal — Terminal Parking, Park & Ride, Priority Park & Ride, Meet & Greet, Valet and Pod Parking — with online-only prices cheaper than drive-up, booking up to a year ahead, free amendment and cancellation up to two hours before the booked arrival time, and no electric-vehicle charging in any car park."
+    },
+    {
+      "title": "Parking FAQs | London Gatwick Airport",
+      "url": "https://www.gatwickairport.com/Airport_Parking",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "Airport parking frequently asked questions: ANPR barrier entry with no ticket for pre-booked stays, assistance button if a plate is not recognised after fifteen seconds, amendment and cancellation up to 24 hours before arrival, per-day overstay fees by parking type, booking up to a year ahead, and eight 22kW electric-vehicle charging points in the Short Stay car parks."
+    },
+    {
+      "title": "Locksmith services: emergency lockout, lock change and repair",
+      "url": "https://www.fantasticservices.com/putney-locksmith/",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "A home-services platform's own locksmith page: 24/7 lockouts, broken keys, faulty locks and lock changes with fixed prices by job, the price agreed before the locksmith sets off including the call-out, parts and locks quoted and agreed before fitting, a fee where the booking is cancelled after dispatch, a twelve-month guarantee on the work, and booking by phone or form with arrival commonly within 30 minutes."
+    },
+    {
+      "title": "House lockout help: locked out of home",
+      "url": "https://84locksmith.com/emergency-locksmith/house-lockout/",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "A locksmith's own lockout page: call with the address, the door and the lock, and whether anyone is inside; photo identification and proof of living at the address checked every time before the door is opened; opening by picking or bypass first with drilling as a last resort agreed beforehand; the lock tested afterwards with rekeying or a new key where needed; the price explained before the visit and payment after the work is done; booking online where it can wait."
+    },
+    {
+      "title": "Pest control services: how to book and manage a booking",
+      "url": "https://www.walthamforest.gov.uk/neighbourhoods/report-neighbourhood-problems/dogs-animals-and-pest-control/find-out-about-our-pest-control-services",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "A council pest control service's own page: booking online only, with booking for someone else from the same account; rescheduling online up to two days before; morning or afternoon appointment windows with someone in on the day; a fixed charge per pest with the visits covered, from one nest of wasps to three visits for mice and rats including bait removal; a pest identification service with photos where the pest is unknown; preparation and safety steps for children and pets."
+    },
+    {
+      "title": "Book a domestic pest control visit",
+      "url": "https://liverpool.gov.uk/environmental-problems/pest-control/book-a-domestic-pest-control-visit",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "A council pest control service's own booking page: rats and mice treated free of charge, ants and wasps charged per nest count with up to two visits; seasonal treatment from 1 July to 31 October paid for at booking; appointments grouped by area and released at noon the day before, bookable up to two weeks ahead; a visit window of 9am to 3.30pm with no fixed time; follow-up visits within a month where advised; change or cancel from the account with a refund deadline of noon on the last working day before."
+    },
+    {
+      "title": "Booking a window cleaner online",
+      "url": "https://teamgleam.co.uk/guides/book-window-cleaner-online",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "A window cleaning service's own booking guide: postcode first to check coverage, then address, property type, and a count of windows and glazed doors with each opening counted once; an instant quote with prices for four-weekly, eight-weekly, or one-off cleaning; conservatories quoted separately; the first clean date chosen by the person with priority dates commonly within a couple of days and the regular clean on the same weekday; card details taken to secure the booking with the charge only after the clean."
+    },
+    {
+      "title": "Window cleaning service: book in 60 seconds",
+      "url": "https://housekeep.com/tradespeople/window-cleaning/regions-local/london/wandsworth/",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-02",
+      "notes": "A home-services platform's own window cleaning page: an instant fixed price from the size of the home shown before booking; a day and time chosen by the person with cleaners commonly available from the next day; payment to secure the slot with a vetted cleaner matched to the job; outside windows including conservatories, skylights, patio doors, and upper floors, commonly cleaned with a water-fed pole and purified water; the cleaner brings all equipment and products; most homes take 1-3 hours."
+    },
+    {
+      "title": "gluestack Patterns: 100 app screens for React Native, SwiftUI, Compose and Flutter",
+      "url": "https://gluestack.io/patterns",
+      "category": "resources",
+      "type": "reference",
+      "accessed": "2026-12-03",
+      "notes": "Catalog of 100 complete mobile app screens, each delivered as a copy-paste prompt so a coding agent builds the finished screen with real layout, motion and both colour modes, in React Native, SwiftUI, Jetpack Compose, Flutter, Kotlin Multiplatform or React for mobile web; every screen lists the library components that can stand in for its parts; free screens are free to use and the rest need a paid plan; a plain-text index and a tool server let automated agents search and fetch the same prompts."
+    },
+    {
+      "title": "human-kit: headless, accessible UI components for Svelte 5",
+      "url": "https://ui.human-kit.com/",
+      "category": "resources",
+      "type": "reference",
+      "accessed": "2026-12-03",
+      "notes": "Headless, accessible component library for Svelte 5 under the MIT licence, free to use: components carry no styles and expose state through data attributes; the set covers form controls, pickers, menus, dialogs, tables, trees, lists and selection controls, with opt-in virtualisation for long lists and tables and a preview chart set with keyboard navigation and accessible names; current line 1.9.4 (December 2026)."
+    },
+    {
+      "title": "Book a chimney sweep online in 60 seconds",
+      "url": "https://chimneat.co.uk/",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-03",
+      "notes": "A chimney sweep service's own booking page: postcode first to check coverage, then the service with a fixed price, a morning or afternoon slot from live availability, and confirmation with no deposit; the fixed price is paid only after the sweep is complete; every sweep includes a smoke draw test and a same-day digital certificate, with an annual reminder and one-click rebooking."
+    },
+    {
+      "title": "Book a chimney service online",
+      "url": "https://firstratechimney.com/book",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-03",
+      "notes": "A chimney sweep service's own booking page: pick a service and leave a number, with the flat rate quoted first and confirmed before any work starts; same-week service with a no-mess guarantee, a visual inspection included with every sweep, and a walk-through before leaving."
+    },
+    {
+      "title": "Professional gutter cleaning",
+      "url": "https://www.lawnstarter.com/gutter-cleaning",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-03",
+      "notes": "A home-services platform's own gutter cleaning page: address first with the exact price shown, then a date with a 48-hour start for most customers; gutter cleaning is a manual quote, with the home and its gutters described and a professional quoting before the work is accepted; a redo-or-refund guarantee within five days."
+    },
+    {
+      "title": "Professional gutter cleaning to book online",
+      "url": "https://teamgleam.co.uk/services/gutter-cleaning",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-03",
+      "notes": "A window-and-gutter service's own gutter cleaning page: postcode and home details first, an instant quote guaranteed for the details given, then a date chosen online; vacuum cleaning from ground level with a camera, a clean-and-clear certificate on completion, and waste disposal included."
+    },
+    {
+      "title": "Schedule carpet cleaning online",
+      "url": "https://www.localprocleaner.com/schedule-online/?offer=3rooms109",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-03",
+      "notes": "A carpet cleaning service's own online booking page: postcode first to find the crew and its openings, then what needs cleaning with a room count, then a day and arrival time confirmed by text; nothing is charged online and no card is taken; the exact price is agreed in writing at the door before work starts and payment is taken at the end after the final walk-through."
+    },
+    {
+      "title": "Book a carpet cleaning appointment online",
+      "url": "https://beaconcarpetcare.com/",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-03",
+      "notes": "A carpet cleaning service's own booking page: pick a slot for a confirmation straight away and a reminder the day before; a walk-through and a price before any work starts, with the quote as the price and a free re-clean within seven days where the clean is not right."
     }
   ]
 }

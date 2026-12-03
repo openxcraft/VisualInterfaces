@@ -7,6 +7,167 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- - Pattern rows: locksmith booking, pest control booking, and window
+  cleaning booking — completing roadmap actions 548, 549, and 550. The
+  locksmith row covers the job first, then the address and the door,
+  the fastest arrival with its window stated, identification and proof
+  of residence checked before the door is opened, the gentlest opening
+  method first with drilling as a last resort agreed beforehand, the
+  price agreed before the locksmith sets off with the call-out
+  included, parts and locks quoted before fitting, payment timing
+  stated, a cancellation fee where one applies after dispatch, a
+  rekey where the keys are lost, the lock tested after the work, the
+  guarantee stated where offered, and a phone route beside the online
+  flow. The pest control row covers the pest first with an
+  identification step where the person is unsure, the price per pest
+  with the visits covered, free treatment where it applies, morning or
+  afternoon windows with someone in on the day, preparation steps at
+  booking, follow-up visits where advised within a month, and change
+  or cancel from the confirmation or the account with the refund
+  deadline stated before payment. The window cleaning row covers the
+  postcode first, then the address, property type, and window count
+  with each opening counted once, the instant fixed price with the
+  frequency beside it, the first date chosen by the person with the
+  regular clean on the same weekday, card details to secure the
+  booking with the charge timing stated plainly, the cleaning method
+  and the equipment brought, and the change-or-cancel route with its
+  notice rule. Roadmap: three new improvement actions added — 551
+  chimney sweep booking, 552 gutter cleaning booking, and 553 carpet
+  cleaning booking — each a genuine gap with its source position
+  stated. 6 new source records (1738 total).
+
+- - Component libraries: human-kit recorded — a headless, accessible
+  component set with no styles of its own, supplying semantics, keyboard
+  operation, focus control and floating-panel placement, and covering
+  form controls, pickers, menus, dialogs, tables, trees, lists and
+  selection controls, with opt-in virtualisation for long lists and
+  tables and a preview chart set with keyboard navigation and
+  accessible names; current line 1.9.4 (December 2026), under the MIT
+  licence, free to use. One new source record (1732 total).
+
+- - Component libraries: gluestack-ui and Patterns recorded — a universal
+  component library for native and web apps under the MIT licence, with
+  40+ copy-paste components, and a catalog of 100 complete mobile app
+  screens live since November 2026, each delivered as a copy-paste prompt
+  so a coding agent builds the finished screen with real layout, motion
+  and both colour modes; each screen lists the library components that can
+  stand in for its parts, free screens are free to use and the rest need a
+  paid plan. One new source record (1731 total).
+
+- - Pattern rows: eye test appointment booking, car service and repair
+  booking, and airport parking booking — completing roadmap actions
+  545, 546, and 547. The eye test row covers branch first, then date
+  and time, then the person's details, the test type stated plainly
+  with its duration and contents, the price shown before booking with
+  funded tests free for those who qualify, the test interval of every
+  two years for most adults and every year for children and older
+  adults with a prompt where the last test is overdue, health and
+  history questions at the start of the visit, glasses to bring and
+  contact-lens removal times, a warning where dilating drops may blur
+  vision, the prescription given at the end with the result explained
+  in plain words and a referral route where needed, and change or
+  cancel at least a day in advance from the confirmation with a phone
+  route beside the online flow. The car service row covers the
+  registration number first, the work chosen next with each service
+  level's cover stated, the garage chosen by place or postcode with
+  fixed price, distance, rating, and bookable dates side by side, the
+  fixed price and payment timing shown before booking with a written
+  quote agreed before any work where the price is an estimate, drop-
+  off, collection and delivery, a courtesy car, or waiting on site,
+  the service level suggested from the manufacturer's interval and the
+  last work where the service holds that record, approval before any
+  extra work found on inspection, a twelve-month warranty on parts and
+  labour, confirmation with a booking reference, and free change or
+  cancellation before the work is due to start. The airport parking
+  row covers entry and exit dates and times first, then terminal, then
+  parking type with the transfer time and whether the driver keeps the
+  keys shown beside each, the registration taken at booking for
+  number-plate entry with no ticket, arrival and collection
+  instructions in the confirmation with the barrier rule where stated,
+  the whole-stay price for each option before payment with advance
+  booking cheaper than the drive-up price and stays bookable up to a
+  year ahead, the amendment and cancellation deadline before payment,
+  the overstay charge per day, and a plain statement of whether
+  electric-vehicle charging is provided.
+
+- - Roadmap: three new improvement actions added — 548 locksmith
+  booking, 549 pest control booking, and 550 window cleaning booking —
+  each a genuine gap not previously named in the atlas, with its
+  source position stated. Action 548 rests on a home-services
+  platform's own locksmith page and a locksmith's own lockout page,
+  converging on the job first, the address and door, identification
+  and proof of residence before opening, the gentlest opening method
+  first with drilling as a last resort, the price agreed before
+  dispatch, and the guarantee stated where offered. Action 549 rests
+  on two council pest control services' own booking pages, converging
+  on the pest first, the price per pest with the visits covered,
+  payment at booking, morning or afternoon windows with someone in on
+  the day, preparation steps with the confirmation, and a stated
+  change-or-cancel route with a refund deadline. Action 550 rests on a
+  window cleaning service's own booking guide and a home-services
+  platform's own window cleaning page, converging on postcode and
+  window count first, an instant fixed price before booking, a
+  frequency of four-weekly, eight-weekly, or one-off, the first date
+  chosen by the person, and the charge timing stated at booking since
+  services differ. 6 new source records (1730 total).
+
+- - Pattern rows: kayak and paddleboard rental booking, fishing
+  licence purchase, and tool library borrowing — completing roadmap
+  actions 542, 543, and 544. The kayak row covers choosing the craft
+  first, a single kayak or a paddleboard, then the duration of one
+  hour, half day, or a multi-day pass, the price per craft and
+  duration shown before payment with the final price confirmed before
+  paying, safety gear included with a statement of what is not
+  provided, a waiver signed before access with the primary renter at
+  least 18, gear collected by access code from a locker or signed in
+  at the base, the return deadline and late-return charge with unused
+  time not refunded, confirmation on screen and by email with the
+  access code, locker number, and start time, a cancellation rule
+  beside the price with refund or credit at least 24 hours before the
+  start, and operator cancellation for adverse weather with a full
+  refund or alternative dates. The fishing licence row covers who
+  needs a licence and where it applies with the fine for fishing
+  without one, licence type first with the rod limit for each,
+  duration of 1 day, 8 days, or 12 months with the price shown before
+  payment, date of birth asked first so the junior or concession price
+  is worked out, buying for someone else up to 30 days before the
+  start date, delivery by email or text usually within an hour or by
+  post within 10 working days with the licence number kept visible, a
+  warning against unofficial sites that add a fee, replacement,
+  update, and extension routes, and a phone route beside the online
+  flow. The tool library row covers joining with an account created
+  online and completed in person with photo identification and proof
+  of address, and references where the library asks for them, a
+  membership with the price and any concession stated before joining,
+  borrowing from the whole collection with a catalogue showing
+  availability and reservations, a loan period of commonly one week
+  with renewal only where nobody is waiting, no per-tool fee for most
+  of the collection, identification confirmed at pickup with hands-on
+  instruction where the member is unsure, a waiver signed before
+  borrowing, return in the condition received minus normal wear and
+  tear with repair or replacement charged for damage or loss, and a
+  borrowing history with the due date and renewal route.
+
+- - Roadmap: three new improvement actions added — 545 eye test
+  appointment booking, 546 car service and repair booking, and 547
+  airport parking booking — each a genuine gap not previously named in
+  the atlas, with its source position stated. Action 545 rests on six
+  pages across four operators — opticians' own booking, eye-test, and
+  eye-examination pages — converging on booking by branch, date, and
+  time, price stated before booking, history and symptoms first, the
+  prescription given at the end, and the two-year adult and yearly
+  child test interval. Action 546 rests on a garage network's own
+  booking page, a motoring organisation's own booking page, an
+  independent garage's own servicing page, and a garage-comparison
+  platform's own services page, converging on registration first,
+  service type first, fixed price shown before booking, approval
+  before extra work, and free cancellation before the work starts.
+  Action 547 rests on two airport operators' own parking pages,
+  converging on entry and exit dates first, terminal and parking-type
+  choice, advance booking cheaper than drive-up, bookable up to a year
+  ahead, and stated amendment and cancellation deadlines. 12 new
+  source records (1724 total).
+
 - - Pattern rows: funeral arrangement booking and prescription
   glasses ordering — completing roadmap actions 539 and 540 — plus
   an extension to the medication refill request row completing
