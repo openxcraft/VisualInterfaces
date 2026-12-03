@@ -13905,6 +13905,14 @@
       "type": "guide",
       "accessed": "2026-12-03",
       "notes": "A carpet cleaning service's own booking page: pick a slot for a confirmation straight away and a reminder the day before; a walk-through and a price before any work starts, with the quote as the price and a free re-clean within seven days where the clean is not right."
+    },
+    {
+      "title": "Knowns UI changelog",
+      "url": "https://knowns-ui.com/changelog",
+      "category": "resources",
+      "type": "changelog",
+      "accessed": "2026-12-03",
+      "notes": "A React and Tailwind kit of components, blocks and templates for products built around automated agents, installed as source through the registry command: live agent views with approvals, cited answers and thinking states, chat, full app screens, marketing sections and animated backgrounds; the free tier is MIT-licensed with no account or key, and a paid Pro tier adds heavier agent views, richer layouts and adapters; current line 0.11.0 (2 December 2026), with 167 components, 257 blocks and 31 templates."
     }
   ]
 }

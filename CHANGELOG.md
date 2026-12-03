@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- - Component libraries: Knowns UI recorded — a copy-in component kit
+  for products built around automated agents, with live agent views,
+  chat, full app screens, marketing sections and animated backgrounds;
+  pieces install as source through the registry command and are owned in
+  the project, with the free tier under the MIT licence and a paid Pro
+  tier for heavier views and adapters. Current line 0.11.0 (December
+  2026), with 167 components, 257 blocks and 31 templates. One new
+  source record (1739 total).
+
 - - Pattern rows: locksmith booking, pest control booking, and window
   cleaning booking — completing roadmap actions 548, 549, and 550. The
   locksmith row covers the job first, then the address and the door,
