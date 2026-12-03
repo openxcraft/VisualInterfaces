@@ -7,6 +7,50 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- - Pattern rows: roof cleaning booking, tree surgery booking, and
+  septic tank emptying booking — completing roadmap actions 557, 558,
+  and 559. The roof cleaning row covers the roof size and storeys
+  first with the fixed price beside each, a preferred day, the price
+  confirmed with the assigned contractor, the method matched to the
+  roof material, moss, lichen, mould, and black streaks lifted with
+  debris cleared from the gutters, and a phone route beside the online
+  flow. The tree surgery row covers the job first with photos of the
+  tree and the access route, the postcode matched to local
+  specialists, the price known before booking, a protection check for
+  preserved trees, waste taken away, a weather rule, and a booking
+  change route. The septic tank emptying row covers the system first
+  with the postcode and tank size, the instant price shown before
+  booking, the fastest arrival for emergencies, the tanker size and
+  hose length stated at booking, a licensed carrier with a waste
+  transfer note issued on site, and a phone route beside the online
+  flow.
+  Roadmap: three new improvement actions added — 563 bathroom fitting
+  booking, 564 kitchen fitting booking, and 565 flat-pack furniture
+  assembly booking — each a genuine gap with its source position
+  stated. 2 new source records (1760 total; the other four source
+  pages for these rows were already recorded).
+  Coverage matrix updated (three rows to Full; three new Gap items;
+  555 pattern rows; Full 566; Gap 75).
+  Dedup pass: 14 open actions reconciled as implemented (287, 297,
+  327, 333, 413, 456, 457, 485, 548, 549, 550, 554, 555, 556); 18
+  duplicate actions merged into their carriers; 26 actions already
+  closed by supersession notes and 6 by the merged form; the carried
+  open list corrected (15 listed actions already marked implemented,
+  20 still-open actions missing). Open actions after this review: 109.
+  Research: no new component library clears the bar this cycle — the
+  December releases found are a single-vendor industrial component
+  library, a single-organisation internal design system, a screen
+  catalog for an already-recorded library, and an agent-native library
+  already published, all judged below the bar or already recorded; the
+  trend roundups repeat already-covered material or are 2027
+  forecasts, not observed outcomes. Held items unchanged: Firefox 162
+  stable 8 December (4 December per one secondary source, conflict
+  unresolved), Chrome 159 full stable 8 December, Grounded UI and the
+  Nigeria Web Design Standards launch 7 December, iOS 27.3 later in
+  December, WebMCP Brave 1.102.2 expected 5 January 2027, Chrome 160
+  stable 5 January 2027, Chrome 161 stable 19 January 2027.
+
+
 - - Pattern rows: boiler service booking, drain unblocking booking, and
   oven cleaning booking — completing roadmap actions 554, 555, and
   556. The boiler service row covers the postcode first, then the
