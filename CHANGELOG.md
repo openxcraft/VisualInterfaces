@@ -7,6 +7,48 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- - Pattern rows: chimney sweep booking, gutter cleaning booking, and
+  carpet cleaning booking — completing roadmap actions 551, 552, and
+  553. The chimney sweep row covers the postcode first, then the
+  service with the fixed price beside it, a morning or afternoon slot
+  from live availability, no deposit with payment only after the
+  sweep, the included inspection with a smoke draw test, a no-mess
+  guarantee with a walk-through before leaving, a digital certificate
+  where issued, an annual reminder with one-click rebooking where
+  offered, the sweep frequency with a prompt where the last sweep is
+  overdue, and a phone route beside the online flow. The gutter
+  cleaning row covers the postcode first, then the home and its
+  gutters described, the price route stated plainly with an instant
+  fixed quote where the service prices online and a manual quote
+  where it quotes by hand, a date from live availability with a
+  faster start where offered, every gutter run cleared with
+  downspouts flushed and tested and debris taken away, before-and-
+  after photos with a certificate where provided, the cleaning method
+  where it matters, card payment where taken online, and a
+  redo-or-refund guarantee where offered. The carpet cleaning row
+  covers the postcode first, then what needs cleaning with a room
+  count, a day and arrival time from real openings confirmed by text,
+  an estimator or starting prices where offered with the exact price
+  agreed in writing at the door, nothing charged online with payment
+  at the end after the final walk-through, a room walk-through with
+  plain words on which spots will disappear and which will only fade,
+  light furniture moved with heavy pieces cleaned around, rugs
+  cleaned on the floor, the drying time stated, a free re-clean
+  where offered, and move or cancel by call, text, or reply.
+  Roadmap: three new improvement actions added — 557 roof cleaning
+  booking, 558 tree surgery booking, and 559 septic tank emptying
+  booking — each a genuine gap with its source position stated. 6
+  new source records (1752 total). Coverage matrix updated (three
+  rows to Full; three new Gap items; 549 pattern rows; Full 560;
+  Gap 75).
+
+- - Libraries: Rift DS added to the component library index — an
+  open-source component set under the MIT licence, current line
+  1.38.0 (December 2026), with a three-tier token architecture, complete
+  theme presets, and machine-readable surfaces (a public endpoint
+  serving each component's props, per-component contracts as plain text
+  and JSON schema, tokens in the standard token format, and installable
+  agent skills). 1 new source record (1746 total).
 - - Roadmap: three new improvement actions added — 554 boiler service
   booking, 555 drain unblocking booking, and 556 oven cleaning
   booking — each a genuine gap not previously named in the atlas, with
