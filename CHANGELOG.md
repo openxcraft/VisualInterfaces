@@ -7,6 +7,31 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- - Roadmap: three new improvement actions added — 554 boiler service
+  booking, 555 drain unblocking booking, and 556 oven cleaning
+  booking — each a genuine gap not previously named in the atlas, with
+  its source position stated. Action 554 rests on a boiler service's
+  own annual service page and a second service's own gas boiler service
+  page, converging on the postcode first, a fixed price with no
+  call-out fee, a day from live availability with a short arrival
+  window, a full inspection with a flue gas test and a written report,
+  and a fault quoted in writing before any extra work. Action 555
+  rests on a drainage service's own drain unblocking page and a second
+  drainage service's own drain unblocking page, converging on what is
+  blocked first, a fixed price confirmed before work begins with no
+  call-out fee, same-day and emergency call-outs, and the cause checked
+  so the fix holds; the second page states different fixed prices in
+  different sections, so the action states the price as confirmed
+  before work begins rather than fixing one amount. Action 556 rests
+  on an oven cleaning service's own booking page and a second oven
+  cleaning service's own booking page, converging on the oven first
+  with a fixed price beside it, a day chosen at booking, nothing
+  charged at booking, the door glass cleaned on both sides, and the
+  price agreed before arrival. 6 new source records (1745 total);
+  coverage matrix updated (three new Gap items; Full 557; Gap 75). No
+  row was implemented in this run: the top improvement is a full
+  pattern row, so implementation is left to the deep cycle.
+
 - - Component libraries: Knowns UI recorded — a copy-in component kit
   for products built around automated agents, with live agent views,
   chat, full app screens, marketing sections and animated backgrounds;
