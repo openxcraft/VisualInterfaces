@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Pattern rows: solar panel cleaning booking, driveway cleaning
+  booking, and fence repair and installation booking — completing
+  roadmap actions 560, 561, and 562. Coverage matrix updated
+  (three rows to Full; 562 pattern rows; Full 572; Gap 72). Three
+  new improvement actions added — 572 home broadband installation
+  and router setup, 573 vehicle registration renewal and car tax
+  payment, and 574 smart garden and plant care — each a genuine gap
+  with its source position stated. 4 new source records (1780
+  total). Research: no new component library clears the bar this
+  cycle; the December releases found are single-organisation,
+  single-platform, or already-judged items, and trend roundups
+  repeat covered material. Held items unchanged (Firefox 162 /
+  Chrome 159 stable 8 December; Grounded UI and Nigeria Web Design
+  Standards launch 7 December; WordPress 7.2 and Drupal 12 due
+  7–9 December).
+
 - Roadmap: three new improvement actions added — 569 theory
   test booking, 570 bowling lane booking, and 571 hearing test
   appointment booking — each a genuine gap with its source
