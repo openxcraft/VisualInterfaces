@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Roadmap: three new improvement actions added — 569 theory
+  test booking, 570 bowling lane booking, and 571 hearing test
+  appointment booking — each a genuine gap with its source
+  position stated. 6 new source records (1776 total). Coverage
+  matrix updated (three new Gap items; 558 pattern rows; Full
+  569; Gap 75). No row implemented: the top improvement is a
+  full pattern row, left to the deep cycle.
+  Verification: the star-count claim in the Ambient agent office
+  section was checked against its recorded source and
+  confirmed — the two largest implementations held 10,503 and
+  7,601 stars, about 18,000 between them, measured 2 December
+  2026; no change needed.
+  Research: no new component library clears the bar this cycle
+  — the December releases found are a single-framework
+  component kit's menu release, a single-organisation internal
+  design system's icon release, a paid template pack's December
+  flows, an already-published agent-ready library's launch
+  coverage, and learning-platform and industrial release notes
+  already judged.
+
 - Ambient agent office section in trends/2026/agentic-ux.md: a
   supervision surface that shows each running agent as a figure in a
   shared scene, with the state — working, waiting for an answer, or
