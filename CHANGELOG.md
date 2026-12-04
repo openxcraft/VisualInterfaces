@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Pattern rows: golf tee time booking, driving lesson booking, and
+  theatre ticket booking — completing roadmap actions 498, 503, and
+  522 (actions 566, 567, and 568 merged into them as duplicates).
+  Coverage matrix updated (three rows to Full; 564 pattern rows; Full
+  575; Gap 69). Dedup: five duplicate open actions reconciled — 566
+  into 498, 567 into 522, 568 into 503, 572 into 288, 573 into 308;
+  carriers 288 and 308 updated with verified sources. Three new
+  improvement actions added — 575 Detail view extension, 576 Primary
+  navigation extension, and 577 Media viewer extension — each a
+  genuine gap with its source position stated. 5 new source records
+  (1785 total). Research: no new component library clears the bar this
+  cycle; the December releases found are single-organisation, single-
+  platform, or already-judged items, and trend roundups repeat covered
+  material. Held items unchanged (Firefox 162 / Chrome 159 stable 8
+  December; Grounded UI and Nigeria Web Design Standards launch 7
+  December; WordPress 7.2 and Drupal 12 due 7–9 December).
+
 - Pattern rows: solar panel cleaning booking, driveway cleaning
   booking, and fence repair and installation booking — completing
   roadmap actions 560, 561, and 562. Coverage matrix updated

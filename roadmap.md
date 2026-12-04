@@ -49,7 +49,7 @@ defined without an example; gap = named but not yet defined.
 | Platform | Web, mobile, tablet, kiosk, television, embedded, wearable, desktop | — | — |
 | Device input | Touch, pointer, keyboard, voice, gesture-only, remote | — | — |
 | Interface type | Web app, mobile app, kiosk, conversational, embedded, spatial, automotive, game | — | — |
-| Page pattern | Dashboard, mobile navigation, data table, checkout variants, onboarding, comparison, permission request, search results, command palette, notification escalation, offline-first sync, sync-conflict resolution, file upload, chat and messaging, map comparison, list navigation, machine-composed content disclosure, agent checkpoint, voice hybrid flows, stepper, landing, authentication, settings, commerce, consent, notification digest, personalized-content disclosure, calendar and scheduling, keyboard shortcut reference, undo and trash recovery, session-expiry warning, data export, account deletion, in-product help, share link, second-factor sign-in, saved-item collection, bulk action, rating and review submission, payment failure recovery, content reporting and blocking, language and locale selection, scheduled action, breadcrumb navigation, annotation and comment thread, theme selection, profile and account menu, recently viewed, invitation response, modal dialog, guest checkout, time-zone picker, accessibility preferences, long-document navigation, in-app update prompt, pull-to-refresh, scrolling tab bar, system share sheet, find-in-page, collaborative editing presence, draft autosave and recovery, saved-filter view, toast feedback, list reorder, date-range picker, accordion disclosure, carousel, passkey sign-in, low-bandwidth mode, what's-new announcement, version history and restore, external-link departure, described media, saved-cart recovery, colour picker, guest-to-account conversion, sensitive-content preview, order tracking, order cancellation, time picker, verification-code entry, background-task progress, automated-to-human support handoff, subscription plan change, promo-code entry, master-detail, threaded message reply, gift option, saved address selection, delivery slot picker, product variant selection, home-screen widget, deep-link landing, progressive disclosure, return and exchange request, back-in-stock alert request, contact picker, primary navigation, bypass link, search, filtering and sorting, data table density, inline editing, bulk selection, data visualisation, guided tour, setup checklist, inline assistant actions, form flow, character count, wizard, detail view, notification list, notification preferences, Email list unsubscribe, activity feed, confirmation, sensitive-action re-confirmation, install prompt, offline download, multi-device handoff, paywall and upgrade prompt, subscription cancellation, restore purchases, account switcher, in-product feedback and problem report, account recovery, consent choice, granular consent, media viewer, code scanner, simplified view, location selection, voice message, message reaction, pinned message, message edit and delete, swipe-to-reveal actions, poll, conversation branching, sticky section headers, appointment management, review prompt, rating distribution summary, limited-time offer countdown, age verification gate, suggestion review, image gallery viewer, reading progress indicator, print-friendly view, text-selection action menu, picture-in-picture, reorder past order, live broadcast chat overlay, kanban board, gift card and stored-credit redemption, address entry, delivery instructions, saved payment method selection, split payment, media chapters, waitlist, loyalty rewards, link preview, live activity, billing overview, usage allowance, password strength meter, emoji picker, seat selection, selecting an option from a list, home control map, follow, payment instalment plan, subscribe-and-save purchase option, pickup point selection, expandable table row, pass and ticket display, shared cart, stored payment method expiry warning, workspace switcher, undo send, view switcher, tree view, timeline view, quote reply, product configurator, referral invitation, live captions, route planning, pass or ticket transfer, document signing, transcript editing, meeting and event creation, shared resource booking, backup payment method, household member management, checkout price-change confirmation, split shipment display, price-drop alert, guest order lookup, signed-in device management, service status notice, order substitution choice, commercial content disclosure, Trial-end reminder, Subscription pause, Data import, In-app survey, Document scanner, Delivery address validation, Shared expense splitting, In-store availability check, Guided route navigation, Saved search alert, Magic link sign-in, Preorder purchase, Tip selection, Live call controls, Device pairing, Hands-busy step guidance, Guardian approval request, Live poll, Delivery photo proof, Warranty claim, Overflow menu, Translated content, scheduled message send, saved reply, order receipt, subscription billing-date change, card freeze, travel disruption rebooking, size guide and fit recommendation, shared item access, app lock, transaction dispute, habit streak, contactless payment confirmation, profile photo upload and crop, playback queue, security incident notice, file preview, search history, download manager, voice message transcript, product recall notice, account merge, loyalty points expiry warning, QR sign-in, high-demand queue, group checkout, gift receipt, store pickup, reduced-motion preference, archive conversation, in-conversation message search, expiring payment method replacement, dual approval, stored payment method label, conversation export, appointment reminder, shoppable video, appointment check-in, travel check-in, stored payment method removal, aggregate rating display, recurring appointment series, travel document checklist, travel itinerary view, bill explanation, appointment late-cancellation and no-show policy, emergency assistance request, shared trip itinerary, ride booking, bottom sheet choice, trigger-character suggestion menu, booking deposit, appointment standby list, medication reminder, verified account badge, virtual background in video calls, world clock, expense claim submission, read receipt, typing indicator, video-call waiting room, focus mode schedule, sticker and GIF picker, product questions and answers, shared whiteboard, raise hand in video calls, screen sharing in video calls, disappearing messages, call recording notice, incoming call, missed call, scan-to-pay, launch screen, call waiting, outgoing call, agent-placed call, call quality and reconnection, in-app browser, visual voicemail, safety check-in, breakout rooms in video calls, call transfer, conference call, suspected spam call warning, digital identity wallet presentation, call screening, reading view, add people to a live call, call history, transaction history, deceptive design patterns, accessibility labels on a store listing, PIN entry, cookie consent banner, parking session payment, screenshot markup, group chat administration, call forwarding, voicemail greeting, hotel booking, electric vehicle charging session, smart home dashboard, sleep and rest data, telehealth video consultation, museum audio guide, QR code payment at a till, crowdfunding campaign page, shared bike and scooter rental, digital car key sharing, parcel locker pickup, mobile plan setup (eSIM), voice dictation input, guest mode, live auction bidding, Back to top, Saved collection sharing, Identity verification onboarding, Broadcast emergency alert, Lightweight app entry, Receipt capture, Gated feature entry, Subscription gifting, Neuro-inclusive design, Live location sharing, Read-along narration, Group scheduling poll, Page not found, Order editing after placement, Human verification challenge, Gift card purchase, Message forwarding, Conversation catch-up summary, Conversation mute, Pinned conversation, Group conversation participant management, Sleep timer, System-mediated snippet, Return label and drop-off, Recording consent, Turn-by-turn guidance, Shared shopping list, Shared subscription plan, Donation at checkout, Checkout upsell and cross-sell offer, Shared presentation control, Paired handover record, Message translation, Converted price display, Fare-capped transit payment, Automation routine builder, Price history display, Delivery reschedule, Loyalty tier progress, Recipe serving scaling, Supervised usage limits, Appointment preparation checklist, Deposit refund status, Medication refill request, Recurring payment setup, Transit card top-up, In-flight entertainment, Hotel self check-in, Tenant portal, QR table ordering, Screen time dashboard, Health record sharing, E-reader and reading app, Ballot, Flight disruption compensation claim, Flight search and booking, Keyless shared-car pickup, Self-checkout grocery kiosk, School parent portal, Live translated captions, Real-time departure board, Care decision card, Recurring donation, Indoor wayfinding, Hotel room controls, University course registration, Veterinary appointment booking, Rental property viewing and tenancy application, Insurance claim submission, Tax filing and self-assessment, Temporary home access code, Car rental and car sharing booking, Cooking mode, Government document application, Mortgage application, Smartwatch fall detection and emergency SOS, Virtual try-on, Pension dashboard, Visa application, Parking fine payment and appeal, Phone voice menu, Mobile cheque deposit, Home energy usage dashboard, Benefits claim application, Blood donation appointment booking, Virtual court hearing, Remote online notarization, Proctored exam, Restaurant online ordering, Restaurant table reservation, Virtual museum tour, Job application portal, Waste collection schedule and missed bin reporting, Smart TV programme guide, Vaccination appointment booking and digital certificate, Contact a GP surgery online, Live-viewing app, Passport renewal, Meal planning, Online course lesson player and progress, Online voter registration and mail-in ballot tracking, Jury duty summons response, Smartwatch workout tracking, Personal budgeting dashboard, Board game app interface, Language learning lesson, Digital wallet add-card and tap-to-pay setup, Music streaming playlist and queue, Banking fraud alert, Digital health record patient portal, Podcast app playback interface, Audiobook library app, Student accommodation booking, Train ticket booking, Public transport ticket purchase, Mental health journaling and mood tracking, Period and fertility tracking, Airport lounge access, Smart thermostat heating schedule, Shared family calendar, Peer-to-peer marketplace selling, Self-service food ordering kiosk, Personalised news feed, Kids' launcher / curated home screen, Real estate property search, Smart lock guest access, Carpool coordination, Phone-side fitness workout logging, Digital loyalty card wallet pass, Online therapy booking, Museum timed-entry ticket booking, Age assurance flow, Appliance remote control, Civic issue reporting, Freelancer invoicing, Stock trading and investing, Food delivery courier/driver app, Grocery price comparison, Public transport season ticket purchase, Peer-to-peer payment, Smart-display voice screen, Hotel room service ordering, Concert and festival ticket booking, Appliance and device repair booking, ATM interface, Mobile banking app, Energy tariff comparison and switching, Digital parking permit application, Parcel sending and courier booking, Video streaming player interface, School admissions application portal, Childcare booking, Gym and fitness class booking, Public library borrowing, Laundry pickup and delivery, Dating app profile and matching, Hot-desk and co-working booking, Drive-through and curbside pickup, Government citizen services portal, Weather app interface, Smart home security camera, Theme park virtual queue reservation, Road toll and congestion charge payment, Agent-described interface, Cinema ticket booking, Driving licence renewal, Ferry booking, Student loan application, Travel insurance purchase, Food rescue and surplus food pickup, Multiplayer game lobby and matchmaking, Agent run controls, Recommendation feedback (two-intent dismissal), Note-taking app, Job search discovery, Smartwatch sensitive-notification reveal, Connected-device prompt, Cross-border transfer cost disclosure, Timed cart-hold, Meditation and mindfulness app, Restaurant waitlist management, Home cleaning service booking, Driving test booking, Pet grooming appointment booking, Tradesperson and plumber booking, Ski pass purchase, Online tutoring session booking, Luggage storage booking, Escape room booking, Pet sitting and dog walking booking, Tennis and padel court booking, Self-storage unit rental booking, Campervan rental booking, Yacht and boat charter booking, Wedding venue booking, Music lesson booking, Dental appointment booking, Cooking class booking, Dance class booking, Ski lesson booking, Salon and spa appointment booking, Cruise booking, Meal kit delivery subscription, Vacation rental booking, Airport transfer booking, Dog training class booking, Funeral arrangement booking, Prescription glasses ordering, Kayak and paddleboard rental booking, Fishing licence purchase, Tool library borrowing, Eye test appointment booking, Car service and repair booking, Airport parking booking, Locksmith booking, Pest control booking, Window cleaning booking, Chimney sweep booking, Gutter cleaning booking, Carpet cleaning booking, Boiler service booking, Drain unblocking booking, Oven cleaning booking, Roof cleaning booking, Tree surgery booking, Septic tank emptying booking, Bathroom fitting booking, Kitchen fitting booking, Flat-pack furniture assembly booking, Solar panel cleaning booking, Driveway cleaning booking, Fence repair and installation booking | — | University admissions application, Wedding registry and gift list, Home broadband installation and router setup, Online will creation, University student portal dashboard, Airport self-service bag drop, Online prize draw and raffle entry, Streaming household viewer profiles, Pet adoption application, Lost property reporting, Video doorbell visitor interface, Community sports league team registration, Vehicle registration renewal and car tax payment, Wedding planning app, School lunch ordering, Home solar energy monitoring, Council tax payment and discount application, Volunteer shift signup, Neighbourhood noticeboard, Digital business card sharing, Home EV charger scheduling, Smart fridge and food inventory, Smart baby monitor, Smart garden and plant care, Conversational companion safeguards for minors, Spending controls for minors, Car wash booking and membership, Fantasy sports app, House moving and removals booking, Baby feeding and sleep tracking, Children's pocket money and allowance, Wedding invitation RSVP, Water utility bill payment, Pregnancy tracking, School homework assignment tracking, Service-provider booking intake, Multi-role availability, Book on behalf, Volunteer shift cover and substitute request, Cruise embarkation and onboard check-in, Sensitive lifecycle change in a health tracker, Guardian falling-behind alert, Bounded neighbourhood noticeboard, Recipient-side agent action, Free-agent pool placement, Multi-pet appointment booking, Cloud device recovery, Energy supplier account, Car insurance quote and purchase, Home care coordinator rostering, Connected-device action offer, Birth registration and birth certificate, Divorce application, Pet insurance claim, Golf tee time booking, National park pass purchase, Driving lesson booking, Theatre ticket booking, Campsite pitch booking, Swimming lesson booking, MOT test booking, Aquarium ticket booking, Physiotherapy appointment booking, Zoo ticket booking, Tattoo appointment booking, Horse riding lesson booking, Fuel payment at the pump, Driverless ride booking, Digital legacy and memorialised account, Theory test booking, Bowling lane booking, Hearing test appointment booking |
+| Page pattern | Dashboard, mobile navigation, data table, checkout variants, onboarding, comparison, permission request, search results, command palette, notification escalation, offline-first sync, sync-conflict resolution, file upload, chat and messaging, map comparison, list navigation, machine-composed content disclosure, agent checkpoint, voice hybrid flows, stepper, landing, authentication, settings, commerce, consent, notification digest, personalized-content disclosure, calendar and scheduling, keyboard shortcut reference, undo and trash recovery, session-expiry warning, data export, account deletion, in-product help, share link, second-factor sign-in, saved-item collection, bulk action, rating and review submission, payment failure recovery, content reporting and blocking, language and locale selection, scheduled action, breadcrumb navigation, annotation and comment thread, theme selection, profile and account menu, recently viewed, invitation response, modal dialog, guest checkout, time-zone picker, accessibility preferences, long-document navigation, in-app update prompt, pull-to-refresh, scrolling tab bar, system share sheet, find-in-page, collaborative editing presence, draft autosave and recovery, saved-filter view, toast feedback, list reorder, date-range picker, accordion disclosure, carousel, passkey sign-in, low-bandwidth mode, what's-new announcement, version history and restore, external-link departure, described media, saved-cart recovery, colour picker, guest-to-account conversion, sensitive-content preview, order tracking, order cancellation, time picker, verification-code entry, background-task progress, automated-to-human support handoff, subscription plan change, promo-code entry, master-detail, threaded message reply, gift option, saved address selection, delivery slot picker, product variant selection, home-screen widget, deep-link landing, progressive disclosure, return and exchange request, back-in-stock alert request, contact picker, primary navigation, bypass link, search, filtering and sorting, data table density, inline editing, bulk selection, data visualisation, guided tour, setup checklist, inline assistant actions, form flow, character count, wizard, detail view, notification list, notification preferences, Email list unsubscribe, activity feed, confirmation, sensitive-action re-confirmation, install prompt, offline download, multi-device handoff, paywall and upgrade prompt, subscription cancellation, restore purchases, account switcher, in-product feedback and problem report, account recovery, consent choice, granular consent, media viewer, code scanner, simplified view, location selection, voice message, message reaction, pinned message, message edit and delete, swipe-to-reveal actions, poll, conversation branching, sticky section headers, appointment management, review prompt, rating distribution summary, limited-time offer countdown, age verification gate, suggestion review, image gallery viewer, reading progress indicator, print-friendly view, text-selection action menu, picture-in-picture, reorder past order, live broadcast chat overlay, kanban board, gift card and stored-credit redemption, address entry, delivery instructions, saved payment method selection, split payment, media chapters, waitlist, loyalty rewards, link preview, live activity, billing overview, usage allowance, password strength meter, emoji picker, seat selection, selecting an option from a list, home control map, follow, payment instalment plan, subscribe-and-save purchase option, pickup point selection, expandable table row, pass and ticket display, shared cart, stored payment method expiry warning, workspace switcher, undo send, view switcher, tree view, timeline view, quote reply, product configurator, referral invitation, live captions, route planning, pass or ticket transfer, document signing, transcript editing, meeting and event creation, shared resource booking, backup payment method, household member management, checkout price-change confirmation, split shipment display, price-drop alert, guest order lookup, signed-in device management, service status notice, order substitution choice, commercial content disclosure, Trial-end reminder, Subscription pause, Data import, In-app survey, Document scanner, Delivery address validation, Shared expense splitting, In-store availability check, Guided route navigation, Saved search alert, Magic link sign-in, Preorder purchase, Tip selection, Live call controls, Device pairing, Hands-busy step guidance, Guardian approval request, Live poll, Delivery photo proof, Warranty claim, Overflow menu, Translated content, scheduled message send, saved reply, order receipt, subscription billing-date change, card freeze, travel disruption rebooking, size guide and fit recommendation, shared item access, app lock, transaction dispute, habit streak, contactless payment confirmation, profile photo upload and crop, playback queue, security incident notice, file preview, search history, download manager, voice message transcript, product recall notice, account merge, loyalty points expiry warning, QR sign-in, high-demand queue, group checkout, gift receipt, store pickup, reduced-motion preference, archive conversation, in-conversation message search, expiring payment method replacement, dual approval, stored payment method label, conversation export, appointment reminder, shoppable video, appointment check-in, travel check-in, stored payment method removal, aggregate rating display, recurring appointment series, travel document checklist, travel itinerary view, bill explanation, appointment late-cancellation and no-show policy, emergency assistance request, shared trip itinerary, ride booking, bottom sheet choice, trigger-character suggestion menu, booking deposit, appointment standby list, medication reminder, verified account badge, virtual background in video calls, world clock, expense claim submission, read receipt, typing indicator, video-call waiting room, focus mode schedule, sticker and GIF picker, product questions and answers, shared whiteboard, raise hand in video calls, screen sharing in video calls, disappearing messages, call recording notice, incoming call, missed call, scan-to-pay, launch screen, call waiting, outgoing call, agent-placed call, call quality and reconnection, in-app browser, visual voicemail, safety check-in, breakout rooms in video calls, call transfer, conference call, suspected spam call warning, digital identity wallet presentation, call screening, reading view, add people to a live call, call history, transaction history, deceptive design patterns, accessibility labels on a store listing, PIN entry, cookie consent banner, parking session payment, screenshot markup, group chat administration, call forwarding, voicemail greeting, hotel booking, electric vehicle charging session, smart home dashboard, sleep and rest data, telehealth video consultation, museum audio guide, QR code payment at a till, crowdfunding campaign page, shared bike and scooter rental, digital car key sharing, parcel locker pickup, mobile plan setup (eSIM), voice dictation input, guest mode, live auction bidding, Back to top, Saved collection sharing, Identity verification onboarding, Broadcast emergency alert, Lightweight app entry, Receipt capture, Gated feature entry, Subscription gifting, Neuro-inclusive design, Live location sharing, Read-along narration, Group scheduling poll, Page not found, Order editing after placement, Human verification challenge, Gift card purchase, Message forwarding, Conversation catch-up summary, Conversation mute, Pinned conversation, Group conversation participant management, Sleep timer, System-mediated snippet, Return label and drop-off, Recording consent, Turn-by-turn guidance, Shared shopping list, Shared subscription plan, Donation at checkout, Checkout upsell and cross-sell offer, Shared presentation control, Paired handover record, Message translation, Converted price display, Fare-capped transit payment, Automation routine builder, Price history display, Delivery reschedule, Loyalty tier progress, Recipe serving scaling, Supervised usage limits, Appointment preparation checklist, Deposit refund status, Medication refill request, Recurring payment setup, Transit card top-up, In-flight entertainment, Hotel self check-in, Tenant portal, QR table ordering, Screen time dashboard, Health record sharing, E-reader and reading app, Ballot, Flight disruption compensation claim, Flight search and booking, Keyless shared-car pickup, Self-checkout grocery kiosk, School parent portal, Live translated captions, Real-time departure board, Care decision card, Recurring donation, Indoor wayfinding, Hotel room controls, University course registration, Veterinary appointment booking, Rental property viewing and tenancy application, Insurance claim submission, Tax filing and self-assessment, Temporary home access code, Car rental and car sharing booking, Cooking mode, Government document application, Mortgage application, Smartwatch fall detection and emergency SOS, Virtual try-on, Pension dashboard, Visa application, Parking fine payment and appeal, Phone voice menu, Mobile cheque deposit, Home energy usage dashboard, Benefits claim application, Blood donation appointment booking, Virtual court hearing, Remote online notarization, Proctored exam, Restaurant online ordering, Restaurant table reservation, Virtual museum tour, Job application portal, Waste collection schedule and missed bin reporting, Smart TV programme guide, Vaccination appointment booking and digital certificate, Contact a GP surgery online, Live-viewing app, Passport renewal, Meal planning, Online course lesson player and progress, Online voter registration and mail-in ballot tracking, Jury duty summons response, Smartwatch workout tracking, Personal budgeting dashboard, Board game app interface, Language learning lesson, Digital wallet add-card and tap-to-pay setup, Music streaming playlist and queue, Banking fraud alert, Digital health record patient portal, Podcast app playback interface, Audiobook library app, Student accommodation booking, Train ticket booking, Public transport ticket purchase, Mental health journaling and mood tracking, Period and fertility tracking, Airport lounge access, Smart thermostat heating schedule, Shared family calendar, Peer-to-peer marketplace selling, Self-service food ordering kiosk, Personalised news feed, Kids' launcher / curated home screen, Real estate property search, Smart lock guest access, Carpool coordination, Phone-side fitness workout logging, Digital loyalty card wallet pass, Online therapy booking, Museum timed-entry ticket booking, Age assurance flow, Appliance remote control, Civic issue reporting, Freelancer invoicing, Stock trading and investing, Food delivery courier/driver app, Grocery price comparison, Public transport season ticket purchase, Peer-to-peer payment, Smart-display voice screen, Hotel room service ordering, Concert and festival ticket booking, Appliance and device repair booking, ATM interface, Mobile banking app, Energy tariff comparison and switching, Digital parking permit application, Parcel sending and courier booking, Video streaming player interface, School admissions application portal, Childcare booking, Gym and fitness class booking, Public library borrowing, Laundry pickup and delivery, Dating app profile and matching, Hot-desk and co-working booking, Drive-through and curbside pickup, Government citizen services portal, Weather app interface, Smart home security camera, Theme park virtual queue reservation, Road toll and congestion charge payment, Agent-described interface, Cinema ticket booking, Driving licence renewal, Ferry booking, Student loan application, Travel insurance purchase, Food rescue and surplus food pickup, Multiplayer game lobby and matchmaking, Agent run controls, Recommendation feedback (two-intent dismissal), Note-taking app, Job search discovery, Smartwatch sensitive-notification reveal, Connected-device prompt, Cross-border transfer cost disclosure, Timed cart-hold, Meditation and mindfulness app, Restaurant waitlist management, Home cleaning service booking, Driving test booking, Pet grooming appointment booking, Tradesperson and plumber booking, Ski pass purchase, Online tutoring session booking, Luggage storage booking, Escape room booking, Pet sitting and dog walking booking, Tennis and padel court booking, Self-storage unit rental booking, Campervan rental booking, Yacht and boat charter booking, Wedding venue booking, Music lesson booking, Dental appointment booking, Cooking class booking, Dance class booking, Ski lesson booking, Salon and spa appointment booking, Cruise booking, Meal kit delivery subscription, Vacation rental booking, Airport transfer booking, Dog training class booking, Funeral arrangement booking, Prescription glasses ordering, Kayak and paddleboard rental booking, Fishing licence purchase, Tool library borrowing, Eye test appointment booking, Car service and repair booking, Airport parking booking, Locksmith booking, Pest control booking, Window cleaning booking, Chimney sweep booking, Gutter cleaning booking, Carpet cleaning booking, Boiler service booking, Drain unblocking booking, Oven cleaning booking, Roof cleaning booking, Tree surgery booking, Septic tank emptying booking, Bathroom fitting booking, Kitchen fitting booking, Flat-pack furniture assembly booking, Solar panel cleaning booking, Driveway cleaning booking, Fence repair and installation booking, Golf tee time booking, Driving lesson booking, Theatre ticket booking | — | University admissions application, Wedding registry and gift list, Home broadband installation and router setup, Online will creation, University student portal dashboard, Airport self-service bag drop, Online prize draw and raffle entry, Streaming household viewer profiles, Pet adoption application, Lost property reporting, Video doorbell visitor interface, Community sports league team registration, Vehicle registration renewal and car tax payment, Wedding planning app, School lunch ordering, Home solar energy monitoring, Council tax payment and discount application, Volunteer shift signup, Neighbourhood noticeboard, Digital business card sharing, Home EV charger scheduling, Smart fridge and food inventory, Smart baby monitor, Smart garden and plant care, Conversational companion safeguards for minors, Spending controls for minors, Car wash booking and membership, Fantasy sports app, House moving and removals booking, Baby feeding and sleep tracking, Children's pocket money and allowance, Wedding invitation RSVP, Water utility bill payment, Pregnancy tracking, School homework assignment tracking, Service-provider booking intake, Multi-role availability, Book on behalf, Volunteer shift cover and substitute request, Cruise embarkation and onboard check-in, Sensitive lifecycle change in a health tracker, Guardian falling-behind alert, Bounded neighbourhood noticeboard, Recipient-side agent action, Free-agent pool placement, Multi-pet appointment booking, Cloud device recovery, Energy supplier account, Car insurance quote and purchase, Home care coordinator rostering, Connected-device action offer, Birth registration and birth certificate, Divorce application, Pet insurance claim, National park pass purchase, Campsite pitch booking, Swimming lesson booking, MOT test booking, Aquarium ticket booking, Physiotherapy appointment booking, Zoo ticket booking, Tattoo appointment booking, Horse riding lesson booking, Fuel payment at the pump, Driverless ride booking, Digital legacy and memorialised account, Theory test booking, Bowling lane booking, Hearing test appointment booking |
 | State | All seven in catalog; offline, read-only, permission-denied; loading variants; error-state groups | — | — |
 | Worked examples | Dashboard, mobile navigation, onboarding, watch, kiosk, television, desktop, checkout, authentication, settings, tablet, landing, automotive — each demonstrating the rules it documents with all seven states | — | — |
 | Localization | Right-to-left mirroring rules, what-not-to-mirror list, logical properties, text-expansion budgets, locale-aware date/number/currency formatting and sorting, mixed-direction text | — | — |
@@ -2556,31 +2556,29 @@ defined without an example; gap = named but not yet defined.
    new device rather than controlling the home. Done when the
    row passes all quality gates. (Implemented this run.)
 
-498. Add a golf tee time booking pattern row to
-   `catalog/patterns.md`: state the booking window up front —
-   commonly seven to fourteen days ahead for public courses,
-   thirty to ninety days at resorts, longer for members and
-   hotel guests — with times in eight- to ten-minute slots for
-   up to four players; larger groups book by phone as
-   back-to-back times rather than through the standard form;
-   keep one live sheet across online, phone, and counter
-   channels, so a time sold in one channel cannot be sold again
-   in another; take a card to guarantee the booking, with any
-   fee stated before payment; confirm by message at once, and
-   allow online change and cancellation inside a stated window,
-   reopening the slot for someone else; hold a missed time for
-   a few minutes past the start, then release it to standby
-   players; and show green fees and cart fees before payment —
-   distinct from the appointment management row, which manages
-   bookings already made, and from the hotel booking row, which
-   books a stay rather than a start time. Sources are a booking
-   guide, a step-by-step booking guide, a tee-sheet software
-   operator guide, and a course booking guide converging on
-   release windows, four-player slots, one live sheet across
-   channels, and short holds past the start time; the operator
-   guide clears the platform-source requirement, so the row is
-   ready to be written. Done when the row passes all quality
-   gates.
+498. 498. Add a golf tee time booking pattern row to
+   `catalog/patterns.md`: state the booking window up front — commonly
+   seven to fourteen days ahead for public courses, thirty to ninety
+   days at resorts, longer for members and hotel guests — with times
+   in eight- to ten-minute slots for up to four players; larger groups
+   book by phone as back-to-back times rather than through the
+   standard form; keep one live sheet across online, phone, and
+   counter channels, so a time sold in one channel cannot be sold
+   again in another; take a card to guarantee the booking, with any
+   fee stated before payment; confirm by message at once, and allow
+   online change and cancellation inside a stated window, reopening
+   the slot for someone else; hold a missed time for a few minutes
+   past the start, then release it to standby players; and show green
+   fees and cart fees before payment — distinct from the appointment
+   management row, which manages bookings already made, and from the
+   hotel booking row, which books a stay rather than a start time.
+   Sources are a booking guide, a step-by-step booking guide, a tee-
+   sheet software operator guide, and a course booking guide
+   converging on release windows, four-player slots, one live sheet
+   across channels, and short holds past the start time; the operator
+   guide clears the platform-source requirement, so the row is ready
+   to be written. Done when the row passes all quality gates.
+   (Implemented this run.)
 
 499. Add a national park pass purchase pattern row to
    `catalog/patterns.md`: offer the digital pass bought online
@@ -2704,34 +2702,31 @@ defined without an example; gap = named but not yet defined.
    requirement, so the row is ready to be written. Done when the
    row passes all quality gates. (Implemented this run.)
 
-503. Add a driving lesson booking pattern row to
-   `catalog/patterns.md`: let the person choose an instructor
-   and a car — manual or automatic — with the instructor's own
-   availability shown, and keep test days blocked so no lesson
-   can be booked on them; offer one-hour or two-hour lessons
-   and block bookings paid ahead, with the unused hours
-   refunded at the pay-as-you-go rate less an administration
-   charge where a block is cancelled part-way; state the
-   pick-up point, the lesson length, and the price before
-   booking; cancel or reschedule free of charge up to a stated
-   notice period, commonly twenty-four to forty-eight hours,
-   with a full charge inside it and a short wait for late
-   arrival, commonly ten minutes; offer a test-day package with
-   a warm-up lesson and use of the instructor's dual-control
-   car, and a car-only hire option at the test centre; and
-   require a valid provisional licence before the first lesson
-   — distinct from the driving test booking row, which books the
-   test itself rather than the lessons, from the driving licence
-   renewal row, which renews a licence rather than teaching,
-   and from the appointment management row, which manages
-   bookings already made. Sources are a driving school's terms,
-   a driving school's booking questions, a booking guide for
-   driving schools, and an intensive-course terms document
-   converging on instructor and car choice, block bookings,
-   twenty-four to forty-eight hour cancellation windows, and
-   test-day car hire; the school terms clear the
-   platform-source requirement, so the row is ready to be
-   written. Done when the row passes all quality gates.
+503. 503. Add a driving lesson booking pattern row to
+   `catalog/patterns.md`: let the person choose an instructor and a
+   car — manual or automatic — with the instructor's own availability
+   shown, and keep test days blocked so no lesson can be booked on
+   them; offer one-hour or two-hour lessons and block bookings paid
+   ahead, with the unused hours refunded at the pay-as-you-go rate
+   less an administration charge where a block is cancelled part-way;
+   state the pick-up point, the lesson length, and the price before
+   booking; cancel or reschedule free of charge up to a stated notice
+   period, commonly twenty-four to forty-eight hours, with a full
+   charge inside it and a short wait for late arrival, commonly ten
+   minutes; offer a test-day package with a warm-up lesson and use of
+   the instructor's dual-control car, and a car-only hire option at
+   the test centre; and require a valid provisional licence before the
+   first lesson — distinct from the driving test booking row, which
+   books the test itself rather than the lessons, from the driving
+   licence renewal row, which renews a licence rather than teaching,
+   and from the appointment management row, which manages bookings
+   already made. Sources are a driving school's terms, a driving
+   school's booking questions, a booking guide for driving schools,
+   and an intensive-course terms document converging on instructor and
+   car choice, block bookings, twenty-four to forty-eight hour
+   cancellation windows, and test-day car hire; the school terms clear
+   the platform-source requirement, so the row is ready to be written.
+   Done when the row passes all quality gates. (Implemented this run.)
 
 504. Add a car insurance quote and purchase pattern row to
 `catalog/patterns.md`: ask for the vehicle first — registration,
@@ -3538,48 +3533,51 @@ separate, equipment as an add-on, the meeting point on the confirmation,
 children's age limits, booking ahead, and stepped cancellation; the
 platform's own page clears the platform-source requirement. Done when the row passes all quality gates. (Implemented this run.)
 
-522. Add a theatre ticket booking pattern row to `catalog/patterns.md`:
-Show the production first with running time, age guidance, and interval
-length, then a run calendar of dates with matinee and evening times,
-marking sold-out performances on the listing so a buyer never opens a
-full date to find no seats. Price by seating area — stalls, dress
-circle, upper circle, balcony, and boxes — with peak and off-peak rates
-stated beside each band, and label restricted-view seats with what is
-restricted, pricing them below an unrestricted seat in the same area.
-Offer concession rates per ticket — child, student, senior, and access
-with a companion seat — with any proof requirement stated before
-payment, and show group and education rates where they apply. Let the
-buyer pick seats from the auditorium map or take best-available seats
-together, with a list alternative carrying the same rows, numbers, and
-prices, and hold chosen seats for a stated time with the expiry shown
-and the price fixed during the hold. Keep the running total visible from
-the first price shown, with ticket price and every mandatory fee
-included, so the amount at payment never exceeds the amount first seen.
-Let the buyer filter for assisted performances — captioned,
-audio-described, signed, and relaxed — and state the late-arrival rule
-and the interval before payment. State before payment that refunds apply
-only where a performance is cancelled or cut short, and that tickets can
-be exchanged for another performance of the same production up to a
-stated deadline for a stated per-ticket fee. After payment, issue an
-e-ticket showing production, venue, date, time, section, row, and seat
-with an entry code, retrievable in the account and by email, and restate
-the exchange and refund terms on the ticket and in the confirmation —
-distinct from the concert and festival ticket booking row, which sells a
-ticket for a single event with a tier or standing area rather than a run
-of dated performances in a tiered auditorium; from the cinema ticket
-booking row, which books seats for one screening with a screen and a
-marked best-view area rather than a run with exchanges across dates;
-from the museum timed-entry ticket booking row, which books an entry
-slot rather than a reserved seat; from the seat selection row, which
-picks seats in general rather than booking, pricing, and issuing a
-ticket; and from the pass and ticket display row, which shows a ticket
-already held rather than buying one. Sources are the ticketing
-platform's own page, a production's own box-office page, a ticketing
-platform's step-by-step booking guide, a theatre operator's own online
-booking guide, and a theatre operator's own terms covering concessions,
-refunds, exchanges, and e-ticket delivery; the platform-source
-requirement is cleared by the ticketing platform's own page. Done when
-the row passes all quality gates.
+522. 522. Add a theatre ticket booking pattern row to
+   `catalog/patterns.md`: Show the production first with running time,
+   age guidance, and interval length, then a run calendar of dates
+   with matinee and evening times, marking sold-out performances on
+   the listing so a buyer never opens a full date to find no seats.
+   Price by seating area — stalls, dress circle, upper circle,
+   balcony, and boxes — with peak and off-peak rates stated beside
+   each band, and label restricted-view seats with what is restricted,
+   pricing them below an unrestricted seat in the same area. Offer
+   concession rates per ticket — child, student, senior, and access
+   with a companion seat — with any proof requirement stated before
+   payment, and show group and education rates where they apply. Let
+   the buyer pick seats from the auditorium map or take best-available
+   seats together, with a list alternative carrying the same rows,
+   numbers, and prices, and hold chosen seats for a stated time with
+   the expiry shown and the price fixed during the hold. Keep the
+   running total visible from the first price shown, with ticket price
+   and every mandatory fee included, so the amount at payment never
+   exceeds the amount first seen. Let the buyer filter for assisted
+   performances — captioned, audio-described, signed, and relaxed —
+   and state the late-arrival rule and the interval before payment.
+   State before payment that refunds apply only where a performance is
+   cancelled or cut short, and that tickets can be exchanged for
+   another performance of the same production up to a stated deadline
+   for a stated per-ticket fee. After payment, issue an e-ticket
+   showing production, venue, date, time, section, row, and seat with
+   an entry code, retrievable in the account and by email, and restate
+   the exchange and refund terms on the ticket and in the confirmation
+   — distinct from the concert and festival ticket booking row, which
+   sells a ticket for a single event with a tier or standing area
+   rather than a run of dated performances in a tiered auditorium;
+   from the cinema ticket booking row, which books seats for one
+   screening with a screen and a marked best-view area rather than a
+   run with exchanges across dates; from the museum timed-entry ticket
+   booking row, which books an entry slot rather than a reserved seat;
+   from the seat selection row, which picks seats in general rather
+   than booking, pricing, and issuing a ticket; and from the pass and
+   ticket display row, which shows a ticket already held rather than
+   buying one. Sources are the ticketing platform's own page, a
+   production's own box-office page, a ticketing platform's step-by-
+   step booking guide, a theatre operator's own online booking guide,
+   and a theatre operator's own terms covering concessions, refunds,
+   exchanges, and e-ticket delivery; the platform-source requirement
+   is cleared by the ticketing platform's own page. Done when the row
+   passes all quality gates. (Implemented this run.)
 
 523. Add a campsite pitch booking pattern row to `catalog/patterns.md`:
 start with dates, party size, and the unit being brought — tent,
@@ -4921,118 +4919,39 @@ Done when the row passes all quality gates. (Implemented this run.)
    booking online in four steps, transparent prices by item size, and
    the packaging cleaned up. Done when the row passes all quality gates.
 
-566. Add a golf tee time booking pattern row to
-   `catalog/patterns.md`: book a tee time for a round of golf,
-   choosing the course first, then the day and time, with the
-   green fee shown before booking and the time held by card.
-   Start with the course and the day, with the tee sheet
-   released a set number of days ahead — commonly 7 to 14 days
-   for public courses and 30 to 90 days at resorts — then a
-   start time in 8- to 10-minute slots for up to four players,
-   with the green fee beside each time. State the price route
-   plainly: the green fee with any booking or convenience fee
-   shown before payment, and a card taken to guarantee the
-   time, with prepaid discounted times non-refundable where the
-   service sells them that way. State the cancellation rule
-   before booking — commonly free cancellation with 24 to 48
-   hours' notice — and state that a time unclaimed shortly
-   after its start is released to standby players. State the
-   group rule — book online for a standard group of up to
-   four, and call the pro shop for larger groups — and keep a
-   phone route beside the online flow — distinct from the
-   tennis and padel court booking row, which books a court
-   rather than a tee time, from the ski pass purchase row,
-   which buys a pass rather than a start time, and from the
-   escape room booking row, which books a timed room rather
-   than a round of golf. Sources are a golf booking guide,
-   with booking windows at more than 50 courses, 7 to 14 days
-   for public courses, a card to guarantee the time, and
-   cancellation 24 to 48 hours ahead, and a tee-sheet
-   operator's own guide, with online, phone, and counter
-   channels writing to one live sheet, booking windows set in
-   days per rate, and golfers cancelling online inside the
-   window to reopen the slot. Done when the row passes all
-   quality gates.
+566. Merged into action 498 (golf tee time booking): the substance of
+   this action — the booking window of 7 to 14 days for public courses
+   and 30 to 90 days at resorts, start times in 8- to 10-minute slots
+   for up to four players, the green fee beside each time with any
+   booking or convenience fee shown before payment, a card taken to
+   guarantee the time, prepaid discounted times non-refundable, free
+   cancellation with 24 to 48 hours' notice, an unclaimed time
+   released to standby players, larger groups booked by phone, and a
+   phone route beside the online flow — now sits in action 498, which
+   carries the combined row. Done when action 498 is done.
 
-567. Add a theatre ticket booking pattern row to
-   `catalog/patterns.md`: book theatre tickets for a named
-   performance, choosing the show first, then the seats, with
-   the full price shown before payment and the tickets sent as
-   e-tickets. Start with the show and the performance — date
-   and time from a calendar — then the seats from a
-   colour-coded map, with the price of each seat shown and the
-   map zoomable so a whole group sits together, or a
-   best-available search where the buyer does not mind where
-   they sit. State the price route plainly: the seat price
-   with any booking fee shown before payment, and the tickets
-   held in the basket only for a set time, with a countdown
-   shown so the purchase is completed before the hold runs
-   out. State what the booking covers — every member of the
-   party, including babies and young children, needs an
-   allocated seat — and state where seats are left unsold
-   rather than leaving a single empty seat between groups,
-   with wheelchair spaces and companion seats stated on the
-   map. State the delivery and change rules before payment:
-   tickets sent as e-tickets after payment, with a named
-   authorisation wait where the venue checks the booking,
-   exchanges to another date possible within a stated
-   deadline, and refunds only where a performance is
-   cancelled or cut short — distinct from the concert and
-   festival ticket booking row, which books a concert or
-   festival rather than a theatre performance, from the
-   cinema ticket booking row, which books a film screening
-   rather than a live performance, and from the museum
-   timed-entry ticket booking row, which books a timed visit
-   rather than a reserved seat. Sources are a ticketing
-   platform's own step-by-step guide, with finding a show,
-   choosing a date and seats on a colour-coded map, a timed
-   basket hold, and e-tickets sent by email after payment,
-   a theatre operator's own online booking guide, with
-   choosing a date, picking seats from the plan or by
-   best-available search, viewing the full price-band list,
-   and a queue during busy periods, and a second theatre
-   operator's own how-to-book page, with a seven-step booking
-   flow, e-ticket authorisation within 48 hours, no single
-   empty seat between groups, and every visitor including
-   babies needing an allocated seat; the platform-source
-   requirement is cleared by the platform's own guide. Done
-   when the row passes all quality gates.
+567. Merged into action 522 (theatre ticket booking): the substance of
+   this action — the show and performance chosen from a calendar,
+   seats picked from a colour-coded map or by best-available search,
+   the seat price with any booking fee shown before payment, a timed
+   basket hold with a countdown, every member of the party including
+   babies needing an allocated seat, no single empty seat left between
+   groups, wheelchair spaces and companion seats stated on the map,
+   e-tickets sent after payment with a named authorisation wait,
+   exchanges within a stated deadline, and refunds only where a
+   performance is cancelled or cut short — now sits in action 522,
+   which carries the combined row. Done when action 522 is done.
 
-568. Add a driving lesson booking pattern row to
-   `catalog/patterns.md`: book driving lessons with a named
-   instructor, choosing the lesson first, then the time, with
-   the price known before booking and pickup included. Start
-   with the lesson — a single lesson by length, commonly 45,
-   60, or 90 minutes, or a package of several lessons — with
-   the price beside each, then the pickup address, with home,
-   work, or school pickup included in the price, then a day
-   and time from live availability. State the price route
-   plainly: a single-lesson price or a package price paid
-   once, with no renewal unless the person buys again, and
-   the price reviewed before payment. State what a lesson
-   covers — one-to-one tuition in a dual-control car, at the
-   learner's pace, with the instructor saying honestly when
-   the learner is ready for the test — and state what a
-   package adds where the school offers it: the pre-licensing
-   class, the test appointment, and the test-day car with
-   pickup and return. State the cancellation rule before
-   booking — commonly free with 24 hours' notice and charged
-   in full inside it — and keep a phone route beside the
-   online flow — distinct from the driving test booking row,
-   which books the test rather than the lessons, from the
-   online tutoring session booking row, which books a lesson
-   on screen rather than behind the wheel, and from the ski
-   lesson booking row, which books a lesson on snow rather
-   than on the road. Sources are a driving school's own
-   lessons and packages page, with lesson lengths and package
-   prices, the pre-licensing class and road test services
-   included, and pickup and return in the school's area, and
-   a second driving school's own lessons page, with two-hour
-   one-to-one lessons, packages by hours of practice, free
-   pickup at home, work, or school, and booking online or by
-   phone; the platform-source requirement is cleared by the
-   operators' own pages. Done when the row passes all quality
-   gates.
+568. Merged into action 503 (driving lesson booking): the substance of
+   this action — the lesson chosen by length or package with the price
+   beside each, pickup at home, work, or school included in the price,
+   a day and time from live availability, a single-lesson or package
+   price paid once with the price reviewed before payment, one-to-one
+   tuition in a dual-control car, a package adding the pre-licensing
+   class, the test appointment, and the test-day car with pickup and
+   return, free cancellation with 24 hours' notice, and a phone route
+   beside the online flow — now sits in action 503, which carries the
+   combined row. Done when action 503 is done.
 
 569. Add a theory test booking pattern row to
    `catalog/patterns.md`: book a driving theory test at a test
@@ -5133,86 +5052,27 @@ Done when the row passes all quality gates. (Implemented this run.)
    online result stated not to replace a professional
    assessment. Done when the row passes all quality gates.
 
-572. Add a home broadband installation and router setup pattern
-   row to `catalog/patterns.md`: book the installation visit when
-   signing up, choosing the router location first, then the day,
-   with the visit free on a standard install and the service live
-   before the engineer leaves. Start with the router location —
-   near a plug socket, towards the front of the property, in the
-   room the connection is used most — agreed at booking, then a
-   day with a morning or afternoon arrival window, commonly 9am
-   to 1pm or 1pm to 5pm, with a free survey first where the route
-   needs planning. State the price route plainly: a standard
-   install free on a fixed-term contract, with a charge stated in
-   advance where the router goes somewhere non-standard, and a
-   charge where an appointment is missed or changed with less
-   than 24 hours' notice. State what happens on the day: the
-   engineer brings the fibre in, fits the termination unit,
-   wall-mounts the router, configures and tests the connection,
-   shows how it works, and tidies up, taking about 90 minutes
-   for a standard install and two to four hours where it is
-   complex. State what to have ready: landlord permission where
-   the home is rented, a power socket within a metre of the
-   router, clear access to the work areas, and an adult
-   decision-maker present to confirm the cable route and router
-   location. State the app route afterwards: a guided app tour
-   sets the network name, password, and parental controls, and
-   helps place any extra beacons — distinct from the home energy
-   usage dashboard row, which monitors use rather than installing
-   the connection, from the smart home dashboard row, which
-   controls devices rather than installing broadband, and from
-   the home EV charger scheduling entry, which is a gap only and
-   schedules charging rather than installing a connection.
-   Sources are a broadband provider's own set-up guide, with
-   self-install versus engineer visit, an activation date, router
-   light states, and a coverage check through a companion app, a
-   second provider's own installation guide, opened and verified
-   live, with the install date booked at sign-up, the morning or
-   afternoon window, about 90 minutes for a standard install, and
-   the engineer configuring and testing the connection before
-   leaving, and a third provider's own installation guide, opened
-   and verified live, with engineers in teams of two to three,
-   two to four hours on site, the router near a plug socket
-   towards the front of the property, and a guided app tour for
-   the network name, password, and parental controls; the
-   providers' own guides clear the platform-source requirement.
-   Done when the row passes all quality gates.
+572. Merged into action 288 (home broadband installation and router
+   setup): the substance of this action — the install visit booked at
+   sign-up, the router location agreed at booking, a morning or
+   afternoon arrival window, a standard install free on a fixed-term
+   contract, the engineer bringing the fibre in, fitting the
+   termination unit, wall-mounting the router, configuring and testing
+   the connection before leaving, about 90 minutes for a standard
+   install and two to four hours where complex, landlord permission, a
+   power socket, clear access, and an adult present, and a guided app
+   tour for the network afterwards — now sits in action 288, which
+   carries the combined row. Done when action 288 is done.
 
-573. Add a vehicle registration renewal and car tax payment
-   pattern row to `catalog/patterns.md`: renew the tax on a
-   vehicle online, entering the reference first, then the payment
-   period, with the tax confirmed at once and a receipt issued.
-   Start with the reference — from a reminder letter, the log
-   book, or the new-keeper slip — then the vehicle, with the tax
-   checked against a valid test certificate and insurance before
-   payment. State the price route plainly: annual, six-monthly,
-   or monthly payment, with a stated surcharge on monthly and
-   six-monthly payments, paid by Direct Debit or card, with
-   Direct Debit renewing automatically and other methods needing
-   manual renewal. State the coverage rule: tax is required even
-   where the vehicle is exempt, and an off-road declaration is
-   offered instead of tax where the vehicle is kept off the road.
-   State the confirmation: the tax starts at once, the receipt is
-   generated at once, and the renewal is confirmed by text or
-   email where the service offers it. Keep the phone and Post
-   Office routes beside the online flow — distinct from the MOT
-   test booking row, which books the test rather than paying the
-   tax, from the driving licence renewal row, which renews the
-   licence rather than taxing the vehicle, and from the car
-   insurance quote and purchase entry, which is a gap only and
-   buys cover rather than paying tax. Sources are a vehicle
-   licensing authority's own vehicle tax service page, with the
-   reference number, payment by Direct Debit or card, tax required
-   even where exempt, phone and Post Office routes, and an
-   off-road declaration, a motoring association's guide to taxing
-   a car, with the annual, six-monthly, or monthly choice, the
-   test certificate and insurance checks, automatic Direct Debit
-   renewal, and a 5 percent surcharge on monthly and six-monthly
-   payments, and a vehicle tax payment guide, with payment by
-   registration number, chassis-number validation, and a one-time
-   code to the registered mobile; the authority's own page clears
-   the platform-source requirement. Done when the row passes all
-   quality gates.
+573. Merged into action 308 (vehicle registration renewal and car tax
+   payment): the substance of this action — the reference from a
+   reminder letter, the log book, or the new-keeper slip, annual, six-
+   monthly, or monthly payment with a stated surcharge on monthly and
+   six-monthly payments, payment by Direct Debit or card, tax required
+   even where exempt, an off-road declaration instead of tax, the tax
+   starting at once with a receipt at once, and phone and Post Office
+   routes beside the online flow — now sits in action 308, which
+   carries the combined row. Done when action 308 is done.
 
 574. Add a smart garden and plant care pattern row to
    `catalog/patterns.md`: keep household plants alive with
@@ -5252,6 +5112,55 @@ Done when the row passes all quality gates. (Implemented this run.)
    day-by-day list for a sitter; the apps' own pages clear the
    platform-source requirement. Done when the row passes all
    quality gates.
+
+575. Extend the Detail view row in `catalog/patterns.md` with the full
+   pattern depth the row now lacks: when to use a detail view over a
+   list or a wizard, a stated place for the primary action that stays
+   reachable while scrolling on compact screens, rules for key facts
+   that change after the view opens, a related-items rule that never
+   pulls the person out of the task, and the behaviour of all seven
+   states for a single item — distinct from the master-detail row,
+   which pairs a list with its detail, and from the data visualisation
+   row, which shows many items at once rather than one. Sources so far
+   are a detail-page pattern guide, with a breadcrumb, a header
+   carrying title, metadata, and primary action, a content body, a
+   sidebar with related information, and related items at the bottom,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates.
+
+576. Extend the Primary navigation row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: when to use primary
+   navigation over tabs or a bottom bar, a stated limit on top-level
+   items with a grouping rule past it, a current-section mark in text
+   and shape as well as colour, a stated rule for utility links kept
+   apart from section links, dropdown rules that work by keyboard and
+   touch as well as hover, and a collapse rule for narrow screens that
+   never hides a section without an equivalent route — distinct from
+   the scrolling tab bar row, which scrolls a list of tabs rather than
+   moving between top-level sections, and from the breadcrumb
+   navigation row, which shows where the current page sits rather than
+   moving between sections. Sources so far are a navigation menu
+   pattern guide, with a persistent bar of links between the main
+   sections, the current section marked with aria-current, dropdown
+   submenus, utility links kept apart, and collapse to a menu on
+   narrow screens, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
+577. Extend the Media viewer row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: when to use a viewer over a
+   plain image or a gallery grid, a thumbnail overview that keeps its
+   place beside the viewer, a lightbox state for focused inspection
+   with a visible close and a return of focus to the item that opened
+   it, zoom and pan rules for fine detail, loading and error states
+   for media that fails to arrive, and a stated rule for captions and
+   descriptions as text beside the media rather than inside it —
+   distinct from the image gallery viewer row, which browses many
+   images, and from the described media row, which covers text
+   alternatives rather than viewing controls. Sources so far are an
+   image gallery pattern guide, with a thumbnail overview, a primary
+   viewer, navigation controls, captions as text, a lightbox state,
+   keyboard-only use, and a logical focus order, recorded as a new
+   source record. Done when the extended row passes all quality gates.
 
 ## Review notes
 
@@ -7609,6 +7518,62 @@ Done when the row passes all quality gates. (Implemented this run.)
   531, 532, 536, 537, 538, 566, 567, 568, 569, 570, 571, 572, 573,
   574.
 
+- Completed this review (deep editorial 2026-12-04): three new pattern
+  rows in `catalog/patterns.md` — Golf tee time booking, Driving
+  lesson booking, and Theatre ticket booking — completing roadmap
+  actions 498, 503, and 522. The golf row follows a booking guide, a
+  tee-sheet operator guide, and a course's own booking guide; the
+  driving lesson row follows two driving schools' own lessons pages;
+  the theatre row follows a ticketing platform's own step-by-step
+  guide and two theatre operators' own booking guides. Coverage matrix
+  updated with the three new rows (564 pattern rows, Full 575, Gap
+  69); the pattern-row count is a verified count: 561 rows stood
+  before this run, one fewer than the 562 figure quoted in the
+  previous note. Dedup: this run reconciled five duplicate open
+  actions the earlier line-based checks had missed because the older
+  titles wrap across lines — 566 merged into 498 (golf tee time
+  booking), 567 into 522 (theatre ticket booking), 568 into 503
+  (driving lesson booking), 572 into 288 (home broadband installation
+  and router setup), and 573 into 308 (vehicle registration renewal
+  and car tax payment); the carriers 288 and 308 had their source
+  sentences updated with the provider and authority guides verified
+  2026-12-04, so both rows are now ready to be written. The 390 and
+  436 appointment-management extensions were checked and are not
+  duplicates: 390 covers multi-person, multi-day booking and 436
+  covers change-allowance rules. Three new improvement actions added
+  (575 Detail view extension, 576 Primary navigation extension, 577
+  Media viewer extension), ordered by coverage impact — the three
+  thinnest pattern rows in the catalogue, at 145, 156, and 162
+  characters against a median of 1480 — each a genuine gap with its
+  source position stated; a whitespace-tolerant dedup confirmed no
+  existing action for any of the three. 5 new source records (1785
+  total); the course booking guide, the theatre operator guide, and
+  the three pattern guides behind the new actions were opened and
+  verified live. Research: no new component library clears the bar
+  this cycle — the December releases found are a single-organisation
+  internal design system's icon release, a commercial single-platform
+  component kit's December components, a learning-platform library
+  redesign, and an already-published agent-ready library's launch
+  coverage, all already judged or below the bar; trend roundups repeat
+  already-covered material (adaptive and agentic interfaces, spatial
+  design, expressive typography, bento grids, glassmorphism,
+  accessibility as a legal baseline, micro-interactions,
+  conversational interfaces) or are 2027 forecasts, not observed
+  outcomes. Held items unchanged: Firefox 162 / Chrome 159 full stable
+  8 December 2026; Grounded UI and the Nigeria Web Design Standards
+  launch 7 December 2026; WordPress 7.2 final 8 December 2026; Drupal
+  12 week of 7 December 2026; iOS 27.3 later in December; Chrome 160
+  stable 5 January 2027; WebMCP Brave 1.102.2 expected 5 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 378, 381, 382, 384, 385, 386, 387,
+  389, 390, 391, 392, 393, 423, 424, 425, 426, 427, 428, 429, 430,
+  431, 432, 433, 434, 436, 437, 438, 439, 440, 441, 445, 446, 448,
+  462, 467, 468, 469, 470, 476, 477, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 569, 570, 571, 574, 575, 576, 577.
+
 ## Pre-publish checklist
 
 The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below are specific to this file.
@@ -8502,19 +8467,24 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    standards source is still needed before the row is written.
    Done when the row passes all quality gates. Re-checked this run (deep editorial 2026-11-17): the transport department's consultation outcome now covers learner-only booking with a limit of two changes and one area move — recorded as a new source record; the licence check before dates, centre choice with distance and earliest date, waiting list, and confirmation contents still have no platform or standards source, so the row stays open. Re-checked this run (deep editorial 2026-11-20): the national booking platform trial of July 2026 tested payments, bookings, and scheduling with real learners, and the 12 November 2026 booking-rules update confirms learner-only booking with at most two changes and one area move — both state booking policy and trial process, with no interface rules published, so the row stays open. Re-checked this run (deep editorial 2026-11-21): the government booking-rules guidance page now states the change-counting rules in full and the ten-full-working-day refund cutoff, recorded as a new source record; the licence check before dates, centre choice with distance and earliest date, waiting list, and confirmation contents still have no platform or standards source, so the row stays open. Re-checked this run (deep editorial 2026-11-21): the transport department bulletin announcing the new rules now in effect adds that booking through a third party is against the law and that online access can be restricted where licence details are misused, recorded as a new source record; the licence check before dates, centre choice with distance and earliest date, waiting list, and confirmation contents still have no platform or standards source, so the row stays open. (Implemented: the row is in `catalog/patterns.md`; reconciled this review — the original action number was never marked when the row was added.)
 
-288. Add a home broadband installation and router setup pattern
+288. 288. Add a home broadband installation and router setup pattern
    row to `catalog/patterns.md`: get a home internet connection
-   working — an engineer appointment with a stated time window and
-   an adult present at the visit, router placement advice with a
-   signal check, guided setup in the app with the network name and
-   password, a speed test with the result stated in plain words,
-   and guest network and connected-device controls — distinct from
-   the device pairing row, which connects one device, and from the
-   appointment management row, which books a time with a service
-   without the installation steps. Sources so far are comparison
-   and self-install guides only; a platform or standards source is
-   still needed before the row is written. Done when the row passes
-   all quality gates.
+   working — an engineer appointment with a stated time window and an
+   adult present at the visit, router placement advice with a signal
+   check, guided setup in the app with the network name and password,
+   a speed test with the result stated in plain words, and guest
+   network and connected-device controls — distinct from the device
+   pairing row, which connects one device, and from the appointment
+   management row, which books a time with a service without the
+   installation steps. Sources are three broadband providers' own set-
+   up and installation guides, two opened and verified live
+   2026-12-04, covering the install date booked at sign-up, morning or
+   afternoon windows, about 90 minutes for a standard install and two
+   to four hours where complex, the router near a plug socket towards
+   the front of the property, and a guided app tour for the network
+   afterwards; the providers' own guides clear the platform-source
+   requirement, so the row is ready to be written. Done when the row
+   passes all quality gates.
 
 289. Add a public transport season ticket purchase pattern row to
    `catalog/patterns.md`: buy a period pass for travel — the zones
@@ -8870,21 +8840,29 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    registration is still needed before the row is written. Done
    when the row passes all quality gates.
 
-308. Add a vehicle registration renewal and car tax payment pattern
-   row to `catalog/patterns.md`: renew a vehicle registration and
-   pay the tax online — renewal by registration number with the
+308. 308. Add a vehicle registration renewal and car tax payment
+   pattern row to `catalog/patterns.md`: renew a vehicle registration
+   and pay the tax online — renewal by registration number with the
    vehicle and its class looked up, the fee stated by vehicle class
-   before payment, a renewal window tied to the expiry date, proof
-   of inspection or emissions where required, and a digital record
-   of the renewed registration — distinct from the Government
-   document application row, which covers the shared flow for any
-   official document without the vehicle lookup, class-based fee,
-   and expiry-tied window, and from the parking fine payment and
-   appeal row, which pays a fine from a notice rather than
-   renewing a registration. Sources so far are government service
-   pages describing the service, not design guidance; a platform
-   or standards source is still needed before the row is written.
-   Done when the row passes all quality gates.
+   before payment, a renewal window tied to the expiry date, proof of
+   inspection or emissions where required, and a digital record of the
+   renewed registration — distinct from the Government document
+   application row, which covers the shared flow for any official
+   document without the vehicle lookup, class-based fee, and expiry-
+   tied window, and from the parking fine payment and appeal row,
+   which pays a fine from a notice rather than renewing a
+   registration. Sources are a vehicle licensing authority's own
+   vehicle tax service page, with the reference number, payment by
+   Direct Debit or card, tax required even where exempt, phone and
+   Post Office routes, and an off-road declaration, a motoring
+   association's guide to taxing a car, with the annual, six-monthly,
+   or monthly choice, the test certificate and insurance checks,
+   automatic Direct Debit renewal, and a 5 percent surcharge on
+   monthly and six-monthly payments, and a vehicle tax payment guide,
+   with payment by registration number, chassis-number validation, and
+   a one-time code to the registered mobile; the authority's own page
+   clears the platform-source requirement, so the row is ready to be
+   written. Done when the row passes all quality gates.
 
 309. Extend the Voice dictation input row in `catalog/patterns.md`
    with entry-control distinction rules once a platform or

@@ -440,7 +440,7 @@
    "category": "trends",
    "type": "reading-list",
    "accessed": "2026-10-22",
-   "notes": "Reading list covering scroll-triggered animation as the missing piece for scrollytelling on the web; the substantive rule is that users relying on assistive technology such as screen readers must be considered \u2014 content revealed by scroll position must remain available to them rather than gated behind scroll alone."
+   "notes": "Reading list covering scroll-triggered animation as the missing piece for scrollytelling on the web; the substantive rule is that users relying on assistive technology such as screen readers must be considered — content revealed by scroll position must remain available to them rather than gated behind scroll alone."
   },
   {
    "title": "Design Trends That Will Influence Extensions in 2026",
@@ -448,7 +448,7 @@
    "category": "interfaces",
    "type": "article",
    "accessed": "2026-10-22",
-   "notes": "Design trends for browser extensions in 2026: the classic popup-centric model is giving way to the inline overlay \u2014 a floating panel anchored to the cursor or a page element, behaving as part of the page interface. Rules: anchor to cursor/element not the toolbar, show results next to their source, cheap dismissal returning focus to the anchor, web component with closed shadow root preferred over iframes for focus and keyboard reasons, handle shadow DOM/z-index/scroll on arbitrary host pages, size to content, full keyboard access."
+   "notes": "Design trends for browser extensions in 2026: the classic popup-centric model is giving way to the inline overlay — a floating panel anchored to the cursor or a page element, behaving as part of the page interface. Rules: anchor to cursor/element not the toolbar, show results next to their source, cheap dismissal returning focus to the anchor, web component with closed shadow root preferred over iframes for focus and keyboard reasons, handle shadow DOM/z-index/scroll on arbitrary host pages, size to content, full keyboard access."
   },
   {
    "title": "Validation gate for generated interface trees",
@@ -1464,7 +1464,7 @@
    "category": "states",
    "type": "article",
    "accessed": "2026-10-23",
-   "notes": "Ambient adaptation with visible, reversible, explainable change indicators; confidence indicators for outputs where factual accuracy matters \u2014 corroborates pre-populated suggestion states that disclose their nature."
+   "notes": "Ambient adaptation with visible, reversible, explainable change indicators; confidence indicators for outputs where factual accuracy matters — corroborates pre-populated suggestion states that disclose their nature."
   },
   {
    "title": "The Empty State Is Your Best Growth Surface and Nobody Designs It",
@@ -1936,7 +1936,7 @@
    "category": "patterns",
    "type": "article",
    "accessed": "2026-10-25",
-   "notes": "Point-by-point chart explorer entered from the plot area: arrow keys move between data points, legend selection, zoom and search stay keyboard-reachable, the focused region stays visible when zoomed, and movement geometry follows chart type \u2014 free for scatter plots and maps, along one axis and within series for line, area and stacked charts, along the horizontal axis only for waterfall, small-multiple and grouped-column charts."
+   "notes": "Point-by-point chart explorer entered from the plot area: arrow keys move between data points, legend selection, zoom and search stay keyboard-reachable, the focused region stays visible when zoomed, and movement geometry follows chart type — free for scatter plots and maps, along one axis and within series for line, area and stacked charts, along the horizontal axis only for waterfall, small-multiple and grouped-column charts."
   },
   {
    "title": "Paywall trial-offer guidance",
@@ -3560,7 +3560,7 @@
    "category": "patterns",
    "type": "article",
    "accessed": "2026-10-31",
-   "notes": "Preorder product pages state the release date and shipping timeline beside a distinct preorder action, keep payment terms plain \u2014 full price or deposit with the balance due on release \u2014 and manage expectations with updates when dates change."
+   "notes": "Preorder product pages state the release date and shipping timeline beside a distinct preorder action, keep payment terms plain — full price or deposit with the balance due on release — and manage expectations with updates when dates change."
   },
   {
    "title": "Tooltip best practices: remove friction, guide users",
@@ -4635,7 +4635,7 @@
    "notes": "Focus mode schedules: named modes per activity with their own allowlists of people and apps, schedules by time, location, or app launch with days stated, a visible state while on, an automatic reply to senders, sync across devices, and separate exception lists per mode so a mode that allows everything is a label rather than a boundary."
   },
   {
-   "title": "Toggle UX: switch, toggle button or checkbox \u2014 how to pick",
+   "title": "Toggle UX: switch, toggle button or checkbox — how to pick",
    "url": "https://uxpickle.com/effective-toggle-buttons/",
    "category": "primitives",
    "type": "article",
@@ -4691,7 +4691,7 @@
    "notes": "Bottom tab bar or a row under the header over a hidden burger; open menu puts search first, large rows, contacts at the bottom; header hides on scroll down and returns slimmer on scroll up; breadcrumbs shrink to one step back on a phone."
   },
   {
-   "title": "Your CAPTCHA Might Violate WCAG 2.2 \u2014 Here's What an Accessible Alternative Looks Like",
+   "title": "Your CAPTCHA Might Violate WCAG 2.2 — Here's What an Accessible Alternative Looks Like",
    "url": "https://www.wcag.world/blog/captcha-accessible-alternatives-wcag",
    "category": "patterns",
    "type": "article",
@@ -4920,7 +4920,7 @@
    "category": "patterns",
    "type": "guide",
    "accessed": "2026-11-06",
-   "notes": "Notification inbox triage: read, done, and following are separate dimensions \u2014 reading never resolves, done removes from the active queue without changing read state, following controls future updates; badge counts unread threads in the active queue excluding done items; unsubscribe consequences stated plainly."
+   "notes": "Notification inbox triage: read, done, and following are separate dimensions — reading never resolves, done removes from the active queue without changing read state, following controls future updates; badge counts unread threads in the active queue excluding done items; unsubscribe consequences stated plainly."
   },
   {
    "title": "Activity rings are harder to read than bar charts",
@@ -5083,12 +5083,12 @@
    "notes": "Revised 2026 safety-rating protocols require physical controls for indicators, wipers, hazard lights, horn, and emergency call; touchscreen-only cars score poorly on primary driving controls; physical controls allow operation without extended attention away from the road."
   },
   {
-   "title": "Deceptive design patterns in social media platform interfaces: how to recognise and avoid them \u2014 Guidelines 03/2022, version 2.0",
+   "title": "Deceptive design patterns in social media platform interfaces: how to recognise and avoid them — Guidelines 03/2022, version 2.0",
    "url": "https://www.datenschutzstelle.li/download_file/view/804/403",
    "category": "patterns",
    "type": "guidelines",
    "accessed": "2026-11-07",
-   "notes": "Six deceptive design pattern categories \u2014 overloading, skipping, stirring, obstructing, fickle, left in the dark \u2014 with concrete examples per use case and best practices: objective neutral presentation, least invasive option as the default, shortcuts and bulk options to data settings."
+   "notes": "Six deceptive design pattern categories — overloading, skipping, stirring, obstructing, fickle, left in the dark — with concrete examples per use case and best practices: objective neutral presentation, least invasive option as the default, shortcuts and bulk options to data settings."
   },
   {
    "title": "Criteria for websites (from end of 2026)",
@@ -5120,7 +5120,7 @@
    "category": "patterns",
    "type": "guidance",
    "accessed": "2026-11-07",
-   "notes": "Adopted 17 January 2023: no reject option on the first layer, pre-ticked boxes, reject as a link without visual support, deceptive button colours and contrast, a basis other than consent claimed for cookie purposes, inaccurately classified essential cookies, and no withdraw icon \u2014 the common positions on cookie banner practices."
+   "notes": "Adopted 17 January 2023: no reject option on the first layer, pre-ticked boxes, reject as a link without visual support, deceptive button colours and contrast, a basis other than consent claimed for cookie purposes, inaccurately classified essential cookies, and no withdraw icon — the common positions on cookie banner practices."
   },
   {
    "title": "Public Charge Point Regulations 2023 guidance",
@@ -5371,7 +5371,7 @@
    "notes": "One-tap bid for the next step above the current price; a maximum bid that bids in steps up to the stated cap and never past it; a sudden-death clock that tops back up on every bid and drops to 5 seconds at last call; the server clock decides the winner; every bid is a binding offer to buy."
   },
   {
-   "title": "How to Run an Online Auction \u2014 Complete Operator's Guide",
+   "title": "How to Run an Online Auction — Complete Operator's Guide",
    "url": "https://www.auction-rabbit.com/en/auction-system/operations/how-to-run-an-online-auction",
    "category": "patterns",
    "type": "guide",
@@ -5688,10 +5688,10 @@
    "category": "patterns",
    "type": "documentation",
    "accessed": "2026-11-10",
-   "notes": "Government guidance for landlords on rental listings: informative listings answering the renter's questions, photos of every room, pre-screening, and the essentials of a tenant application \u2014 verifiable income and employment, references, identification shown but not copied, credit check only with written approval \u2014 with the same documented criteria for every applicant."
+   "notes": "Government guidance for landlords on rental listings: informative listings answering the renter's questions, photos of every room, pre-screening, and the essentials of a tenant application — verifiable income and employment, references, identification shown but not copied, credit check only with written approval — with the same documented criteria for every applicant."
   },
   {
-   "title": "Rules of Operation \u2014 rental agencies",
+   "title": "Rules of Operation — rental agencies",
    "url": "https://codelibrary.amlegal.com/codes/cleveland/latest/cleveland_oh/0-0-0-37349",
    "category": "patterns",
    "type": "documentation",
@@ -5707,7 +5707,7 @@
    "notes": "Regulator guide to making an insurance claim: notify as soon as practical, ask what is needed, how much time there is to file, and how long processing takes; claim reference number; acknowledgement within three working days; assessor visit within three working days; settlement windows by claim size."
   },
   {
-   "title": "Getting ready for Self Assessment \u2014 a 10 point step-by-step guide",
+   "title": "Getting ready for Self Assessment — a 10 point step-by-step guide",
    "url": "https://www.gov.uk/government/publications/submit-your-self-assessment-tax-return-early/top-tips-for-filing-your-tax-return",
    "category": "patterns",
    "type": "documentation",
@@ -6104,7 +6104,7 @@
    "category": "patterns",
    "type": "paper",
    "accessed": "2026-11-11",
-   "notes": "Peer-reviewed analysis of how interfaces mediate access to public benefits: a five-fold typology of interface design elements in the benefits context \u2014 structuring data input, interaction architecture, operative controls, prompting and priming, and integrations."
+   "notes": "Peer-reviewed analysis of how interfaces mediate access to public benefits: a five-fold typology of interface design elements in the benefits context — structuring data input, interaction architecture, operative controls, prompting and priming, and integrations."
   },
   {
    "title": "Practitioner and Litigant Guide to Electronic Hearings",
@@ -6304,7 +6304,7 @@
    "category": "patterns",
    "type": "guidance",
    "accessed": "2026-11-12",
-   "notes": "Platform design-system pattern guidance, checked November 2026: contact a GP surgery online through a form or questionnaire; two routes \u2014 describe a health problem and receive the practice's decision on the next step, or book a directly available slot where the practice offers one; label the problem route by what the person does; replies arrive in the messages area; document requests sit in the same entry point; availability depends on the person's own practice."
+   "notes": "Platform design-system pattern guidance, checked November 2026: contact a GP surgery online through a form or questionnaire; two routes — describe a health problem and receive the practice's decision on the next step, or book a directly available slot where the practice offers one; label the problem route by what the person does; replies arrive in the messages area; document requests sit in the same entry point; availability depends on the person's own practice."
   },
   {
    "title": "Learning analytics dashboards and student commitment in a large online course",
@@ -6592,7 +6592,7 @@
    "category": "patterns",
    "type": "report",
    "accessed": "2026-11-12",
-   "notes": "Public-health report on vaccine credential design criteria: a scannable code as the quickest verification, privacy through codes that need not be human-readable, the code prominent for fast access, and three presentation scenarios \u2014 scanned at an establishment, scanned from a printed code, and additional information beyond the code."
+   "notes": "Public-health report on vaccine credential design criteria: a scannable code as the quickest verification, privacy through codes that need not be human-readable, the code prominent for fast access, and three presentation scenarios — scanned at an establishment, scanned from a printed code, and additional information beyond the code."
   },
   {
    "title": "Self-service terminals and kiosks",
@@ -6808,7 +6808,7 @@
    "category": "patterns",
    "type": "guide",
    "accessed": "2026-11-13",
-   "notes": "Platform design guidance for media apps: the playback view and the queue \u2014 show thumbnails, a now-playing indicator and previously played items in the queue, keep custom actions consistent, and use text at the largest readable size inside icons."
+   "notes": "Platform design guidance for media apps: the playback view and the queue — show thumbnails, a now-playing indicator and previously played items in the queue, keep custom actions consistent, and use text at the largest readable size inside icons."
   },
   {
    "title": "Playback view",
@@ -6848,7 +6848,7 @@
    "category": "patterns",
    "type": "guidance",
    "accessed": "2026-11-13",
-   "notes": "A bank may discuss the underlying facts of a suspicious transaction \u2014 dates, amounts, parties \u2014 with the customer, notify them that a delay, limitation, restriction or closure may relate to suspected fraud, ask about the purpose of a transaction or the source of funds, and provide fraud warnings; it must never reveal that a report exists or that a transaction has been reported."
+   "notes": "A bank may discuss the underlying facts of a suspicious transaction — dates, amounts, parties — with the customer, notify them that a delay, limitation, restriction or closure may relate to suspected fraud, ask about the purpose of a transaction or the source of funds, and provide fraud warnings; it must never reveal that a report exists or that a transaction has been reported."
   },
   {
    "title": "Draft Reserve Bank of India (Commercial Banks - Responsible Business Conduct) Third Amendment Directions, 2026",
@@ -6856,7 +6856,7 @@
    "category": "patterns",
    "type": "guidance",
    "accessed": "2026-11-13",
-   "notes": "Draft directions, March 2026, to apply from 1 July 2026: instant text alerts for electronic transactions above \u20b9500 and email alerts wherever an address is held, in addition to push alerts; a number to text an objection to, carried in the alert itself; round-the-clock multi-channel fraud reporting; immediate acknowledgement with a complaint number and timestamp; immediate steps to prevent further unauthorised transactions; a response within 30 days including reversal details."
+   "notes": "Draft directions, March 2026, to apply from 1 July 2026: instant text alerts for electronic transactions above ₹500 and email alerts wherever an address is held, in addition to push alerts; a number to text an objection to, carried in the alert itself; round-the-clock multi-channel fraud reporting; immediate acknowledgement with a complaint number and timestamp; immediate steps to prevent further unauthorised transactions; a response within 30 days including reversal details."
   },
   {
    "title": "Building a patient portal for secondary care bookings",
@@ -7040,7 +7040,7 @@
    "category": "patterns",
    "type": "guide",
    "accessed": "2026-11-14",
-   "notes": "Cycle apps collect cycle dates, symptoms, moods, sexual activity, pregnancy status and test results; the 2024 amendments to the Health Breach Notification Rule name fertility and sexual health apps explicitly, and treat an unauthorised disclosure \u2014 including health data passed to analytics or advertising kits \u2014 as a breach; data kept only on the device or end-to-end encrypted is reachable mainly through the device."
+   "notes": "Cycle apps collect cycle dates, symptoms, moods, sexual activity, pregnancy status and test results; the 2024 amendments to the Health Breach Notification Rule name fertility and sexual health apps explicitly, and treat an unauthorised disclosure — including health data passed to analytics or advertising kits — as a breach; data kept only on the device or end-to-end encrypted is reachable mainly through the device."
   },
   {
    "title": "App Store Guideline 5.1.3: No Health Data for Ads or iCloud",
@@ -7051,7 +7051,7 @@
    "notes": "Quotes the platform review guideline for health data: health, fitness, and medical data may not be used or disclosed to third parties for advertising, marketing, or other use-based data mining; false or inaccurate data must not be written into the health store; personal health information must not be stored in the cloud; the specific health data collected from the device must be disclosed."
   },
   {
-   "title": "Priority Pass \u2014 airport lounge membership app redesign",
+   "title": "Priority Pass — airport lounge membership app redesign",
    "url": "https://www.alexpoyzer.com/work/priority-pass",
    "category": "patterns",
    "type": "study",
@@ -7064,7 +7064,7 @@
    "category": "patterns",
    "type": "reference",
    "accessed": "2026-11-14",
-   "notes": "Documents the wallet pass field model \u2014 header, primary, secondary, and auxiliary fields \u2014 and the platform pass design guides: a generic pass suits membership cards and access badges, a store card suits loyalty and gift cards; passes show relevance information on the lock screen and support QR, Aztec, and barcode formats."
+   "notes": "Documents the wallet pass field model — header, primary, secondary, and auxiliary fields — and the platform pass design guides: a generic pass suits membership cards and access badges, a store card suits loyalty and gift cards; passes show relevance information on the lock screen and support QR, Aztec, and barcode formats."
   },
   {
    "title": "Enroll in the Visa Airport Companion program",
@@ -7083,12 +7083,12 @@
    "notes": "The open standard's thermostat cluster: local temperature, setpoint limits, system mode, running mode, start of week, setpoint hold duration, programming operation mode, setpoint presets, events, and enhanced schedules; mandatory for thermostat device types."
   },
   {
-   "title": "Simplifying smart temperature control \u2014 Nest thermostat redesign",
+   "title": "Simplifying smart temperature control — Nest thermostat redesign",
    "url": "https://www.yczhang.design/work/nest-thermostat",
    "category": "patterns",
    "type": "study",
    "accessed": "2026-11-14",
-   "notes": "Redesign of a thermostat ecosystem: one target temperature with the system choosing heat or cool, no separate heating and cooling thresholds; system state \u2014 current temperature, active mode, eco status \u2014 first in the hierarchy; a vertical schedule timeline replacing a horizontal drag timeline; named schedule events applied across days; the same interaction logic on the wall device and the phone."
+   "notes": "Redesign of a thermostat ecosystem: one target temperature with the system choosing heat or cool, no separate heating and cooling thresholds; system state — current temperature, active mode, eco status — first in the hierarchy; a vertical schedule timeline replacing a horizontal drag timeline; named schedule events applied across days; the same interaction logic on the wall device and the phone."
   },
   {
    "title": "Matter Protocol and HVAC: How the Universal Smart Home Standard Connects Thermostats, Sensors, and HVAC Systems",
@@ -7251,7 +7251,7 @@
    "notes": "Pointer targets at least 24 by 24 CSS pixels, text contrast at least 4.5:1, text resizable to 200%, and time limits that can be extended or warned about."
   },
   {
-   "title": "Digital Services Act, Article 27 \u2014 Recommender system transparency",
+   "title": "Digital Services Act, Article 27 — Recommender system transparency",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2065&qid=1689564975388",
    "category": "patterns",
    "type": "regulation",
@@ -7267,7 +7267,7 @@
    "notes": "Separate child account in a family group, age-based defaults, approval flows for apps, purchases and websites decided from the guardian's own device, allowed and blocked lists, time allowances per app category, school, weekday and weekend schedules with a pause control, content restrictions by age rating, and a passcode gating settings changes."
   },
   {
-   "title": "Age Appropriate Design: A Code of Practice for Online Services \u2014 Code standards",
+   "title": "Age Appropriate Design: A Code of Practice for Online Services — Code standards",
    "url": "http://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/age-appropriate-design-a-code-of-practice-for-online-services/code-standards/",
    "category": "patterns",
    "type": "guidelines",
@@ -7283,7 +7283,7 @@
    "notes": "Property for sale or lease is a product, so a listing with a price is an invitation to purchase; omitting material information is always unfair, the total price must include all mandatory charges with drip pricing prohibited, and fake reviews and misuse of trust marks are banned in all circumstances."
   },
   {
-   "title": "DoorLock trait \u2014 Matter standard reference",
+   "title": "DoorLock trait — Matter standard reference",
    "url": "https://developers.home.google.com/reference/kotlin/com/google/home/matter/standard/DoorLockTrait.Feature",
    "category": "patterns",
    "type": "reference",
@@ -7331,7 +7331,7 @@
    "notes": "Ride pooling permitted for riders travelling along the same route, passengers may choose to pool only with other women, cancellation without valid reason incurs a penalty of 10% of the fare capped at Rs. 100, and apps must offer live location sharing and 24x7 call centres."
   },
   {
-   "title": "Maharashtra aggregator policy \u2014 carpooling recognition",
+   "title": "Maharashtra aggregator policy — carpooling recognition",
    "url": "http://indianexpress.com/article/cities/mumbai/maharashtra-implements-aggregator-policy-mandates-licensing-fare-safeguards-10790068/",
    "category": "patterns",
    "type": "article",
@@ -7339,7 +7339,7 @@
    "notes": "Gives legal recognition to carpooling, allows cost-sharing among passengers, and prohibits private vehicle owners from earning a profit."
   },
   {
-   "title": "Human Interface Guidelines \u2014 Materials",
+   "title": "Human Interface Guidelines — Materials",
    "url": "https://developer.apple.com/design/human-interface-guidelines",
    "category": "primitives",
    "type": "guidance",
@@ -7555,7 +7555,7 @@
    "notes": "Vendor account of smart washer control: remote start and pause, live cycle monitoring, saved custom programmes, finish-by scheduling in off-peak hours, completion and maintenance notices."
   },
   {
-   "title": "Washing Machine User Manual \u2014 Remote Control Function",
+   "title": "Washing Machine User Manual — Remote Control Function",
    "url": "https://manualstech.ams3.cdn.digitaloceanspaces.com/html/nl/grundig/gwpe-89e6168-ww/html/gwpe-89e6168-ww32.page",
    "category": "patterns",
    "type": "documentation",
@@ -7744,7 +7744,7 @@
    "category": "patterns",
    "type": "guidance",
    "accessed": "2026-11-17",
-   "notes": "Season ticket terms: refund from the retailer on surrender, worked out as price paid minus the cost of tickets for the period used, administration charge of no more than \u00a310, at least seven days remaining on a monthly or longer ticket or three days on a 7-day ticket, annual tickets with no refund value after 10 months and 12 days, Flexi refunds within the 28-day validity period."
+   "notes": "Season ticket terms: refund from the retailer on surrender, worked out as price paid minus the cost of tickets for the period used, administration charge of no more than £10, at least seven days remaining on a monthly or longer ticket or three days on a 7-day ticket, annual tickets with no refund value after 10 months and 12 days, Flexi refunds within the 28-day validity period."
   },
   {
    "title": "Send money (P2P)",
@@ -7891,7 +7891,7 @@
    "notes": "Trading-standards guidance: ticket price includes non-optional charges; timings, locations and seat numbers before purchase; restricted views flagged before purchase; transfer and entry terms stated before purchase."
   },
   {
-   "title": "Common rules promoting the repair of goods \u2014 Directive (EU) 2024/1799 summary",
+   "title": "Common rules promoting the repair of goods — Directive (EU) 2024/1799 summary",
    "url": "https://eur-lex.europa.eu/EN/legal-content/summary/common-rules-promoting-the-repair-of-goods-and-amending-related-eu-legislation.html",
    "category": "patterns",
    "type": "guidance",
@@ -7899,7 +7899,7 @@
    "notes": "Standardised repair information form (repairer, work, cost, time) given free before a repair contract is signed and valid at least 30 days; duty to repair at a reasonable price within a reasonable time; guarantee extended by 12 months where repair is the remedy."
   },
   {
-   "title": "Consumer Rights Act 2015, section 23 \u2014 Right to repair or replacement",
+   "title": "Consumer Rights Act 2015, section 23 — Right to repair or replacement",
    "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/23/2016-12-28/data.html",
    "category": "patterns",
    "type": "guidance",
@@ -7907,7 +7907,7 @@
    "notes": "Repair within a reasonable time and without significant inconvenience, with the trader bearing labour, materials and postage costs."
   },
   {
-   "title": "Ecodesign Regulations 2021, Schedule 6 \u2014 household dishwashers",
+   "title": "Ecodesign Regulations 2021, Schedule 6 — household dishwashers",
    "url": "https://www.legislation.gov.uk/uksi/2021/745/schedule/6/made?view=plain",
    "category": "patterns",
    "type": "guidance",
@@ -8243,7 +8243,7 @@
    "notes": "Decision-ready profile cards, thumb-friendly like and pass actions, brief match celebration with one next step, empty states with next steps, and safety actions within one or two taps."
   },
   {
-   "title": "Best Dating App Designs 2026 \u2014 UI & UX Patterns",
+   "title": "Best Dating App Designs 2026 — UI & UX Patterns",
    "url": "https://gummble.com/blog/best-dating-app-designs-2026",
    "category": "patterns",
    "type": "article",
@@ -8923,15 +8923,15 @@
    "notes": "Home feed controls announced 12 November 2026: removing a tile or a Recents item clears that section only and does not change future recommendations, while the expanded 'Not interested' control asks for less from specific shows or authors and feeds into what is recommended next."
   },
   {
-   "title": "October 28, 2026 \u2014 KB5127936 (OS Builds 26300.9818 and 26200.9818) Preview",
+   "title": "October 28, 2026 — KB5127936 (OS Builds 26300.9818 and 26200.9818) Preview",
    "url": "https://support.microsoft.com/en-au/servicing/os/windows-11/2026/10/kb5127936-windows-11-25h2-26h2-update",
    "category": "patterns",
    "type": "release-notes",
    "accessed": "2026-11-21",
-   "notes": "Platform release notes, October 2026 preview: a faster, simpler, customisable context menu \u2014 built-in commands switched on or off, hidden commands added, third-party extensions placed in the main menu or a submenu, common commands shown as text instead of icons; a modernised device-connection dialog with dark mode, text scaling, and notifications kept in the notification centre; per-monitor magnification zoom with viewport locking and a contrast theme toggle; cloud rebuild reinstalling from a downloaded image with a data-loss confirmation and a choice to remove or sanitise files."
+   "notes": "Platform release notes, October 2026 preview: a faster, simpler, customisable context menu — built-in commands switched on or off, hidden commands added, third-party extensions placed in the main menu or a submenu, common commands shown as text instead of icons; a modernised device-connection dialog with dark mode, text scaling, and notifications kept in the notification centre; per-monitor magnification zoom with viewport locking and a contrast theme toggle; cloud rebuild reinstalling from a downloaded image with a data-loss confirmation and a choice to remove or sanitise files."
   },
   {
-   "title": "November 10, 2026 \u2014 KB5132061 (OS Builds 26300.9974, 26200.9974 and 26100.9974)",
+   "title": "November 10, 2026 — KB5132061 (OS Builds 26300.9974, 26200.9974 and 26100.9974)",
    "url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/11/kb5132061-windows-11-24h2-25h2-26h2-security-update",
    "category": "patterns",
    "type": "release-notes",
@@ -9000,7 +9000,7 @@
    "category": "patterns",
    "type": "article",
    "accessed": "2026-11-22",
-   "notes": "Lobby as a state machine \u2014 assembling, staging, queued, launching \u2014 with explicit error states and rollback at every transition; party formation by invite and join-by-code; keeping the party together across queue transitions."
+   "notes": "Lobby as a state machine — assembling, staging, queued, launching — with explicit error states and rollback at every transition; party formation by invite and join-by-code; keeping the party together across queue transitions."
   },
   {
    "title": "Matchmaking and lobby systems",
@@ -9051,7 +9051,7 @@
    "notes": "Registry and planning work happens in short tasks across devices through the day; a single home for registry, guest list and website with a clear hierarchy of the most-used tasks and in-line guidance for building the registry."
   },
   {
-   "title": "FurEver \u2014 pet adoption platform",
+   "title": "FurEver — pet adoption platform",
    "url": "https://www.yjlong.com/ux-design/furever",
    "category": "patterns",
    "type": "case study",
@@ -9091,7 +9091,7 @@
    "notes": "Staff act on behalf of customers under the customer's own login details, with the booking linked to the customer and a full overview of who each booking is for."
   },
   {
-   "title": "GreenCharge \u2014 EV Charging",
+   "title": "GreenCharge — EV Charging",
    "url": "https://nikhiljadhav.com/work/GreenCharge",
    "category": "patterns",
    "type": "case study",
@@ -9107,7 +9107,7 @@
    "notes": "A charging task names a device, a target battery level, and a ready-by time; the plan previews the scheduled periods and the estimated cost before the task is created."
   },
   {
-   "title": "Features \u00b7 Well Stockd",
+   "title": "Features · Well Stockd",
    "url": "https://www.wellstockd.com/features",
    "category": "patterns",
    "type": "guide",
@@ -9123,7 +9123,7 @@
    "notes": "One-tap shelf life by storage place with quick day adjustments, and recipe cards ranked by ingredient urgency with the ingredients on hand shown."
   },
   {
-   "title": "Case Study \u2014 Redesigning a Pregnancy App for Trust",
+   "title": "Case Study — Redesigning a Pregnancy App for Trust",
    "url": "https://www.bmakanbi.com/case-study-pregnancy-app.html",
    "category": "patterns",
    "type": "case study",
@@ -9203,7 +9203,7 @@
    "notes": "Broadband setup: self-install versus engineer visit, activation date, router light states, coverage check through a companion app."
   },
   {
-   "title": "Online Will Builder \u2014 7 Guided Document Types",
+   "title": "Online Will Builder — 7 Guided Document Types",
    "url": "https://www.legacysuite.com/wills/will-builder",
    "category": "patterns",
    "type": "reference",
@@ -9216,7 +9216,7 @@
    "category": "patterns",
    "type": "reference",
    "accessed": "2026-11-22",
-   "notes": "Timed cart hold: temporary item reservation with a countdown, stock returned to inventory on expiry, 5\u201320 minute windows."
+   "notes": "Timed cart hold: temporary item reservation with a countdown, stock returned to inventory on expiry, 5–20 minute windows."
   },
   {
    "title": "November 2026 Pixel Drop: Gemini Calls, Rambler & Hub",
@@ -9355,7 +9355,7 @@
    "notes": "Live whiteboard with each student's own answers in small groups; homework handed in and reviewed with the parent seeing submission; parents report a payment and the tutor confirms; invite link per class with younger students joining through a parent."
   },
   {
-   "title": "Smart Scheduling & Rostering for Home Care \u2014 CareVault",
+   "title": "Smart Scheduling & Rostering for Home Care — CareVault",
    "url": "https://www.carevault.care/features/scheduling",
    "category": "patterns",
    "type": "reference",
@@ -9464,7 +9464,7 @@
    "category": "patterns",
    "type": "article",
    "accessed": "2026-11-23",
-   "notes": "Devices have four states \u2014 on, off, unavailable, stale \u2014 each marked by more than colour; staleness is derived from timestamps, measured from the last report rather than the last change, and the age is shown on the card."
+   "notes": "Devices have four states — on, off, unavailable, stale — each marked by more than colour; staleness is derived from timestamps, measured from the last report rather than the last change, and the age is shown on the card."
   },
   {
    "title": "Designing Smart Home Apps That Handle Failure Well",
@@ -9555,7 +9555,7 @@
    "notes": "Scan a QR code, no app or account, enter plate and duration, pay by phone; timed sessions support reminder texts with a short link to extend remotely."
   },
   {
-   "title": "LotPass \u2014 Park in 30 seconds. Scan, pay, done.",
+   "title": "LotPass — Park in 30 seconds. Scan, pay, done.",
    "url": "https://lotpass.app/",
    "category": "patterns",
    "type": "article",
@@ -9835,7 +9835,7 @@
    "notes": "Moving a primary feed off the bottom bar into a top tab adds a step to reach it; the change rolled out gradually and drew complaints from people who could no longer find it at a glance."
   },
   {
-   "title": "ChatGPT Moved Projects Under \u201cExplore.\u201d Some Users Thought Their Work Was Gone.",
+   "title": "ChatGPT Moved Projects Under “Explore.” Some Users Thought Their Work Was Gone.",
    "url": "https://medium.com/design-bootcamp/chatgpt-moved-projects-under-explore-some-users-thought-their-work-was-gone-5c6b3f27c723",
    "category": "layouts",
    "type": "article",
@@ -10187,7 +10187,7 @@
    "notes": "Eight questions are enough for a first read, with deeper questions saved for the meet and greet; conditional questions, landlord approval asked of renters only; reply to every applicant including declines, with a suggestion of another pet; private notes kept on each application; fee stated in the intro."
   },
   {
-   "title": "Adoption Process + Application \u2014 Baltimore Animal Rescue and Care Shelter (BARCS)",
+   "title": "Adoption Process + Application — Baltimore Animal Rescue and Care Shelter (BARCS)",
    "url": "https://www.barcs.org/adoption-process-application",
    "category": "patterns",
    "type": "guide",
@@ -10203,7 +10203,7 @@
    "notes": "Apply from the animal's details page; name several animals of interest in one application; a printed and emailed copy after submitting; bring the application to the adoption event."
   },
   {
-   "title": "ScallyTuck \u2014 Smart School Tuckshop & Canteen Platform",
+   "title": "ScallyTuck — Smart School Tuckshop & Canteen Platform",
    "url": "https://scallytuck.com/",
    "category": "patterns",
    "type": "guide",
@@ -10235,7 +10235,7 @@
    "notes": "Order period and menu set by the school; change the order until the close of the ordering period; email reminders for ordering and payment; orders downloadable to a calendar; children may choose their own food; the account can be pre-loaded to cover further orders."
   },
   {
-   "title": "Online Services \u2013 Arkansas Department of Finance and Administration",
+   "title": "Online Services – Arkansas Department of Finance and Administration",
    "url": "https://www.dfa.arkansas.gov/online-services/?_sft_service-category=motor-vehicle",
    "category": "patterns",
    "type": "guide",
@@ -10283,7 +10283,7 @@
    "notes": "Free automatic payment from a checking or savings account; account history up to 13 months; due-date email notifications; account creation needs a nine-digit water access code from the paper bill and a postcode; free one-time payments by e-check."
   },
   {
-   "title": "The Utility Biller \u2014 Modern Water Billing Software for Your System",
+   "title": "The Utility Biller — Modern Water Billing Software for Your System",
    "url": "https://www.theutilitybiller.com/",
    "category": "patterns",
    "type": "guide",
@@ -10491,7 +10491,7 @@
    "notes": "Airport lost and found is a local operating process, not one shared database: identify where the item disappeared first, since terminal, cabin, checked baggage, and security checkpoint each have a different operator; a report filed with one operator does not search another's records; found items are photographed and described for matching."
   },
   {
-   "title": "Are Online Wills Legal & How Do You Make One? \u2013 Policygenius",
+   "title": "Are Online Wills Legal & How Do You Make One? – Policygenius",
    "url": "https://www.policygenius.com/wills/online-wills/",
    "category": "patterns",
    "type": "guide",
@@ -10507,7 +10507,7 @@
    "notes": "A will made online holds up where it was properly signed, witnessed, and stored; generating the document is the easy part and validity turns on execution: print, read, sign first with two witnesses present, then consider a self-proving affidavit so witnesses need not testify later."
   },
   {
-   "title": "Make a Will Online - 4 Steps, 20 Minutes, Only \u00a349.95",
+   "title": "Make a Will Online - 4 Steps, 20 Minutes, Only £49.95",
    "url": "https://www.legalwills.co.uk/blog/make-a-will-online/",
    "category": "patterns",
    "type": "guide",
@@ -10608,7 +10608,7 @@
    "category": "patterns",
    "type": "guide",
    "accessed": "2026-11-28",
-   "notes": "An energy dashboard tracks four flows \u2014 grid consumption, grid return, solar production, and battery in and out \u2014 with per-device breakdowns; each flow needs a running energy counter, and wrong sensor types produce blank graphs or wrong numbers."
+   "notes": "An energy dashboard tracks four flows — grid consumption, grid return, solar production, and battery in and out — with per-device breakdowns; each flow needs a running energy counter, and wrong sensor types produce blank graphs or wrong numbers."
   },
   {
    "title": "Contactless business card: how it works and why it matters",
@@ -10691,7 +10691,7 @@
    "notes": "A restaurant bookings guide: every booking in one journal with date, time, length, party size, contact, table, and occasion notes; hold durations by party size with a cleanup buffer; written confirmation and a day reminder; deposits where a no-show costs most."
   },
   {
-   "title": "Full tables, fewer no-shows: a practical table bookings guide for restaurants and caf\u00e9s",
+   "title": "Full tables, fewer no-shows: a practical table bookings guide for restaurants and cafés",
    "url": "https://neplay.colvy.com/blog/restaurant-reservations-guide",
    "category": "patterns",
    "type": "guide",
@@ -10800,7 +10800,7 @@
    "category": "patterns",
    "type": "guide",
    "accessed": "2026-11-29",
-   "notes": "Lists the reply details to track \u2014 attendance, plus-one name, meal choice, dietary needs, and response status \u2014 and the steps to set up the form and reminders."
+   "notes": "Lists the reply details to track — attendance, plus-one name, meal choice, dietary needs, and response status — and the steps to set up the form and reminders."
   },
   {
    "title": "Wedding Guest Meal Choice RSVPs: How to Collect, Track & Manage Dinner Selections",
@@ -10891,7 +10891,7 @@
    "notes": "Fixed-price quotes follow an on-site or video survey, a deposit secures the moving date, and surveys are arranged several weeks before the move."
   },
   {
-   "title": "WSIT Reference Guide \u2014 Meditation Guidance Apps",
+   "title": "WSIT Reference Guide — Meditation Guidance Apps",
    "url": "https://worldsleep.com/guides/WSIT-RG-1358",
    "category": "patterns",
    "type": "documentation",
@@ -12400,7 +12400,7 @@
    "category": "trends",
    "type": "article",
    "accessed": "2026-12-01",
-   "notes": "contrast-color() is Baseline newly available: Chrome 147 (7 April 2026), Firefox 146 (9 December 2025), Safari 26 (15 September 2025); the function picks a colour with guaranteed contrast against a given foreground or background colour. The same page listed random() as still limited availability when checked on 2026-12-01; Firefox 161 (24 November 2026) completed the cross-browser set, so random() is now in the list \u2014 see the separate Firefox 161 entry."
+   "notes": "contrast-color() is Baseline newly available: Chrome 147 (7 April 2026), Firefox 146 (9 December 2025), Safari 26 (15 September 2025); the function picks a colour with guaranteed contrast against a given foreground or background colour. The same page listed random() as still limited availability when checked on 2026-12-01; Firefox 161 (24 November 2026) completed the cross-browser set, so random() is now in the list — see the separate Firefox 161 entry."
   },
   {
    "title": "Firefox 161 finishes cross-browser support for CSS random()",
@@ -12856,7 +12856,7 @@
    "category": "patterns",
    "type": "guide",
    "accessed": "2026-12-01",
-   "notes": "Search-result text only; not opened live. Maximum fee for a car \u00a354.85, for a motorcycle \u00a329.65, with no VAT; larger goods vehicles \u00a358.60. A partial retest is free if the vehicle stays at the test centre and is retested within 10 working days, and free for listed items returned to the same centre before the end of the next working day; a partial retest fee may be charged where the vehicle is taken away and brought back within 10 working days; any other case needs a full test at the full fee. Figures stated as verified against official guidance on 23 October 2026."
+   "notes": "Search-result text only; not opened live. Maximum fee for a car £54.85, for a motorcycle £29.65, with no VAT; larger goods vehicles £58.60. A partial retest is free if the vehicle stays at the test centre and is retested within 10 working days, and free for listed items returned to the same centre before the end of the next working day; a partial retest fee may be charged where the vehicle is taken away and brought back within 10 working days; any other case needs a full test at the full fee. Figures stated as verified against official guidance on 23 October 2026."
   },
   {
    "title": "Failed MOT: what happens next, retest rules, and driving the car",
@@ -12864,7 +12864,7 @@
    "category": "patterns",
    "type": "guide",
    "accessed": "2026-12-01",
-   "notes": "Search-result text only; not opened live. A car fails where the tester records a dangerous or major defect; minor and advisory items still pass. The car may be taken away only where the current certificate is still valid and no dangerous defect is listed. Driving with a dangerous defect can bring a fine of up to \u00a32,500, a driving ban, and 3 penalty points; driving without a valid MOT can bring a fine of up to \u00a31,000. Retest table matches the free, partial-fee, and full-fee rules in the cost guide. Rules stated for England, Scotland, and Wales, checked 14 November 2026."
+   "notes": "Search-result text only; not opened live. A car fails where the tester records a dangerous or major defect; minor and advisory items still pass. The car may be taken away only where the current certificate is still valid and no dangerous defect is listed. Driving with a dangerous defect can bring a fine of up to £2,500, a driving ban, and 3 penalty points; driving without a valid MOT can bring a fine of up to £1,000. Retest table matches the free, partial-fee, and full-fee rules in the cost guide. Rules stated for England, Scotland, and Wales, checked 14 November 2026."
   },
   {
    "title": "When an MOT is due: how to check and how to get a reminder",
@@ -12872,7 +12872,7 @@
    "category": "patterns",
    "type": "guide",
    "accessed": "2026-12-01",
-   "notes": "Search-result text only; not opened live. First MOT due by the third anniversary of registration, then every year. The free official history service needs only the registration number and shows the due date, past pass or fail results, recorded mileage, and minor problems noted. A free reminder service sends a text or email one month before the test is due. A test up to a month minus a day before expiry keeps the same renewal date; the maximum fee for a car is \u00a354.85 with no VAT."
+   "notes": "Search-result text only; not opened live. First MOT due by the third anniversary of registration, then every year. The free official history service needs only the registration number and shows the due date, past pass or fail results, recorded mileage, and minor problems noted. A free reminder service sends a text or email one month before the test is due. A test up to a month minus a day before expiry keeps the same renewal date; the maximum fee for a car is £54.85 with no VAT."
   },
   {
    "title": "Aquarium frequently asked questions: tickets, prices, entry times and concessions",
@@ -12960,7 +12960,7 @@
    "category": "patterns",
    "type": "reference",
    "accessed": "2026-12-01",
-   "notes": "A clinic group's own questions page, from search result text. No GP referral is needed to book; book online, by phone, or by email; a standard physiotherapy appointment costs \u00a360 for a 30-minute session, including initial consultations and follow-up appointments."
+   "notes": "A clinic group's own questions page, from search result text. No GP referral is needed to book; book online, by phone, or by email; a standard physiotherapy appointment costs £60 for a 30-minute session, including initial consultations and follow-up appointments."
   },
   {
    "title": "Book a physiotherapy appointment online",
@@ -13075,7 +13075,7 @@
    "notes": "A zoo's own price list. Admission by age band with concessions; annual membership for individuals, couples and families with single-parent options; group rates for groups of 25 or more by prior arrangement; guided tour as a priced extra; membership purchasable online."
   },
   {
-   "title": "Tattoo booking, deposit and aftercare questions \u2014 a studio's own FAQ page",
+   "title": "Tattoo booking, deposit and aftercare questions — a studio's own FAQ page",
    "url": "https://deez.ink/faq",
    "category": "patterns",
    "type": "reference",
@@ -13083,7 +13083,7 @@
    "notes": "A studio's own booking page: submit the idea, design approval, pick a date, pay a deposit to hold the slot; deposit returned or moved with at least 48 hours' notice; nobody under 18 accepted and photo identification required; aftercare products and instructions provided at the session; free touch-ups for up to one year where aftercare was followed."
   },
   {
-   "title": "Tattoo booking form \u2014 a studio's own booking page",
+   "title": "Tattoo booking form — a studio's own booking page",
    "url": "https://www.kingafa.com/booking-polynesian-tattoo-los-angeles",
    "category": "patterns",
    "type": "reference",
@@ -13091,15 +13091,15 @@
    "notes": "A studio's own booking page: idea, exact placement, photographs of the body area, measurements, reference images, preferred dates and budget; a booking retainer normally equal to 30% of the quoted price; half-day and full-day sessions for large pieces; estimates are not fixed completion prices."
   },
   {
-   "title": "Tattoo shops near a place \u2014 a booking platform's own tattoo page",
-   "url": "https://www.fresha.com/lp/en/tt/tattoo-shops/in/nz-whang\u0101rei/kensington",
+   "title": "Tattoo shops near a place — a booking platform's own tattoo page",
+   "url": "https://www.fresha.com/lp/en/tt/tattoo-shops/in/nz-whangārei/kensington",
    "category": "patterns",
    "type": "reference",
    "accessed": "2026-12-01",
    "notes": "A booking platform's own tattoo page: studios listed with services, prices and reviews; filter by style, location, price and availability; book and pay online; a consultation is advised before committing; preparation guidance given before the session."
   },
   {
-   "title": "Booking and deposit policy \u2014 a studio's own policy page",
+   "title": "Booking and deposit policy — a studio's own policy page",
    "url": "https://www.triedandtruetattoocompany.com/appointment-deposit-policy.html",
    "category": "patterns",
    "type": "reference",
@@ -13107,7 +13107,7 @@
    "notes": "A studio's own booking and deposit policy: non-refundable deposit set by the artist from the size and length of the project, valid for 12 months from payment, held towards the last session; five days' notice to move or cancel without paying a new deposit; deposit forfeited on a no-show, late arrival, repeated rescheduling, arriving under the influence, without identification, or with a skin condition in the area; drawings not previewed before the appointment."
   },
   {
-   "title": "Tattoo appointment scheduling \u2014 a studio's own appointment page on a scheduling platform",
+   "title": "Tattoo appointment scheduling — a studio's own appointment page on a scheduling platform",
    "url": "https://app.acuityscheduling.com/schedule/af9246fb",
    "category": "patterns",
    "type": "reference",
@@ -13115,7 +13115,7 @@
    "notes": "A studio's own appointment page on a scheduling platform: consultation types of 15 or 30 minutes, virtual or in person, then tattoo appointments by artist and length with prices shown per slot; touch-up appointments listed separately."
   },
   {
-   "title": "Booking policy \u2014 a studio's own booking and deposit policy page",
+   "title": "Booking policy — a studio's own booking and deposit policy page",
    "url": "https://www.kimkimtattoo.com/booking-policy",
    "category": "patterns",
    "type": "reference",
@@ -13123,7 +13123,7 @@
    "notes": "A studio's own booking policy: online consultation first, in-person consultation for larger pieces; a non-refundable deposit is required to book and is taken off the final price; deposit forfeited on cancellation, no-show, rescheduling less than a week before, or more than one reschedule; confirmation email sent once the deposit is received."
   },
   {
-   "title": "Policies and booking questions \u2014 a studio's own FAQ page",
+   "title": "Policies and booking questions — a studio's own FAQ page",
    "url": "https://www.bleuink.studio/faqs",
    "category": "patterns",
    "type": "reference",
@@ -13139,7 +13139,7 @@
    "notes": "An aftercare guide: healing timeline with the first week, weeks two to four, and week five onwards; wash gently twice a day with mild fragrance-free soap, moisturise, wear loose clothing, do not pick or scratch, avoid sun and soaking while healing; larger tattoos can take a few months to fully heal."
   },
   {
-   "title": "Terms and conditions \u2014 a studio's own terms page",
+   "title": "Terms and conditions — a studio's own terms page",
    "url": "https://www.lizvenom.com/pages/terms-and-conditions",
    "category": "patterns",
    "type": "reference",
@@ -13472,7 +13472,7 @@
    "category": "patterns",
    "type": "guide",
    "accessed": "2026-12-02",
-   "notes": "Guide to setting up legacy contacts across three services in about twenty minutes: name the person in advance, tell them, and note that none of the tools hands over a password \u2014 each gives a limited handoff instead."
+   "notes": "Guide to setting up legacy contacts across three services in about twenty minutes: name the person in advance, tell them, and note that none of the tools hands over a password — each gives a limited handoff instead."
   },
   {
    "title": "What happens to an account after death: the inactivity plan",
@@ -13648,7 +13648,7 @@
    "category": "patterns",
    "type": "guide",
    "accessed": "2026-12-02",
-   "notes": "A pharmacy delivery service's own page: upload a photo or PDF of the prescription, the app states what a valid prescription shows, a pharmacist reads the prescription and confirms the medicines before anything is packed, the person pays only for what is approved, and cold-chain medicines travel in a 2 to 8 \u00b0C cold box."
+   "notes": "A pharmacy delivery service's own page: upload a photo or PDF of the prescription, the app states what a valid prescription shows, a pharmacist reads the prescription and confirms the medicines before anything is packed, the person pays only for what is approved, and cold-chain medicines travel in a 2 to 8 °C cold box."
   },
   {
    "title": "Kayak and paddleboard hire: sessions, prices and booking steps",
@@ -13704,7 +13704,7 @@
    "category": "patterns",
    "type": "guide",
    "accessed": "2026-12-02",
-   "notes": "Book an eye test online, by phone, or in person by choosing a branch, date, and time; test typically around 30 minutes; \u00a330, free publicly funded tests for those who qualify; adults every two years, under-16s and over-70s every year; test checks vision and overall eye health."
+   "notes": "Book an eye test online, by phone, or in person by choosing a branch, date, and time; test typically around 30 minutes; £30, free publicly funded tests for those who qualify; adults every two years, under-16s and over-70s every year; test checks vision and overall eye health."
   },
   {
    "title": "Eye Test & Prescription",
@@ -13712,7 +13712,7 @@
    "category": "patterns",
    "type": "guide",
    "accessed": "2026-12-02",
-   "notes": "Book online or in store; test usually about 20 minutes; free with a glasses purchase, otherwise \u00a325 reimbursed as a gift code; change or cancel at least 24 hours in advance via confirmation email or account overview; arrive 5 minutes early, more than 5 minutes late may mean rescheduling; remove soft lenses 30 minutes before, hard lenses 24 hours before; bring current glasses; minimum ages by country."
+   "notes": "Book online or in store; test usually about 20 minutes; free with a glasses purchase, otherwise £25 reimbursed as a gift code; change or cancel at least 24 hours in advance via confirmation email or account overview; arrive 5 minutes early, more than 5 minutes late may mean rescheduling; remove soft lenses 30 minutes before, hard lenses 24 hours before; bring current glasses; minimum ages by country."
   },
   {
    "title": "Book an eye test",
@@ -13720,7 +13720,7 @@
    "category": "patterns",
    "type": "guide",
    "accessed": "2026-12-02",
-   "notes": "Online appointment scheduler: find the nearest store, choose a date and time slot, fill in details; standard test \u00a325; adults every two years, children every year; free tests for under-18s in full-time education, over-60s, and some medical conditions; child's test bookable online, family appointment by phone."
+   "notes": "Online appointment scheduler: find the nearest store, choose a date and time slot, fill in details; standard test £25; adults every two years, children every year; free tests for under-18s in full-time education, over-60s, and some medical conditions; child's test bookable online, family appointment by phone."
   },
   {
    "title": "Your Store Visit Explained",
@@ -13784,7 +13784,7 @@
    "category": "patterns",
    "type": "guide",
    "accessed": "2026-12-02",
-   "notes": "Official airport parking products by terminal \u2014 Terminal Parking, Park & Ride, Priority Park & Ride, Meet & Greet, Valet and Pod Parking \u2014 with online-only prices cheaper than drive-up, booking up to a year ahead, free amendment and cancellation up to two hours before the booked arrival time, and no electric-vehicle charging in any car park."
+   "notes": "Official airport parking products by terminal — Terminal Parking, Park & Ride, Priority Park & Ride, Meet & Greet, Valet and Pod Parking — with online-only prices cheaper than drive-up, booking up to a year ahead, free amendment and cancellation up to two hours before the booked arrival time, and no electric-vehicle charging in any car park."
   },
   {
    "title": "Parking FAQs | London Gatwick Airport",
@@ -13984,7 +13984,7 @@
    "category": "patterns",
    "type": "guide",
    "accessed": "2026-12-03",
-   "notes": "An exterior cleaning service's own pricing page: a fixed price in advance with no hourly rates; roof cleaning from \u20ac500 to \u20ac1,500+, with the price depending on the size of the property, the surfaces, how much moss or algae there is, and access; a fixed price after the property or its photos have been seen, with free quotes and no obligation."
+   "notes": "An exterior cleaning service's own pricing page: a fixed price in advance with no hourly rates; roof cleaning from €500 to €1,500+, with the price depending on the size of the property, the surfaces, how much moss or algae there is, and access; a fixed price after the property or its photos have been seen, with free quotes and no obligation."
   },
   {
    "title": "Tree surgery to book online",
@@ -14016,7 +14016,7 @@
    "category": "patterns",
    "type": "guide",
    "accessed": "2026-12-03",
-   "notes": "A septic tank emptying platform's own page: transparent rates from \u00a3150 by tank size and system type, with an instant quote from the postcode; licensed carriers issuing a waste transfer note on site, same-day and 24-hour emergency call-outs at a higher price, and a regular empty every 12 to 24 months."
+   "notes": "A septic tank emptying platform's own page: transparent rates from £150 by tank size and system type, with an instant quote from the postcode; licensed carriers issuing a waste transfer note on site, same-day and 24-hour emergency call-outs at a higher price, and a regular empty every 12 to 24 months."
   },
   {
    "title": "Solar panel cleaning to book online",
@@ -14160,7 +14160,7 @@
    "category": "trends",
    "type": "article",
    "accessed": "2026-12-04",
-   "notes": "An analysis of the agent-office pattern: each running agent shown as a figure in a shared office scene, with state readable from posture and activity \u2014 working, waiting for an answer, finished \u2014 and measured adoption of two independent public implementations in early December 2026."
+   "notes": "An analysis of the agent-office pattern: each running agent shown as a figure in a shared office scene, with state readable from posture and activity — working, waiting for an answer, finished — and measured adoption of two independent public implementations in early December 2026."
   },
   {
    "title": "Book your driving theory test",
@@ -14168,7 +14168,7 @@
    "category": "patterns",
    "type": "guide",
    "accessed": "2026-12-04",
-   "notes": "The official booking service: a fixed fee of \u00a323, the provisional licence number, an email address and a debit or credit card; live availability by test centre; change or cancel through the same service; booking by phone as well."
+   "notes": "The official booking service: a fixed fee of £23, the provisional licence number, an email address and a debit or credit card; live availability by test centre; change or cancel through the same service; booking by phone as well."
   },
   {
    "title": "How to book your theory test online",
@@ -14241,6 +14241,46 @@
    "type": "guide",
    "accessed": "2026-12-04",
    "notes": "A council leisure service's own booking guide, opened and verified live: link the child to the account before booking, filter by programme and centre, view remaining spaces, book an assessment where the level is unsure, and pay online with a small transaction fee on direct debit."
+  },
+  {
+   "title": "How to book tickets online - theatre operator's own guide",
+   "url": "https://www.sheffieldtheatres.co.uk/your-visit/booking-tickets/how-to-book-your-tickets-online",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-04",
+   "notes": "A theatre operator's own step-by-step guide, opened and verified live: finding a show, choosing a date, picking seats from a colour-coded seating plan with the price list beside the map, and booking wheelchair spaces and companion tickets online."
+  },
+  {
+   "title": "Tee time FAQs - course booking guide",
+   "url": "https://www.cityofdenvergolf.com/faqs/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-04",
+   "notes": "A golf course operator's own booking guide, opened and verified live: a card required to reserve, times posted 7 days ahead for standard access and 14 days for loyalty pass holders, cancellation online at least 24 hours ahead, and groups of five or more booked by phone."
+  },
+  {
+   "title": "Resource detail pattern",
+   "url": "https://docs.mzizi.dev/patterns/resource-detail",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-04",
+   "notes": "A detail-page pattern guide, opened and verified live: a breadcrumb, a header carrying title, metadata, and primary action, a content body, a sidebar with related information, related items at the bottom, and the sidebar moving below the content on mobile."
+  },
+  {
+   "title": "Navigation Menu Pattern",
+   "url": "https://uxpatterns.dev/patterns/navigation/navigation-menu",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-04",
+   "notes": "A navigation menu pattern guide, opened and verified live: a persistent bar of links between the main sections, the current section marked with aria-current, dropdown submenus, utility links kept apart, and collapse to a menu on narrow screens."
+  },
+  {
+   "title": "Image Gallery Pattern",
+   "url": "https://uxpatterns.dev/patterns/media/image-gallery",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-04",
+   "notes": "An image gallery pattern guide, opened and verified live: a thumbnail overview, a primary viewer, navigation controls, captions as text, a lightbox state for focused inspection, keyboard-only use, and a logical focus order."
   }
  ]
 }
