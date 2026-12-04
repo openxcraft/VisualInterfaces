@@ -7,6 +7,37 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Pattern rows: theory test booking, bowling lane booking, and hearing
+  test appointment booking — completing roadmap actions 569, 570, and
+  571. Coverage matrix updated (three rows to Full; 567 pattern rows;
+  Full 578; Gap 66). Marking fix: actions 560-565 now carry the
+  reconciliation marker — their rows stood in `catalog/patterns.md`
+  and were published and CHANGELOG-recorded, but the action numbers
+  were never marked. Dedup: five duplicate open actions merged into
+  their row carriers — 402 into 510, 417 into 489, 418 into 478, 419
+  into 369, 420 into 471 — and the review-note open list recomputed
+  from the action markers (120 open after this review, correcting the
+  stale 107-item list). Three new improvement actions added — 578 Bulk
+  selection extension, 579 Data table density extension, and 580
+  Simplified view extension — each a genuine gap with its source
+  position stated. 2 new source records (1788 total); the six operator
+  and authority pages behind the new rows were re-opened and verified
+  live. Research: no new component library clears the bar this cycle;
+  the December releases found are single-framework, single-vendor, or
+  already-judged items, and trend roundups repeat covered material.
+  Held items unchanged (Firefox 162 / Chrome 159 stable 8 December;
+  Grounded UI and Nigeria Web Design Standards launch 7 December;
+  WordPress 7.2 and Drupal 12 due 7-9 December).
+
+- Standards outlook: the CSS Typed OM added to the November 2026
+  cross-browser list — it completed the set in Firefox 161
+  (24 November 2026), after Chrome 66 and Safari 16.4, so scripts in
+  every engine can read and write style values as typed objects
+  through `Element.computedStyleMap()` and
+  `HTMLElement.attributeStyleMap` instead of parsing strings; colour
+  value interfaces are not supported in any engine yet. 1 new source
+  record (1786 total).
+
 - Pattern rows: golf tee time booking, driving lesson booking, and
   theatre ticket booking — completing roadmap actions 498, 503, and
   522 (actions 566, 567, and 568 merged into them as duplicates).

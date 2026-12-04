@@ -14281,6 +14281,30 @@
    "type": "guide",
    "accessed": "2026-12-04",
    "notes": "An image gallery pattern guide, opened and verified live: a thumbnail overview, a primary viewer, navigation controls, captions as text, a lightbox state for focused inspection, keyboard-only use, and a logical focus order."
+  },
+  {
+   "title": "Firefox 161 release notes for developers",
+   "url": "https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Releases/161",
+   "category": "trends",
+   "type": "reference",
+   "accessed": "2026-12-04",
+   "notes": "CSS Typed OM now supported: scripts read and write style values as typed objects through Element.computedStyleMap() and HTMLElement.attributeStyleMap instead of strings; colour value interfaces such as CSSColorValue and CSSRGB are not supported in any engine yet. Also records CSS random() support."
+  },
+  {
+   "title": "Bulk Actions UX Pattern",
+   "url": "https://statecraftux.com/patterns/bulk-actions",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-04",
+   "notes": "A bulk actions pattern guide, opened and verified live: a selection toolbar replacing the table toolbar with the count always visible, the header checkbox selecting visible rows only with an explicit select-all-matching step, Shift-click ranges, ineligible records counted before running, destructive confirmations stating the exact count, partial failure keeping failed rows selected with a reason, and an explicit selection mode with a bottom bar on narrow screens."
+  },
+  {
+   "title": "Data Tables",
+   "url": "https://ramoslabs-ds.edwardramosp.workers.dev/patterns/data-tables/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-04",
+   "notes": "A data table pattern guide, opened and verified live: a five-tier density scale with a comfortable default around 48px and a compact opt-in around 32px, never compact-only, a 24px minimum target size for interactive elements inside cells, full-read content wrapped with the tall tier, and truncation only for low-value tails with a way to recover the full value."
   }
  ]
 }
