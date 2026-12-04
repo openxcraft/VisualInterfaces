@@ -7,6 +7,50 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Ambient agent office section in trends/2026/agentic-ux.md: a
+  supervision surface that shows each running agent as a figure in a
+  shared scene, with the state — working, waiting for an answer, or
+  finished — readable at a glance from posture and activity, kept as a
+  visualisation layer over the pause control, step trace, and approval
+  checkpoint, with every state also carried by a label, colour, or
+  badge, and figures kept plain rather than lifelike. 1 new source
+  record (1770 total).
+
+- - Pattern rows: bathroom fitting booking, kitchen fitting booking,
+  and flat-pack furniture assembly booking — completing roadmap
+  actions 563, 564, and 565. The bathroom fitting row covers the
+  scope first with the fitting work itemised, a fixed quotation with
+  no hidden charges, supply and fitting priced apart so the person can
+  supply their own suite, a deposit securing the fitting dates with
+  the balance paid only once the work is complete, and a phone route
+  beside the online flow. The kitchen fitting row covers the scope
+  first with a fast, free quote, a clear price before booking, payment
+  to secure the slot, the fit covering units, worktops, appliances,
+  sink and tap, handles and panels, and a phone route beside the
+  online flow. The flat-pack furniture assembly row covers the items
+  first with product links or photos sent so the quote rests on the
+  exact pieces, a price per item size or a simple hourly rate with a
+  one-hour callout charge, extra time in half-hour steps agreed before
+  going over, the packaging broken down and cleared away, and a phone
+  route beside the online flow.
+  Roadmap: three new improvement actions added — 566 golf tee time
+  booking, 567 theatre ticket booking, and 568 driving lesson booking
+  — each a genuine gap with its source position stated. 9 new source
+  records (1769 total): six for actions 563-565, researched and
+  recorded this run — the previous cycle's note had claimed two new
+  records for those actions, while the two records actually appended
+  were further pages for actions 558-559 — plus two for action 568 and
+  one more for action 567.
+  Coverage matrix updated (three rows to Full; no new Gap items; 558
+  pattern rows; Full 569; Gap 72).
+  Research: no new component library clears the bar this cycle — the
+  December releases found are a single-organisation internal design
+  system's icon release, a single-framework component kit's menu
+  release, a paid template pack's December flows, an already-published
+  agent-ready library's launch coverage, media-tooling release notes,
+  a single-vendor glass carousel package, and trend roundups repeating
+  already-covered material or forecasting 2027.
+
 - - Pattern rows: roof cleaning booking, tree surgery booking, and
   septic tank emptying booking — completing roadmap actions 557, 558,
   and 559. The roof cleaning row covers the roof size and storeys

@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "sources": [
     {
       "title": "Design trends overview for 2026",
@@ -14081,6 +14081,86 @@
       "type": "guide",
       "accessed": "2026-12-03",
       "notes": "A septic tank emptying platform's own page: prices by tank size and system type, licensed carriers with a waste transfer note issued on site, and emergency call-outs."
+    },
+    {
+      "title": "Bathroom fitting to book online",
+      "url": "https://www.redvanplumbers.co.uk/plumbing-services/bathroom-installation/",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-04",
+      "notes": "A bathroom fitter's own installation page: design to install managed in-house, a clear fixed quotation with no hidden charges, payment only once the work is complete, a site visit first, and booking a free quote online."
+    },
+    {
+      "title": "Bathroom renovation costs and fixed quotations",
+      "url": "https://www.essexhomebathrooms.com/advice/essex-bathroom-renovation-cost-guide-2026",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-04",
+      "notes": "A home-services guide to bath installation costs: fixed itemised quotations after a survey, labour-only fitting priced apart from supply and fit, and the scope itemised so two quotes can be compared line by line."
+    },
+    {
+      "title": "Kitchen fitting to book online",
+      "url": "https://housekeep.com/tradespeople/carpenter/kitchen-fitting/regions-all/",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-04",
+      "notes": "A home-services platform's own kitchen fitting page: booking online in three steps, a clear price before booking, payment to secure the slot, materials sourced at a stated estimated cost with approval or supplied by the person, and a fitter matched in a few clicks."
+    },
+    {
+      "title": "Kitchen installation to book online",
+      "url": "https://www.airtasker.com/uk/services/kitchen-installation/",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-04",
+      "notes": "A task marketplace's own kitchen installation page: a short form, offers from local fitters within minutes, and reviews on every task."
+    },
+    {
+      "title": "Furniture assembly to book online",
+      "url": "https://homestallers.com/furniture-assembly-jacksonville/",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-04",
+      "notes": "A home-services platform's own furniture assembly page: a price first, a simple hourly rate with a one-hour callout charge, extra time in half-hour steps agreed before going over, and the packaging broken down and cleared away."
+    },
+    {
+      "title": "Flat-pack furniture assembly to book online",
+      "url": "https://zomgthehandyman.com/furniture-assembly/",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-04",
+      "notes": "A handyman service's own furniture assembly page: booking online in 60 seconds, four steps from booking to built, transparent prices by item size, same-day slots, the packaging cleaned up, and a return visit at no extra trip charge where parts are missing or damaged."
+    },
+    {
+      "title": "Driving lessons and packages to book online",
+      "url": "https://www.amethystdrivingschool.com/",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-04",
+      "notes": "A driving school's own lessons and packages page: lesson lengths of 45, 60, and 90 minutes, packages of 3, 6, and 10 lessons with the pre-licensing class and road test services included, pickup and return in the school's area, and the price reviewed before payment."
+    },
+    {
+      "title": "Driving lessons to book online",
+      "url": "https://www.adtrafficschool.com/west-palm-beach-driving-school",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-04",
+      "notes": "A driving school's own lessons page: two-hour one-to-one lessons in a dual-control car, packages by hours of practice, free pickup at home, work, or school, booking online or by phone, and the instructor saying honestly when the learner is ready for the test."
+    },
+    {
+      "title": "How to book theatre tickets - theatre operator's own page",
+      "url": "https://sparksem.com/index.php?stcPath=7",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-04",
+      "notes": "A theatre operator's own how-to-book page: a seven-step booking flow, every visitor including babies needing an allocated seat, e-ticket authorisation within 48 hours, no single empty seat between groups, and refunds only where a performance is cancelled."
+    },
+    {
+      "title": "Why agents office interfaces draw attention: the psychology behind the pattern",
+      "url": "https://www.natecue.com/en/blog/why-agents-office-is-trending-psychology/",
+      "category": "trends",
+      "type": "article",
+      "accessed": "2026-12-04",
+      "notes": "An analysis of the agent-office pattern: each running agent shown as a figure in a shared office scene, with state readable from posture and activity — working, waiting for an answer, finished — and measured adoption of two independent public implementations in early December 2026."
     }
   ]
 }

@@ -69,6 +69,40 @@ range of text, an item on a canvas — use the inline assistant-action
 pattern from `catalog/patterns.md`: the command appears as a verb on the
 selection itself rather than in a separate conversation surface.
 
+## Ambient agent office
+
+A supervision surface can show each running agent as a figure in a shared
+scene — a room, a floor, a yard — instead of a list of rows. The figure's
+posture and activity carry the state: working, waiting for an answer, or
+finished. The state is readable at a glance without opening a detail view.
+Two independent public implementations of this scene gathered roughly
+18,000 stars between them in under ten months, measured in early
+December 2026.
+
+- Use it where several agents run at once and the person needs to know,
+  without reading, which ones need attention. One glance should separate
+  working, waiting, and finished.
+- Keep it a visualisation layer over the same supervision controls: the
+  pause control, the step trace, and the approval checkpoint stay
+  reachable from the scene, and the scene never replaces them.
+- Give every state a second channel besides posture: a label, a colour,
+  or a badge, so the state does not depend on reading a pose alone.
+  Screen-reader and keyboard users get the same state as a list.
+- Do not dress the figure up as a person. A plain marker, a shape, or a
+  simple figure keeps the focus on the work; a lifelike figure raises
+  expectations the agent cannot meet and draws harsher judgement when it
+  fails.
+- Show waiting plainly: a figure that needs an answer must stand out
+  from figures that are simply working, and the question it is asking
+  must be one action away.
+- Keep the scene honest about capability: it shows what agents are
+  doing and what they need; it does not add control the underlying
+  system lacks.
+- Distinct from the live activity view above, which lists steps and
+  progress in rows: the office shows many agents at once in one scene,
+  at the cost of step detail, which stays in the trace.
+
+
 ## System-initiated surfaces
 
 Sometimes the system starts the exchange instead of the person: it
