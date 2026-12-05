@@ -14385,6 +14385,38 @@
    "type": "guide",
    "accessed": "2026-12-05",
    "notes": "A voicemail greeting guide, opened and verified live: default and custom choices on the greeting screen, record then play back before saving, record again before saving where the take is wrong, a plain return to the default, a test call from another phone before relying on the greeting, and the carrier dial-in fallback where in-app recording is not supported."
+  },
+  {
+   "title": "SaaS Account Switcher UI Design Examples",
+   "url": "https://www.saasframe.io/patterns/account-switcher",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-05",
+   "notes": "An account switcher guide, opened and verified live: the identity-versus-organisation boundary the control changes, destinations distinguished by a second identifier rather than portraits alone, the active account marked in text and shape, unfinished work protected across the switch, the destination's actual access stated, keyboard use, and testing cross-account mistakes rather than switch speed."
+  },
+  {
+   "title": "Share Dialog",
+   "url": "https://uxpatterns.dev/patterns/social/share-dialog.mdx",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-05",
+   "notes": "A share dialog guide, opened and verified live: a trigger, destination actions, a copy-link action as the universal fallback, a share preview, and completion feedback; platform share first where supported, keyboard-only completion with a logical focus order, state changes announced with the right politeness, and testing of the empty, loading, error, and success states."
+  },
+  {
+   "title": "Account Deletion UX: Make Leaving Easy, Safe and Transparent",
+   "url": "https://www.orbix.studio/blogs/account-deletion-ux",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-05",
+   "notes": "An account deletion guide, opened and verified live: deletion, deactivation, and subscription cancellation as distinct options; protective friction rather than obstruction; the five things a person loses, keeps, or affects stated before confirmation; plain warnings, buttons, and status messages that match the system state; and shared-workspace ownership handled before deletion runs."
+  },
+  {
+   "title": "Fabric Kit: open source component library with real motion",
+   "url": "https://medium.com/@aditya.sur2001/how-i-built-an-open-source-component-library-that-feels-physical-b40471e2c26a",
+   "category": "resources",
+   "type": "reference",
+   "accessed": "2026-12-05",
+   "notes": "A React 19 component library under the MIT licence, launched 3 December 2026 as version 1: 40 components, 92 with variants, installed as source through the registry command; its motion idiom treats components as physical material - a calendar drops like cloth, a slider pulls a drop of goo from its knob, loading orbs are drawn in 1-bit dots - built on plain canvas, WebGL and SVG with no animation library; effects stop when the motion settles and reduced-motion settings fall back to still states."
   }
  ]
 }

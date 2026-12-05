@@ -2556,7 +2556,7 @@ defined without an example; gap = named but not yet defined.
    new device rather than controlling the home. Done when the
    row passes all quality gates. (Implemented this run.)
 
-498. 498. Add a golf tee time booking pattern row to
+498. Add a golf tee time booking pattern row to
    `catalog/patterns.md`: state the booking window up front — commonly
    seven to fourteen days ahead for public courses, thirty to ninety
    days at resorts, longer for members and hotel guests — with times
@@ -2702,7 +2702,7 @@ defined without an example; gap = named but not yet defined.
    requirement, so the row is ready to be written. Done when the
    row passes all quality gates. (Implemented this run.)
 
-503. 503. Add a driving lesson booking pattern row to
+503. Add a driving lesson booking pattern row to
    `catalog/patterns.md`: let the person choose an instructor and a
    car — manual or automatic — with the instructor's own availability
    shown, and keep test days blocked so no lesson can be booked on
@@ -3533,7 +3533,7 @@ separate, equipment as an add-on, the meeting point on the confirmation,
 children's age limits, booking ahead, and stepped cancellation; the
 platform's own page clears the platform-source requirement. Done when the row passes all quality gates. (Implemented this run.)
 
-522. 522. Add a theatre ticket booking pattern row to
+522. Add a theatre ticket booking pattern row to
    `catalog/patterns.md`: Show the production first with running time,
    age guidance, and interval length, then a run calendar of dates
    with matinee and evening times, marking sold-out performances on
@@ -4732,7 +4732,7 @@ issued on site, and emergency call-outs at a higher price; the
 platform-source requirement is cleared by the operators' own pages.
 Done when the row passes all quality gates. (Implemented this run.)
 
-560. 560. Add a solar panel cleaning booking pattern row to
+560. Add a solar panel cleaning booking pattern row to
    `catalog/patterns.md`: book a solar panel clean for a home,
    counting the panels first, then the day, with the price per panel
    shown before booking and a minimum charge where the array is small.
@@ -4760,7 +4760,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    is in `catalog/patterns.md`; reconciled this review — the original
    action number was never marked when the row was added.)
 
-561. 561. Add a driveway cleaning booking pattern row to
+561. Add a driveway cleaning booking pattern row to
    `catalog/patterns.md`: book a driveway clean for a home, naming the
    surface and size first, then the day, with the flat price shown
    before booking and the method matched to the surface. Start with
@@ -4792,7 +4792,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    is in `catalog/patterns.md`; reconciled this review — the original
    action number was never marked when the row was added.)
 
-562. 562. Add a fence repair and installation booking pattern row to
+562. Add a fence repair and installation booking pattern row to
    `catalog/patterns.md`: book a fence repair or a new fence for a
    home, naming the job first, then the slot, with the price known
    before booking and the old fencing taken away. Start with the job —
@@ -4825,7 +4825,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    reconciled this review — the original action number was never
    marked when the row was added.)
 
-563. 563. Add a bathroom fitting booking pattern row to
+563. Add a bathroom fitting booking pattern row to
    `catalog/patterns.md`: book a bathroom fit for a home, choosing the
    scope first, then the fitter, with the fixed quotation shown before
    work starts and nothing ordered until the quotation is accepted.
@@ -4857,7 +4857,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    review — the original action number was never marked when the row
    was added.)
 
-564. 564. Add a kitchen fitting booking pattern row to
+564. Add a kitchen fitting booking pattern row to
    `catalog/patterns.md`: book a kitchen fit for a home, choosing the
    scope first, then the fitter, with a clear price given before
    booking and the slot secured by payment. Start with the scope —
@@ -4886,7 +4886,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    review — the original action number was never marked when the row
    was added.)
 
-565. 565. Add a flat-pack furniture assembly booking pattern row to
+565. Add a flat-pack furniture assembly booking pattern row to
    `catalog/patterns.md`: book assembly for bought furniture, naming
    the items first, then the slot, with the price known before booking
    and the packaging cleared away. Start with the items — desks,
@@ -4951,7 +4951,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    beside the online flow — now sits in action 503, which carries the
    combined row. Done when action 503 is done.
 
-569. 569. Add a theory test booking pattern row to
+569. Add a theory test booking pattern row to
    `catalog/patterns.md`: book a driving theory test at a test centre,
    choosing the test type first, then the centre and time, with the
    fixed fee shown before payment and the booking confirmed by email.
@@ -4979,7 +4979,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    add a fee. Done when the row passes all quality gates. (Implemented
    this run.)
 
-570. 570. Add a bowling lane booking pattern row to
+570. Add a bowling lane booking pattern row to
    `catalog/patterns.md`: book a bowling lane for a group, choosing
    the centre first, then the day and time, with the lane price shown
    before booking and shoes included. Start with the centre and the
@@ -5007,7 +5007,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    credit good for one year, and lane rental non-refundable. Done when
    the row passes all quality gates. (Implemented this run.)
 
-571. 571. Add a hearing test appointment booking pattern row to
+571. Add a hearing test appointment booking pattern row to
    `catalog/patterns.md`: book a hearing test with a hearing care
    provider, choosing the appointment type first, then the clinic and
    time, with the check free at many providers and the full assessment
@@ -5061,7 +5061,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    routes beside the online flow — now sits in action 308, which
    carries the combined row. Done when action 308 is done.
 
-574. 574. Add a smart garden and plant care pattern row to
+574. Add a smart garden and plant care pattern row to
    `catalog/patterns.md`: keep household plants alive with per-plant
    reminders, starting with the plants, then the schedule, with the
    next care due shown first and the household sharing one list. Start
@@ -5097,7 +5097,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    sitter; the apps' own pages clear the platform-source requirement.
    Done when the row passes all quality gates. (Implemented this run.)
 
-575. 575. Extend the Detail view row in `catalog/patterns.md` with the
+575. Extend the Detail view row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: when to use a detail view
    over a list or a wizard, a stated place for the primary action that
    stays reachable while scrolling on compact screens, rules for key
@@ -5112,7 +5112,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    bottom, recorded as a new source record. Done when the extended row
    passes all quality gates. (Implemented this run.)
 
-576. 576. Extend the Primary navigation row in `catalog/patterns.md`
+576. Extend the Primary navigation row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: when to use primary
    navigation over tabs or a bottom bar, a stated limit on top-level
    items with a grouping rule past it, a current-section mark in text
@@ -5130,7 +5130,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    narrow screens, recorded as a new source record. Done when the
    extended row passes all quality gates. (Implemented this run.)
 
-577. 577. Extend the Media viewer row in `catalog/patterns.md` with
+577. Extend the Media viewer row in `catalog/patterns.md` with
    the full pattern depth the row now lacks: when to use a viewer over
    a plain image or a gallery grid, a thumbnail overview that keeps
    its place beside the viewer, a lightbox state for focused
@@ -5147,7 +5147,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    new source record. Done when the extended row passes all quality
    gates. (Implemented this run.)
 
-578. 578. Extend the Bulk selection row in `catalog/patterns.md` with
+578. Extend the Bulk selection row in `catalog/patterns.md` with
    the full pattern depth the row now lacks: when to use bulk
    selection over per-row actions, a selection toolbar that replaces
    the table toolbar in place with the selected count always visible,
@@ -5170,7 +5170,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    narrow screens, recorded as a new source record. Done when the
    extended row passes all quality gates. (Implemented this run.)
 
-579. 579. Extend the Data table density row in `catalog/patterns.md`
+579. Extend the Data table density row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: when to offer a
    density choice over a single fixed density, a named density scale
    with row heights for each tier, a comfortable default around 48px
@@ -5360,11 +5360,11 @@ Done when the row passes all quality gates. (Implemented this run.)
    guide, all already recorded as source records. Done when the
    extended row passes all quality gates.
 
-587. Extend the Consent choice row in `catalog/patterns.md` with the
-   full pattern depth the row now lacks: each category carries a name
-   a normal person understands and one honest sentence about what it
-   does, saying what is measured and by whom rather than hiding behind
-   a euphemism, and vendors belong in the open too, at least by
+587. Extend the Consent choice row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: each category carries a
+   name a normal person understands and one honest sentence about what
+   it does, saying what is measured and by whom rather than hiding
+   behind a euphemism, and vendors belong in the open too, at least by
    category and ideally as a searchable list; visual equality between
    accept and decline — both at the same level, in the same weight, on
    the same screen — so refusing never takes opening a second panel
@@ -5384,58 +5384,159 @@ Done when the row passes all quality gates. (Implemented this run.)
    category, visual equality between accept and decline, switches that
    begin off, honest labels, and a four-to-six category budget with a
    deeper vendor layer, recorded as a new source record. Done when the
-   extended row passes all quality gates.
+   extended row passes all quality gates. (Implemented this run.)
 
-588. Extend the Voicemail greeting row in `catalog/patterns.md` with
-   the full pattern depth the row now lacks: a record flow that names
-   every step — record, stop, listen back, redo, save with a name — so
-   the person hears exactly what callers will hear before anything is
-   kept; a stated length limit before recording starts, three minutes
-   in the app and one minute in a browser, with the limit shown where
-   the recording starts rather than discovered after it stops; a named
-   set of saved greetings, up to ten, with one active at a time and
-   each named so the right one can be picked later; a plain return to
-   the default greeting that takes effect at once; a test call from
-   another phone before relying on the new greeting; and a fallback
-   where in-app recording is not supported, through the carrier's
-   dial-in, rather than a dead end — distinct from the visual
-   voicemail row, which lists messages already left, and from the call
-   screening row, which asks an unknown caller who they are before the
-   person answers. Sources so far are a voicemail greeting guide, with
-   record, stop, listen-back, redo, and save-with-a-name steps, a
-   stated length limit, up to ten named greetings with one active, and
-   a plain return to the default, and a second greeting guide, with
-   the default and custom choices, playback before saving, a return to
-   the default, a test call from another phone, and the carrier dial-
-   in fallback where in-app recording is not supported, both recorded
-   as new source records. Done when the extended row passes all
-   quality gates.
+588. Extend the Voicemail greeting row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: a record flow that
+   names every step — record, stop, listen back, redo, save with a
+   name — so the person hears exactly what callers will hear before
+   anything is kept; a stated length limit before recording starts,
+   three minutes in the app and one minute in a browser, with the
+   limit shown where the recording starts rather than discovered after
+   it stops; a named set of saved greetings, up to ten, with one
+   active at a time and each named so the right one can be picked
+   later; a plain return to the default greeting that takes effect at
+   once; a test call from another phone before relying on the new
+   greeting; and a fallback where in-app recording is not supported,
+   through the carrier's dial-in, rather than a dead end — distinct
+   from the visual voicemail row, which lists messages already left,
+   and from the call screening row, which asks an unknown caller who
+   they are before the person answers. Sources so far are a voicemail
+   greeting guide, with record, stop, listen-back, redo, and save-
+   with-a-name steps, a stated length limit, up to ten named greetings
+   with one active, and a plain return to the default, and a second
+   greeting guide, with the default and custom choices, playback
+   before saving, a return to the default, a test call from another
+   phone, and the carrier dial- in fallback where in-app recording is
+   not supported, both recorded as new source records. Done when the
+   extended row passes all quality gates. (Implemented this run.)
 
-589. Extend the Session-expiry warning row in `catalog/patterns.md`
-   with the full pattern depth the row now lacks: a warning shown when
-   at least two minutes remain, in a modal dialog with a second-level
-   heading, that states whether information or progress will be saved
-   and offers a primary keep-working action with a secondary sign-out
-   action where it fits; closing the warning by the primary action,
-   the Escape key, or the browser back button resets the session time,
-   returns focus to where it was, and refreshes the session with no
-   limit on how often it can be extended; a countdown in minutes until
-   the last minute, then in twenty-second intervals, announced through
-   a polite live region; and a timed-out page for the person who
-   missed the warning, explaining what happened and offering sign-in
-   back to the same place with saved input, or a fresh start where
-   nothing was saved, with the route stated plainly — distinct from
-   the draft autosave and recovery row, which saves the work itself
-   rather than warning that the session will end, and from the account
-   recovery row, which restores access after credentials are lost
-   rather than after a session times out. Sources so far are a service
-   timeout pattern, with a warning at least two minutes before expiry
-   in a modal dialog, a stated save state, a primary keep-working
-   action and a secondary sign-out action, focus returned on staying
-   signed in, a countdown in minutes then twenty-second intervals
-   through a polite live region, and a timed-out page with a sign-
-   back-in route, recorded as a new source record. Done when the
-   extended row passes all quality gates.
+589. Extend the Session-expiry warning row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: a warning shown when at least two minutes remain, in a modal
+   dialog with a second-level heading, that states whether information
+   or progress will be saved and offers a primary keep-working action
+   with a secondary sign-out action where it fits; closing the warning
+   by the primary action, the Escape key, or the browser back button
+   resets the session time, returns focus to where it was, and
+   refreshes the session with no limit on how often it can be
+   extended; a countdown in minutes until the last minute, then in
+   twenty-second intervals, announced through a polite live region;
+   and a timed-out page for the person who missed the warning,
+   explaining what happened and offering sign-in back to the same
+   place with saved input, or a fresh start where nothing was saved,
+   with the route stated plainly — distinct from the draft autosave
+   and recovery row, which saves the work itself rather than warning
+   that the session will end, and from the account recovery row, which
+   restores access after credentials are lost rather than after a
+   session times out. Sources so far are a service timeout pattern,
+   with a warning at least two minutes before expiry in a modal
+   dialog, a stated save state, a primary keep-working action and a
+   secondary sign-out action, focus returned on staying signed in, a
+   countdown in minutes then twenty-second intervals through a polite
+   live region, and a timed-out page with a sign- back-in route,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates. (Implemented this run.)
+
+590. Extend the Account switcher row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: name the boundary the control
+   changes — identity, workspace, organisation, project, or connected
+   external account — and keep the wording aligned with that boundary,
+   so switching accounts never silently changes only a project and
+   switching workspaces never signs the person into another identity;
+   show identity and organisation together where both matter, with a
+   name and a second identifier such as an email address or domain so
+   similarly named destinations stay distinguishable, never relying on
+   portraits alone; mark the active account in text as well as shape
+   in both the trigger and the list, and keep the trigger and the list
+   in agreement after the list closes; group destinations by the
+   product's structure where several belong to one identity, and keep
+   long lists searchable with a route to the full set; state what
+   happens to unfinished work before the switch — preserve drafts and
+   uploads under the original account where possible, explain any loss
+   before leaving, and never carry account-specific input into another
+   account; state the destination's actual access where roles differ,
+   and where re-authentication is needed make the reason and
+   destination clear; keep switching usable without a pointer, with a
+   labelled trigger, a consistent focus order and selection handling,
+   and keyboard exploration kept separate from committing the
+   transition; and test cross-account switch speed — asking people to
+   identify the current account, switch to a similarly named
+   destination, and confirm where they landed — distinct from the
+   workspace switcher row, which changes only the workspace under one
+   identity, and from the profile and account menu row, which presents
+   account information rather than switching between signed-in
+   accounts. Sources so far are an account switcher guide, with the
+   identity-versus-organisation boundary, distinguishable
+   destinations, unfinished-work protection, visible permissions,
+   keyboard use, and cross-account mistake testing, recorded as a new
+   source record. Done when the extended row passes all quality gates.
+
+591. Extend the System share sheet row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: a share dialog that
+   bundles copy link, platform share, and explicit destination actions
+   into one predictable handoff surface — a trigger that opens the
+   dialog or the platform sheet, a small set of relevant destination
+   actions, a copy-link action that always works as the universal
+   fallback, a preview confirming what will be shared, and completion
+   feedback telling the person when a link was copied or a handoff
+   started; use the platform share first where the device supports it
+   well, keep explicit destinations inside the product where custom
+   parameters matter, and make copy link dominant where link sharing
+   is the most common behaviour; explain the outcome of the action in
+   plain language, keep counts and status synchronised with the
+   visible state, and never gamify a high-stakes action through
+   unclear labels; make the dialog completable by keyboard alone, keep
+   the focus order logical as the surface opens and updates, preserve
+   a visible focus state at high zoom, and announce state changes such
+   as errors, loading, or completion in the right place and with the
+   right politeness; and test the empty, loading, error, and success
+   states in the same run, confirm the state survives refresh and
+   navigation, and check the surface at 200% zoom and with reduced
+   motion — distinct from the share link row, which covers link scope
+   and expiry rather than the sheet itself, and from the in-app
+   browser row, which opens content inside the product rather than
+   handing it to another destination. Sources so far are a share
+   dialog guide, with the trigger, destination actions, copy-link
+   fallback, share preview, and completion feedback, keyboard and
+   screen-reader rules, and testing guidance for the empty, loading,
+   error, and success states, recorded as a new source record. Done
+   when the extended row passes all quality gates.
+
+592. Extend the Account deletion row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: keep permanent deletion,
+   temporary deactivation, and subscription cancellation as distinct
+   options with a clear outcome each, so a person who only wants a
+   break or a cheaper bill is never pushed toward deletion; state what
+   the person will lose, keep, or affect before confirmation —
+   personal information, files and projects, shared content, connected
+   services, and billing — including what shared work looks like
+   afterwards and what records are kept and why, without tucking
+   permanent loss, affected collaborators, or recurring charges behind
+   a link; use protective friction rather than obstruction — password
+   verification, a second factor, or a workspace-name confirmation
+   that proves who is asking without blocking the decision — and never
+   use repeated retention offers, forced surveys, or a hidden link as
+   caution; name the object and the consequence in the button and the
+   warning alike, so the action reads Delete my account rather than
+   Continue, and say why a blocked deletion is blocked with a clear
+   fix such as transferring ownership first; give immediate feedback
+   after the request — the status, the grace period, and when
+   permanent deletion will occur — with words that match the system
+   state, so Request received is used for an accepted request and the
+   account is called deleted only when the work is finished; and
+   handle subscriptions, connected services, and shared workspaces
+   before deletion runs, including an owner-transfer path where
+   deleting the only owner would strand a shared space — distinct from
+   the subscription cancellation row, which stops payments while the
+   account stays, and from the confirmation row, which covers a second
+   look before an action runs rather than the whole deletion flow.
+   Sources so far are an account deletion guide, with deletion,
+   deactivation, and cancellation as distinct options, protective
+   friction, the five things a person loses, keeps, or affects, plain
+   warnings and status messages, and shared-workspace ownership,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates.
 
 ## Review notes
 
@@ -8099,6 +8200,48 @@ Done when the row passes all quality gates. (Implemented this run.)
   467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
   497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
   537, 538, 580, 581, 582, 583, 585, 586, 587, 588, 589.
+
+- Completed this review (deep editorial 2026-12-05): three row
+  extensions in `catalog/patterns.md` — Consent choice, Voicemail
+  greeting, and Session-expiry warning — completing roadmap actions
+  587, 588, and 589. The consent choice extension follows a granular-
+  consent-toggles guide, opened and verified live; the voicemail
+  greeting extension follows two greeting guides, opened and verified
+  live; the session-expiry warning extension follows a service timeout
+  pattern, opened and verified live; all four guides were already
+  recorded. Coverage matrix verified unchanged (568 pattern rows, Full
+  579, Gap 65): the twelve Full items with no pattern row are covered
+  by layout or trend files, and the single pattern row in neither
+  column is the recommendation-feedback row, whose matrix name carries
+  its two-intent dismissal in parentheses. Three new improvement
+  actions added (590 Account switcher extension, 591 System share
+  sheet extension, 592 Account deletion extension), the three thinnest
+  pattern rows without an open action, at 875, 877, and 880 characters
+  against a median of 1494; whitespace-tolerant dedup confirmed no
+  existing action for any of the three. 3 new source records (1801
+  total); the three pattern guides behind the new actions were opened
+  and verified live. A style repair fixed the doubled action numbers
+  on the 18 live improvement actions. Research: no new component
+  library clears the bar this cycle — the December releases found are
+  a single-vendor copy-paste component set's December blocks, a
+  single-framework kit's December menus release, a single-vendor paid
+  template pack's December release, and a game-engine UI kit, all
+  already judged or below the bar; Grounded UI still launches 7
+  December. Held items unchanged: Firefox 162 / Chrome 159 full stable
+  8 December 2026; Grounded UI and the Nigerian Design System launch 7
+  December 2026; WordPress 7.2 final 8 December 2026; Drupal 12 week
+  of 7 December 2026; iOS 27.3 later in December; Chrome 160 stable 5
+  January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 580, 581, 582, 583, 585, 586, 590, 591, 592.
 
 ## Pre-publish checklist
 
