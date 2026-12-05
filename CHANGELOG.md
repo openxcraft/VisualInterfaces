@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extension: Inline assistant actions — completing roadmap action
+  584. Commands now live where the selection is, with the scope named
+  exactly before acting, the effect shown in place before a costly
+  change is approved, a stated reason where a command needs a
+  selection that is missing, and keyboard and screen-reader parity
+  throughout. Two further improvement actions added — 585 Rating
+  distribution summary extension and 586 Confirmation extension — each
+  a genuine gap with its source position stated. The book-on-behalf
+  action (425) now has its platform sources: a coordinator-booking
+  guide, a business-travel booking-paths guide, and a delegate-booking
+  guide, all opened and verified live. 3 new source records (1794
+  total); the surface-patterns guide behind the extension was re-
+  opened and verified live. Research: no new component library clears
+  the bar this cycle; the December releases found are single-vendor or
+  single-framework kits already judged or below the bar, and trend
+  roundups repeat covered material. Held items unchanged (Firefox 162
+  / Chrome 159 stable 8 December; Grounded UI and the Nigerian Design
+  System launch 7 December; WordPress 7.2 and Drupal 12 due 7-9
+  December).
+
 - Pattern row: smart garden and plant care — completing roadmap action
   574. Row extensions: Detail view and Primary navigation — completing
   roadmap actions 575 and 576. Coverage matrix updated (one row to

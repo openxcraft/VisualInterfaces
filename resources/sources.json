@@ -14329,6 +14329,30 @@
    "type": "reference",
    "accessed": "2026-12-05",
    "notes": "Survey of 298 infrastructure and operations leaders (US and UK, June-July 2026), published 16 November 2026: 95% had faced at least one agent-related incident in the past 12 months, 70% believed their agents operated within safe boundaries, 57% called their governance weak, and only 15% had automatic circuit breakers to stop runaway agent errors or infinite logic loops."
+  },
+  {
+   "title": "Booking on Behalf of a Guest",
+   "url": "https://docs.juno.travel/coordinators/booking-on-behalf",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-05",
+   "notes": "A travel coordination platform's own guide, opened and verified live: a coordinator arranges flights, hotels, and rail on behalf of a guest, choosing who books first; the guest sees a status page instead of a booking flow; the traveller's profile is requested by email with reminders; the same travel policies apply, with approval where the coordinator is not the approver; confirmations and the itinerary go to the guest."
+  },
+  {
+   "title": "Booking Paths",
+   "url": "https://www.kayak.com/business/help-center/travelers/booking-paths/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-05",
+   "notes": "A business travel platform's own help page, opened and verified live: booking for yourself, for colleagues with travel-manager privileges by entering a name or email, and for external guests through a guest profile, with the same booking flow as booking for a colleague; a guest-managed option lets the guest book for themselves under assigned policies."
+  },
+  {
+   "title": "Booking as a Delegate",
+   "url": "https://travel.brown.edu/booking-travel/booking-delegate",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-05",
+   "notes": "A university travel guide, opened and verified live: a traveller assigns a delegate to book flights, hotels, and rental cars using the traveller's saved profile; only the traveller can set up a delegate; the traveller keeps full visibility and receives confirmations and alerts as if they had booked directly; only the last four digits of saved cards are visible to delegates and personal details are blurred."
   }
  ]
 }

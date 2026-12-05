@@ -5285,6 +5285,79 @@ Done when the row passes all quality gates. (Implemented this run.)
    recorded as a new source record. Done when the extended row passes
    all quality gates.
 
+584. Extend the Inline assistant actions row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: commands live where
+   the selection is, never in a separate panel the person must open,
+   with the list kept short and ordered by relevance; the scope is
+   named exactly — this paragraph, these three rows, the whole
+   document — before acting, and a command that would reach beyond the
+   visible selection says so and asks first; costly changes show the
+   exact effect in place, before and after together where space
+   allows, before approval; when nothing is selected, commands that
+   need a selection are disabled with a stated reason rather than
+   hidden without explanation, and commands that work without a
+   selection state what they will act on; every command is reachable
+   from the keyboard and announced with its scope and effect, with the
+   result announced in place — distinct from the agent checkpoint row,
+   which supervises a delegated multi-step task through pause points,
+   from the bulk action row, which applies one decision to many
+   selected items with per-item results, and from the inline editing
+   row, which changes one value by hand rather than applying automated
+   help. Sources so far are a surface-patterns guide, with automated
+   help as a verb on the existing surface, agents and copilots with
+   human-in-the-loop confirmation, and voice affordances of a live
+   transcript, a confidence state, and an obvious correction path,
+   already recorded as a source record. Done when the extended row
+   passes all quality gates. (Implemented this run.)
+
+585. Extend the Rating distribution summary row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: the distribution is shown wherever a single average would
+   mislead — reviews clustered at the extremes, a small count, or a
+   recent change in quality — and a bare average with no distribution
+   is never shown on its own; what each level of the scale means stays
+   visible, so a four-star average built from mostly fives and ones
+   reads differently from one built from fours; the date range the
+   ratings cover is stated, and a distribution that mixes years-old
+   ratings with recent ones says so; which ratings count is stated
+   plainly — verified purchases only, all ratings, or a stated date
+   range — and whether the count includes ratings left without a
+   written review; and the count of matching reviews stays visible
+   when a level filters the list — distinct from the aggregate rating
+   display row, which shows a read-only rating summary for one item at
+   a glance, and from the rating and review submission row, which
+   collects a rating rather than showing the spread. Sources so far
+   are a reviews-and-ratings guide, with a decimal average with the
+   total number of reviews, a full distribution across rating levels,
+   and filters that let readers find relevant reviews, already
+   recorded as a source record. Done when the extended row passes all
+   quality gates.
+
+586. Extend the Confirmation row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: the confirm action is
+   labelled with its verb and its object — 'Delete 3 photos' rather
+   than a bare 'Yes' — and the cancel action always sits beside it and
+   stays equally reachable, with the safe action holding the default
+   focus where the stakes are high, so an accidental keypress does
+   nothing harmful; the item and the effect stay in the same view as
+   the confirmation — name, count, and consequence together — never a
+   bare question with the target out of sight, and where the effect
+   reaches other people or other places, such as shared items,
+   scheduled sends, or published content, that reach is stated
+   plainly; a standing permission is changeable later from the same
+   place it was set, and changing it is itself confirmed; after
+   confirming, the result is stated with an undo offered where one
+   exists, and after cancelling, the person returns to the exact place
+   with nothing changed — distinct from the sensitive-action re-
+   confirmation row, which asks for a fresh confirmation tied to a
+   consequential change that an old sign-in must not silently approve,
+   and from the bulk action row, which confirms a batch with per-item
+   results, while confirmation covers one action on one target.
+   Sources so far are a danger-zone pattern guide, a destructive-
+   actions pattern guide, and a destructive-actions and confirmation
+   guide, all already recorded as source records. Done when the
+   extended row passes all quality gates.
+
 ## Review notes
 
 - Completed this review (deep editorial 2026-11-18): three new
@@ -7836,6 +7909,64 @@ Done when the row passes all quality gates. (Implemented this run.)
   467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
   497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
   537, 538, 577, 578, 579, 580, 581, 582, 583.
+
+- Completed this review (daily planning 2026-12-05): five searches,
+  all assessed; three genuine gaps, no duplicates. The Inline
+  assistant actions row (814 characters), the Rating distribution
+  summary row (815), and the Confirmation row (823) are the three
+  thinnest pattern rows without an open extension action, against a
+  median of 1487.5; three new improvement actions added (584 Inline
+  assistant actions extension, 585 Rating distribution summary
+  extension, 586 Confirmation extension), ordered by coverage impact,
+  each a genuine gap with its source position stated: the inline
+  assistant action rests on a surface-patterns guide already recorded,
+  with automated help as a verb on the existing surface and human-in-
+  the-loop confirmation; the rating distribution action on a reviews-
+  and-ratings guide already recorded, with a decimal average, a full
+  distribution across rating levels, and filters that let readers find
+  relevant reviews; the confirmation action on a danger-zone pattern
+  guide, a destructive-actions pattern guide, and a destructive-
+  actions and confirmation guide, all already recorded. The top
+  improvement is small and self-contained — one table row — so it is
+  implemented in this run: the Inline assistant actions extension,
+  completing action 584, following the surface-patterns guide re-
+  opened and verified live. The book-on-behalf action (425) is
+  strengthened with three platform sources — a coordinator-booking
+  guide, a business-travel booking-paths guide, and a delegate-booking
+  guide, all from booking platforms' own help pages, all opened and
+  verified live — clearing the action's platform-source requirement. 3
+  new source records (1794 total). Coverage matrix unchanged (568
+  pattern rows; Full 579; Gap 65). Research: no new component library
+  clears the bar this cycle — the December releases found are single-
+  vendor or single-framework kits already judged or below the bar, and
+  trend roundups repeat already-covered material (adaptive and agentic
+  interfaces, spatial design, expressive typography, bento grids,
+  glassmorphism, accessibility as a legal baseline, functional motion,
+  conversational interfaces, multimodal interaction) or are 2027
+  forecasts. Held items unchanged: Firefox 162 / Chrome 159 full
+  stable 8 December 2026, with cross-document view transitions
+  completing in all three engines once Firefox 162 ships; Grounded UI
+  and the Nigerian Design System launch 7 December 2026; WordPress 7.2
+  final 8 December 2026, with release candidate 5 on 4 December and a
+  dry run on 7 December; Drupal 12 week of 7 December 2026, with
+  Drupal 10 end of life on 9 December; iOS 27.3 later in December;
+  Chrome 160 stable 5 January 2027. New held items: per-device sync
+  settings moved from Firefox 162 to Firefox 163, due 12 January 2027;
+  the December roundup's claim that a European transparency duty for
+  generated content took effect on 2 December 2026 still awaits a
+  primary-source check. A voicemail greeting guide was opened and
+  verified live in the last deep cycle and stays held for the next
+  extension action, since the Confirmation row is thinner.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 577, 578, 579, 580, 581, 582, 583, 585, 586.
 
 ## Pre-publish checklist
 
@@ -11077,18 +11208,24 @@ row passes all quality gates. (Implemented this run.)
    standards source is still needed before the row is written. Done
    when the row passes all quality gates.
 
-425. Add a book-on-behalf pattern row to `catalog/patterns.md`: choose
-   who the booking is for first — a household member, a child, a pet,
-   or an extra driver — with each person's details and notes carried
-   into the booking, one checkout covering every person booked, and a
-   confirmation naming who each part is for — distinct from the
-   household member management row, which manages members rather than
-   booking for them, and from the group checkout row, which splits
-   payment rather than booking for several people at once. Sources so
-   far are a shipped-product portfolio piece, a single-designer
-   concept case study, a single-designer concept, and an app-store
-   listing only; a platform or standards source is still needed before
-   the row is written. Done when the row passes all quality gates.
+425. 425. Add a book-on-behalf pattern row to `catalog/patterns.md`:
+   choose who the booking is for first — a household member, a child,
+   a pet, or an extra driver — with each person's details and notes
+   carried into the booking, one checkout covering every person
+   booked, and a confirmation naming who each part is for — distinct
+   from the household member management row, which manages members
+   rather than booking for them, and from the group checkout row,
+   which splits payment rather than booking for several people at
+   once. Sources so far are a shipped-product portfolio piece, a
+   single-designer concept case study, a single-designer concept, and
+   an app-store listing only; Since added: a coordinator-booking
+   guide, a business-travel booking-paths guide, and a delegate-
+   booking guide, all from booking platforms' own help pages, recorded
+   as new source records, converging on choosing who books first, the
+   traveller's profile and details carried into the booking, the
+   traveller keeping full visibility with confirmations sent to them,
+   and sensitive details masked from the booker — the platform-source
+   requirement is now met. Done when the row passes all quality gates.
 
 426. Add a volunteer shift cover and substitute request pattern row to
    `catalog/patterns.md`: a volunteer who cannot make a confirmed shift
