@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Media viewer, Bulk selection, and Data table density
+  — completing roadmap actions 577, 578, and 579. Coverage matrix
+  verified unchanged (568 pattern rows; Full 579; Gap 65). Three new
+  improvement actions added — 587 Consent choice extension, 588
+  Voicemail greeting extension, and 589 Session-expiry warning
+  extension — each a genuine gap with its source position stated. 4
+  new source records (1798 total); the three pattern guides behind the
+  extensions were re-opened and verified live, and the four guides
+  behind the new actions were opened and verified live. Research: no
+  new component library clears the bar this cycle; the December
+  releases found are single-vendor or single-framework kits already
+  judged or below the bar, and trend roundups repeat covered material.
+  Held items unchanged (Firefox 162 / Chrome 159 stable 8 December;
+  Grounded UI and the Nigerian Design System launch 7 December;
+  WordPress 7.2 final 8 December; Drupal 12 due week of 7 December).
+
 - Row extension: Inline assistant actions — completing roadmap action
   584. Commands now live where the selection is, with the scope named
   exactly before acting, the effect shown in place before a costly

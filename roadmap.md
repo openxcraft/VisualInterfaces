@@ -5130,28 +5130,29 @@ Done when the row passes all quality gates. (Implemented this run.)
    narrow screens, recorded as a new source record. Done when the
    extended row passes all quality gates. (Implemented this run.)
 
-577. Extend the Media viewer row in `catalog/patterns.md` with the
-   full pattern depth the row now lacks: when to use a viewer over a
-   plain image or a gallery grid, a thumbnail overview that keeps its
-   place beside the viewer, a lightbox state for focused inspection
-   with a visible close and a return of focus to the item that opened
-   it, zoom and pan rules for fine detail, loading and error states
-   for media that fails to arrive, and a stated rule for captions and
-   descriptions as text beside the media rather than inside it —
-   distinct from the image gallery viewer row, which browses many
-   images, and from the described media row, which covers text
-   alternatives rather than viewing controls. Sources so far are an
-   image gallery pattern guide, with a thumbnail overview, a primary
-   viewer, navigation controls, captions as text, a lightbox state,
-   keyboard-only use, and a logical focus order, recorded as a new
-   source record. Done when the extended row passes all quality gates.
+577. 577. Extend the Media viewer row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: when to use a viewer over
+   a plain image or a gallery grid, a thumbnail overview that keeps
+   its place beside the viewer, a lightbox state for focused
+   inspection with a visible close and a return of focus to the item
+   that opened it, zoom and pan rules for fine detail, loading and
+   error states for media that fails to arrive, and a stated rule for
+   captions and descriptions as text beside the media rather than
+   inside it — distinct from the image gallery viewer row, which
+   browses many images, and from the described media row, which covers
+   text alternatives rather than viewing controls. Sources so far are
+   an image gallery pattern guide, with a thumbnail overview, a
+   primary viewer, navigation controls, captions as text, a lightbox
+   state, keyboard-only use, and a logical focus order, recorded as a
+   new source record. Done when the extended row passes all quality
+   gates. (Implemented this run.)
 
-578. Extend the Bulk selection row in `catalog/patterns.md` with the
-   full pattern depth the row now lacks: when to use bulk selection
-   over per-row actions, a selection toolbar that replaces the table
-   toolbar in place with the selected count always visible, a header
-   checkbox that selects visible rows only with an explicit select-
-   all-matching step after it, Shift-click ranges and a clear
+578. 578. Extend the Bulk selection row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: when to use bulk
+   selection over per-row actions, a selection toolbar that replaces
+   the table toolbar in place with the selected count always visible,
+   a header checkbox that selects visible rows only with an explicit
+   select- all-matching step after it, Shift-click ranges and a clear
    selection control, ineligible records counted before anything runs
    with the split stated, destructive confirmations stating the exact
    count and consequence, partial failure keeping failed rows selected
@@ -5167,27 +5168,28 @@ Done when the row passes all quality gates. (Implemented this run.)
    the exact count, partial failure keeping failed rows selected with
    a reason, and an explicit selection mode with a bottom bar on
    narrow screens, recorded as a new source record. Done when the
-   extended row passes all quality gates.
+   extended row passes all quality gates. (Implemented this run.)
 
-579. Extend the Data table density row in `catalog/patterns.md` with
-   the full pattern depth the row now lacks: when to offer a density
-   choice over a single fixed density, a named density scale with row
-   heights for each tier, a comfortable default around 48px with
-   compact as an opt-in around 32px and never compact-only, a minimum
-   target size of 24px for interactive elements inside cells, full-
-   read content wrapped with the tall tier rather than truncated,
-   truncation only for low-value tails with a way to recover the full
-   value, and the choice stored per person — distinct from the data
-   table row, which covers table structure, sorting, and pagination
-   rather than density, and from the data visualisation row, which
-   shows trends in charts rather than rows in a table. Sources so far
-   are a data table pattern guide, with a five-tier density scale, a
-   comfortable default around 48px and a compact opt-in around 32px,
-   never compact-only, a 24px minimum target size for interactive
-   elements inside cells, full-read content wrapped with the tall
-   tier, and truncation only for low-value tails with a way to recover
-   the full value, recorded as a new source record. Done when the
-   extended row passes all quality gates.
+579. 579. Extend the Data table density row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: when to offer a
+   density choice over a single fixed density, a named density scale
+   with row heights for each tier, a comfortable default around 48px
+   with compact as an opt-in around 32px and never compact-only, a
+   minimum target size of 24px for interactive elements inside cells,
+   full- read content wrapped with the tall tier rather than
+   truncated, truncation only for low-value tails with a way to
+   recover the full value, and the choice stored per person — distinct
+   from the data table row, which covers table structure, sorting, and
+   pagination rather than density, and from the data visualisation
+   row, which shows trends in charts rather than rows in a table.
+   Sources so far are a data table pattern guide, with a five-tier
+   density scale, a comfortable default around 48px and a compact opt-
+   in around 32px, never compact-only, a 24px minimum target size for
+   interactive elements inside cells, full-read content wrapped with
+   the tall tier, and truncation only for low-value tails with a way
+   to recover the full value, recorded as a new source record. Done
+   when the extended row passes all quality gates. (Implemented this
+   run.)
 
 580. Extend the Simplified view row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: when to offer a simplified
@@ -5356,6 +5358,83 @@ Done when the row passes all quality gates. (Implemented this run.)
    Sources so far are a danger-zone pattern guide, a destructive-
    actions pattern guide, and a destructive-actions and confirmation
    guide, all already recorded as source records. Done when the
+   extended row passes all quality gates.
+
+587. Extend the Consent choice row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: each category carries a name
+   a normal person understands and one honest sentence about what it
+   does, saying what is measured and by whom rather than hiding behind
+   a euphemism, and vendors belong in the open too, at least by
+   category and ideally as a searchable list; visual equality between
+   accept and decline — both at the same level, in the same weight, on
+   the same screen — so refusing never takes opening a second panel
+   while accepting takes one click, and switches begin off and require
+   an action rather than arriving pre-ticked; honest labels — Reject
+   all, Accept all, Save my choices — with no guilt-laden or shaming
+   wording, and descriptions that name the real purpose, advertising
+   profiles where the category builds them; and a usability budget of
+   four to six meaningful categories, with deeper vendor choices one
+   level down for those who want them, tested by watching whether five
+   real people can explain afterwards what they agreed to — distinct
+   from the granular consent row, which gives per-category toggles,
+   just-in-time disclosure, and a consent history, and from the cookie
+   consent banner row, which is the first-layer surface that asks for
+   the choice. Sources so far are a granular-consent-toggles guide,
+   with category names a normal person understands, vendors named by
+   category, visual equality between accept and decline, switches that
+   begin off, honest labels, and a four-to-six category budget with a
+   deeper vendor layer, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
+588. Extend the Voicemail greeting row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: a record flow that names
+   every step — record, stop, listen back, redo, save with a name — so
+   the person hears exactly what callers will hear before anything is
+   kept; a stated length limit before recording starts, three minutes
+   in the app and one minute in a browser, with the limit shown where
+   the recording starts rather than discovered after it stops; a named
+   set of saved greetings, up to ten, with one active at a time and
+   each named so the right one can be picked later; a plain return to
+   the default greeting that takes effect at once; a test call from
+   another phone before relying on the new greeting; and a fallback
+   where in-app recording is not supported, through the carrier's
+   dial-in, rather than a dead end — distinct from the visual
+   voicemail row, which lists messages already left, and from the call
+   screening row, which asks an unknown caller who they are before the
+   person answers. Sources so far are a voicemail greeting guide, with
+   record, stop, listen-back, redo, and save-with-a-name steps, a
+   stated length limit, up to ten named greetings with one active, and
+   a plain return to the default, and a second greeting guide, with
+   the default and custom choices, playback before saving, a return to
+   the default, a test call from another phone, and the carrier dial-
+   in fallback where in-app recording is not supported, both recorded
+   as new source records. Done when the extended row passes all
+   quality gates.
+
+589. Extend the Session-expiry warning row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: a warning shown when
+   at least two minutes remain, in a modal dialog with a second-level
+   heading, that states whether information or progress will be saved
+   and offers a primary keep-working action with a secondary sign-out
+   action where it fits; closing the warning by the primary action,
+   the Escape key, or the browser back button resets the session time,
+   returns focus to where it was, and refreshes the session with no
+   limit on how often it can be extended; a countdown in minutes until
+   the last minute, then in twenty-second intervals, announced through
+   a polite live region; and a timed-out page for the person who
+   missed the warning, explaining what happened and offering sign-in
+   back to the same place with saved input, or a fresh start where
+   nothing was saved, with the route stated plainly — distinct from
+   the draft autosave and recovery row, which saves the work itself
+   rather than warning that the session will end, and from the account
+   recovery row, which restores access after credentials are lost
+   rather than after a session times out. Sources so far are a service
+   timeout pattern, with a warning at least two minutes before expiry
+   in a modal dialog, a stated save state, a primary keep-working
+   action and a secondary sign-out action, focus returned on staying
+   signed in, a countdown in minutes then twenty-second intervals
+   through a polite live region, and a timed-out page with a sign-
+   back-in route, recorded as a new source record. Done when the
    extended row passes all quality gates.
 
 ## Review notes
@@ -7967,6 +8046,59 @@ Done when the row passes all quality gates. (Implemented this run.)
   467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
   497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
   537, 538, 577, 578, 579, 580, 581, 582, 583, 585, 586.
+
+- Completed this review (deep editorial 2026-12-05): three row
+  extensions in `catalog/patterns.md` — Media viewer, Bulk selection,
+  and Data table density — completing roadmap actions 577, 578, and
+  579. The media viewer extension follows an image gallery pattern
+  guide, opened and verified live; the bulk selection extension
+  follows a bulk actions pattern guide, opened and verified live; the
+  data table density extension follows a data table pattern guide,
+  opened and verified live; all three guides were already recorded.
+  Coverage matrix verified unchanged (568 pattern rows, Full 579, Gap
+  65): the twelve Full items with no pattern row are covered by layout
+  or trend files, and the single pattern row in neither column is the
+  recommendation-feedback row, whose matrix name carries its two-
+  intent dismissal in parentheses. Three new improvement actions added
+  (587 Consent choice extension, 588 Voicemail greeting extension, 589
+  Session-expiry warning extension), the three thinnest pattern rows
+  without an open action, at 838, 847, and 869 characters against a
+  median of 1489; whitespace-tolerant dedup confirmed no existing
+  action for any of the three. 4 new source records (1798 total); the
+  three pattern guides behind the extensions were re-opened and
+  verified live, and the four guides behind the new actions were
+  opened and verified live, including the voicemail greeting guide
+  held from the previous cycle. Research: no new component library
+  clears the bar this cycle — the December releases found are a
+  single-vendor sound and micro-interaction kit's December changelog,
+  a single-vendor copy-paste component set's December blocks, a
+  single-framework kit's December menus release, a single-vendor paid
+  Elementor kit's December components, a single-vendor small component
+  library's December launch, and a native GUI toolkit's December
+  release, all already judged or below the bar; trend roundups repeat
+  already-covered material (adaptive and agentic interfaces, spatial
+  design, expressive typography, bento grids, glassmorphism,
+  accessibility as a legal baseline, functional motion, conversational
+  interfaces, multimodal interaction) or are 2027 forecasts. Held
+  items unchanged: Firefox 162 / Chrome 159 full stable 8 December
+  2026, with cross-document view transitions completing in all three
+  engines once Firefox 162 ships; Grounded UI and the Nigerian Design
+  System launch 7 December 2026; WordPress 7.2 final 8 December 2026,
+  release party 15:00 UTC; Drupal 12 week of 7 December 2026; iOS 27.3
+  later in December; Chrome 160 stable 5 January 2027. The December
+  research roundup's claim that a European transparency duty for
+  generated content took effect on 2 December 2026 stays held for a
+  primary-source check.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 580, 581, 582, 583, 585, 586, 587, 588, 589.
 
 ## Pre-publish checklist
 

@@ -14353,6 +14353,38 @@
    "type": "guide",
    "accessed": "2026-12-05",
    "notes": "A university travel guide, opened and verified live: a traveller assigns a delegate to book flights, hotels, and rental cars using the traveller's saved profile; only the traveller can set up a delegate; the traveller keeps full visibility and receives confirmations and alerts as if they had booked directly; only the last four digits of saved cards are visible to delegates and personal details are blurred."
+  },
+  {
+   "title": "Granular Consent Toggles Without Dark Patterns",
+   "url": "https://www.consentfence.com/blog/2026-10-27-granular-consent-toggles-dark-patterns.html",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-05",
+   "notes": "A granular-consent-toggles guide, opened and verified live: category names a normal person understands with one honest sentence each, vendors named by category, visual equality between accept and decline on the same screen, switches that begin off, honest labels, and a four-to-six category budget with a deeper vendor layer, tested by whether five real people can explain what they agreed to."
+  },
+  {
+   "title": "Help users to manage a service timing out",
+   "url": "https://design.homeoffice.gov.uk/design-system/patterns/help-users-to/manage-service-timing-out",
+   "category": "patterns",
+   "type": "guidance",
+   "accessed": "2026-12-05",
+   "notes": "A service timeout pattern, opened and verified live: warn at least two minutes before expiry in a modal dialog with a second-level heading, state whether information or progress will be saved, primary keep-working action and secondary sign-out action, focus returned on staying signed in with no limit on extensions, countdown in minutes then twenty-second intervals through a polite live region, and a timed-out page with a sign-back-in route."
+  },
+  {
+   "title": "Set up or change a voicemail greeting",
+   "url": "https://support.google.com/voice/answer/115069?hl=en-GB&",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-05",
+   "notes": "A voicemail greeting guide, opened and verified live: record a custom greeting or use the default, record up to three minutes in the app and one minute in a browser, listen back, redo, or save with a name, up to ten named greetings with one active, and a plain return to the default."
+  },
+  {
+   "title": "How to Record Voicemail on iPhone: Your Greeting or a Message You Want to Keep",
+   "url": "https://answeryourtech.com/how-to-record-voicemail-on-iphone-a-step-by-step-guide/amp/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-05",
+   "notes": "A voicemail greeting guide, opened and verified live: default and custom choices on the greeting screen, record then play back before saving, record again before saving where the take is wrong, a plain return to the default, a test call from another phone before relying on the greeting, and the carrier dial-in fallback where in-app recording is not supported."
   }
  ]
 }
