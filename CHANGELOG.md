@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Account switcher, System share sheet, and Account
+  deletion — completing roadmap actions 590, 591, and 592. Coverage
+  matrix verified unchanged (568 pattern rows; Full 579; Gap 65).
+  Three new improvement actions added — 593 Granular consent
+  extension, 594 Character count extension, and 595 High-demand queue
+  extension — each a genuine gap with its source position stated. 3
+  new source records (1804 total); the three pattern guides behind the
+  new actions were opened and verified live, and the three guides
+  behind the extensions were re-opened and verified live. Research: no
+  new component library clears the bar this cycle; the December
+  releases found are single-vendor or single-framework kits already
+  judged or below the bar, and Grounded UI still launches 7 December.
+  Held items unchanged (Firefox 162 / Chrome 159 stable 8 December;
+  Grounded UI and the Nigerian Design System launch 7 December;
+  WordPress 7.2 final 8 December; Drupal 12 due week of 7 December).
+
 - Row extensions: Consent choice, Voicemail greeting, and Session-
   expiry warning — completing roadmap actions 587, 588, and 589.
   Coverage matrix verified unchanged (568 pattern rows; Full 579; Gap

@@ -5471,6 +5471,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    destinations, unfinished-work protection, visible permissions,
    keyboard use, and cross-account mistake testing, recorded as a new
    source record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 591. Extend the System share sheet row in `catalog/patterns.md` with
    the full pattern depth the row now lacks: a share dialog that
@@ -5501,7 +5502,8 @@ Done when the row passes all quality gates. (Implemented this run.)
    fallback, share preview, and completion feedback, keyboard and
    screen-reader rules, and testing guidance for the empty, loading,
    error, and success states, recorded as a new source record. Done
-   when the extended row passes all quality gates.
+   when the extended row passes all quality gates. (Implemented this
+   run.)
 
 592. Extend the Account deletion row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: keep permanent deletion,
@@ -5536,7 +5538,104 @@ Done when the row passes all quality gates. (Implemented this run.)
    friction, the five things a person loses, keeps, or affects, plain
    warnings and status messages, and shared-workspace ownership,
    recorded as a new source record. Done when the extended row passes
-   all quality gates.
+   all quality gates. (Implemented this run.)
+
+593. Extend the Granular consent row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: group toggles by purpose —
+   strictly necessary, functional or preferences, analytics or
+   performance, and advertising or marketing — four or five categories
+   at the top level, with vendors named under each category or listed
+   behind a details disclosure, never as a flat wall of switches that
+   pushes the person toward accepting everything to escape; build each
+   toggle as a real control — a native checkbox, or a custom switch
+   with its on-off state announced — with a text label and an
+   announced state, a clickable label for a generous hit area, and a
+   target of at least 24 by 24 CSS pixels; handle the always-on case
+   honestly, showing the strictly necessary category as on and
+   disabled with a short reason rather than faking a switch that snaps
+   back; start every non-essential category off, since a pre-checked
+   box is not consent; give every category a plain-language name and
+   one honest sentence about what it does, naming the real purpose
+   where the category builds advertising profiles; keep save, accept-
+   all, and reject-all at equal visual weight, with the save action
+   labelled for what it does — Save my choices — rather than a vague
+   confirmation; move focus into the panel when it opens, keep focus
+   inside while it is open, and return focus to the control that
+   opened it when it closes, with every toggle and button reachable by
+   keyboard in visual order; and give people a persistent, reachable
+   way back in — a settings link or a small floating control in the
+   tab order — so withdrawing consent is as easy as giving it, and
+   test the panel by watching whether five real people can explain
+   afterwards what they agreed to — distinct from the consent choice
+   row, which asks the first-layer choice, and from the cookie consent
+   banner row, which is the surface that asks for the choice. Sources
+   so far are a cookie preferences center guide, with purpose
+   grouping, operable toggles, off-by-default categories, plain
+   labels, equal-weight buttons, focus behaviour, and a persistent
+   route back in, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
+594. Extend the Character count row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: use a count only where a
+   limit genuinely serves the person — where brevity is wanted, a
+   legal reason caps the entry, or a backend limit applies — and where
+   people keep hitting a backend limit, raise the limit rather than
+   adding a count; skip the count where the length is already implied
+   by the data type or exceeding it is highly unlikely. State the
+   limit before typing starts, in words beside the field, never only
+   as a silent cutoff, and show the count as characters used or
+   remaining, updated as the person types, placed where it stays
+   visible without covering the input, and kept in text rather than
+   colour alone. Associate the count message with the input so it is
+   announced on entry, and announce only at meaningful thresholds —
+   when few characters remain and when the limit is exceeded — never
+   on every keystroke, and never announce counts when the page first
+   loads. Provide a backup message stating the limit for environments
+   without scripting. Never silently discard typed or pasted text
+   beyond the limit: either stop entry with a plain statement, or
+   accept the excess and mark the field invalid with a clear path to
+   shorten it, stating plainly how many characters over the limit the
+   text is. Test with screen readers and screen magnifiers, since
+   recognising an exceeded limit is a known weak point, and test the
+   component in the project rather than trusting the guidance alone —
+   distinct from the form flow row, which covers the whole form rather
+   than one limited field. Sources so far are a public design system's
+   character count component guide, with when-to-use guidance, the
+   count message associated with the input, a backup message without
+   scripting, and accessibility test results, recorded as a new source
+   record. Done when the extended row passes all quality gates.
+
+595. Extend the High-demand queue row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: treat a wait screen as a
+   queue, not a loading state with a logo on top — a bare spinner and
+   a sentence saying Please wait tells the person nothing about where
+   they stand. Show three numbers: the position in line, a wait
+   estimate, and a last-updated timestamp proving the page is alive;
+   give the position as a number or a friendlier range, the estimate
+   as a range where it is unsure, a stage where no position is
+   possible, and a rhythm where no time is possible. Where the
+   estimate is not reliable, say so and state the refresh rhythm
+   rather than showing a fake countdown. Give the person a ticket, not
+   a threat: keep the place through a brief interruption such as a
+   dropped connection or a page reload, state how long the place is
+   held, and release it at once when the person leaves, so the next
+   person in line is not kept waiting. Where entry is paused, explain
+   why in plain words. When a place opens, state the entry window
+   plainly and what happens when it passes, and never move a person
+   backward in line without stating why. Keep the wait usable without
+   colour alone, allow reduced motion, announce the queue position
+   politely to screen readers rather than every second, and offer a
+   way to save the link or be told when it is their turn where that
+   fits. Know when to skip the queue altogether: take a pre-order, run
+   a ballot, or say before people join that demand will outstrip
+   supply in minutes — a queue is a pressure valve, not a marketing
+   tactic — distinct from the waitlist row, which watches one item for
+   a later opening, and from the appointment management row, which
+   manages a booked time. Sources so far are a wait-screen guide, with
+   the position, estimate, and timestamp, the ticket rather than the
+   threat, paused-entry explanations, polite announcements, and when
+   to skip the queue, recorded as a new source record. Done when the
+   extended row passes all quality gates.
 
 ## Review notes
 
@@ -8242,6 +8341,47 @@ Done when the row passes all quality gates. (Implemented this run.)
   467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
   497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
   537, 538, 580, 581, 582, 583, 585, 586, 590, 591, 592.
+
+- Completed this review (deep editorial 2026-12-05): three row
+  extensions in `catalog/patterns.md` — Account switcher, System share
+  sheet, and Account deletion — completing roadmap actions 590, 591,
+  and 592. The account switcher extension follows an account switcher
+  guide, re-opened and verified live; the system share sheet extension
+  follows a share dialog guide, re-opened and verified live; the
+  account deletion extension follows an account deletion guide, re-
+  opened and verified live; all three guides were already recorded.
+  Coverage matrix verified unchanged (568 pattern rows, Full 579, Gap
+  65): the twelve Full items with no pattern row are covered by layout
+  or trend files, and the single pattern row in neither column is the
+  recommendation-feedback row, whose matrix name carries its two-
+  intent dismissal in parentheses. Three new improvement actions added
+  (593 Granular consent extension, 594 Character count extension, 595
+  High-demand queue extension), the three thinnest pattern rows
+  without an open action, at 883, 884, and 889 characters against a
+  median of 1498; whitespace-tolerant dedup confirmed no existing
+  action for any of the three. 3 new source records (1804 total); the
+  three pattern guides behind the new actions were opened and verified
+  live. Research: no new component library clears the bar this cycle —
+  the December releases found are a single-framework kit's December
+  menus release, a single-vendor paid showcase's December blocks, a
+  page-builder kit's December release, and two single-brand internal
+  systems, all already judged today or below the bar; Grounded UI
+  still launches 7 December. Held items unchanged: Firefox 162 /
+  Chrome 159 full stable 8 December 2026; Grounded UI and the Nigerian
+  Design System launch 7 December 2026; WordPress 7.2 final 8 December
+  2026; Drupal 12 week of 7 December 2026; iOS 27.3 later in December;
+  Chrome 160 stable 5 January 2027; Chrome 162 stable target 2
+  February 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 580, 581, 582, 583, 585, 586, 593, 594, 595.
 
 ## Pre-publish checklist
 

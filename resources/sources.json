@@ -14409,6 +14409,30 @@
    "type": "guide",
    "accessed": "2026-12-05",
    "notes": "An account deletion guide, opened and verified live: deletion, deactivation, and subscription cancellation as distinct options; protective friction rather than obstruction; the five things a person loses, keeps, or affects stated before confirmation; plain warnings, buttons, and status messages that match the system state; and shared-workspace ownership handled before deletion runs."
+  },
+  {
+   "title": "Designing an Accessible Cookie Preferences Center",
+   "url": "https://cookiebeam.com/guides/accessible-cookie-preferences-center-design-2026",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-05",
+   "notes": "A cookie preferences center guide, opened and verified live: toggles grouped by purpose with vendors behind a details disclosure; a real control with a text label, an announced state, and a 24 by 24 CSS pixel target; non-essential categories off by default; the always-on category shown as on and disabled with a reason; plain-language names and one-line descriptions; save, accept-all, and reject-all at equal visual weight; focus moved into the panel on open and returned on close; and a persistent, reachable route back in."
+  },
+  {
+   "title": "Character count | U.S. Web Design System (USWDS)",
+   "url": "https://designsystem.digital.gov/components/character-count/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-05",
+   "notes": "A character count component guide from a public design system, opened and verified live: when a count serves the person and when to raise the limit instead; the count message associated with the input; a backup message for environments without scripting; deferred live announcements so counts are not read out on page load; accessibility test results; and the known weak point that screen reader and magnifier users can have trouble recognising an exceeded limit."
+  },
+  {
+   "title": "The Polite Spinner: Wait Screens That Tell UK Customers Where They Stand",
+   "url": "https://onelinestudio.co.uk/polite-spinner-uk-wait-screens/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-05",
+   "notes": "A wait-screen guide, opened and verified live: a wait screen is a queue, not a loading state; the position, wait estimate, and last-updated timestamp; a ticket rather than a threat; paused entry explained in plain words; the position announced politely to screen readers; and when to skip the queue altogether with a pre-order or a ballot."
   }
  ]
 }
