@@ -1,6 +1,6 @@
 {
  "version": "0.1.0",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "sources": [
   {
    "title": "Design trends overview for 2026",
@@ -14305,6 +14305,30 @@
    "type": "guide",
    "accessed": "2026-12-04",
    "notes": "A data table pattern guide, opened and verified live: a five-tier density scale with a comfortable default around 48px and a compact opt-in around 32px, never compact-only, a 24px minimum target size for interactive elements inside cells, full-read content wrapped with the tall tier, and truncation only for low-value tails with a way to recover the full value."
+  },
+  {
+   "title": "SaaS Data Export & Download UX Patterns (2026)",
+   "url": "https://www.saasui.design/blog/saas-data-export-download-ux-patterns",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-05",
+   "notes": "A data export pattern guide, opened and verified live: the export action next to the data it applies to, scope stated in plain numbers before committing, format and scope choices before the build with formats named by purpose, honest asynchronous handling for large jobs with a truthful preparing state, clean dated filenames with human-readable headers matching the on-screen labels, limits stated at the point of export, secure expiring links, and scheduled exports that are visibly editable."
+  },
+  {
+   "title": "Print Styles — Complete Guide",
+   "url": "https://tutorials.dodatech.com/frontend/responsive-design/26-print-styles/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-05",
+   "notes": "A print styles guide, opened and verified live: non-printable elements removed, colour and background reset to black on white with serif type near 12pt, link destinations shown in text, page breaks managed around headings, tables, and figures with table headers repeated on each printed page, a print-only footer carrying the source and the print date, and print preview testing across browsers."
+  },
+  {
+   "title": "Gartner Says Weak AI Governance Will Lead to Business-Critical Service Disruptions for 40% of I&O Organizations by 2028",
+   "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-16-gartner-weak-artificial-intelligence-governance-will-lead-to-business-critical-service-disruptions-for-40-percent-of-infrastructure-and-operations-organizations-by-2028",
+   "category": "trends",
+   "type": "reference",
+   "accessed": "2026-12-05",
+   "notes": "Survey of 298 infrastructure and operations leaders (US and UK, June-July 2026), published 16 November 2026: 95% had faced at least one agent-related incident in the past 12 months, 70% believed their agents operated within safe boundaries, 57% called their governance weak, and only 15% had automatic circuit breakers to stop runaway agent errors or infinite logic loops."
   }
  ]
 }

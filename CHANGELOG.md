@@ -7,6 +7,27 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Pattern row: smart garden and plant care — completing roadmap action
+  574. Row extensions: Detail view and Primary navigation — completing
+  roadmap actions 575 and 576. Coverage matrix updated (one row to
+  Full; 568 pattern rows; Full 579; Gap 65). Three new improvement
+  actions added — 581 Bypass link extension, 582 Data export
+  extension, and 583 Print-friendly view extension — each a genuine
+  gap with its source position stated. 3 new source records (1791
+  total); the four plant care pages behind the new row and the two
+  pattern guides behind the extensions were re-opened and verified
+  live. Trend note: agent failure recorded as the base case in the
+  supervision patterns of the agentic interfaces trend file, from a
+  November 2026 survey of 298 infrastructure and operations leaders
+  (95% had faced at least one agent-related incident in the past 12
+  months; only 15% had automatic circuit breakers). Research: no new
+  component library clears the bar this cycle; the December releases
+  found are single-framework, single-vendor, or already-judged items,
+  and trend roundups repeat covered material. Held items unchanged
+  (Firefox 162 / Chrome 159 stable 8 December; Grounded UI and Nigeria
+  Web Design Standards launch 7 December; WordPress 7.2 and Drupal 12
+  due 7-9 December).
+
 - Pattern rows: theory test booking, bowling lane booking, and hearing
   test appointment booking — completing roadmap actions 569, 570, and
   571. Coverage matrix updated (three rows to Full; 567 pattern rows;

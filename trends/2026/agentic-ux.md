@@ -64,6 +64,8 @@ Three habits keep agent-driven work trustworthy:
 - **Interrupt at any point.** Long runs expose checkpoints at each step boundary. Stopping is cheap and reversible.
 - **Show the working surface.** Sources, assumptions, and uncertainty are labelled in plain words, not hidden behind confidence alone.
 
+Agent failure is the base case, not the exception: a November 2026 survey of 298 infrastructure and operations leaders found 95% had faced at least one agent-related incident in the past 12 months, while only 15% had automatic circuit breakers to stop a runaway agent — so the stop control belongs in the same view as the run itself, halts the run at once, states what was rolled back, and offers a way to resume or hand over by hand.
+
 Where an agent command applies to something already selected — a row, a
 range of text, an item on a canvas — use the inline assistant-action
 pattern from `catalog/patterns.md`: the command appears as a verb on the
