@@ -62,7 +62,9 @@ design systems can drop scripted equivalents:
 - Drive scroll-linked motion with scroll-driven animation timelines, not
   scroll listeners; animate transform and opacity only, so the motion stays
   off the main thread; content starts visible and readable, with the
-  enhancement added only where supported.
+  enhancement added only where supported. Since Firefox 159 (27 October
+  2026) the feature is Baseline newly available in every major browser;
+  keep the support check for older versions.
 - Run document-to-document transitions with view transitions instead of
   scripted page fades; navigation works identically without them.
 - Use native dialog and popover semantics for overlays: a dismiss-on-outside

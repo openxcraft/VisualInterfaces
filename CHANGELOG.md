@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Scroll-driven animations reach Baseline: Firefox 159 (27 October 2026)
+  enables them by default, so the feature is now supported in the current
+  version of every major browser; the native-platform-capabilities note now
+  records the Baseline status and keeps the support check for older
+  versions. 1 new source record (1805 total). Research: no new component
+  library clears the bar this cycle; the December releases found are
+  single-vendor or single-framework kits already judged or below the bar,
+  and Grounded UI still launches 7 December. Held items unchanged
+  (Firefox 162 / Chrome 159 stable 8 December; Grounded UI and the
+  Nigerian Design System launch 7 December; WordPress 7.2 final
+  8 December; Drupal 12 due week of 7 December).
+
 - Row extensions: Account switcher, System share sheet, and Account
   deletion — completing roadmap actions 590, 591, and 592. Coverage
   matrix verified unchanged (568 pattern rows; Full 579; Gap 65).

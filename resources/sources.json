@@ -1,6 +1,6 @@
 {
  "version": "0.1.0",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "sources": [
   {
    "title": "Design trends overview for 2026",
@@ -14433,6 +14433,14 @@
    "type": "guide",
    "accessed": "2026-12-05",
    "notes": "A wait-screen guide, opened and verified live: a wait screen is a queue, not a loading state; the position, wait estimate, and last-updated timestamp; a ticket rather than a threat; paused entry explained in plain words; the position announced politely to screen readers; and when to skip the queue altogether with a pre-order or a ballot."
+  },
+  {
+   "title": "Firefox 159 Enables CSS Scroll-Driven Animations, Completing Baseline Support Across Major Browsers",
+   "url": "https://www.infoq.com/news/2026/12/firefox-159-scroll-animations/",
+   "category": "trends",
+   "type": "article",
+   "accessed": "2026-12-06",
+   "notes": "Firefox 159 shipped 27 October 2026 with scroll-driven animations enabled by default; animation-timeline with scroll() and view() moved to Baseline newly available the same day, so the feature is supported in the current version of every major browser (Chrome and Edge since 115, Safari since 26). Baseline newly available still means current versions only, so keep the @supports check and the fallback for older versions."
   }
  ]
 }
