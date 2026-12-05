@@ -7,18 +7,6 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
-- New library row: Fabric Kit in `resources/libraries.md` — a
-  copy-in set under the MIT licence, launched 3 December 2026 as version
-  1, with 40 components (92 with variants) and a physical-material
-  motion idiom (cloth, goo, and 1-bit dither effects) built on plain
-  canvas, WebGL, and SVG with no animation library; effects stop when
-  the motion settles and reduced-motion settings fall back to still
-  states. 1 new source record (1802 total); the launch write-up was
-  opened and verified live. Held items unchanged (Firefox 162 / Chrome
-  159 stable 8 December; Grounded UI and the Nigerian Design System
-  launch 7 December; WordPress 7.2 final 8 December; Drupal 12 due week
-  of 7 December).
-
 - Row extensions: Consent choice, Voicemail greeting, and Session-
   expiry warning — completing roadmap actions 587, 588, and 589.
   Coverage matrix verified unchanged (568 pattern rows; Full 579; Gap

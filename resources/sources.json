@@ -14409,14 +14409,6 @@
    "type": "guide",
    "accessed": "2026-12-05",
    "notes": "An account deletion guide, opened and verified live: deletion, deactivation, and subscription cancellation as distinct options; protective friction rather than obstruction; the five things a person loses, keeps, or affects stated before confirmation; plain warnings, buttons, and status messages that match the system state; and shared-workspace ownership handled before deletion runs."
-  },
-  {
-   "title": "Fabric Kit: open source component library with real motion",
-   "url": "https://medium.com/@aditya.sur2001/how-i-built-an-open-source-component-library-that-feels-physical-b40471e2c26a",
-   "category": "resources",
-   "type": "reference",
-   "accessed": "2026-12-05",
-   "notes": "A React 19 component library under the MIT licence, launched 3 December 2026 as version 1: 40 components, 92 with variants, installed as source through the registry command; its motion idiom treats components as physical material - a calendar drops like cloth, a slider pulls a drop of goo from its knob, loading orbs are drawn in 1-bit dots - built on plain canvas, WebGL and SVG with no animation library; effects stop when the motion settles and reduced-motion settings fall back to still states."
   }
  ]
 }
