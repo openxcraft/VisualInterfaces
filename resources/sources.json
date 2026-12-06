@@ -14441,6 +14441,38 @@
    "type": "article",
    "accessed": "2026-12-06",
    "notes": "Firefox 159 shipped 27 October 2026 with scroll-driven animations enabled by default; animation-timeline with scroll() and view() moved to Baseline newly available the same day, so the feature is supported in the current version of every major browser (Chrome and Edge since 115, Safari since 26). Baseline newly available still means current versions only, so keep the @supports check and the fallback for older versions."
+  },
+  {
+   "title": "List: stacked rows when a table is too much",
+   "url": "https://02ui.com/components/list/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-06",
+   "notes": "A list component guide, opened and verified live: a list is the default pattern for master-detail layouts; past twenty rows without search or filters a plain list becomes a scroll marathon, so add sectioning, search or a filter strip; sticky group labels belong outside the interactive list, the header is not a row and never sits in the tab order, and clicking a header never toggles a row beneath it; the selected row stays visible or is scrolled into view after returning from the detail; a table wins when people scan the same field across rows."
+  },
+  {
+   "title": "Pagination Component: Accessible, Crawlable React Pagination",
+   "url": "https://horizonx.so/blog/pagination-component",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-06",
+   "notes": "A pagination component guide, opened and verified live: a labelled navigation landmark holding a list of real links, one URL per page; the current page marked with an announced Page label and the page number in the title; first, last, current and one neighbour on each side with an ellipsis for skipped runs; hidden when there is only one page; every item at once when the list is shorter than three or four screens; a load-more link to a real next-page URL that scripting upgrades, moving focus to the first new item; infinite scroll only for flat feeds browsed for fun."
+  },
+  {
+   "title": "Accessible Notifications & Toasts: A Complete Guide",
+   "url": "https://accessibility.build/guides/accessible-notifications",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-06",
+   "notes": "An accessible notifications guide, opened and verified live: the live region must exist before the message; the politeness fork between a polite region and an assertive one; auto-dismiss collides with timing rules, so only a pure confirmation may auto-dismiss and never a toast holding an action; a toast never takes focus; the dismiss control is a real button named by its action; identical messages are cleared then reset so they are heard twice; status is never carried by colour alone; the toast never covers the focused control."
+  },
+  {
+   "title": "React Data Table UI: Design Rules and Which Library to Use",
+   "url": "https://horizonx.so/blog/data-table-ui",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-06",
+   "notes": "A data table design rules guide, opened and verified live: a sticky header inside a scrolling container keeps column names on screen, with separate borders so the line moves with the sticky row; the header stays visible during loading so the layout does not jump; sortable headers are buttons with the sort state announced; the scroll region is reachable by keyboard; a table is a static structure while a grid is the interactive widget with arrow-key movement between cells."
   }
  ]
 }

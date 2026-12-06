@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Granular consent, Character count, and High-demand
+  queue — completing roadmap actions 593, 594, and 595. Coverage
+  matrix verified unchanged (568 pattern rows; Full 579; Gap 65).
+  Three new improvement actions added — 596 Sticky section headers
+  extension, 597 List navigation extension, and 598 Toast feedback
+  extension — each a genuine gap with its source position stated. 4
+  new source records (1809 total); the three pattern guides behind the
+  new actions were opened and verified live, and the three guides
+  behind the extensions were re-opened and verified live. Research: no
+  new component library clears the bar this cycle; the December
+  releases found are single-vendor or single-framework kits already
+  judged or below the bar, and Grounded UI still launches 7 December.
+  Held items unchanged (Firefox 162 / Chrome 159 stable 8 December;
+  Grounded UI and the Nigerian Design System launch 7 December;
+  WordPress 7.2 final 8 December; Drupal 12 due week of 7 December).
+
 - Scroll-driven animations reach Baseline: Firefox 159 (27 October 2026)
   enables them by default, so the feature is now supported in the current
   version of every major browser; the native-platform-capabilities note now

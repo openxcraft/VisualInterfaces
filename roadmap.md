@@ -5573,7 +5573,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    grouping, operable toggles, off-by-default categories, plain
    labels, equal-weight buttons, focus behaviour, and a persistent
    route back in, recorded as a new source record. Done when the
-   extended row passes all quality gates.
+   extended row passes all quality gates. (Implemented this run.)
 
 594. Extend the Character count row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: use a count only where a
@@ -5604,6 +5604,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    count message associated with the input, a backup message without
    scripting, and accessibility test results, recorded as a new source
    record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 595. Extend the High-demand queue row in `catalog/patterns.md` with
    the full pattern depth the row now lacks: treat a wait screen as a
@@ -5635,7 +5636,95 @@ Done when the row passes all quality gates. (Implemented this run.)
    the position, estimate, and timestamp, the ticket rather than the
    threat, paused-entry explanations, polite announcements, and when
    to skip the queue, recorded as a new source record. Done when the
+   extended row passes all quality gates. (Implemented this run.)
+
+596. Extend the Sticky section headers row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: keep section headers
+   outside the interactive list, so a header never sits in the tab
+   order and clicking one never toggles a row beneath it by accident —
+   a header labels a group, it is not a row and it never acts. Add
+   sectioning, a search field, or a filter strip before a plain list
+   grows past about twenty rows, since past that point a list becomes
+   a scroll marathon nobody scans by hand; the same sectioning that
+   orients the reader also gives each pinned header something to
+   label. In a master-detail layout keep the selected row visible or
+   scrolled into view after the person returns from the detail, since
+   losing the selection on scroll feels like the app forgot what was
+   opened. Keep the pinned header visible while the section loads, so
+   the layout does not jump when content arrives, and keep the header
+   background opaque so rows never show through it — distinct from the
+   list navigation row, which moves the person through a long list,
+   and from the data table row, which pins column headers for cross-
+   row comparison. Sources so far are a list component guide, with
+   section headers outside the interactive list, the header never in
+   the tab order, sectioning before twenty rows, and the selected row
+   kept visible, and a data table guide, with the header kept visible
+   during loading, recorded as new source records. Done when the
    extended row passes all quality gates.
+
+597. Extend the List navigation row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: build pagination as a
+   labelled navigation landmark holding a list of real links, one URL
+   per page, with the current page marked and announced as Page 5
+   rather than a bare number, and put the page number in the page
+   title so a new page loading is announced; always show the first
+   page, the last page, the current page and one page on each side of
+   it, replacing skipped runs with a plain-text ellipsis, and hide the
+   whole control when there is only one page. Where the list is
+   shorter than three or four screens, show every item at once rather
+   than paging; where people browse in order and want to stay on one
+   page, use a load-more link to a real next-page URL that scripting
+   upgrades in place, moving focus to the first new item after loading
+   and disappearing on the last page, with a plain link fallback when
+   the request fails. Keep infinite scroll for flat feeds of equally
+   relevant items browsed for fun only, never where people search,
+   compare, return to a specific item, or need to reach the footer,
+   and never paginate a step-by-step flow — distinct from the data
+   table row, which sorts and filters inside one table, and from the
+   search results row, which ranks what the list holds. Sources so far
+   are a pagination component guide, with the labelled navigation
+   landmark, real links with one URL per page, the current page marked
+   and announced, first-last-current-neighbour page numbers with
+   ellipsis, the page number in the title, the short-list rule, and
+   the crawlable load-more link with focus moved to the first new
+   item, recorded as a new source record. Done when the extended row
+   passes all quality gates.
+
+598. Extend the Toast feedback row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: decide the pattern before
+   writing the markup, by asking whether the message can wait and
+   whether the person must act — a message that can wait and needs no
+   action is a toast; one that cannot wait belongs in an assertive
+   region; one the person must act on belongs in a persistent banner
+   or a dialog, never on a disappearing timer. Put an empty live
+   region in the initial page so it exists before any message arrives,
+   and never create the region at the same moment as the message,
+   since a region created with its content is usually never announced;
+   default to a polite region and promote a message to an assertive
+   one only when it genuinely cannot wait, keeping one polite and one
+   assertive region in the page at all times. Never move focus to a
+   toast: the live region announces the change without moving focus,
+   and moving focus strands the person inside a box about to
+   disappear. Make the dismiss control a real button named by its
+   action, never a bare glyph in a clickable container, and clear then
+   reset the region so an identical message announced twice is heard
+   twice. Let only a pure confirmation auto-dismiss, pausing the timer
+   while the pointer rests on the toast or focus sits inside it, and
+   never put a timer on a toast that holds an action or essential
+   information; base the duration on the message length with a
+   generous minimum, and debounce rapid updates so the announcement
+   does not stutter. Carry success or error in text or a labelled
+   mark, never in colour alone, keep contrast against the toast's own
+   background, reflow at narrow widths without clipping, and never let
+   a fixed toast cover the control that currently has focus — distinct
+   from the notification escalation row, which orders messages by
+   urgency, and from the confirmation row, which covers a second look
+   before an action runs. Sources so far are an accessible
+   notifications guide, with the live region before the message, the
+   politeness fork, the auto-dismiss trap, never stealing focus, a
+   real dismiss button, and status never by colour alone, recorded as
+   a new source record. Done when the extended row passes all quality
+   gates.
 
 ## Review notes
 
@@ -8382,6 +8471,51 @@ Done when the row passes all quality gates. (Implemented this run.)
   467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
   497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
   537, 538, 580, 581, 582, 583, 585, 586, 593, 594, 595.
+
+- Completed this review (deep editorial 2026-12-06): three row
+  extensions in `catalog/patterns.md` — Granular consent, Character
+  count, and High-demand queue — completing roadmap actions 593, 594,
+  and 595. The granular consent extension follows a cookie preferences
+  center guide, re-opened and verified live; the character count
+  extension follows a public design system's character count guide,
+  re-opened and verified live; the high-demand queue extension follows
+  a wait-screen guide, re-opened and verified live; all three guides
+  were already recorded. Coverage matrix verified unchanged (568
+  pattern rows, Full 579, Gap 65): the twelve Full items with no
+  pattern row are covered by layout or trend files, and the single
+  pattern row in neither column is the recommendation-feedback row,
+  whose matrix name carries its two-intent dismissal in parentheses.
+  Three new improvement actions added (596 Sticky section headers
+  extension, 597 List navigation extension, 598 Toast feedback
+  extension), the three thinnest pattern rows without an open action,
+  at 892, 893, and 908 characters against a median of 1506;
+  whitespace-tolerant dedup confirmed no existing action for any of
+  the three. 4 new source records (1809 total); the three pattern
+  guides behind the new actions were opened and verified live.
+  Research: no new component library clears the bar this cycle — the
+  December releases found are a single-vendor paid showcase's 6
+  December blocks, a single-framework kit's December menus release, a
+  page-builder kit's December release, and two single-brand internal
+  systems, all already judged today or below the bar; trend roundups
+  repeat already-covered material (adaptive and agentic interfaces,
+  spatial design, expressive typography, accessibility enforcement,
+  micro-interactions, conversational navigation, editorial density,
+  and motion as information). Held items unchanged: Firefox 162 /
+  Chrome 159 full stable 8 December 2026; Grounded UI and the Nigerian
+  Design System launch 7 December 2026; WordPress 7.2 final 8 December
+  2026; Drupal 12 week of 7 December 2026; iOS 27.3 later in December;
+  Chrome 160 stable 5 January 2027; Chrome 162 stable target 2
+  February 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 580, 581, 582, 583, 585, 586, 596, 597, 598.
 
 ## Pre-publish checklist
 
