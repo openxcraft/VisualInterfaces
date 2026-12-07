@@ -1,6 +1,6 @@
 {
  "version": "0.1.0",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "sources": [
   {
    "title": "Design trends overview for 2026",
@@ -13971,6 +13971,22 @@
    "notes": "An open-source React design system under the MIT licence, current line 1.38.0 (December 2026): components on a three-tier token architecture with complete theme presets, a public endpoint serving each component's props, per-component contracts as plain text and JSON schema, tokens in the standard token format, and installable agent skills; single components install through the registry command or the source can be cloned."
   },
   {
+   "title": "Grounded UI kit page",
+   "url": "https://groundedui.com/kit/",
+   "category": "resources",
+   "type": "listing",
+   "accessed": "2026-12-07",
+   "notes": "A design system launched 7 December 2026, built so a coding agent builds every screen from the same fixed system: tokens in six collections with light and dark modes, 23 base components in a free Core under the MIT licence, a short rules file and one written guide per component, and an app shell every screen is built inside; a free Lite kit covers 14 essential components, and the full kit is a paid one-time purchase."
+  },
+  {
+   "title": "OpenBridge project site",
+   "url": "https://www.openbridge.no",
+   "category": "resources",
+   "type": "listing",
+   "accessed": "2026-12-07",
+   "notes": "An open-source design system for maritime and industrial workplaces: standardised bridge and workplace components, a design toolkit, front-end code libraries and a dedicated icon set, built to reduce operator error across multi-vendor environments and aligned with maritime standards for bridge equipment and class notations; supports augmented-reality displays and remote operation setups."
+  },
+  {
    "title": "Roof cleaning to book online",
    "url": "https://www.samspropertycare.com.au/services/roof-cleaning",
    "category": "patterns",
@@ -14473,6 +14489,230 @@
    "type": "guide",
    "accessed": "2026-12-06",
    "notes": "A data table design rules guide, opened and verified live: a sticky header inside a scrolling container keeps column names on screen, with separate borders so the line moves with the sticky row; the header stays visible during loading so the layout does not jump; sortable headers are buttons with the sort state announced; the scroll region is reachable by keyboard; a table is a static structure while a grid is the interactive widget with arrow-key movement between cells."
+  },
+  {
+   "title": "Accessible content warnings",
+   "url": "https://www.makethingsaccessible.com/guides/accessible-content-warnings/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-06",
+   "notes": "An accessible content warnings guide, opened and verified live: a persistent reveal control with its state announced to assistive technology; the warning names the kind of content in plain words; flashing content never autoplays and animated content stays still until revealed; revealing is reversible at once; a group of images from one item is revealed together; per-type preferences stay changeable in settings."
+  },
+  {
+   "title": "Permission Priming design pattern: examples",
+   "url": "https://ui-patterns.com/patterns/PermissionPriming",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-06",
+   "notes": "A permission priming pattern guide, opened and verified live: the product's own screen first, one sentence stating what the person gets, then the system dialog; ask at the moment the feature is reached for; prepare the person for the system dialog; declining is a first-class choice of equal size; after a system-level denial, route to settings; never imitate the system dialog."
+  },
+  {
+   "title": "How to Add Gift Message to Online Store: Step by Step",
+   "url": "https://rovela.ai/blog/how-to-add-gift-message-online-store",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-06",
+   "notes": "A gift message and gift receipt guide, opened and verified live: a gift toggle on the cart page reveals the message field; a visible character limit with a live counter; the gift receipt is a price-free packing slip listing items, quantities, order number and return instructions, with prices, discounts, tax and totals left out; the gift message stays separate from order notes; per-item messages where one cart ships to several addresses; gift orders are flagged for fulfilment."
+  },
+  {
+   "title": "Notification UX: 8 Best Practices + Real Examples (2026)",
+   "url": "https://www.eleken.co/blog-posts/notification-ux",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-06",
+   "notes": "A notification design guide, opened and verified live: the default for any new event is silence, with four tests for whether an event earns a notification; urgency mapped to pattern and channel — passive to a badge, low to a toast, medium to a banner, high to a modal; dressing low-urgency events in high-urgency clothing teaches people the channel is noise; one channel per event, reserving stacking for events that justify it; enough context to decide in two seconds; grouping, time-window batching and scheduled digests, with critical messages outside the batching system; control offered at the moment of frustration; security and billing notices kept outside the preference system; designing for the muted state."
+  },
+  {
+   "title": "Guest Checkout vs Account Creation: The Trade-off in 2026",
+   "url": "https://blog.wcart.io/guest-checkout-vs-account-creation/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-06",
+   "notes": "A guest checkout guide, opened and verified live: guest first with an optional account after the order is placed, pre-filled with the email just used so the only new field is a password; never ask for a password before payment; no login wall as the first checkout screen, with returning customers recognised by email; accounts are a retention mechanism, and forcing them at checkout uses a retention tool as an acquisition gate; the marketing opt-in kept separate from the account email; measure with checkout completion first and repeat-purchase, account creation and email capture as guardrails, segmented by new versus returning buyers and by device."
+  },
+  {
+   "title": "Low-Bandwidth UX for India: Optimization & Design Guide",
+   "url": "https://www.originux.com/resources/blog/low-bandwidth-ux-for-india-designing-for-intermittent-and-sputtering-connectivity/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-06",
+   "notes": "A low-bandwidth design guide, opened and verified live: a visible, toggleable data-saver mode in settings or the top navigation; while active, video autoplay off, images as compressed or low-resolution previews, non-essential background requests suspended, heavy animations hidden; download sizes disclosed on the button before transfer; text rendered first, then containers, then low-resolution visuals, then high-resolution imagery; skeleton loaders over spinners with transparent status copy after two seconds; form fields cached locally as typed and restored on reconnect; the primary button disabled on first tap with an inline loader; one-tap inline retry keeping entered data; previously fetched records readable offline with a cached timestamp."
+  },
+  {
+   "title": "Explainable AI in App UX: 5 Personalization Patterns",
+   "url": "https://www.appeneure.com/blog/explainable-ai-in-app-ux-personalization-patterns",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-06",
+   "notes": "An explainable personalisation guide, opened and verified live: five patterns — recommendation reasons, data-source labels, editable preferences, uncertainty notices, and feedback controls; the explanation and its matching action sit beside the personalised content; inferred interests are guesses, not facts; turning personalisation off is not the same as deleting collected data; explanation depth matches risk, with visible limits and a direct way to correct for high-stakes recommendations; every reason is checked against the actual ranking inputs before release."
+  },
+  {
+   "title": "What Should a Nutrition Label for Synthetic Media Say?",
+   "url": "https://starlinglab.org/news-and-events/a-nutrition-label-for-synthetic-media-what-should-it-say/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-06",
+   "notes": "A synthetic-media nutrition-label guide, opened and verified live: five label categories — source summary, generation disclosure, provenance chain, modification history, and confidence indicators; a layered presentation with an at-a-glance badge, a one-tap summary, and the full provenance record; labels state specifically what was composed, edited, and left unaltered; a disclosure threshold guards against label fatigue; the open question of where enhancement ends and generation begins, and of labels surviving format conversion."
+  },
+  {
+   "title": "How to create a three-state theme toggle with JavaScript: light, dark, and system preference",
+   "url": "https://lexingtonthemes.com/blog/how-to-create-a-three-state-theme-toggle-astro-light-dark-system",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-06",
+   "notes": "A three-state theme toggle guide, opened and verified live: system, light, and dark as a labelled radio group; the saved preference defaults to system and an explicit choice overrides it; the system preference is detected before paint so the page never flickers to another theme; system changes are followed only while the choice is system; the active option is marked in the control itself."
+  },
+  {
+   "title": "Complete Guide to Push Notifications for Loyalty Programs",
+   "url": "https://www.ganafy.com/blog/push-notifications-loyalty-guide",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-06",
+   "notes": "A loyalty push-notification guide, opened and verified live: urgency notifications for points about to expire on a staged ladder — first alert 7 days before, second 2 days before, final alert on the day itself — no more than three alerts per event; honest urgency with the specific expiration date in the message; short messages of no more than about 120 characters with one call to action; a category opt-out that keeps earned-points confirmations."
+  },
+  {
+   "title": "Breadcrumbs: 11 Design Guidelines for Desktop and Mobile",
+   "url": "https://www.nngroup.com/articles/breadcrumbs/?lm=ia-category-outliers&pt=article",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-06",
+   "notes": "A breadcrumb navigation guide, opened and verified live: eleven guidelines — breadcrumbs supplement rather than replace the main navigation; the trail shows the hierarchy, never the session history; a single canonical path for pages with several parents; the current page as a non-link last item; only steps that are pages of their own; a home link at the start; omission on flat or linear structures; and the three small-screen rules against wrapping, tiny links, and long trails."
+  },
+  {
+   "title": "Call Forwarding Rules: How to Set Up and Manage Them Right",
+   "url": "https://talkroute.com/call-forwarding-rules/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-06",
+   "notes": "A call forwarding rules guide, opened and verified live: rules are evaluated in order and the first match wins, so specific rules sit above catch-all rules; named rules with a set ring duration before a no-answer rule fires; every rule tested with a live call that recreates the exact condition, checking the call log for which rule fired; a failover destination set in advance; disabling rather than deleting while troubleshooting; a regular audit with a change log."
+  },
+  {
+   "title": "Regenerate, Undo, Branch — Conversation Mechanics",
+   "url": "https://thepromptbench.com/ai-product-ux/regenerate-undo-branch-conversation-mechanics/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-07",
+   "notes": "A conversation-mechanics guide, opened and verified live: regenerate, edit-and-resubmit, branch, and undo as the four mechanics; a pager that keeps earlier responses reachable; branches made visible with a tree or tab strip; a new branch defaulting to the parent's settings with an explicit change control; merging a branch back or discarding it without ceremony; branching as a power-user gesture behind regenerate by default."
+  },
+  {
+   "title": "Lightbox: definition and examples",
+   "url": "https://uxcel.com/glossary/lightbox",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-07",
+   "notes": "A lightbox design guide, opened and verified live: multiple obvious exit paths — outside tap, Escape key, visible close control; large tappable navigation controls; a fast transition with a lightweight loading state instead of a blank overlay; full-screen presentation on small screens; the background made inert while the viewer is open; and the cases where a full page serves better than a viewer."
+  },
+  {
+   "title": "What changed email digest design for record updates without spam",
+   "url": "https://appmaster.io/blog/what-changed-email-digest-design",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-07",
+   "notes": "A digest design guide, opened and verified live: audience and scope defined first; always-notify and never-notify lists; relevance ranking with a per-role threshold; a hard cap with a visible queued count and stable rollover order; several changes to one record merged into a single entry; highlights first with a one-line reason; the reason for receiving the digest stated near the top; the subject line naming the count and window."
+  },
+  {
+   "title": "10 Favorites and Saved Items Examples",
+   "url": "https://Screensdesign.com/articles/mobile-app-favorites-saved-items-examples/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-07",
+   "notes": "A favorites and saved-items guide, opened and verified live: a reversible save confirmation that does not navigate away; collections organised around how people plan to return; changed or unavailable items explained rather than silently removed; empty, filtered-empty, unavailable, partial, stale, and failed states kept distinct; actions that match the reason the item was saved; anonymous saves preserved through sign-in and merged without duplicates."
+  },
+  {
+   "title": "Find in document: keep matches tied to place",
+   "url": "https://screensdesign.com/articles/mobile-document-find-in-text-ux/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-07",
+   "notes": "A find-in-document guide, opened and verified live: the current match distinct from other matches and from unrelated highlights; labelled match and page counts instead of bare fractions; result lists that name the page, passage, and relationship to the document; matching options shown beside their consequences; partial results stated as still being found; unsearchable content never presented as a completed no-match search; results tied to a document revision so a late response cannot overwrite newer state."
+  },
+  {
+   "title": "Data tables, filters and saved views for B2B SaaS",
+   "url": "https://humbleteam.com/blog/b2b-saas-data-table-filters-saved-views",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-07",
+   "notes": "A data tables and saved views guide, opened and verified live: the three layers — saved definition, personal changes behind a modified marker with Save, Save as new, and Reset, and the address carrying the view; private by default with owner-controlled sharing; AND across fields with OR within a field, written as a sentence; a view storing filters, sort, and columns while density stays personal; stable field keys so a renamed label never breaks a filter; export covering all matching rows with the count on the button."
+  },
+  {
+   "title": "Best Practices for Inline Editing in Table Design",
+   "url": "https://uxdworld.com/inline-editing-in-tables-design/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-07",
+   "notes": "An inline editing guide, opened and verified live: explicit entry by clicking the cell or an Edit control, explicit save with a cancel option rather than a silent save on leaving the field, field-level validation shown beside the field, whole-row editing from one control, multi-row editing only where one value fits all selected rows with confirmation before saving, and a separate view for complex data, the two combined by task."
+  },
+  {
+   "title": "US Restaurants: Compliant Tipping Settings With FLSA and Form 8027",
+   "url": "https://www.mydigimenu.com/post/online-tipping-settings-restaurant",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-07",
+   "notes": "A tipping settings guide, opened and verified live: three presets of 15, 18, and 20 percent beside a visible custom-amount field, nothing pre-selected, no forced minimum with mandatory amounts labelled as a service charge, the prompt shown once per order, placement by order type (pickup on checkout before payment, delivery near payment confirmation, dine-in at check request), fixed amounts for small tickets, the prompt hidden where there is no service, and the full total shown before payment."
+  },
+  {
+   "title": "Expandable row UX Pattern",
+   "url": "http://uxpatternsguide.com/patterns/expandable-row/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-07",
+   "notes": "An expandable-row pattern guide, opened and verified live: a row-owned disclosure control labelled with the row identity, compact row-specific detail immediately after the owning row with escalation to a panel or full page when the detail is long or task-heavy, expansion keyed by stable record identity across sorting, filtering, pagination, and refresh, collapsed-row summaries of hidden critical states, no expand control on rows with no detail, and loading, stale, failed-load, and retry states for detail fetched after expansion."
+  },
+  {
+   "title": "Compare Map — How to Build One",
+   "url": "https://mapji.com/docs/compare-map",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-07",
+   "notes": "A compare-map guide, opened and verified live: swipe and side-by-side layouts with the divider left or right or top or bottom, one shared map style so a difference seen is a difference in the data, each side with its own data, drawing, and background layers, pan and zoom kept in sync with unlocking only to compare two different places, side names as captions over each half, a keyboard-operable divider with a single nudge on first view skipped with reduced motion, and pop-ups badged with the side name."
+  },
+  {
+   "title": "Product Tour Best Practices in 2026: Stop Showing Features, Start Driving Actions",
+   "url": "https://www.usertour.io/blog/product-tour-best-practices-2026",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-07",
+   "notes": "A product-tour best-practices guide, opened and verified live: start from one observable user outcome, trigger the tour when the person shows intent rather than on page load, ask the person to act in the first steps so the tour is performed rather than watched, keep only the steps that move toward the outcome, personalise the path by role and use case, use the smallest onboarding pattern that fits, end with the result and a next step, and measure activation rather than tour completion."
+  },
+  {
+   "title": "Comparison Table",
+   "url": "https://uxpatterns.dev/patterns/data-display/comparison-table.mdx",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-07",
+   "notes": "A comparison-table pattern guide, opened and verified live: option columns with feature rows, a highlight state for the recommended or selected column, a decision call to action, and sticky labels; feature, pricing, and decision-matrix variations; a simpler view where only one or two values matter; a deliberate mobile fallback rather than smaller text; semantic markup first with scripting only where the interaction requires it; and loading, empty, and error states designed with the happy path."
+  },
+  {
+   "title": "December Android Drop 2026: 7 new features",
+   "url": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-07",
+   "notes": "A platform announcement of the December feature drop, opened and verified live: a keyboard can transcribe one- or two-handed signing and fingerspelling through the front camera into text in any field that accepts keyboard input, developed with the Deaf and hard-of-hearing community; available on select phones with the current platform release and on-device intelligence; the signer reviews and edits the draft text before sending."
+  },
+  {
+   "title": "Rating UI Design: Scales, States and Feedback",
+   "url": "https://pixso.net/articles/rating-ui-design/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-07",
+   "notes": "A rating interface guide, opened and verified live: state the question and what the scale means before choosing stars, with labels that match the question; start with nothing selected and treat a skipped question as no answer; hover previews while a click commits locally and submit sends; keep the comment optional and never require writing only for low scores; preserve the draft on failure and confirm briefly with an edit route; keep the personal score distinct from the aggregate summary with its response count."
+  },
+  {
+   "title": "Date range picker",
+   "url": "http://uxpatternsguide.com/patterns/date-range-picker/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-07",
+   "notes": "A date-range picker pattern guide, opened and verified live: labelled start and end fields with format hints tied to one calendar surface that highlights the span, hover preview before committing the end, presets that write both ends, validation of order, bounds, blocked dates, and maximum span that preserves the valid boundary, deliberate Apply and Cancel, manual typing for both boundaries, and announced states."
+  },
+  {
+   "title": "File Preview UX Pattern",
+   "url": "https://statecraftux.com/patterns/file-preview",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-07",
+   "notes": "A file preview pattern guide, opened and verified live: an overlay on desktop and full-screen on mobile with the name, size, position, Download, and close always visible; navigation through the file set with preloaded neighbours; per-type rendering with progressive loading; a fallback card with Download for unsupported types; loading, generating, and failed states; and user files served from a separate domain so active content is never rendered inline."
   }
  ]
 }

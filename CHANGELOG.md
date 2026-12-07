@@ -7,6 +7,203 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Map comparison, Guided tour, and Comparison —
+  completing roadmap actions 620, 621, and 622. New pattern row: Sign-
+  to-text input (569 pattern rows; Full 580; Gap 65). Three new
+  improvement actions added — 623 Rating and review submission
+  extension, 624 Date-range picker extension, and 625 File preview
+  extension — each a genuine gap with its source position stated. 4
+  new source records (1839 total); the three pattern guides behind the
+  new actions and the platform announcement behind the new row were
+  opened and verified live, and the three guides behind the extensions
+  were re-opened and verified live this cycle. Research: no new
+  component library clears the bar this cycle; held items (national
+  design system unveiled 7 December with no verified portal address
+  yet; Firefox 162 / Chrome 159 stable 8 December; WordPress 7.2 final
+  8 December; Drupal 12 due 9 December). This publish also carries the
+  staged work from the earlier cycles of the day and the previous day
+  (actions 580-582 implemented and 605-607 added; actions 596-598
+  implemented and 602-604 added; daily-planning action 599 implemented
+  and actions 600-601 added; actions 608-619 implemented; Grounded UI
+  and OpenBridge library rows).
+
+- OpenBridge added to `resources/libraries.md` and `resources/sources.json`
+  (1835 total): an open-source design system for maritime and industrial
+  workplaces — standardised bridge and workplace components, a design
+  toolkit, front-end code libraries and a dedicated icon set, aligned
+  with maritime standards for bridge equipment and class notations.
+  Research: the national design system unveiled 7 December still has no
+  verified portal address; single-framework motion and prompt libraries
+  from this cycle stay below the bar.
+
+- Row extensions: Inline editing, Tip selection, and Expandable table
+  row — completing roadmap actions 617, 618, and 619. Coverage matrix
+  verified unchanged (568 pattern rows; Full 579; Gap 65). Three new
+  improvement actions added — 620 Map comparison extension, 621 Guided
+  tour extension, and 622 Comparison extension — each a genuine gap
+  with its source position stated. 3 new source records (1834 total);
+  the three pattern guides behind the new actions were opened and
+  verified live, and the three guides behind the extensions were re-
+  opened and verified live this cycle. Research: no new component
+  library clears the bar this cycle; held items (national design
+  system unveiled 7 December with no verified portal address yet;
+  single-vendor kit launching 7 December with no purchase option
+  visible; Firefox 162 / Chrome 159 stable 8 December; WordPress 7.2
+  final 8 December; Drupal 12 due week of 7 December). This publish
+  also carries the staged work from the earlier cycles of the day and
+  the previous day (actions 580-582 implemented and 605-607 added;
+  actions 596-598 implemented and 602-604 added; daily-planning action
+  599 implemented and actions 600-601 added; actions 608-611
+  implemented and 612-619 added).
+
+- Row extensions: Image gallery viewer, Notification digest, and
+  Saved-item collection — completing roadmap actions 612, 613, and
+  614. Coverage matrix verified unchanged (568 pattern rows; Full 579;
+  Gap 65). Three new improvement actions added — 617 Inline editing
+  extension, 618 Tip selection extension, and 619 Expandable table row
+  extension — each a genuine gap with its source position stated. 3
+  new source records (1831 total); the three pattern guides behind the
+  new actions were opened and verified live, and the three guides
+  behind the extensions were re-opened and verified live this cycle.
+  Research: one new component library clears the bar this cycle (see
+  the Grounded UI row below); held items (national design system
+  unveiled 7 December with no verified portal address yet; Firefox 162 /
+  Chrome 159 stable 8 December; WordPress 7.2 final 8 December; Drupal
+  12 due week of 7 December).
+  This publish also carries the staged work from the earlier cycles of
+  the day and the previous day (actions 580-582 implemented and
+  605-607 added; actions 596-598 implemented and 602-604 added; daily-
+  planning action 599 implemented and actions 600-601 added; actions
+  608-611 implemented and 612-616 added).
+
+- New library row: Grounded UI — a design system launched 7 December
+  2026, built so a coding agent builds every screen from the same fixed
+  system: tokens in six collections, 23 base components in a free Core
+  under the MIT licence, a short rules file and one written guide per
+  component, and an app shell every screen is built inside. 1 new source
+  record.
+
+- Row extension: Conversation branching — completing roadmap action
+  611. Every earlier response stays reachable behind a pager showing
+  which attempt is showing, branches are visible as a tree or tab
+  strip, a new branch defaults to its parent's settings, a one-step
+  undo follows a worse regeneration, and editing an earlier message
+  warns plainly that everything after it will be replaced; branching
+  stays a power-user gesture behind regenerate, with merging back or
+  discarding without ceremony. Repair: roadmap actions 608-610
+  (Loyalty points expiry warning, Breadcrumb navigation, and Call
+  forwarding extensions), implemented by the earlier deep cycle but
+  dropped from the actions list by its apply step, restored verbatim
+  from that cycle's apply script and marked implemented; the
+  extensions themselves were already in place and their outcomes
+  already recorded. Three new improvement actions added — 614 Saved-
+  item collection extension, 615 Find-in-page extension, and 616
+  Saved-filter view extension — each a genuine gap with its source
+  position stated. 3 new source records (1827 total); the three
+  pattern guides behind the new actions were opened and verified live.
+  Research: no new component library clears the bar this cycle; the
+  single-vendor kit launching 7 December still shows a subscribe
+  prompt with no purchase option visible, and the national design
+  system unveiling is scheduled today with no confirmation yet. Held
+  items unchanged (Firefox 162 / Chrome 159 stable 8 December;
+  Grounded UI and the Nigerian Design System launch 7 December;
+  WordPress 7.2 final 8 December; Drupal 12 due week of 7 December).
+  This publish also carries the staged work from the earlier cycles of
+  the day and the previous day (actions 580-582 implemented and
+  605-607 added; actions 596-598 implemented and 602-604 added; daily-
+  planning action 599 implemented and actions 600-601 added; actions
+  608-610 implemented and 611-613 added).
+
+- Row extensions: Loyalty points expiry warning, Breadcrumb
+  navigation, and Call forwarding — completing roadmap actions 608,
+  609, and 610. Coverage matrix verified unchanged (568 pattern rows;
+  Full 579; Gap 65). Three new improvement actions added — 611
+  Conversation branching extension, 612 Image gallery viewer
+  extension, and 613 Notification digest extension — each a genuine
+  gap with its source position stated. 3 new source records (1824
+  total); the three pattern guides behind the new actions were opened
+  and verified live, and the three guides behind the extensions were
+  re-opened and verified live this cycle. Research: no new component
+  library clears the bar this cycle; held items unchanged except the
+  national design system and the single-vendor kit launching 7
+  December, Firefox 162 / Chrome 159 stable 8 December, WordPress
+  7.2 final 8 December, and Drupal 12 due week of 7 December. This
+  publish also carries the staged work from the earlier cycles of the
+  day (actions 580-582 implemented and 605-607 added; actions 596-598
+  implemented and 602-604 added; daily-planning action 599
+  implemented and actions 600-601 added).
+
+- Row extensions: Notification escalation, Guest-to-account
+  conversion, and Low-bandwidth mode — completing roadmap actions 602,
+  603, and 604. Coverage matrix verified unchanged (568 pattern rows;
+  Full 579; Gap 65). Three new improvement actions added — 608 Loyalty
+  points expiry warning extension, 609 Breadcrumb navigation
+  extension, and 610 Call forwarding extension — each a genuine gap
+  with its source position stated. 3 new source records (1821 total);
+  the three pattern guides behind the new actions were opened and
+  verified live, and the three guides behind the extensions were re-
+  opened and verified live this cycle. Research: no new component
+  library clears the bar this cycle; held items unchanged (Firefox 162
+  / Chrome 159 stable 8 December; Grounded UI and the Nigerian Design
+  System launch 7 December; WordPress 7.2 final 8 December; Drupal 12
+  due week of 7 December). This publish also carries the staged work
+  from the earlier cycles of the day (actions 580-582 implemented and
+  605-607 added; actions 596-598 implemented and 602-604 added; daily-
+  planning action 599 implemented and actions 600-601 added).
+
+- Row extensions: Simplified view, Bypass link, and Data export —
+  completing roadmap actions 580, 581, and 582. Coverage matrix
+  verified unchanged (568 pattern rows; Full 579; Gap 65). Three new
+  improvement actions added — 605 Personalized-content disclosure
+  extension, 606 Machine-composed content disclosure extension, and
+  607 Theme selection extension — each a genuine gap with its source
+  position stated. 3 new source records (1818 total); the three
+  pattern guides behind the new actions were opened and verified live,
+  and the three guides behind the extensions were already recorded.
+  Research: no new component library clears the bar this cycle; held
+  items unchanged (Firefox 162 / Chrome 159 stable 8 December;
+  Grounded UI and the Nigerian Design System launch 7 December;
+  WordPress 7.2 final 8 December; Drupal 12 due week of 7 December).
+  This publish also carries the staged work from the earlier cycles of
+  the day (actions 596-598 implemented and 602-604 added; daily-
+  planning action 599 implemented and actions 600-601 added).
+
+- Row extensions: Sticky section headers, List navigation, and Toast
+  feedback — completing roadmap actions 596, 597, and 598. Coverage
+  matrix verified unchanged (568 pattern rows; Full 579; Gap 65).
+  Three new improvement actions added — 602 Notification escalation
+  extension, 603 Guest-to-account conversion extension, and 604 Low-
+  bandwidth mode extension — each a genuine gap with its source
+  position stated. 3 new source records (1815 total); the three
+  pattern guides behind the new actions were opened and verified live,
+  and the four guides behind the extensions were re-opened and
+  verified live. Research: no new component library clears the bar
+  this cycle; the December releases found are single-vendor or single-
+  framework kits already judged or below the bar, and Grounded UI
+  still launches 7 December. Held items unchanged (Firefox 162 /
+  Chrome 159 stable 8 December; Grounded UI and the Nigerian Design
+  System launch 7 December; WordPress 7.2 final 8 December; Drupal 12
+  due week of 7 December). This publish also carries the staged daily-
+  planning work (Sensitive-content preview extension completing action
+  599; actions 600-601 added).
+
+- Row extension: Sensitive-content preview — completing roadmap action
+  599. The reveal control is now a persistent, named control stating
+  the action and the kind of content, with its state announced to
+  assistive technology and reversible at once; flashing content never
+  plays on its own, animated content stays still until revealed, and a
+  group of images from one item is revealed together. Two further
+  improvement actions added — 600 Permission request extension and 601
+  Gift receipt extension — each a genuine gap with its source position
+  stated. 3 new source records (1812 total); the accessible content
+  warnings guide behind the extension was opened and verified live.
+  Research: no new component library clears the bar this cycle; the
+  December releases found are single-vendor or single-framework kits
+  already judged or below the bar, and trend roundups repeat covered
+  material. Held items unchanged (Firefox 162 / Chrome 159 stable 8
+  December; Grounded UI and the Nigerian Design System launch 7
+  December; WordPress 7.2 and Drupal 12 due 7-9 December).
+
 - Row extensions: Granular consent, Character count, and High-demand
   queue — completing roadmap actions 593, 594, and 595. Coverage
   matrix verified unchanged (568 pattern rows; Full 579; Gap 65).

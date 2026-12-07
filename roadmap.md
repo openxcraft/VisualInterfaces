@@ -49,7 +49,7 @@ defined without an example; gap = named but not yet defined.
 | Platform | Web, mobile, tablet, kiosk, television, embedded, wearable, desktop | — | — |
 | Device input | Touch, pointer, keyboard, voice, gesture-only, remote | — | — |
 | Interface type | Web app, mobile app, kiosk, conversational, embedded, spatial, automotive, game | — | — |
-| Page pattern | Dashboard, mobile navigation, data table, checkout variants, onboarding, comparison, permission request, search results, command palette, notification escalation, offline-first sync, sync-conflict resolution, file upload, chat and messaging, map comparison, list navigation, machine-composed content disclosure, agent checkpoint, voice hybrid flows, stepper, landing, authentication, settings, commerce, consent, notification digest, personalized-content disclosure, calendar and scheduling, keyboard shortcut reference, undo and trash recovery, session-expiry warning, data export, account deletion, in-product help, share link, second-factor sign-in, saved-item collection, bulk action, rating and review submission, payment failure recovery, content reporting and blocking, language and locale selection, scheduled action, breadcrumb navigation, annotation and comment thread, theme selection, profile and account menu, recently viewed, invitation response, modal dialog, guest checkout, time-zone picker, accessibility preferences, long-document navigation, in-app update prompt, pull-to-refresh, scrolling tab bar, system share sheet, find-in-page, collaborative editing presence, draft autosave and recovery, saved-filter view, toast feedback, list reorder, date-range picker, accordion disclosure, carousel, passkey sign-in, low-bandwidth mode, what's-new announcement, version history and restore, external-link departure, described media, saved-cart recovery, colour picker, guest-to-account conversion, sensitive-content preview, order tracking, order cancellation, time picker, verification-code entry, background-task progress, automated-to-human support handoff, subscription plan change, promo-code entry, master-detail, threaded message reply, gift option, saved address selection, delivery slot picker, product variant selection, home-screen widget, deep-link landing, progressive disclosure, return and exchange request, back-in-stock alert request, contact picker, primary navigation, bypass link, search, filtering and sorting, data table density, inline editing, bulk selection, data visualisation, guided tour, setup checklist, inline assistant actions, form flow, character count, wizard, detail view, notification list, notification preferences, Email list unsubscribe, activity feed, confirmation, sensitive-action re-confirmation, install prompt, offline download, multi-device handoff, paywall and upgrade prompt, subscription cancellation, restore purchases, account switcher, in-product feedback and problem report, account recovery, consent choice, granular consent, media viewer, code scanner, simplified view, location selection, voice message, message reaction, pinned message, message edit and delete, swipe-to-reveal actions, poll, conversation branching, sticky section headers, appointment management, review prompt, rating distribution summary, limited-time offer countdown, age verification gate, suggestion review, image gallery viewer, reading progress indicator, print-friendly view, text-selection action menu, picture-in-picture, reorder past order, live broadcast chat overlay, kanban board, gift card and stored-credit redemption, address entry, delivery instructions, saved payment method selection, split payment, media chapters, waitlist, loyalty rewards, link preview, live activity, billing overview, usage allowance, password strength meter, emoji picker, seat selection, selecting an option from a list, home control map, follow, payment instalment plan, subscribe-and-save purchase option, pickup point selection, expandable table row, pass and ticket display, shared cart, stored payment method expiry warning, workspace switcher, undo send, view switcher, tree view, timeline view, quote reply, product configurator, referral invitation, live captions, route planning, pass or ticket transfer, document signing, transcript editing, meeting and event creation, shared resource booking, backup payment method, household member management, checkout price-change confirmation, split shipment display, price-drop alert, guest order lookup, signed-in device management, service status notice, order substitution choice, commercial content disclosure, Trial-end reminder, Subscription pause, Data import, In-app survey, Document scanner, Delivery address validation, Shared expense splitting, In-store availability check, Guided route navigation, Saved search alert, Magic link sign-in, Preorder purchase, Tip selection, Live call controls, Device pairing, Hands-busy step guidance, Guardian approval request, Live poll, Delivery photo proof, Warranty claim, Overflow menu, Translated content, scheduled message send, saved reply, order receipt, subscription billing-date change, card freeze, travel disruption rebooking, size guide and fit recommendation, shared item access, app lock, transaction dispute, habit streak, contactless payment confirmation, profile photo upload and crop, playback queue, security incident notice, file preview, search history, download manager, voice message transcript, product recall notice, account merge, loyalty points expiry warning, QR sign-in, high-demand queue, group checkout, gift receipt, store pickup, reduced-motion preference, archive conversation, in-conversation message search, expiring payment method replacement, dual approval, stored payment method label, conversation export, appointment reminder, shoppable video, appointment check-in, travel check-in, stored payment method removal, aggregate rating display, recurring appointment series, travel document checklist, travel itinerary view, bill explanation, appointment late-cancellation and no-show policy, emergency assistance request, shared trip itinerary, ride booking, bottom sheet choice, trigger-character suggestion menu, booking deposit, appointment standby list, medication reminder, verified account badge, virtual background in video calls, world clock, expense claim submission, read receipt, typing indicator, video-call waiting room, focus mode schedule, sticker and GIF picker, product questions and answers, shared whiteboard, raise hand in video calls, screen sharing in video calls, disappearing messages, call recording notice, incoming call, missed call, scan-to-pay, launch screen, call waiting, outgoing call, agent-placed call, call quality and reconnection, in-app browser, visual voicemail, safety check-in, breakout rooms in video calls, call transfer, conference call, suspected spam call warning, digital identity wallet presentation, call screening, reading view, add people to a live call, call history, transaction history, deceptive design patterns, accessibility labels on a store listing, PIN entry, cookie consent banner, parking session payment, screenshot markup, group chat administration, call forwarding, voicemail greeting, hotel booking, electric vehicle charging session, smart home dashboard, sleep and rest data, telehealth video consultation, museum audio guide, QR code payment at a till, crowdfunding campaign page, shared bike and scooter rental, digital car key sharing, parcel locker pickup, mobile plan setup (eSIM), voice dictation input, guest mode, live auction bidding, Back to top, Saved collection sharing, Identity verification onboarding, Broadcast emergency alert, Lightweight app entry, Receipt capture, Gated feature entry, Subscription gifting, Neuro-inclusive design, Live location sharing, Read-along narration, Group scheduling poll, Page not found, Order editing after placement, Human verification challenge, Gift card purchase, Message forwarding, Conversation catch-up summary, Conversation mute, Pinned conversation, Group conversation participant management, Sleep timer, System-mediated snippet, Return label and drop-off, Recording consent, Turn-by-turn guidance, Shared shopping list, Shared subscription plan, Donation at checkout, Checkout upsell and cross-sell offer, Shared presentation control, Paired handover record, Message translation, Converted price display, Fare-capped transit payment, Automation routine builder, Price history display, Delivery reschedule, Loyalty tier progress, Recipe serving scaling, Supervised usage limits, Appointment preparation checklist, Deposit refund status, Medication refill request, Recurring payment setup, Transit card top-up, In-flight entertainment, Hotel self check-in, Tenant portal, QR table ordering, Screen time dashboard, Health record sharing, E-reader and reading app, Ballot, Flight disruption compensation claim, Flight search and booking, Keyless shared-car pickup, Self-checkout grocery kiosk, School parent portal, Live translated captions, Real-time departure board, Care decision card, Recurring donation, Indoor wayfinding, Hotel room controls, University course registration, Veterinary appointment booking, Rental property viewing and tenancy application, Insurance claim submission, Tax filing and self-assessment, Temporary home access code, Car rental and car sharing booking, Cooking mode, Government document application, Mortgage application, Smartwatch fall detection and emergency SOS, Virtual try-on, Pension dashboard, Visa application, Parking fine payment and appeal, Phone voice menu, Mobile cheque deposit, Home energy usage dashboard, Benefits claim application, Blood donation appointment booking, Virtual court hearing, Remote online notarization, Proctored exam, Restaurant online ordering, Restaurant table reservation, Virtual museum tour, Job application portal, Waste collection schedule and missed bin reporting, Smart TV programme guide, Vaccination appointment booking and digital certificate, Contact a GP surgery online, Live-viewing app, Passport renewal, Meal planning, Online course lesson player and progress, Online voter registration and mail-in ballot tracking, Jury duty summons response, Smartwatch workout tracking, Personal budgeting dashboard, Board game app interface, Language learning lesson, Digital wallet add-card and tap-to-pay setup, Music streaming playlist and queue, Banking fraud alert, Digital health record patient portal, Podcast app playback interface, Audiobook library app, Student accommodation booking, Train ticket booking, Public transport ticket purchase, Mental health journaling and mood tracking, Period and fertility tracking, Airport lounge access, Smart thermostat heating schedule, Shared family calendar, Peer-to-peer marketplace selling, Self-service food ordering kiosk, Personalised news feed, Kids' launcher / curated home screen, Real estate property search, Smart lock guest access, Carpool coordination, Phone-side fitness workout logging, Digital loyalty card wallet pass, Online therapy booking, Museum timed-entry ticket booking, Age assurance flow, Appliance remote control, Civic issue reporting, Freelancer invoicing, Stock trading and investing, Food delivery courier/driver app, Grocery price comparison, Public transport season ticket purchase, Peer-to-peer payment, Smart-display voice screen, Hotel room service ordering, Concert and festival ticket booking, Appliance and device repair booking, ATM interface, Mobile banking app, Energy tariff comparison and switching, Digital parking permit application, Parcel sending and courier booking, Video streaming player interface, School admissions application portal, Childcare booking, Gym and fitness class booking, Public library borrowing, Laundry pickup and delivery, Dating app profile and matching, Hot-desk and co-working booking, Drive-through and curbside pickup, Government citizen services portal, Weather app interface, Smart home security camera, Theme park virtual queue reservation, Road toll and congestion charge payment, Agent-described interface, Cinema ticket booking, Driving licence renewal, Ferry booking, Student loan application, Travel insurance purchase, Food rescue and surplus food pickup, Multiplayer game lobby and matchmaking, Agent run controls, Recommendation feedback (two-intent dismissal), Note-taking app, Job search discovery, Smartwatch sensitive-notification reveal, Connected-device prompt, Cross-border transfer cost disclosure, Timed cart-hold, Meditation and mindfulness app, Restaurant waitlist management, Home cleaning service booking, Driving test booking, Pet grooming appointment booking, Tradesperson and plumber booking, Ski pass purchase, Online tutoring session booking, Luggage storage booking, Escape room booking, Pet sitting and dog walking booking, Tennis and padel court booking, Self-storage unit rental booking, Campervan rental booking, Yacht and boat charter booking, Wedding venue booking, Music lesson booking, Dental appointment booking, Cooking class booking, Dance class booking, Ski lesson booking, Salon and spa appointment booking, Cruise booking, Meal kit delivery subscription, Vacation rental booking, Airport transfer booking, Dog training class booking, Funeral arrangement booking, Prescription glasses ordering, Kayak and paddleboard rental booking, Fishing licence purchase, Tool library borrowing, Eye test appointment booking, Car service and repair booking, Airport parking booking, Locksmith booking, Pest control booking, Window cleaning booking, Chimney sweep booking, Gutter cleaning booking, Carpet cleaning booking, Boiler service booking, Drain unblocking booking, Oven cleaning booking, Roof cleaning booking, Tree surgery booking, Septic tank emptying booking, Bathroom fitting booking, Kitchen fitting booking, Flat-pack furniture assembly booking, Solar panel cleaning booking, Driveway cleaning booking, Fence repair and installation booking, Golf tee time booking, Driving lesson booking, Theatre ticket booking, Theory test booking, Bowling lane booking, Hearing test appointment booking, Smart garden and plant care | — | University admissions application, Wedding registry and gift list, Home broadband installation and router setup, Online will creation, University student portal dashboard, Airport self-service bag drop, Online prize draw and raffle entry, Streaming household viewer profiles, Pet adoption application, Lost property reporting, Video doorbell visitor interface, Community sports league team registration, Vehicle registration renewal and car tax payment, Wedding planning app, School lunch ordering, Home solar energy monitoring, Council tax payment and discount application, Volunteer shift signup, Neighbourhood noticeboard, Digital business card sharing, Home EV charger scheduling, Smart fridge and food inventory, Smart baby monitor, Conversational companion safeguards for minors, Spending controls for minors, Car wash booking and membership, Fantasy sports app, House moving and removals booking, Baby feeding and sleep tracking, Children's pocket money and allowance, Wedding invitation RSVP, Water utility bill payment, Pregnancy tracking, School homework assignment tracking, Service-provider booking intake, Multi-role availability, Book on behalf, Volunteer shift cover and substitute request, Cruise embarkation and onboard check-in, Sensitive lifecycle change in a health tracker, Guardian falling-behind alert, Bounded neighbourhood noticeboard, Recipient-side agent action, Free-agent pool placement, Multi-pet appointment booking, Cloud device recovery, Energy supplier account, Car insurance quote and purchase, Home care coordinator rostering, Connected-device action offer, Birth registration and birth certificate, Divorce application, Pet insurance claim, National park pass purchase, Campsite pitch booking, Swimming lesson booking, MOT test booking, Aquarium ticket booking, Physiotherapy appointment booking, Zoo ticket booking, Tattoo appointment booking, Horse riding lesson booking, Fuel payment at the pump, Driverless ride booking, Digital legacy and memorialised account |
+| Page pattern | Dashboard, mobile navigation, data table, checkout variants, onboarding, comparison, permission request, search results, command palette, notification escalation, offline-first sync, sync-conflict resolution, file upload, chat and messaging, map comparison, list navigation, machine-composed content disclosure, agent checkpoint, voice hybrid flows, stepper, landing, authentication, settings, commerce, consent, notification digest, personalized-content disclosure, calendar and scheduling, keyboard shortcut reference, undo and trash recovery, session-expiry warning, data export, account deletion, in-product help, share link, second-factor sign-in, saved-item collection, bulk action, rating and review submission, payment failure recovery, content reporting and blocking, language and locale selection, scheduled action, breadcrumb navigation, annotation and comment thread, theme selection, profile and account menu, recently viewed, invitation response, modal dialog, guest checkout, time-zone picker, accessibility preferences, long-document navigation, in-app update prompt, pull-to-refresh, scrolling tab bar, system share sheet, find-in-page, collaborative editing presence, draft autosave and recovery, saved-filter view, toast feedback, list reorder, date-range picker, accordion disclosure, carousel, passkey sign-in, low-bandwidth mode, what's-new announcement, version history and restore, external-link departure, described media, saved-cart recovery, colour picker, guest-to-account conversion, sensitive-content preview, order tracking, order cancellation, time picker, verification-code entry, background-task progress, automated-to-human support handoff, subscription plan change, promo-code entry, master-detail, threaded message reply, gift option, saved address selection, delivery slot picker, product variant selection, home-screen widget, deep-link landing, progressive disclosure, return and exchange request, back-in-stock alert request, contact picker, primary navigation, bypass link, search, filtering and sorting, data table density, inline editing, bulk selection, data visualisation, guided tour, setup checklist, inline assistant actions, form flow, character count, wizard, detail view, notification list, notification preferences, Email list unsubscribe, activity feed, confirmation, sensitive-action re-confirmation, install prompt, offline download, multi-device handoff, paywall and upgrade prompt, subscription cancellation, restore purchases, account switcher, in-product feedback and problem report, account recovery, consent choice, granular consent, media viewer, code scanner, simplified view, location selection, voice message, message reaction, pinned message, message edit and delete, swipe-to-reveal actions, poll, conversation branching, sticky section headers, appointment management, review prompt, rating distribution summary, limited-time offer countdown, age verification gate, suggestion review, image gallery viewer, reading progress indicator, print-friendly view, text-selection action menu, picture-in-picture, reorder past order, live broadcast chat overlay, kanban board, gift card and stored-credit redemption, address entry, delivery instructions, saved payment method selection, split payment, media chapters, waitlist, loyalty rewards, link preview, live activity, billing overview, usage allowance, password strength meter, emoji picker, seat selection, selecting an option from a list, home control map, follow, payment instalment plan, subscribe-and-save purchase option, pickup point selection, expandable table row, pass and ticket display, shared cart, stored payment method expiry warning, workspace switcher, undo send, view switcher, tree view, timeline view, quote reply, product configurator, referral invitation, live captions, route planning, pass or ticket transfer, document signing, transcript editing, meeting and event creation, shared resource booking, backup payment method, household member management, checkout price-change confirmation, split shipment display, price-drop alert, guest order lookup, signed-in device management, service status notice, order substitution choice, commercial content disclosure, Trial-end reminder, Subscription pause, Data import, In-app survey, Document scanner, Delivery address validation, Shared expense splitting, In-store availability check, Guided route navigation, Saved search alert, Magic link sign-in, Preorder purchase, Tip selection, Live call controls, Device pairing, Hands-busy step guidance, Guardian approval request, Live poll, Delivery photo proof, Warranty claim, Overflow menu, Translated content, scheduled message send, saved reply, order receipt, subscription billing-date change, card freeze, travel disruption rebooking, size guide and fit recommendation, shared item access, app lock, transaction dispute, habit streak, contactless payment confirmation, profile photo upload and crop, playback queue, security incident notice, file preview, search history, download manager, voice message transcript, product recall notice, account merge, loyalty points expiry warning, QR sign-in, high-demand queue, group checkout, gift receipt, store pickup, reduced-motion preference, archive conversation, in-conversation message search, expiring payment method replacement, dual approval, stored payment method label, conversation export, appointment reminder, shoppable video, appointment check-in, travel check-in, stored payment method removal, aggregate rating display, recurring appointment series, travel document checklist, travel itinerary view, bill explanation, appointment late-cancellation and no-show policy, emergency assistance request, shared trip itinerary, ride booking, bottom sheet choice, trigger-character suggestion menu, booking deposit, appointment standby list, medication reminder, verified account badge, virtual background in video calls, world clock, expense claim submission, read receipt, typing indicator, video-call waiting room, focus mode schedule, sticker and GIF picker, product questions and answers, shared whiteboard, raise hand in video calls, screen sharing in video calls, disappearing messages, call recording notice, incoming call, missed call, scan-to-pay, launch screen, call waiting, outgoing call, agent-placed call, call quality and reconnection, in-app browser, visual voicemail, safety check-in, breakout rooms in video calls, call transfer, conference call, suspected spam call warning, digital identity wallet presentation, call screening, reading view, add people to a live call, call history, transaction history, deceptive design patterns, accessibility labels on a store listing, PIN entry, cookie consent banner, parking session payment, screenshot markup, group chat administration, call forwarding, voicemail greeting, hotel booking, electric vehicle charging session, smart home dashboard, sleep and rest data, telehealth video consultation, museum audio guide, QR code payment at a till, crowdfunding campaign page, shared bike and scooter rental, digital car key sharing, parcel locker pickup, mobile plan setup (eSIM), voice dictation input, guest mode, live auction bidding, Back to top, Saved collection sharing, Identity verification onboarding, Broadcast emergency alert, Lightweight app entry, Receipt capture, Gated feature entry, Subscription gifting, Neuro-inclusive design, Live location sharing, Read-along narration, Group scheduling poll, Page not found, Order editing after placement, Human verification challenge, Gift card purchase, Message forwarding, Conversation catch-up summary, Conversation mute, Pinned conversation, Group conversation participant management, Sleep timer, System-mediated snippet, Return label and drop-off, Recording consent, Turn-by-turn guidance, Shared shopping list, Shared subscription plan, Donation at checkout, Checkout upsell and cross-sell offer, Shared presentation control, Paired handover record, Message translation, Converted price display, Fare-capped transit payment, Automation routine builder, Price history display, Delivery reschedule, Loyalty tier progress, Recipe serving scaling, Supervised usage limits, Appointment preparation checklist, Deposit refund status, Medication refill request, Recurring payment setup, Transit card top-up, In-flight entertainment, Hotel self check-in, Tenant portal, QR table ordering, Screen time dashboard, Health record sharing, E-reader and reading app, Ballot, Flight disruption compensation claim, Flight search and booking, Keyless shared-car pickup, Self-checkout grocery kiosk, School parent portal, Live translated captions, Real-time departure board, Care decision card, Recurring donation, Indoor wayfinding, Hotel room controls, University course registration, Veterinary appointment booking, Rental property viewing and tenancy application, Insurance claim submission, Tax filing and self-assessment, Temporary home access code, Car rental and car sharing booking, Cooking mode, Government document application, Mortgage application, Smartwatch fall detection and emergency SOS, Virtual try-on, Pension dashboard, Visa application, Parking fine payment and appeal, Phone voice menu, Mobile cheque deposit, Home energy usage dashboard, Benefits claim application, Blood donation appointment booking, Virtual court hearing, Remote online notarization, Proctored exam, Restaurant online ordering, Restaurant table reservation, Virtual museum tour, Job application portal, Waste collection schedule and missed bin reporting, Smart TV programme guide, Vaccination appointment booking and digital certificate, Contact a GP surgery online, Live-viewing app, Passport renewal, Meal planning, Online course lesson player and progress, Online voter registration and mail-in ballot tracking, Jury duty summons response, Smartwatch workout tracking, Personal budgeting dashboard, Board game app interface, Language learning lesson, Digital wallet add-card and tap-to-pay setup, Music streaming playlist and queue, Banking fraud alert, Digital health record patient portal, Podcast app playback interface, Audiobook library app, Student accommodation booking, Train ticket booking, Public transport ticket purchase, Mental health journaling and mood tracking, Period and fertility tracking, Airport lounge access, Smart thermostat heating schedule, Shared family calendar, Peer-to-peer marketplace selling, Self-service food ordering kiosk, Personalised news feed, Kids' launcher / curated home screen, Real estate property search, Smart lock guest access, Carpool coordination, Phone-side fitness workout logging, Digital loyalty card wallet pass, Online therapy booking, Museum timed-entry ticket booking, Age assurance flow, Appliance remote control, Civic issue reporting, Freelancer invoicing, Stock trading and investing, Food delivery courier/driver app, Grocery price comparison, Public transport season ticket purchase, Peer-to-peer payment, Smart-display voice screen, Hotel room service ordering, Concert and festival ticket booking, Appliance and device repair booking, ATM interface, Mobile banking app, Energy tariff comparison and switching, Digital parking permit application, Parcel sending and courier booking, Video streaming player interface, School admissions application portal, Childcare booking, Gym and fitness class booking, Public library borrowing, Laundry pickup and delivery, Dating app profile and matching, Hot-desk and co-working booking, Drive-through and curbside pickup, Government citizen services portal, Weather app interface, Smart home security camera, Theme park virtual queue reservation, Road toll and congestion charge payment, Agent-described interface, Cinema ticket booking, Driving licence renewal, Ferry booking, Student loan application, Travel insurance purchase, Food rescue and surplus food pickup, Multiplayer game lobby and matchmaking, Agent run controls, Recommendation feedback (two-intent dismissal), Note-taking app, Job search discovery, Smartwatch sensitive-notification reveal, Connected-device prompt, Cross-border transfer cost disclosure, Timed cart-hold, Meditation and mindfulness app, Restaurant waitlist management, Home cleaning service booking, Driving test booking, Pet grooming appointment booking, Tradesperson and plumber booking, Ski pass purchase, Online tutoring session booking, Luggage storage booking, Escape room booking, Pet sitting and dog walking booking, Tennis and padel court booking, Self-storage unit rental booking, Campervan rental booking, Yacht and boat charter booking, Wedding venue booking, Music lesson booking, Dental appointment booking, Cooking class booking, Dance class booking, Ski lesson booking, Salon and spa appointment booking, Cruise booking, Meal kit delivery subscription, Vacation rental booking, Airport transfer booking, Dog training class booking, Funeral arrangement booking, Prescription glasses ordering, Kayak and paddleboard rental booking, Fishing licence purchase, Tool library borrowing, Eye test appointment booking, Car service and repair booking, Airport parking booking, Locksmith booking, Pest control booking, Window cleaning booking, Chimney sweep booking, Gutter cleaning booking, Carpet cleaning booking, Boiler service booking, Drain unblocking booking, Oven cleaning booking, Roof cleaning booking, Tree surgery booking, Septic tank emptying booking, Bathroom fitting booking, Kitchen fitting booking, Flat-pack furniture assembly booking, Solar panel cleaning booking, Driveway cleaning booking, Fence repair and installation booking, Golf tee time booking, Driving lesson booking, Theatre ticket booking, Theory test booking, Bowling lane booking, Hearing test appointment booking, Smart garden and plant care, Sign-to-text input | — | University admissions application, Wedding registry and gift list, Home broadband installation and router setup, Online will creation, University student portal dashboard, Airport self-service bag drop, Online prize draw and raffle entry, Streaming household viewer profiles, Pet adoption application, Lost property reporting, Video doorbell visitor interface, Community sports league team registration, Vehicle registration renewal and car tax payment, Wedding planning app, School lunch ordering, Home solar energy monitoring, Council tax payment and discount application, Volunteer shift signup, Neighbourhood noticeboard, Digital business card sharing, Home EV charger scheduling, Smart fridge and food inventory, Smart baby monitor, Conversational companion safeguards for minors, Spending controls for minors, Car wash booking and membership, Fantasy sports app, House moving and removals booking, Baby feeding and sleep tracking, Children's pocket money and allowance, Wedding invitation RSVP, Water utility bill payment, Pregnancy tracking, School homework assignment tracking, Service-provider booking intake, Multi-role availability, Book on behalf, Volunteer shift cover and substitute request, Cruise embarkation and onboard check-in, Sensitive lifecycle change in a health tracker, Guardian falling-behind alert, Bounded neighbourhood noticeboard, Recipient-side agent action, Free-agent pool placement, Multi-pet appointment booking, Cloud device recovery, Energy supplier account, Car insurance quote and purchase, Home care coordinator rostering, Connected-device action offer, Birth registration and birth certificate, Divorce application, Pet insurance claim, National park pass purchase, Campsite pitch booking, Swimming lesson booking, MOT test booking, Aquarium ticket booking, Physiotherapy appointment booking, Zoo ticket booking, Tattoo appointment booking, Horse riding lesson booking, Fuel payment at the pump, Driverless ride booking, Digital legacy and memorialised account |
 | State | All seven in catalog; offline, read-only, permission-denied; loading variants; error-state groups | — | — |
 | Worked examples | Dashboard, mobile navigation, onboarding, watch, kiosk, television, desktop, checkout, authentication, settings, tablet, landing, automotive — each demonstrating the rules it documents with all seven states | — | — |
 | Localization | Right-to-left mirroring rules, what-not-to-mirror list, logical properties, text-expansion budgets, locale-aware date/number/currency formatting and sorting, mixed-direction text | — | — |
@@ -5208,7 +5208,8 @@ Done when the row passes all quality gates. (Implemented this run.)
    version, critical content marked for simplification, and a
    simplified reading view that is available and easy to close,
    already recorded as a source record for the Simplified view row.
-   Done when the extended row passes all quality gates.
+   Done when the extended row passes all quality gates. (Implemented
+   this run.)
 
 581. Extend the Bypass link row in `catalog/patterns.md` with the full
    pattern depth the row now lacks: the hiding technique that keeps
@@ -5229,7 +5230,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    hidden off-screen until focused, focus moved to the target on
    activation, and keyboard-first testing of the whole route, already
    recorded as a source record for the Bypass link row. Done when the
-   extended row passes all quality gates.
+   extended row passes all quality gates. (Implemented this run.)
 
 582. Extend the Data export row in `catalog/patterns.md` with the full
    pattern depth the row now lacks: the export action lives next to
@@ -5262,7 +5263,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    handling for large jobs, clean dated filenames with human-readable
    headers, limits stated up front, secure expiring links, and
    scheduled exports, recorded as a new source record. Done when the
-   extended row passes all quality gates.
+   extended row passes all quality gates. (Implemented this run.)
 
 583. Extend the Print-friendly view row in `catalog/patterns.md` with
    the full pattern depth the row now lacks: what to hide and what to
@@ -5660,7 +5661,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    the tab order, sectioning before twenty rows, and the selected row
    kept visible, and a data table guide, with the header kept visible
    during loading, recorded as new source records. Done when the
-   extended row passes all quality gates.
+   extended row passes all quality gates. (Implemented this run.)
 
 597. Extend the List navigation row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: build pagination as a
@@ -5688,7 +5689,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    ellipsis, the page number in the title, the short-list rule, and
    the crawlable load-more link with focus moved to the first new
    item, recorded as a new source record. Done when the extended row
-   passes all quality gates.
+   passes all quality gates. (Implemented this run.)
 
 598. Extend the Toast feedback row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: decide the pattern before
@@ -5724,7 +5725,982 @@ Done when the row passes all quality gates. (Implemented this run.)
    politeness fork, the auto-dismiss trap, never stealing focus, a
    real dismiss button, and status never by colour alone, recorded as
    a new source record. Done when the extended row passes all quality
+   gates. (Implemented this run.)
+
+599. Extend the Sensitive-content preview row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: the reveal control
+   is a persistent, named control stating the action and the kind of
+   content — 'Reveal graphic image' rather than a bare 'Show' — with
+   its state, obscured or revealed, announced to assistive technology,
+   and it works without scripting where possible; revealing is
+   reversible at once, so a person who changes their mind can hide the
+   content again without leaving the page; flashing content never
+   plays on its own — it is stopped before it can start — and animated
+   content stays still until it is revealed; a group of images from
+   one item is revealed together with one control rather than one
+   control per image, and a page with several flagged cards offers one
+   control to reveal all where that fits; the warning names the kind
+   of content in plain words — graphic image, flashing content,
+   nudity, violence — rather than a bare 'sensitive content' label, so
+   the person can judge before choosing — distinct from the age
+   verification gate row, which gates by age rather than by choice,
+   and from the described media row, which describes media so it can
+   be understood rather than warning about it. Sources so far are an
+   accessible content warnings guide, with a persistent reveal control
+   whose state is announced to assistive technology, the warning
+   naming the kind of content in plain words, flashing content never
+   autoplaying, animated content staying still until revealed,
+   revealing reversible at once, and a group of images revealed
+   together, recorded as a new source record. Done when the extended
+   row passes all quality gates. (Implemented this run.)
+
+600. Extend the Permission request row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: show the product's own
+   priming screen first, with one sentence stating what the person
+   gets, and only then trigger the system dialog — never fire the
+   system dialog from a bare first-launch prompt; ask at the moment
+   the person reaches for the feature that needs the permission, not
+   at launch, and tie the reason to the choice just made, so the
+   request follows from what the person was already doing; prepare the
+   person for the system dialog by naming what the next screen will
+   ask and which button to choose, since the system dialog looks the
+   same in every app and cannot be changed; make declining a first-
+   class choice of equal size — 'Not now' beside the positive action —
+   never a dead end, so the person continues without the permission
+   and the request is offered again later in context; after a system-
+   level denial, explain how to enable the permission in settings and
+   route there, and never re-fire the system dialog, since it can
+   usually be shown once; never imitate the system dialog in the
+   priming screen, and keep the way to decline visible — a priming
+   screen that hides the way out trades a short-term gain for lasting
+   distrust — distinct from the consent choice row, which records a
+   choice about data use rather than a system capability, and from the
+   notification preferences row, which manages ongoing notification
+   settings rather than the first ask. Sources so far are a permission
+   priming pattern guide, with the product's own screen first and the
+   system dialog after, asking at the moment of need, the benefit in
+   one sentence, preparing the person for the system dialog, declining
+   as a first-class choice, and routing to settings after a system-
+   level denial, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
+601. Extend the Gift receipt row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: the gift receipt lists item
+   names, quantities, the order number and the return instructions,
+   and leaves out unit prices, discounts, tax and totals — a price-
+   free packing slip switched on automatically when the gift flag is
+   set; the gift toggle sits on the cart page before payment, and
+   reveals the message field only once ticked, keeping the cart clean
+   for everyone else; the message field carries a visible character
+   limit of about 150 to 250 characters with a live counter, so the
+   note fits the card it will be printed on; keep the gift message
+   separate from order notes — one field for the recipient's message,
+   another for delivery instructions — so instructions never print on
+   the birthday card; where one cart ships to several addresses, offer
+   a message per item or per recipient rather than one message for the
+   whole order, and state how long the buyer has to edit the message
+   after purchase; flag gift orders visibly in fulfilment and print
+   the message on the pick list, so packers cannot miss it, and put a
+   return line on the receipt so the recipient need not contact the
+   buyer — distinct from the gift option row, which marks an order as
+   a gift with a message, and from the order receipt row, which keeps
+   the buyer's full priced record. Sources so far are a gift message
+   and gift receipt guide, with the gift toggle revealing the message
+   field, a visible character limit with a live counter, the price-
+   free packing slip, the gift message kept separate from order notes,
+   per-item messages where one cart ships to several addresses, and
+   gift orders flagged for fulfilment, recorded as a new source
+   record. Done when the extended row passes all quality gates.
+
+602. Extend the Notification escalation row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: start from silence —
+   the default for any new event is silence, and the burden of proof
+   sits with the team proposing to add one. Put every proposed event
+   through four tests: the person explicitly asked to be told about
+   it, it is time-sensitive in a way that makes missing it costly, it
+   requires a decision only the person can make, or it carries
+   personal context they could not get elsewhere; an event that fails
+   all four belongs in an activity feed, a digest, or nowhere at all.
+   Match urgency to pattern and channel, one step per level: passive
+   goes to a badge or indicator in a list, low goes to a toast, medium
+   goes to a banner, high goes to a blocking modal with push and
+   email, and critical goes to a full-screen dialog that the person
+   cannot miss — nothing critical lives only in a toast. Never dress a
+   low-urgency event in high-urgency clothing, since it teaches people
+   the channel is noise and the next message that matters gets muted
+   with the rest. Do not stack channels for the same event: pick the
+   one channel that fits the urgency and reserve stacking for events
+   that justify the noise. Give enough context to decide in two
+   seconds — what happened, what it concerns, and what the person
+   should do, if anything — so the decision can be made without
+   opening the product. Group similar events into one card, hold
+   bursts in a short buffer and ship one combined message at the end,
+   and roll low-priority events into a scheduled digest; keep security
+   alerts, payment failures, and anything time-sensitive outside the
+   batching system. Hand control back at the moment of frustration,
+   with a fewer-notifications-like-this choice on the notification
+   itself, while keeping security and billing notices outside the
+   preference system, since they carry real consequences. Design for
+   the muted state: once the loudest channel is switched off,
+   everything sent there stops existing, so the quiet channels must
+   still carry what matters — distinct from the toast feedback row,
+   which covers one transient confirmation, and from the notification
+   digest row, which rolls low-priority events into a summary. Sources
+   so far are a notification design guide, with the default of
+   silence, the four tests, the urgency-to-pattern-and-channel
+   mapping, the cost of dressing low urgency in high urgency, the one-
+   channel rule, grouping and batching, control at the moment of
+   frustration, and designing for the muted state, recorded as a new
+   source record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
+
+603. Extend the Guest-to-account conversion row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: offer the step only after the order is confirmed, as one
+   optional action on the confirmation page — set a password to track
+   this order — pre-filled with the email just used, so the only new
+   field is a password; never ask for a password before payment, and
+   capture the email early in checkout since it is needed for the
+   receipt and for recovery. Lead with the guest path at checkout and
+   never show a login wall as the first checkout screen; let returning
+   customers sign in through a clearly visible but secondary option,
+   recognising them by email and offering a fast sign-in. State
+   plainly what the account adds — order history, saved details,
+   faster next checkout — and what it does not change about the order
+   just placed. Where the address already belongs to an existing
+   account, offer a sign-in and link route instead of creating a
+   duplicate. Keep the marketing opt-in separate from the account
+   email, so an account is not silently a marketing subscription.
+   Confirm in place that the order is now linked, and keep the guest
+   order-lookup route working for anyone who declines. Measure the
+   change with checkout completion as the primary measure and repeat-
+   purchase rate, account creation rate, and email capture as
+   guardrails, segmented by new versus returning buyers and by device,
+   and run the comparison past one full repeat cycle rather than
+   calling it on the first-order spike — distinct from the guest
+   checkout row, which offers the guest path itself, and from the
+   account deletion row, which removes an account. Sources so far are
+   a guest checkout guide, with the guest-first pattern, the account
+   offered on the confirmation page pre-filled, the password never
+   asked before payment, no login wall as the first checkout screen,
+   returning customers recognised by email, and the marketing opt-in
+   kept separate, recorded as a new source record. Done when the
+   extended row passes all quality gates. (Implemented this run.)
+
+604. Extend the Low-bandwidth mode row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: offer the mode as a
+   visible, person-controlled toggle in settings or in the top
+   navigation, and honour it wherever the system already signals a
+   data-saving preference, so the choice never needs repeating. State
+   plainly what the mode changes — lighter media, deferred non-
+   essential content, fewer background requests — and when it is
+   active switch video autoplay off, load images as compressed or low-
+   resolution previews, suspend non-essential background requests, and
+   hide heavy animations and non-essential illustrations. Disclose the
+   size of every download before the person commits, so they can
+   decide whether to spend data now or wait for a faster connection.
+   Render text first, then structural containers, then low-resolution
+   visuals, then high-resolution imagery, so the person can start
+   reading while heavier media still downloads. Replace blank screens
+   and generic spinners with skeleton loaders that mirror the shape of
+   the incoming content, and after about two seconds replace the
+   animation with transparent status copy naming what is happening.
+   Cache every form field locally as the person types and restore it
+   all if the connection drops or the app restarts, so no entered work
+   is ever lost to a dead connection. Disable the primary action
+   button the instant it is tapped, with an inline loader inside it,
+   so a slow confirmation cannot turn into a duplicate submission.
+   Keep text, navigation, forms, and actions fully usable in the mode,
+   with a one-action return to the full view, and never hide a task, a
+   price, or an error behind the mode, and never let the mode silently
+   change what a person entered or submitted. Where the connection
+   drops during a task, keep the person on the same screen with a one-
+   tap retry that re-sends the same request without clearing entered
+   data, and keep previously fetched records readable with a timestamp
+   showing when they were last updated — distinct from the offline-
+   first sync row, which queues changes made without a connection, and
+   from the simplified view row, which trims the interface itself
+   rather than the data it carries. Sources so far are a low-bandwidth
+   design guide, with the visible data-saver toggle, autoplay off and
+   compressed previews while it is active, download sizes disclosed
+   upfront, text rendered first with staged delivery, skeleton loaders
+   with transparent status copy, form fields cached as typed, and the
+   primary button disabled on first tap, recorded as a new source
+   record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
+
+605. Extend the Personalized-content disclosure row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: answer 'why am I seeing this' with an item-specific reason
+   in plain words, naming the main signal the system actually used —
+   recent activity, a stated preference, or a similar item — and never
+   a generic explanation of personalisation; separate recorded
+   actions, such as saved items, searches, and follows, from inferred
+   interests, which are guesses, not facts, using tentative wording
+   for predictions. Put the reason and its matching control beside the
+   content it describes — one specific reason under the item, with
+   more detail on request, never hidden behind hover alone — and on a
+   small screen a 'Why this?' control that opens an in-place sheet.
+   Label the data source behind each signal — what was used, how
+   recent it is, and whether it applies to this result, the session,
+   or the whole account — with the matching edit, clear, or opt-out
+   control beside the label, and state plainly that turning
+   personalisation off is not the same as deleting the collected data.
+   Let the person edit what the system thinks they want: topic
+   selectors, exclusions, a reset, and a personalisation toggle,
+   stating whether each change affects one item or future
+   recommendations and when it takes effect, with undo where possible.
+   Flag weak or outdated evidence with an uncertainty notice and a
+   next step — add interests, update preferences, view alternatives —
+   and match explanation depth to risk: one brief reason for low-
+   stakes suggestions, visible limits and a direct way to correct for
+   anything affecting health, money, work, or safety. Give feedback
+   controls a clear job each — not interested hides the item, show
+   fewer like this reduces similar items, wrong reason flags an
+   incorrect explanation — confirm each action in plain words, keep
+   reporting separate from personalisation, and never let a single
+   dismissal count as a permanent preference. Before release, check
+   every reason against the actual ranking inputs, since a clear
+   explanation that names a signal the system did not use still
+   misleads — distinct from the granular consent row, which governs
+   permission to use data, and from the recommendation feedback row,
+   which covers a two-intent dismissal of a single suggestion. Sources
+   so far are an explainable personalisation guide, with the five
+   patterns — recommendation reasons, data-source labels, editable
+   preferences, uncertainty notices, and feedback controls — the rule
+   that the explanation and its action sit beside the content,
+   inferred interests treated as guesses, turning personalisation off
+   not deleting stored data, and checking reasons against the actual
+   ranking inputs, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
+606. Extend the Machine-composed content disclosure row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: label every block the system composed — text, image,
+   summary, or suggestion — as composed, never presenting it as
+   authored by a person, and say specifically what was composed, what
+   was edited, and what was captured unaltered, since a vague tag
+   covers everything from a spelling fix to a fabricated scene and
+   informs almost nothing. Present the disclosure in layers so casual
+   readers are not stopped by a paragraph of metadata: an at-a-glance
+   badge or border tone for the overall trust level, a one-tap summary
+   in readable prose, and the full provenance record for anyone who
+   wants to dig deeper. The summary names the source material — how
+   many source assets, of what kind, and roughly how much of what is
+   visible derives from them — whether composed output was used and
+   for what purpose, whether the source material can be authenticated,
+   what has changed since first creation and when, and where the
+   result is less certain, with uncertain areas marked visually rather
+   than only in text. Keep the label next to the content and make it
+   survive copying, sharing, cropping, and re-posting — visible labels
+   serve people, while the machine-readable mark serves software, and
+   each covers the other's gaps — and never put the only disclosure in
+   a footer. Define a threshold for what must be disclosed so
+   labelling every minor edit does not cause label fatigue, while
+   anything that could change what a reasonable viewer takes to be
+   real is always disclosed; where the line between enhancement and
+   generation is unclear, disclose and let the layered presentation
+   carry the complexity. For content that resembles a real person,
+   place, or event and could be taken as authentic, the disclosure is
+   prominent at first exposure, and a composed decision with effects
+   outside the screen always pairs with an explicit approval step —
+   distinct from the conversational-interfaces trend file, which
+   covers disclosure inside a dialogue, and from the commercial-
+   content disclosure row, which covers paid placement rather than
+   composed content. Sources so far are a synthetic-media nutrition-
+   label guide, with the five label categories — source summary,
+   generation disclosure, provenance chain, modification history, and
+   confidence indicators — the layered presentation of badge, one-tap
+   summary, and full provenance, specific labels naming what was
+   composed, edited, and left unaltered, labels that survive sharing,
+   and a disclosure threshold against label fatigue, recorded as a new
+   source record. Done when the extended row passes all quality gates.
+
+607. Extend the Theme selection row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: offer three choices — light,
+   dark, and following the system — as a single labelled control,
+   built as a radio group so each option is announced with its state,
+   with icons that make each option recognisable at a glance and text
+   labels that say what each option does. Default to following the
+   system, so a first visit already matches the device, and let an
+   explicit choice override the system per application — a person who
+   prefers light system-wide may still want dark in a reading app at
+   night, and the reverse. Track three separate facts — what the
+   person picked, what the system prefers, and which theme is
+   currently active — and apply the choice at once as a preview that
+   loses no entered input and can be undone. Save the choice so it
+   survives later visits and keeps overriding the system theme until
+   the person changes it, and when the choice is following the system,
+   apply a system change at once and state that it did so, ignoring
+   later system changes once an explicit light or dark choice is set.
+   Decide the theme before the page first paints, with a small script
+   in the head, so the page never loads in one theme and flickers to
+   another. Keep the switch smooth with a short fade between colours,
+   and mark the active option clearly in the control itself. Guarantee
+   that text stays readable in every theme by checking contrast in
+   each theme, never in one alone, and never let a theme change move,
+   hide, or reset entered input — distinct from the token and contrast
+   rules in the dark-mode trend file, which describe how themes are
+   built rather than how the choice is offered, and from the reduced-
+   motion preference row, which governs movement rather than colour.
+   Sources so far are a three-state theme toggle guide, with the three
+   states — system, light, and dark — the saved preference defaulting
+   to system, system detection before paint to avoid a flash of the
+   wrong theme, listening for system changes only while the choice is
+   system, and the control built as a labelled radio group, recorded
+   as a new source record. Done when the extended row passes all
+   quality gates.
+
+608. Extend the Loyalty points expiry warning row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: state the amount at risk and the exact expiry date in the
+   warning itself, together with the smallest use that saves the
+   points, and offer a route to use them from the warning that lands
+   on the rewards view rather than the home page, without hunting for
+   it. Send the warning on a staged ladder — a first warning about
+   seven days before expiry, a second about two days before, and a
+   final warning on the day itself — and never send more than three
+   warnings for one expiry event. Keep each warning short — no more
+   than about 120 characters, ideally 80 to 100 — with the number of
+   points, the date, and one call to action, so it stays decidable at
+   a glance. Be honest about urgency: never a last-chance message
+   where the points are not actually about to expire, since repeated
+   false urgency teaches people to ignore the next warning that
+   matters. Send the warning early enough to act on, and stop warning
+   once the points are used or have expired, rather than repeating a
+   warning for points already gone. Repeat the warning in the balance
+   view, and state the rule plainly at enrolment — whether points
+   expire after a set time or after inactivity, and whether activity
+   restarts the countdown. Let the person switch off expiry warnings
+   while keeping earned-points confirmations, rather than an all-or-
+   nothing choice — distinct from the loyalty rewards row, which earns
+   and spends points, and from the trial-end reminder row, which warns
+   before a charge. Sources so far are a loyalty push-notification
+   guide, with the urgency-notification ladder of seven days, two
+   days, and the day of expiry, no more than three alerts per event,
+   honest urgency, the specific expiration date in the message, a
+   short message with one call to action, and a category opt-out that
+   keeps earned-points confirmations, recorded as a new source record.
+   Done when the extended row passes all quality gates. (Implemented
+   this run.)
+
+609. Extend the Breadcrumb navigation row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: show the path from
+   the home view to the current page, with each step a working link
+   except the current page, which is the last item, never a link, and
+   marked as current in text as well as in shape, never colour alone.
+   Show the hierarchy, never the session history: a trail of pages
+   visited in order grows long, repeats itself, and gives nothing to a
+   person who arrived from outside. Where a page has more than one
+   parent, show a single canonical path rather than several trails.
+   Include only steps that are pages of their own — never a logical
+   category from the navigation that has no page behind it, since
+   every step except the current page must be a place the person can
+   go. Start the trail with a link to the home view, unless the main
+   navigation already carries one, since one route home is enough.
+   Omit the trail on single-level pages and in task flows where a
+   trail would imply a hierarchy that does not exist, and use it only
+   as secondary navigation, never as the only way to move between top-
+   level sections. On narrow screens collapse the middle steps into an
+   overflow control that always keeps the home view and the parent
+   step reachable, and never remove the trail entirely or rely on
+   horizontal scrolling alone to reveal hidden steps; never let the
+   trail wrap to several lines and never shrink the links below a
+   tappable size, and where the full trail cannot fit, show only the
+   parent step on a small screen and keep the full trail on a wide
+   one. Truncate long step labels only with the full text still
+   available, keep one separator style throughout, and keep the trail
+   to one line — distinct from the primary navigation row, which moves
+   between top-level sections, and from the long-document navigation
+   row, which moves within a document rather than past its header.
+   Sources so far are a breadcrumb navigation guide, with the eleven
+   guidelines — supplementing rather than replacing the main
+   navigation, hierarchy rather than session history, a single
+   canonical path for pages with several parents, the current page as
+   a non-link last item, only steps that are pages of their own, a
+   home link at the start, omission on flat or linear structures, and
+   the three small-screen rules against wrapping, tiny links, and long
+   trails — recorded as a new source record. Done when the extended
+   row passes all quality gates. (Implemented this run.)
+
+610. Extend the Call forwarding row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: offer forwarding always, or
+   only when busy, unanswered, or unreachable, with a separate
+   destination number for each rule, so one rule never silently
+   inherits another rule's destination. Order the rules so the most
+   specific sits above the general ones, since the first rule that
+   matches is the one that fires and a catch-all placed above a
+   specific rule swallows it — put unconditional and catch-all rules
+   last. Name each rule for what it does, so its purpose is still
+   clear months later, and retire rules no longer used rather than
+   leaving them dormant. Set the ring duration before a no-answer rule
+   fires — about three to four rings — so the person keeps first
+   refusal without the caller waiting too long. State the active rules
+   with their destinations shown, and offer a one-action turn-off for
+   each rule, so forwarding never stays on by accident. Warn plainly
+   where forwarding overrides voicemail, before the rule is saved, so
+   a caller is never sent somewhere the person did not expect. Set a
+   failover destination in advance, so calls still connect when the
+   main route fails. Test every rule with a live call that recreates
+   the exact condition, and check the call log for which rule fired
+   and where the call actually went, testing again after any reorder,
+   since a mismatch almost always points at rule order rather than a
+   broken destination. Disable a rule rather than deleting it while
+   troubleshooting, so it can be restored at once, and audit the rules
+   regularly, keeping a change log of who edited what and when —
+   distinct from the call transfer row, which moves a live call to
+   another person, and from the visual voicemail row, which holds
+   messages left after a missed call. Sources so far are a call
+   forwarding rules guide, with the first-match-wins rule order,
+   specific rules above catch-all rules, named rules, the ring
+   duration before a no-answer rule fires, live-call testing with a
+   check of the call log, a failover destination set in advance,
+   disabling rather than deleting while troubleshooting, and a regular
+   audit with a change log, recorded as a new source record. Done when
+   the extended row passes all quality gates. (Implemented this run.)
+
+611. Extend the Conversation branching row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: keep every earlier
+   response reachable when a new one is requested for the same input,
+   behind a pager that shows which attempt is showing, rather than
+   replacing a response the person liked with one they may like less.
+   Make the branch visible — a small tree or a tab strip naming each
+   thread — since hidden branches confuse, and default a new branch to
+   the same settings as its parent, with an explicit control to change
+   them. Offer a one-step undo after a regeneration that came out
+   worse, so trying again never risks losing the better answer. When
+   an earlier message is edited, show plainly that everything after it
+   will be replaced before the edit is saved, since an edit
+   mid-conversation invalidates the turns that follow. Branching fits
+   comparing alternatives and exploring parallel directions; for
+   general chat it is overkill, so default to regenerate and expose
+   branching as a power-user gesture — a small fork control or an
+   entry in an actions menu — rather than showing every turn as a
+   branchable tree. Offer a way to merge a branch back or discard it
+   without ceremony, so stalled branches do not accumulate — distinct
+   from the threaded message reply row, which keeps one reply attached
+   to one message, and from the quote reply row, which carries one
+   message into another. Sources so far are a conversation-mechanics
+   guide, with the regenerate, edit-and-resubmit, branch, and undo
+   mechanics, the pager that keeps earlier responses, a visible tree
+   or tab strip for branches, the same settings by default with an
+   explicit change control, merging back or discarding without
+   ceremony, and branching as a power-user gesture behind regenerate
+   by default, recorded as a new source record. Done when the extended
+   row passes all quality gates. (Implemented this run.)
+
+612. Extend the Image gallery viewer row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: offer more than one
+   obvious way out — tapping outside the viewer, the Escape key, and a
+   clearly visible close control — since a viewer with a single hidden
+   exit feels like a trap. Make the previous and next controls large
+   enough to tap comfortably on a small screen, with a clear visual
+   affordance for what each does, and keep them working from the
+   keyboard as well as by touch and swipe. Keep the opening transition
+   fast and smooth: load images in advance where possible, and where a
+   sharp image still needs time, show a lightweight loading state that
+   signals progress rather than a blank overlay. On a small screen
+   show the viewer full-screen rather than floating with margins,
+   since a centred overlay leaves the image too little room. Mark the
+   background inert while the viewer is open, so assistive technology
+   is not offered the full page alongside the viewer. Do not use a
+   viewer for a task that needs sustained attention — a multi-step
+   form, a sequence of decisions, or content the person must refer
+   back to while doing something else — since a viewer is a temporary
+   interruption and such work belongs on a full page — distinct from
+   the carousel row, which moves between slides inside the page, and
+   from the modal dialog row, which holds any content rather than a
+   focused media view. Sources so far are a lightbox design guide,
+   with the multiple obvious exit paths, large tappable navigation
+   controls, the fast transition with a loading state instead of a
+   blank overlay, full-screen presentation on small screens, the inert
+   background, and the cases where a full page serves better, recorded
+   as a new source record. Done when the extended row passes all
+   quality gates. (Implemented this run.)
+
+613. Extend the Notification digest row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: define the audience and
+   scope before grouping anything — who the digest is for and which
+   record types it covers — since one digest for everyone becomes a
+   long noisy summary nobody trusts. Keep an always-notify list
+   (status changes, assignments, overdue items, cancellations) and a
+   never-notify list (automatic fields, formatting, sync markers), and
+   rank what remains by relevance — high, medium, low — with the
+   threshold set per role, so a manager sees only the high items while
+   the person assigned to the work sees the medium ones too. Put a
+   hard cap on items per digest and carry the rest into the next
+   window with a visible count of queued updates, keeping the rollover
+   order stable, and merge several changes to the same item into one
+   entry showing the latest state with a change count. Lead with two
+   to five highlights, each with a one-line reason it matters, then
+   the grouped updates, and state near the top why the person got this
+   digest — assigned to them, watching, mentioned — rather than
+   burying it in a footer. Name the count and the time window in the
+   subject line, send in the recipient's local time, and hold non-
+   urgent digests overnight rather than sending at 2 a.m. — distinct
+   from the notification list row, which shows live notifications as
+   they arrive, and from the notification escalation row, which raises
+   an item's urgency rather than grouping it. Sources so far are a
+   digest design guide, with the audience and scope first, the always-
+   and never-notify lists, relevance ranking with a per-role
+   threshold, the hard cap with a visible queued count and stable
+   rollover order, merging several changes to one item into a single
+   entry, highlights first with a one-line reason, the visible reason
+   for receiving it, and the subject line naming the count and window,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates. (Implemented this run.)
+614. Extend the Saved-item collection row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: confirm the save
+   without interrupting the current task — a reversible confirmation
+   near the save control, or a brief message with a View saved route
+   where the destination is not obvious — and never navigate away
+   automatically unless saving is itself the task. Keep labels and
+   icon states consistent across cards, detail views, and lists, and
+   use optimistic updates only when rollback is clear; queue offline
+   saves with a visible sync status, deduplicate rapid taps, and
+   resolve sign-in before losing the item the person intended to keep.
+   Organise saved objects around how people plan to return: one list
+   until categories, projects, trips, or purchase intent create
+   different retrieval needs, then sorting, filters, folders, or named
+   lists only where they solve repeated retrieval, with useful
+   metadata on each card rather than every field from the detail page,
+   and the person's position preserved when they open an item and
+   return. Define stable collection identities, order, pagination, and
+   sync rules, and handle rename, delete, sharing, duplicate names,
+   and limits without losing the contained items. Explain a saved
+   item's state rather than silently removing it: where the original
+   changed, state what changed or mark the saved copy as stale; where
+   the original was removed, state that plainly and offer removal of
+   the saved copy or the nearest available alternative; preserve the
+   original save date where it helps judge intent, and reconcile
+   cached cards against current detail state so stale actions cannot
+   run. Distinguish a first empty state, which explains the save
+   gesture and links back to discovery, from a filtered empty state,
+   which shows the active filter with a Clear filters route, and from
+   a load failure, which keeps cached items where available and offers
+   a retry rather than claiming the collection is empty. Make saved
+   items useful for the reason they were saved — compare, add to bag,
+   start a workout, cook a recipe, book a stay, share a list, or
+   resume content — with a stable detail route per item and list state
+   restored after navigation, and preserve a pending save through
+   sign-in so it is not lost — distinct from the saved-filter view
+   row, which stores a filter combination rather than chosen items,
+   and from the saved-cart recovery row, which restores an interrupted
+   purchase rather than a collection kept for later. Sources so far
+   are a favorites and saved-items guide, with the reversible save
+   confirmation, collections organised around how people plan to
+   return, changed or unavailable items explained rather than silently
+   removed, empty, filtered-empty, unavailable, partial, stale, and
+   failed states kept distinct, actions that match the reason the item
+   was saved, and anonymous saves preserved through sign-in and merged
+   without duplicates, recorded as a new source record. Done when the
+   extended row passes all quality gates. (Implemented this run.)
+
+615. Extend the Find-in-page row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: give the current match a
+   treatment distinct from other matches and from unrelated document
+   highlights, so a coloured passage that also marks speech playback
+   or an annotation is never mistaken for a search result, and
+   navigating to a result reveals enough surrounding text to confirm
+   it is the intended passage, never aligned under the keyboard or a
+   persistent toolbar. Define what happens at the first and last
+   occurrence: wrapping to the beginning works where the interface
+   announces it, and disabling an arrow works where its state is
+   understandable. Keep the query intact while stepping through
+   matches and never move focus back into the search field after every
+   result, so reading a found passage does not require repeated
+   keyboard dismissal. Where a result list is offered, let each row
+   identify where its match lives — the page or section, the matching
+   passage, and its relationship to the document — and distinguish the
+   page group from the number of matches inside it, with list position
+   preserved when a person opens a result and returns, and a stable
+   result identity tied to the document revision rather than an index
+   that can point elsewhere after recalculation. Keep matching options
+   close to their consequences: show active restrictions such as match
+   case and whole words where they can explain an unexpected result
+   count, explain the supported scope precisely — comments, notes,
+   handwriting, or extracted text may be treated differently — and
+   recompute results when an option changes, retiring stale counts
+   visibly, so an unsupported syntax never quietly produces a
+   reassuring zero-results state that looks like an authoritative
+   absence. Label quantities instead of displaying bare fractions —
+   Match 2 of 8 and Page 3 of 12 rather than a naked 1/2 — and where
+   results arrive incrementally, say that results are still being
+   found rather than presenting a provisional denominator as complete.
+   Offer a clear response when text is unavailable for search: an
+   image-only scan, a document still loading, and a completed query
+   with no matches are different states, and where text extraction is
+   available, describe it as a separate supported operation with its
+   own processing and accuracy limits rather than manufacturing
+   matches from a preview. Tie results to text and revision identity
+   so a late response for an older query never replaces the list for a
+   newer one, and a changed document never retains ranges that now
+   point at unrelated text; leaving find must not strand focus in a
+   removed field, and closing find returns to an understandable
+   reading location — distinct from the search row, which finds
+   content across the product rather than within the current page, and
+   from the long-document navigation row, which moves within a
+   document by structure rather than by matching text. Sources so far
+   are a find-in-document guide, with the current match distinct from
+   other matches, labelled match and page counts instead of bare
+   fractions, result lists that name where a match lives, matching
+   options shown beside their consequences, partial results stated as
+   still being found, and unsearchable content never presented as a
+   completed no-match search, recorded as a new source record. Done
+   when the extended row passes all quality gates.
+
+616. Extend the Saved-filter view row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: build a view from three
+   layers — the saved definition, with a name, an owner, and a
+   visibility level, storing filters, sort order, and column choices;
+   personal changes on top, shown with a modified marker and three
+   actions, Save, Save as new view, and Reset, so nothing reaches
+   other people until the owner saves; and the address, which carries
+   filters, sort, search, and view identity, so a pasted link
+   reproduces what the person sees where the recipient has access,
+   while sharing a link never grants access by itself. Keep views
+   private by default, let only the owner change sharing settings,
+   name views by purpose rather than by person, and choose the default
+   view on purpose. State the filter logic plainly: AND across fields
+   and OR within a field by default, written as a sentence, with
+   nested groups behind an Advanced control; show the state at a
+   glance, with a closed filter control carrying a count of applied
+   filters and a way to clear them, and promote no more than two or
+   three filters, the rest behind a menu. Decide what a view stores —
+   filters, sort, and columns — and keep density and page personal;
+   reference fields by a stable internal key, never by the display
+   label, so renaming a label never breaks a filter, and when a filter
+   value is removed or renamed, mark the view visibly and offer a
+   repair step rather than silently showing a different result. Design
+   the zero-result state to name the active filters and offer remove-
+   last and clear-all actions, never a blank panel; where an export is
+   offered, cover all matching rows rather than the visible page, and
+   put the count on the button so the person knows what will leave —
+   distinct from the saved-item collection row, which returns chosen
+   items rather than re-running filters, and from the filtering and
+   sorting row, which covers the controls rather than the saved
+   combination. Sources so far are a data tables and saved views
+   guide, with the three layers — saved definition, personal changes
+   behind a modified marker, and the address carrying the view —
+   private by default with owner-controlled sharing, AND across fields
+   with OR within a field, the view storing filters, sort, and columns
+   while density stays personal, stable field keys, and export
+   covering all matching rows, recorded as a new source record. Done
+   when the extended row passes all quality gates.
+
+617. Extend the Inline editing row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: offer an explicit way in —
+   clicking the cell, or an Edit control beside it — so nobody has to
+   guess whether a value can be changed, and an explicit way out — a
+   Save control with a Cancel beside it — rather than saving silently
+   when focus leaves, since a silent save hides mistakes. Validate
+   each value where it is entered, showing the error beside the field
+   with what to fix, and never let an invalid value reach the rest of
+   the table. For a whole row, enter edit mode for all its cells at
+   once from one control, and keep the same save and cancel pair for
+   the row. For several rows at once, allow it only where the same
+   value fits every selected row, and confirm before saving, since one
+   change overwrites the original values in all of them. Keep inline
+   editing for a small set of short fields: where a row carries many
+   fields, long text, or complex validation, move the edit to a
+   separate view — a dialog or a page — and combine the two, inline
+   for quick single-field changes and a separate view for the rest,
+   choosing by what the person is trying to do rather than by what is
+   easiest to build. Keep the person in the table while editing, so
+   the surrounding rows stay visible for comparison, and never move
+   focus away from the field being edited — distinct from the bulk
+   selection row, which acts on many rows at once without changing
+   their values, and from the detail view row, which shows one record
+   in full rather than editing it in place. Sources so far are an
+   inline editing guide, with the explicit entry and explicit save
+   with cancel, field-level validation beside the field, whole-row
+   editing from one control, multi-row editing only where one value
+   fits all with confirmation before saving, and a separate view for
+   complex data with the two combined by task, recorded as a new
+   source record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
+
+618. Extend the Tip selection row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: offer three presets —
+   typically 15, 18, and 20 percent — beside a visible custom-amount
+   field, and never pre-select any option, so the person makes an
+   active choice every time rather than paying more than they
+   intended. Never set a forced minimum tip: optional means optional,
+   and anything required must be labelled a service charge, kept
+   visually separate from the voluntary tip line. Show the tip prompt
+   once per order, and where a card reader at the counter already
+   asks, suppress the online prompt so the person is not asked twice.
+   Place the prompt where the order type puts it — on the checkout
+   page before payment for pickup, near payment confirmation for
+   delivery, and at the moment the check is requested for dine-in —
+   with plain wording such as Add a tip, and keep the whole flow in
+   the browser without demanding an app download at the moment of
+   payment. On small tickets use fixed amounts — 1, 2, and 3 in the
+   local currency — instead of percentages, since a percentage of a
+   small total reads as an odd number, and where there is no service
+   component, such as a retail pickup, hide the tip prompt entirely
+   rather than forcing an irrelevant choice. Show the full total, tip
+   included, before the final payment step, announce each option
+   clearly to assistive technology with generous tap targets, and test
+   the screen the way a guest would — on a phone, in bad light, with
+   one thumb — so a hard-to-find custom-amount field never becomes a
+   skipped tip or an overpaid preset — distinct from the donation at
+   checkout row, which adds a voluntary contribution to a cause, and
+   from the split payment row, which divides one total across payment
+   methods. Sources so far are a tipping settings guide, with the
+   three presets beside a visible custom-amount field, nothing pre-
+   selected, no forced minimum with mandatory amounts labelled as a
+   service charge, the prompt shown once per order, placement by order
+   type, fixed amounts for small tickets, the prompt hidden where
+   there is no service, and the full total shown before payment,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates. (Implemented this run.)
+
+619. Extend the Expandable table row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: give each row its own
+   disclosure control that reveals compact detail immediately after
+   the owning row, so the person keeps the row and its neighbours
+   visible while inspecting one record, and label the control with the
+   row's identity — Show details for the order, not a bare chevron —
+   exposing expanded or collapsed state and controlling only that
+   row's detail region. Keep the expanded area compact and row-
+   specific — detail summaries, exception reasons, recent activity,
+   nested attributes, attachments, or safe secondary actions — without
+   breaking headers, sort state, or row-action alignment, and escalate
+   to a panel or a full page when the detail is long, interactive,
+   destructive, or primary-task heavy. Preserve expansion by stable
+   record identity across sorting, filtering, pagination, refresh, and
+   narrow layouts, never by visual position, so the wrong detail is
+   never left open after the rows move; where expansion cannot be
+   preserved, collapse with a visible status message rather than
+   silently. Summarise any hidden critical status, validation issue,
+   unread activity, count, or stale detail in the collapsed row, so
+   nobody has to open every row to find what matters. Show no expand
+   control on rows with no detail, unless the unavailable state and
+   its reason are clear, and never hide a value people must compare
+   across rows — amount, due date, owner, or status — inside collapsed
+   detail. Give detail fetched after expansion its own loading,
+   loaded, stale, failed-load, and retry states, keep the control
+   operable from the keyboard with focus returning to it after
+   collapse, and keep row headers and column headers meaningful while
+   detail rows are inserted — distinct from the accordion disclosure
+   row, which opens page-level sections rather than row-owned detail,
+   and from the tree view row, which shows a real hierarchy of parent
+   and child rows with row-and-column semantics. Sources so far are an
+   expandable-row pattern guide, with the row-owned disclosure control
+   labelled with the row identity, compact row-specific detail with
+   escalation to a panel or full page, expansion keyed by stable
+   record identity, collapsed-row summaries of hidden critical states,
+   no control on rows with no detail, and the loading, stale, failed-
+   load, and retry states for fetched detail, recorded as a new source
+   record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
+
+620. Extend the Map comparison row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: choose the layout by the
+   comparison — a swipe divider where one view must align exactly over
+   the other, side by side where each half needs its own framing — and
+   keep both halves on one shared map style, so a difference seen is a
+   difference in the data, with each side carrying its own data,
+   drawing, and background layers. Keep the halves moving together —
+   panning or zooming one moves the other — and unlock them only where
+   the task is to compare two different places. Name each side in a
+   small caption over its half, so Before and After, or the two dates,
+   are never guessed. Make the divider itself operable: draggable by
+   pointer, movable by arrow keys with larger steps on Page Up and
+   Page Down and Home and End to either edge, double-click to return
+   it to the middle, and a single nudge when the map first comes into
+   view so visitors see it can be dragged — skipped for visitors who
+   have reduced motion turned on. Badge each pop-up with its side's
+   name, and leave out any row naming a column one side does not have
+   — distinct from the guided route navigation row, which follows one
+   route rather than comparing two views, and from the home control
+   map row, which controls devices on one map rather than comparing
+   two datasets. Sources so far are a compare-map guide, with the
+   swipe and side-by-side layouts, the shared map style with per-side
+   data and layers, synced pan and zoom with unlocking only to compare
+   two places, named sides, the keyboard-operable divider with its
+   single nudge skipped with reduced motion, and pop-ups badged with
+   the side name, recorded as a new source record. Done when the
+   extended row passes all quality gates. (Implemented this run.)
+
+621. Extend the Guided tour row in `catalog/patterns.md` with the full
+   pattern depth the row now lacks: start from one user outcome,
+   written as a completed action — the first project created, the
+   first report live — not a list of features to show, and choose one
+   meaningful win where several outcomes compete. Trigger the tour
+   when the person shows intent — opening a feature for the first
+   time, starting a task and not finishing it, or asking for help —
+   never on page load before they have shown what they want to do. Ask
+   the person to act in the first steps — click the real control,
+   enter their own information, create something they will keep — so
+   the tour is a walkthrough they perform rather than a showcase they
+   watch, advancing when they complete a real action where the
+   workflow allows it. Keep only the steps that move the person toward
+   the outcome, removing any step the interface could explain without
+   a tooltip, and shape the path by role and use case where that
+   changes the next action, without building dozens of branches
+   without evidence. Use the smallest pattern that solves the problem
+   — a single tooltip for one control, a checklist for several
+   independent setup tasks — and end by confirming what the person
+   accomplished with the natural next step beside it, rather than a
+   bare finish message. Measure whether the person reached and
+   repeated the outcome, not just whether they finished the tour, and
+   retire any tour that no longer changes behaviour — distinct from
+   the onboarding row, which teaches the essential path on first use,
+   and from the setup checklist row, which tracks multi-step setup
+   that can be left and returned to. Sources so far are a product-tour
+   best-practices guide, with the outcome-first start, triggering on
+   intent, asking the person to act early, keeping only necessary
+   steps, personalising the path by role and use case, the smallest
+   pattern that fits, ending with a result and a next step, and
+   measuring activation rather than completion, recorded as a new
+   source record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
+
+622. Extend the Comparison row in `catalog/patterns.md` with the full
+   pattern depth the row now lacks: start from the question the person
+   needs answered before choosing the layout — plan and feature
+   comparison, vendor evaluation, or product selection — and use a
+   simpler view where only one or two values matter rather than the
+   full matrix. Cover the three variations by their job: feature
+   comparison for qualitative capabilities, pricing comparison
+   combining price, packaging, and support, and a decision matrix
+   weighting several criteria for internal evaluation. Build the table
+   from option columns, feature rows, a highlight state for the
+   recommended or selected column, a decision call to action, and
+   sticky labels that keep orientation on a long or scrollable matrix,
+   starting from semantic table markup and adding scripting only where
+   the interaction truly requires it. Give every cell a value in the
+   same unit and format for every option, since a missing or
+   mismatched value breaks the comparison, and choose rows by the
+   trade-offs the person actually weighs rather than every field
+   available. Design the mobile fallback deliberately before shipping
+   — stacked cards, a two-up column selector, or progressive
+   disclosure — never just smaller text, and design the loading,
+   empty, stale, and error states with the happy path so a polished
+   default never feels broken when data is missing. Test whether a
+   person can answer the intended question in a few seconds, and offer
+   a clear path back to a simpler or more detailed view where one
+   layout cannot answer every question — distinct from the data table
+   row, which compares structured rows rather than options, and from
+   the data visualisation row, which shows trends in charts rather
+   than options side by side. Sources so far are a comparison-table
+   pattern guide, with the option columns and feature rows, the
+   highlight state, decision call to action, and sticky labels, the
+   feature, pricing, and decision-matrix variations, the simpler view
+   for one or two values, the deliberate mobile fallback, semantic
+   markup first, and the loading, empty, and error states designed
+   with the happy path, recorded as a new source record. Done when the
+   extended row passes all quality gates. (Implemented this run.)
+
+623. Extend the Rating and review submission row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: state the question before choosing stars — what is being
+   rated and what the scale means — with scale labels that match that
+   question, such as 1 Not helpful through 5 Very helpful for the
+   helpfulness of one answer, and never mix different qualities into
+   one ordered scale. Start with nothing selected: never pre-select a
+   value, since a pre-selected five is an answer the person never gave
+   and a pre-selected midpoint is still an answer, and treat a skipped
+   question as no answer, never as a low score. Let hovering preview a
+   value while the committed value stays unchanged, let a click or tap
+   commit the choice locally, and let the person change it before
+   submitting, since selection is not submission — keep the comment
+   optional and the submit control explicit, and never require a
+   written explanation only from people who give low scores. Ask at a
+   relevant moment and make participation optional, never blocking the
+   next action, and keep a separate route to help for someone who
+   still needs it. During submission keep the chosen value and
+   comment; on failure say plainly it was not sent and preserve the
+   draft, and where the outcome is uncertain never claim it was saved
+   or lost. After confirmation say only that the feedback was
+   received, show the submitted personal value where editing is
+   available, and never turn a private response into a public review
+   without explaining that destination. Keep the personal score
+   distinct from the aggregate summary — an average with a response
+   count, never a bare star row — show No ratings yet for an unrated
+   item rather than a zero, and never let one five-star response look
+   like a broad consensus — distinct from the rating distribution
+   summary row, which shows the spread of many responses, and from the
+   review prompt row, which asks for the rating rather than collecting
+   it. Sources so far are a rating interface guide, with the defined
+   question and labelled scale, the unselected start and deliberate
+   selection, the optional comment and explicit submit, the preserved
+   draft on failure, the concise confirmation with an edit route, and
+   the personal score kept distinct from the aggregate summary,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates.
+
+624. Extend the Date-range picker row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: give the start and end
+   their own labelled fields with persistent format hints and a
+   calendar trigger, tied to one calendar surface that highlights the
+   whole span, and keep manual typing available for both boundaries
+   alongside the calendar. Let the first calendar click set or replace
+   the start and the second valid click set the end, with hovering or
+   focusing a potential end previewing the included days without
+   committing them, and keep the current range visible while the
+   person moves between months. Offer presets for common spans —
+   today, last seven days, this month — that write both ends and
+   highlight the matching range before applying, and never hide custom
+   entry behind presets alone. Validate the order, the minimum and
+   maximum dates, blocked dates, and the maximum span before
+   committing, naming the failing boundary and keeping the other
+   boundary visible for correction, and never clear a valid start when
+   the end fails. State plainly whether both ends are included in the
+   span, and apply the complete range deliberately with Apply and
+   Cancel where the change refreshes expensive results, never on hover
+   or on an incomplete selection. Announce the active endpoint, the
+   selected start and end, the in-range dates, month changes,
+   validation errors, and the applied summary to assistive technology,
+   and expose each state in text rather than colour alone — distinct
+   from the time picker row, which collects one moment rather than a
+   span, and from the calendar and scheduling row, which shows a
+   schedule rather than collecting a period. Sources so far are a
+   date-range picker pattern guide, with the labelled start and end
+   fields with format hints, the one-calendar surface with the
+   highlighted span and hover preview, the presets writing both ends,
+   the boundary validation that preserves the valid side, the
+   deliberate Apply and Cancel, and the announced states, recorded as
+   a new source record. Done when the extended row passes all quality
    gates.
+
+625. Extend the File preview row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: open the preview in an
+   overlay on top of the current page on desktop and full-screen on
+   mobile, so the person glances at the file and returns to the list
+   without reloading, and keep the file name, size, position in the
+   set, Download, and close visible in the header at all times. Let
+   the person move through the files in the same set with arrow keys
+   and edge buttons on desktop and swipes on mobile, preloading the
+   neighbours so review becomes one pass rather than repeated open and
+   close cycles, and return focus to the opened item on close. Render
+   by type — image, document, video, or plain text — with zoom from
+   fit-to-screen, show the first page of a long document fast and load
+   the rest progressively, and never block on downloading the whole
+   file. For types the product cannot render, show a clear file card
+   with the type, size, and Download instead of an error or a blank
+   area, since an unsupported type is normal, not a failure. Carry the
+   states with the happy path: loading with the header already in
+   place, a still-generating preview that says so with Download
+   available, and a failed load that offers Retry beside Download. Ask
+   before loading a large file or video on a cellular connection, and
+   never render active content such as a scripted document inline in
+   the application's own origin — serve user files from a separate
+   domain — while an expired link refreshes silently rather than
+   showing an access error the person did not cause. Keep a deleted
+   file's view in place with a plain notice and its navigation
+   disabled — distinct from the download manager row, which collects
+   files for getting rather than inspecting, and from the media viewer
+   row, which inspects one visual in depth. Sources so far are a file
+   preview pattern guide, with the overlay and full-screen forms, the
+   always-visible header, the set navigation with preloaded
+   neighbours, the per-type rendering with progressive loading, the
+   fallback card for unsupported types, the loading, generating, and
+   failed states, and the separate-domain rule for active content,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates.
 
 ## Review notes
 
@@ -8516,6 +9492,492 @@ Done when the row passes all quality gates. (Implemented this run.)
   467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
   497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
   537, 538, 580, 581, 582, 583, 585, 586, 596, 597, 598.
+
+- Completed this review (daily planning 2026-12-06): five searches,
+  all assessed; three genuine gaps, no duplicates. The Sensitive-
+  content preview row (908 characters), the Permission request row
+  (928), and the Gift receipt row (929) are the three thinnest pattern
+  rows without an open extension action, against a median of 1508;
+  three new improvement actions added (599 Sensitive-content preview
+  extension, 600 Permission request extension, 601 Gift receipt
+  extension), ordered by coverage impact, each a genuine gap with its
+  source position stated: the sensitive-content action rests on an
+  accessible content warnings guide, opened and verified live, with a
+  persistent reveal control whose state is announced to assistive
+  technology, the warning naming the kind of content in plain words,
+  flashing content never autoplaying, and a group of images revealed
+  together; the permission request action on a permission priming
+  pattern guide, opened and verified live, with the product's own
+  screen first and the system dialog after, asking at the moment of
+  need, and declining as a first-class choice; the gift receipt action
+  on a gift message and gift receipt guide, opened and verified live,
+  with the gift toggle revealing the message field, a visible
+  character limit with a live counter, and the price-free packing
+  slip. The top improvement is small and self-contained — one table
+  row — so it is implemented in this run: the Sensitive-content
+  preview extension, completing action 599, following the accessible
+  content warnings guide opened and verified live. 3 new source
+  records (1812 total). Coverage matrix unchanged (568 pattern rows;
+  Full 579; Gap 65). Research: no new component library clears the bar
+  this cycle — the December releases found are a single-vendor paid
+  showcase's 6 December blocks, a single-framework kit's December
+  menus release, a page-builder kit's December release, and two
+  single-brand internal systems, all already judged or below the bar;
+  trend roundups repeat already-covered material (adaptive and agentic
+  interfaces, spatial design, expressive typography, accessibility
+  enforcement, micro-interactions, conversational navigation, bento
+  grids, dark mode, information density as a deliberate choice, and
+  motion as information). Held items unchanged: Firefox 162 / Chrome
+  159 full stable 8 December 2026; Grounded UI and the Nigerian Design
+  System launch 7 December 2026; WordPress 7.2 final 8 December 2026,
+  with release candidate 5 on 4 December and a dry run on 7 December;
+  Drupal 12 week of 7 December 2026, with Drupal 10 end of life on 9
+  December; iOS 27.3 later in December; Chrome 160 stable 5 January
+  2027; Chrome 162 stable target 2 February 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 580, 581, 582, 583, 585, 586, 596, 597, 598, 600, 601.
+
+- Completed this review (deep editorial 2026-12-06, second cycle of
+  the day): three row extensions in `catalog/patterns.md` — Sticky
+  section headers, List navigation, and Toast feedback — completing
+  roadmap actions 596, 597, and 598. The sticky section headers
+  extension follows a list component guide and a data table guide, re-
+  opened and verified live; the list navigation extension follows a
+  pagination component guide, re-opened and verified live; the toast
+  feedback extension follows an accessible notifications guide, re-
+  opened and verified live; all four guides were already recorded.
+  Coverage matrix verified unchanged (568 pattern rows, Full 579, Gap
+  65): the twelve Full items with no pattern row are covered by layout
+  or trend files, and the single pattern row in neither column is the
+  recommendation-feedback row, whose matrix name carries its two-
+  intent dismissal in parentheses. Three new improvement actions added
+  (602 Notification escalation extension, 603 Guest-to-account
+  conversion extension, 604 Low-bandwidth mode extension), the three
+  thinnest pattern rows without an open action, at 931, 933, and 936
+  characters against a median of 1509; whitespace-tolerant dedup
+  confirmed no existing action for any of the three. 3 new source
+  records (1815 total); the three pattern guides behind the new
+  actions were opened and verified live. Research: no new component
+  library clears the bar this cycle — the December releases found are
+  a single-framework kit's December menus release, a page-builder
+  kit's December release, a research-infrastructure system's December
+  release, and two single-brand internal systems, all already judged
+  or below the bar; trend roundups repeat already-covered material
+  (adaptive and agentic interfaces, spatial design, expressive
+  typography, accessibility enforcement, micro-interactions,
+  conversational navigation, editorial density, motion as information,
+  transparent assistant behaviour, and human handover). Held items
+  unchanged: Firefox 162 / Chrome 159 full stable 8 December 2026;
+  Grounded UI and the Nigerian Design System launch 7 December 2026;
+  WordPress 7.2 final 8 December 2026; Drupal 12 week of 7 December
+  2026; iOS 27.3 later in December; Chrome 160 stable 5 January 2027;
+  Chrome 162 stable target 2 February 2027. This publish also carries
+  the staged daily-planning work (Sensitive-content preview extension
+  completing action 599, actions 600-601 added), verified against the
+  remote head before pushing.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 580, 581, 582, 583, 585, 586, 600, 601, 602, 603, 604.
+
+- Completed this review (deep editorial 2026-12-06, third cycle of the
+  day): three row extensions in `catalog/patterns.md` — Simplified
+  view, Bypass link, and Data export — completing roadmap actions 580,
+  581, and 582. The simplified view extension follows a cognitive
+  accessibility pattern, the bypass link extension follows a skip-to-
+  main-content guide, and the data export extension follows a data
+  export pattern guide; all three guides were already recorded.
+  Coverage matrix verified unchanged (568 pattern rows, Full 579, Gap
+  65): the twelve Full items with no pattern row are covered by layout
+  or trend files, and the single pattern row in neither column is the
+  recommendation-feedback row, whose matrix name carries its two-
+  intent dismissal in parentheses. Three new improvement actions added
+  (605 Personalized-content disclosure extension, 606 Machine-composed
+  content disclosure extension, 607 Theme selection extension), the
+  three thinnest pattern rows without an open action, at 940, 947, and
+  960 characters against a median of 1513; whitespace-tolerant dedup
+  confirmed no existing action for any of the three. 3 new source
+  records (1818 total); the three pattern guides behind the new
+  actions were opened and verified live. Research: no new component
+  library clears the bar this cycle — the searches this cycle were
+  pattern-focused, and trend roundups repeat already-covered material
+  (adaptive and agentic interfaces, spatial design, expressive
+  typography, accessibility enforcement, micro-interactions,
+  conversational navigation, editorial density, motion as information,
+  transparent assistant behaviour, and human handover). Held items
+  unchanged: Firefox 162 / Chrome 159 full stable 8 December 2026;
+  Grounded UI and the Nigerian Design System launch 7 December 2026;
+  WordPress 7.2 final 8 December 2026, with release candidate 5 on 4
+  December and a dry run on 7 December; Drupal 12 week of 7 December
+  2026, with Drupal 10 end of life on 9 December; iOS 27.3 later in
+  December; Chrome 160 stable 5 January 2027; Chrome 162 stable target
+  2 February 2027. This publish also carries the staged work from the
+  earlier cycles of the day (actions 596-598 implemented and 602-604
+  added, daily-planning action 599 implemented and actions 600-601
+  added), verified against the remote head before pushing.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 602, 603, 604, 605, 606, 607.
+
+- Completed this review (deep editorial 2026-12-06, fourth cycle of
+  the day): three row extensions in `catalog/patterns.md` —
+  Notification escalation, Guest-to-account conversion, and Low-
+  bandwidth mode — completing roadmap actions 602, 603, and 604. The
+  notification escalation extension follows a notification design
+  guide, the guest-to-account conversion extension follows a guest
+  checkout guide, and the low-bandwidth mode extension follows a low-
+  bandwidth design guide; all three guides were re-opened and verified
+  live this cycle. Coverage matrix verified unchanged (568 pattern
+  rows, Full 579, Gap 65): the twelve Full items with no pattern row
+  are covered by layout or trend files, and the single pattern row in
+  neither column is the recommendation-feedback row, whose matrix name
+  carries its two-intent dismissal in parentheses. Three new
+  improvement actions added (608 Loyalty points expiry warning
+  extension, 609 Breadcrumb navigation extension, 610 Call forwarding
+  extension), the three thinnest pattern rows without an open action,
+  at 962, 969, and 975 characters against a median of 1514;
+  whitespace-tolerant dedup confirmed no existing action for any of
+  the three. 3 new source records (1821 total); the three pattern
+  guides behind the new actions were opened and verified live.
+  Research: no new component library clears the bar this cycle — the
+  December releases found are a single-framework kit's December menus
+  release, a page-builder kit's December Pro-gated release, a
+  research-infrastructure system's December release, and two single-
+  brand internal systems, all already judged or below the bar; trend
+  roundups repeat already-covered material (adaptive and agentic
+  interfaces, spatial design, expressive typography, accessibility
+  enforcement, micro-interactions, conversational navigation,
+  editorial density, motion as information, transparent assistant
+  behaviour, human handover, and information density as a deliberate
+  choice). Held items unchanged: Firefox 162 / Chrome 159 full stable
+  8 December 2026; Grounded UI and the Nigerian Design System launch 7
+  December 2026, with the launch confirmed and its components listed
+  (quality index, seven principles, standards portal, templates,
+  starter kits); WordPress 7.2 final 8 December 2026, with a dry run
+  on 7 December; Drupal 12 week of 7 December 2026, with Drupal 10 end
+  of life on 9 December; iOS 27.3 later in December; Chrome 160 stable
+  5 January 2027; Chrome 162 stable target 2 February 2027. This
+  publish also carries the staged work from the earlier cycles of the
+  day (actions 580-582 implemented and 605-607 added; actions 596-598
+  implemented and 602-604 added; daily-planning action 599 implemented
+  and actions 600-601 added), verified against the remote head before
+  pushing.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 608, 609, 610.
+
+- - Completed this review (deep editorial 2026-12-07, first cycle of
+  the day): three row extensions in `catalog/patterns.md` — Loyalty
+  points expiry warning, Breadcrumb navigation, and Call forwarding —
+  completing roadmap actions 608, 609, and 610. The loyalty points
+  expiry warning extension follows a loyalty push-notification guide,
+  the breadcrumb navigation extension follows a breadcrumb navigation
+  guide, and the call forwarding extension follows a call forwarding
+  rules guide; all three guides were re-opened and verified live this
+  cycle. Coverage matrix verified unchanged (568 pattern rows, Full
+  579, Gap 65): the twelve Full items with no pattern row are covered
+  by layout or trend files, and the single pattern row in neither
+  column is the recommendation-feedback row, whose matrix name carries
+  its two-intent dismissal in parentheses. Three new improvement
+  actions added (611 Conversation branching extension, 612 Image
+  gallery viewer extension, 613 Notification digest extension), the
+  three thinnest pattern rows without an open action, at 982, 984, and
+  987 characters against a median of 1514; whitespace-tolerant dedup
+  confirmed no existing action for any of the three. 3 new source
+  records (1824 total); the three pattern guides behind the new
+  actions were opened and verified live. Research: no new component
+  library clears the bar this cycle — the December releases found are
+  a single-framework kit's December menus release, a page-builder
+  kit's December Pro-gated release, a research-infrastructure system's
+  December release, and two single-brand internal systems, all already
+  judged or below the bar; trend roundups repeat already-covered
+  material (adaptive and agentic interfaces, spatial design,
+  expressive typography, accessibility enforcement,
+  micro-interactions, conversational navigation, editorial density,
+  motion as information, transparent assistant behaviour, human
+  handover, and information density as a deliberate choice). Held
+  items: a national design system launches 7 December 2026 with no
+  verified official portal address yet, and a single-vendor paid kit
+  launches the same day, below the bar; Firefox 162 / Chrome 159 full
+  stable 8 December 2026; WordPress 7.2 final 8 December 2026; Drupal
+  12 week of 7 December 2026, with Drupal 10 end of life on 9
+  December; iOS 27.3 later in December; Chrome 160 stable 5 January
+  2027; Chrome 162 stable target 2 February 2027. This publish also
+  carries the staged work from the earlier cycles of the day (actions
+  580-582 implemented and 605-607 added; actions 596-598 implemented
+  and 602-604 added; daily-planning action 599 implemented and actions
+  600-601 added), verified against the remote head before pushing.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 611, 612, 613.
+
+- Completed this review (daily planning 2026-12-07): six searches, all
+  assessed; three genuine gaps, no duplicates. First, a repair:
+  roadmap actions 608, 609, and 610 (Loyalty points expiry warning,
+  Breadcrumb navigation, and Call forwarding extensions) were
+  implemented by the 02:53Z deep cycle and their outcomes were already
+  recorded in the changelog, but their action entries were dropped
+  from the actions list by that cycle's apply step — the list jumped
+  from 607 to 611 while the staged rows were already extended. The
+  three entries are restored here verbatim from the fourth deep
+  cycle's apply script and marked implemented; no row text changes,
+  and the open-actions list is unaffected. Second, the top improvement
+  is small and self-contained — one table row — so it is implemented
+  in this run: the Conversation branching extension, completing action
+  611, following the conversation-mechanics guide opened and verified
+  live by the earlier deep cycle, with the pager keeping earlier
+  responses reachable, a visible tree or tab strip, the same settings
+  by default, a one-step undo after a worse regeneration, a plain
+  warning before an edit replaces later turns, branching as a power-
+  user gesture behind regenerate, and merging back or discarding
+  without ceremony. Third, three new improvement actions added (614
+  Saved-item collection extension, 615 Find-in-page extension, 616
+  Saved-filter view extension), the three thinnest pattern rows
+  without an open extension action, at 987, 988, and 1000 characters
+  against a median of 1528.5, ordered by coverage impact, each a
+  genuine gap with its source position stated: the saved-item action
+  rests on a favorites and saved-items guide, opened and verified
+  live, with a reversible save confirmation, collections organised
+  around how people plan to return, changed or unavailable items
+  explained rather than silently removed, and anonymous saves
+  preserved through sign-in; the find-in-page action on a find-in-
+  document guide, opened and verified live, with the current match
+  distinct from other matches, labelled match and page counts, result
+  lists naming where a match lives, and unsearchable content never
+  presented as a completed no-match search; the saved-filter view
+  action on a data tables and saved views guide, opened and verified
+  live, with the three layers of saved definition, personal changes
+  behind a modified marker, and the address carrying the view, private
+  by default with owner-controlled sharing, and export covering all
+  matching rows. 3 new source records (1827 total). Coverage matrix
+  unchanged (568 pattern rows; Full 579; Gap 65). Research: no new
+  component library clears the bar this cycle — the single-vendor kit
+  launching 7 December still shows a subscribe prompt with no purchase
+  option visible at 05:52 UTC, so the launch is not confirmed at this
+  hour; the national design system unveiling is scheduled today with
+  no confirmation yet; trend roundups repeat already-covered material
+  (adaptive and agentic interfaces, spatial design, expressive
+  typography, accessibility enforcement, micro-interactions,
+  conversational navigation, bento grids, dark mode, information
+  density as a deliberate choice, and motion as information). Held
+  items unchanged: Firefox 162 / Chrome 159 full stable 8 December
+  2026; Grounded UI and the Nigerian Design System launch 7 December
+  2026; WordPress 7.2 final 8 December 2026; Drupal 12 week of 7
+  December 2026, with Drupal 10 end of life on 9 December; iOS 27.3
+  later in December; Chrome 160 stable 5 January 2027; Chrome 162
+  stable target 2 February 2027. This publish also carries the staged
+  work from the earlier cycles of the day and the previous day
+  (actions 580-582 implemented and 605-607 added; actions 596-598
+  implemented and 602-604 added; daily-planning action 599 implemented
+  and actions 600-601 added; actions 608-610 implemented and 611-613
+  added), verified against the remote head before pushing.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 612, 613, 614,
+  615, 616.
+
+- Completed this review (deep editorial 2026-12-07, second cycle of
+  the day): three row extensions in `catalog/patterns.md` — Image
+  gallery viewer, Notification digest, and Saved-item collection —
+  completing roadmap actions 612, 613, and 614. The image gallery
+  viewer extension follows a lightbox design guide, the notification
+  digest extension follows a digest design guide, and the saved-item
+  collection extension follows a favorites and saved-items guide; all
+  three guides were re-opened and verified live this cycle. Coverage
+  matrix verified unchanged (568 pattern rows, Full 579, Gap 65): the
+  twelve Full items with no pattern row are covered by layout or trend
+  files, and the single pattern row in neither column is the
+  recommendation-feedback row, whose matrix name carries its two-
+  intent dismissal in parentheses. Three new improvement actions added
+  (617 Inline editing extension, 618 Tip selection extension, 619
+  Expandable table row extension), the three thinnest pattern rows
+  without an open action, at 1003, 1005, and 1010 characters against a
+  median of 1530; whitespace-tolerant dedup confirmed no existing
+  action for any of the three. 3 new source records (1830 total); the
+  three pattern guides behind the new actions were opened and verified
+  live. Research: no new component library clears the bar this cycle —
+  the December releases found are a desktop design studio launched 4
+  December, a motion-pattern gallery launched 7 December, a redesigned
+  content-platform interface from 1 December, a single-vendor screen-
+  prompt catalog from 3 December, an insurance-platform release, and a
+  workplace-product release, all single-vendor or out of scope; trend
+  roundups repeat already-covered material (adaptive and agentic
+  interfaces, spatial design, expressive typography, accessibility
+  enforcement, micro-interactions, conversational navigation,
+  editorial density, motion as information, transparent assistant
+  behaviour, human handover, and information density as a deliberate
+  choice). Held items: the national design system unveiled 7 December,
+  with its components listed (quality index, seven principles,
+  standards portal, templates, starter kits) and no verified official
+  portal address yet; the single-vendor kit launching 7 December still
+  shows a subscribe prompt with no purchase option visible; Firefox
+  162 / Chrome 159 full stable 8 December 2026, with early stable
+  since 2 December and declarative push and the end of the previous-
+  design opt-out in the new stable; WordPress 7.2 final 8 December
+  2026; Drupal 12 week of 7 December 2026, with Drupal 10 end of life
+  on 9 December; iOS 27.3 later in December; Chrome 160 stable 5
+  January 2027; Chrome 162 stable target 2 February 2027. This publish
+  also carries the staged work from the earlier cycles of the day and
+  the previous day (actions 580-582 implemented and 605-607 added;
+  actions 596-598 implemented and 602-604 added; daily-planning action
+  599 implemented and actions 600-601 added; actions 608-611
+  implemented and 612-616 added), verified against the remote head
+  before pushing.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 617,
+  618, 619.
+
+- Completed this review (deep editorial 2026-12-07, third cycle of the
+  day): three row extensions in `catalog/patterns.md` — Inline
+  editing, Tip selection, and Expandable table row — completing
+  roadmap actions 617, 618, and 619. The inline editing extension
+  follows an inline editing guide, the tip selection extension follows
+  a tipping settings guide, and the expandable table row extension
+  follows an expandable-row pattern guide; all three guides were re-
+  opened and verified live this cycle. Coverage matrix verified
+  unchanged (568 pattern rows, Full 579, Gap 65): the twelve Full
+  items with no pattern row are covered by layout or trend files, and
+  the single pattern row in neither column is the recommendation-
+  feedback row, whose matrix name carries its two-intent dismissal in
+  parentheses. Three new improvement actions added (620 Map comparison
+  extension, 621 Guided tour extension, 622 Comparison extension), the
+  three thinnest pattern rows without an open action, at 1012, 1026,
+  and 1028 characters against a median of 1540; whitespace-tolerant
+  dedup confirmed no existing action for any of the three. 3 new
+  source records (1834 total); the three pattern guides behind the new
+  actions were opened and verified live. Research: no new component
+  library clears the bar this cycle — a rules-checked component kit
+  released 4 December and a small design-system release from 6
+  December are single-vendor kits below the bar; a screen-prompt
+  catalog launch and a design-system census repeat already-covered
+  material. Held items: the national design system unveiled 7
+  December, with its components listed (quality index, seven
+  principles, standards portal, templates, starter kits) and no
+  verified official portal address yet; the single-vendor kit
+  launching 7 December still shows a subscribe prompt with no purchase
+  option visible; Firefox 162 / Chrome 159 full stable 8 December
+  2026, with early stable since 2 December; WordPress 7.2 final 8
+  December 2026; Drupal 12 week of 7 December 2026, with Drupal 10 end
+  of life on 9 December; Chrome 160 stable 5 January 2027; Chrome 162
+  stable target 2 February 2027. This publish also carries the staged
+  work from the earlier cycles of the day and the previous day
+  (actions 580-582 implemented and 605-607 added; actions 596-598
+  implemented and 602-604 added; daily-planning action 599 implemented
+  and actions 600-601 added; actions 608-611 implemented and 612-619
+  added), verified against the remote head before pushing.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 620,
+  621, 622.
+
+- Completed this review (deep editorial 2026-12-07, fourth cycle of
+  the day): three row extensions in `catalog/patterns.md` — Map
+  comparison, Guided tour, and Comparison — completing roadmap actions
+  620, 621, and 622. The map comparison extension follows a compare-
+  map guide, the guided tour extension follows a product-tour best-
+  practices guide, and the comparison extension follows a comparison-
+  table pattern guide; all three guides were re-opened and verified
+  live this cycle. One new pattern row added — Sign-to-text input —
+  following the platform announcement of the December feature drop,
+  opened and verified live: signing to the front camera enters text
+  into any field that accepts keyboard input, with the draft reviewed
+  and edited before sending. Coverage matrix updated (one new row to
+  Full; 569 pattern rows, Full 580, Gap 65): the twelve Full items
+  with no pattern row are covered by layout or trend files, and the
+  single pattern row in neither column is the recommendation-feedback
+  row, whose matrix name carries its two-intent dismissal in
+  parentheses. Three new improvement actions added (623 Rating and
+  review submission extension, 624 Date-range picker extension, 625
+  File preview extension), the three thinnest pattern rows without an
+  open action, at 1028, 1030, and 1034 characters against a median of
+  1545; whitespace-tolerant dedup confirmed no existing action for any
+  of the three. 4 new source records (1839 total); the three pattern
+  guides behind the new actions and the platform announcement behind
+  the new row were opened and verified live. Research: no new
+  component library clears the bar this cycle — the December releases
+  found are a single-framework kit, a paid-gated component batch, a
+  single-brand design-system release, and a single-organisation
+  internal system, all already judged or below the bar; trend roundups
+  repeat already-covered material. Held items: the national design
+  system unveiled 7 December, with its components listed (quality
+  index, seven principles, standards portal, templates, starter kits)
+  and no verified official portal address yet; Firefox 162 / Chrome
+  159 full stable 8 December 2026; WordPress 7.2 final 8 December
+  2026; Drupal 12 due 9 December 2026; Chrome 160 stable 5 January
+  2027. This publish also carries the staged work from the earlier
+  cycles of the day and the previous day (actions 580-582 implemented
+  and 605-607 added; actions 596-598 implemented and 602-604 added;
+  daily-planning action 599 implemented and actions 600-601 added;
+  actions 608-619 implemented; Grounded UI and OpenBridge library
+  rows), verified against the remote head before pushing.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 623,
+  624, 625.
 
 ## Pre-publish checklist
 
