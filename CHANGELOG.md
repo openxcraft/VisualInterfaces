@@ -7,6 +7,29 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Phone voice menu, Long-document navigation, and
+  Recently viewed — completing roadmap actions 632, 633, and 634.
+  Three new improvement actions added — 635 Search history extension,
+  636 Onboarding extension, and 637 Sensitive-action re-confirmation
+  extension — the three thinnest pattern rows without an open action.
+  3 new source records (1854 total); the three pattern guides behind
+  the new actions were opened and verified live. Research: no new
+  substantive finding from the design-system scan; held items
+  (WordPress 7.2 final due 15:00 UTC today; Drupal 12 due this week,
+  Drupal 10 end of life 9 December).
+
+- Row extensions: Store pickup, Annotation and comment thread, and
+  Account merge — completing roadmap actions 626, 627, and 628. Three
+  new improvement actions added — 632 Phone voice menu extension, 633
+  Long-document navigation extension, and 634 Recently viewed
+  extension — the three thinnest pattern rows without an open action.
+  3 new source records (1851 total); the three pattern guides behind
+  the new actions were opened and verified live. Research: no new
+  substantive finding from the design-system scan; held items
+  (WordPress 7.2 final due 15:00 UTC today; Drupal 12 due 9 December).
+  This publish also carries the staged one-character CHANGELOG fix
+  from the light cycle (doubled bullet on the standards-outlook line).
+
 - Row extension: Bulk action — completing roadmap action 629, added
   and implemented in this run. Two further improvement actions added —
   630 Bill explanation extension and 631 Colour picker extension; the
@@ -22,7 +45,7 @@ version, with Added, Changed, and Fixed sections where they apply.
   items (WordPress 7.2 final due 15:00 UTC today; Drupal 12 due 9
   December).
 
-- - Standards outlook: cross-document view transitions now complete
+- Standards outlook: cross-document view transitions now complete
   across the major engines — Firefox 162, released 8 December 2026,
   enables them by default with the `@view-transition` at-rule, after
   Chrome 126 and Safari 18.2; the same release adds Declarative Web

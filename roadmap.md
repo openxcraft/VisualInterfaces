@@ -6733,7 +6733,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    the staged scan, the check-in by code, QR, or PIN with a curbside
    option, the identity check at handoff, and the hold expiry that
    cancels and restocks, recorded as a new source record. Done when
-   the extended row passes all quality gates.
+   the extended row passes all quality gates. (Implemented this run.)
 
 627. Extend the Annotation and comment thread row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -6764,7 +6764,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    modes, the create, reply, resolve, reopen, edit, and delete
    lifecycle, the overlapping-range handling, and the lazy loading of
    thread data, recorded as a new source record. Done when the
-   extended row passes all quality gates.
+   extended row passes all quality gates. (Implemented this run.)
 
 628. Extend the Account merge row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: name the operation plainly as
@@ -6806,6 +6806,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    migration with money last, the rollback to snapshot, and the
    cooling-off period with an audit record, recorded as a new source
    record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 629. Extend the Bulk action row in `catalog/patterns.md` with the full
    pattern depth the row now lacks: define the selection set in one
@@ -6923,6 +6924,196 @@ Done when the row passes all quality gates. (Implemented this run.)
    suggestion, the status-colour rule, the roving-focus keyboard
    pattern, and the feature-detected eyedropper, recorded as a new
    source record. Done when the extended row passes all quality gates.
+
+632. Extend the Phone voice menu row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: build the menu from the
+   reasons people actually call, in their own words, with the most
+   chosen reasons first and the rare ones behind a general option or
+   straight to a person, never from an internal team list. Keep three
+   to five options per level and no more than two levels, with keys in
+   sequence and no gaps, and keep the same key meaning the same thing
+   in every menu. Write every prompt for the ear — short sentences,
+   everyday words, one idea per sentence — stating the reason before
+   the key, and keep the greeting to a name and one sentence before
+   the options, with no promotions or notices ahead of them. Always
+   keep a clear option for speaking to a person, named in the first
+   option, and never hide it to push callers towards self-service. Let
+   the caller interrupt a long prompt with a key press, allow a few
+   seconds of silence before deciding no choice was made, and accept a
+   spoken answer as well as a key press where both are offered. On a
+   wrong key, repeat the options briefly rather than only saying the
+   choice was invalid, allow one or two retries, and send callers who
+   press nothing to a person or a general queue rather than ending the
+   call. Behave differently when closed: state the hours plainly and
+   offer a real alternative, such as leaving a number for a callback,
+   and cover holidays and closures the same way. After the key press,
+   confirm the choice briefly before the transfer and never greet the
+   caller a second time in the queue, and for a long wait offer a
+   callback rather than leaving the caller in silence. Test the menu
+   by calling it — every key, every error, out of hours — and have
+   someone who does not know the business reach three teams, then
+   review after a few weeks using misroutes, abandonment, and repeat
+   calls — distinct from the live call controls row, which covers
+   controls during a call, and from the automated-to-human support
+   handoff row, which covers the transfer itself rather than the menu
+   that leads to it. Sources so far are an interactive voice response
+   menu design guide, with the menu built from call reasons, three to
+   five options per level and two levels at most, reason-before-key
+   wording, the always-available person option, barge-in, retry and
+   no-input handling, out-of-hours behaviour, and testing by calling
+   every path, recorded as a new source record. Done when the extended
+   row passes all quality gates. (Implemented this run.)
+
+633. Extend the Long-document navigation row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: show a contents list
+   only where the document earns it — three or more sections and long
+   enough that scrolling to find a section is inconvenient — and leave
+   it off a short page where it adds clutter without value. Place the
+   list after the introduction and before the first section, never
+   buried mid-page or at the bottom. Build the list from the headings
+   themselves, mirroring the exact heading text, and limit it to top-
+   level sections so it stays scannable, wrapped as a list inside a
+   labelled navigation landmark. Mark the current section as the
+   reader scrolls, with the topmost visible heading as the single
+   primary reading position announced to assistive technology, while
+   keeping every link operable including the current one. On wide
+   screens keep the outline visible alongside the article as a
+   persistent rail; on narrow screens collapse it to a single control
+   that opens as an overlay without pushing the article down,
+   dismissed by tapping outside or pressing Escape, and returning to
+   its in-flow form at the top of the page. Jump links move keyboard
+   focus to the section heading, never only the view, and smooth
+   scrolling gives way to an instant jump where reduced motion is
+   preferred. Pair the contents list with a return path: a back-to-top
+   link at the end of each section that returns to the contents list,
+   not only one link at the bottom of the page — distinct from the
+   sticky section headers row, which keeps a section heading visible
+   while scrolling within it, and from the reading progress indicator
+   row, which shows how far through the document the reader is rather
+   than where to go next. Sources so far are a table-of-contents
+   component guide, with the three-section threshold, the inline and
+   persistent-rail variants, the current-section marker with a single
+   primary position, the narrow-viewport collapsed control, focus-
+   moving jump links, and the back-to-top link after each section,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates. (Implemented this run.)
+
+634. Extend the Recently viewed row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: list only items the person
+   actually opened, newest first, with enough identity to recognise
+   each one — name, type, thumbnail or icon, status, and last-viewed
+   time in plain words — so the list reads as a history, never as
+   recommendations. Show four to six items at first on small screens,
+   in a swipeable rail rather than a long scroll, with more available
+   on demand, since a long list creates decision friction instead of
+   helping the person resume. Group by the person's own context where
+   it helps — by category or occasion — and use plain-words labels
+   such as 'Last looked at' rather than internal codes or taxonomy
+   names. Keep saved items separate: a removed entry stays removed, a
+   pinned favourite stays pinned, and clearing history never clears
+   saved items. State the scope plainly — what kinds of items are
+   remembered, on this device only or across devices, and for how long
+   — and hide the section entirely before any qualifying item has been
+   viewed rather than showing an empty list. Record views only where
+   the person has agreed to personalisation, offer an opt-out that
+   stops recording, and never surface another person's history on a
+   shared account or device — distinct from the saved-item collection
+   row, which holds items the person deliberately saved, and from the
+   search history row, which records past searches rather than past
+   visits. Sources so far are a recently-viewed-on-mobile guide, with
+   the four-to-six-item limit, the swipeable rail, grouping by the
+   person's context, separation from saved items, the stated scope and
+   retention, and the privacy and consent handling, recorded as a new
+   source record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
+
+635. Extend the Search history row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: treat it as a management
+   surface, not a short recents list — each entry shows the query, the
+   source or product it came from, the account, device or workspace
+   scope, and the time it was run, so the person can judge sensitivity
+   at a glance. Offer filters by source, date range, and scope, and
+   keep deletion separate at every level: deleting one entry removes
+   only that query event and leaves saved searches, saved filters,
+   viewed items, and recommendations intact; deleting a range states
+   the period, the sources, and the approximate number of entries
+   before confirmation; clearing all names the data and the range it
+   covers. Keep pausing future capture separate from deleting what is
+   already stored — pausing stops new entries and says plainly that
+   old entries remain until deleted, and resuming capture never
+   restores deleted entries. Respect managed-account, retention, sync,
+   private-browsing, and shared-device constraints before promising
+   deletion, and never show another person's queries on a shared
+   account or device — distinct from the recently viewed row, which
+   lists opened items rather than queries, and from the saved-filter
+   view row, which keeps a named filter combination rather than past
+   queries. Sources so far are a search-history pattern guide, with
+   the management-surface framing, per-entry source and scope
+   metadata, source and date filters, delete-one, delete-range and
+   clear-all with stated consequences, pause and resume handling, and
+   managed-account and shared-device constraints, recorded as a new
+   source record. Done when the extended row passes all quality gates.
+
+636. Extend the Onboarding row in `catalog/patterns.md` with the full
+   pattern depth the row now lacks: teach only what the first core
+   task needs up front, and tie every later lesson to a trigger the
+   product can name — a first visit to a screen, a finished milestone,
+   an empty state — cutting any lesson that cannot be attached to one.
+   Spread lessons across sessions in pieces of one to three steps
+   each, one guidance element on screen at a time, with a dismissed
+   tip never returning in the same session, and queue new-feature
+   lessons rather than firing several at once. Use empty states as the
+   teaching surface where the content has not appeared yet: one
+   sentence and one action, nothing more. Build checklists of three to
+   five items with the first item trivial, mixing easy and medium
+   tasks, showing progress and locking later steps until earlier ones
+   are done, and introduce shortcuts and hidden features only after
+   the core path is familiar, when the person repeats a manual action
+   or reaches a set number of sessions. Decide what skipping means: a
+   skipped lesson does not fire again by itself, but stays findable in
+   a checklist or a help menu — distinct from the guided tour row,
+   which shows a fixed sequence on arrival, and from the setup
+   checklist row, which lists setup tasks without the trigger-tied
+   lessons around them. Sources so far are a progressive onboarding
+   guide, with the teach-only-the-first-task rule, the named-trigger
+   test for every lesson, the one-guidance-element limit, empty states
+   as teaching, three-to-five-item checklists, and the skip-and-find-
+   later rule, recorded as a new source record. Done when the extended
+   row passes all quality gates.
+
+637. Extend the Sensitive-action re-confirmation row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: decide first whether to confirm at all — where the action is
+   reversible in the session, perform it and offer undo instead of a
+   dialog, since a dialog on every routine action teaches people to
+   dismiss them without reading. Match friction to consequence in
+   tiers: a plain restatement for a reversible change, a stated-
+   consequence confirmation for a shared or running change, and a
+   typed confirmation reserved for unrecoverable or externally visible
+   actions, its rarity being what keeps it effective. Name the
+   specific object in the title, never a bare question about
+   confidence, state the consequence in outcomes rather than
+   mechanics, and let the confirm control restate the action — never a
+   bare yes or confirm — with cancel first and the destructive action
+   visually lighter, so a reflex click lands on the safe outcome. Put
+   initial focus on cancel, let Escape or an overlay tap close without
+   acting, and never stack a second confirmation on a confirmation.
+   Where the action affects objects the person did not directly
+   select, name what else is deleted with it or orphaned by it, and
+   state which of the two happens for each dependent; where a safer
+   alternative exists, offer it as the primary action and demote the
+   destructive one. On failure keep the dialog open with the error
+   inside it, never closing on failure, and re-check the object before
+   confirming where it may have changed — distinct from the undo send
+   row, which reverses a sent message without asking first, and from
+   the modal dialog row, which covers the container rather than the
+   decision to confirm. Sources so far are a destructive-confirmation
+   pattern guide, with the undo-or-confirm decision, the three tiers
+   of friction, the named-object title and outcome-stated body, the
+   restating confirm control with cancel first, focus on cancel, no
+   stacked confirmations, cascade naming, and the failure-keeps-
+   dialog-open rule, recorded as a new source record. Done when the
+   extended row passes all quality gates.
 
 ## Review notes
 
@@ -10272,6 +10463,83 @@ Done when the row passes all quality gates. (Implemented this run.)
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 626,
   627, 628, 630, 631.
 
+- Completed this review (deep editorial 2026-12-08, second cycle of
+  the day): three row extensions in `catalog/patterns.md` — Store
+  pickup, Annotation and comment thread, and Account merge —
+  completing roadmap actions 626, 627, and 628. The extensions follow
+  the three pattern guides recorded with the actions when they were
+  written: a buy-online-pick-up-in-store workflow guide, an inline
+  comment thread guide, and an account merging guide. Three new
+  improvement actions added (632 Phone voice menu extension, 633 Long-
+  document navigation extension, 634 Recently viewed extension), the
+  three thinnest pattern rows without an open action, at 1058, 1065,
+  and 1081 characters against a median of 1557; whitespace-tolerant
+  dedup confirmed no existing action for any of the three. 3 new
+  source records (1851 total); the three pattern guides behind the new
+  actions — an interactive voice response menu design guide, a table-
+  of-contents component guide, and a recently-viewed-on-mobile guide —
+  were opened and verified live this cycle. Research: the design-
+  system scan surfaced only items already judged below the bar — a
+  single-vendor agent-tooling kit, a fan-project component set, a
+  digital-signage platform, and a maintenance-only changelog — so no
+  new library row; booking-flow gaps already carry open actions (MOT
+  test booking 527, campsite pitch booking 523, swimming lesson
+  booking 524). Held items: WordPress 7.2 final due 15:00 UTC today;
+  Drupal 12 due 9 December 2026; Chrome 160 stable 5 January 2027.
+  This publish also carries the staged one-character CHANGELOG fix
+  from the light cycle (doubled bullet on the standards-outlook line).
+  Also repaired three doubled action numbers (288, 308, 425) in the post-checklist action block, left over from an earlier numbering fault.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 632, 633, 634.
+
+- Completed this review (deep editorial 2026-12-08, third cycle of the
+  day): three row extensions in `catalog/patterns.md` — Phone voice
+  menu, Long-document navigation, and Recently viewed — completing
+  roadmap actions 632, 633, and 634. The extensions follow the three
+  pattern guides recorded with the actions when they were written: an
+  interactive voice response menu design guide, a table-of-contents
+  component guide, and a recently-viewed-on-mobile guide. Three new
+  improvement actions added (635 Search history extension, 636
+  Onboarding extension, 637 Sensitive-action re-confirmation
+  extension), the three thinnest pattern rows without an open action,
+  at 1083, 1088, and 1089 characters against a median of 1563;
+  whitespace-tolerant dedup confirmed no existing action for any of
+  the three. 3 new source records (1854 total); the three pattern
+  guides behind the new actions — a search-history pattern guide, a
+  progressive onboarding guide, and a destructive-confirmation pattern
+  guide — were opened and verified live this cycle. Research: the
+  design-system scan surfaced only items already judged below the bar
+  or incremental — a single-vendor agent-tooling kit, a fan-project
+  component set, a maintenance-only changelog, a Pro-gated component
+  batch, and a major release of a public-sector system whose headline
+  change is a header component improvement — so no new library row;
+  booking-flow gaps already carry open actions (MOT test booking 527,
+  campsite pitch booking 523, swimming lesson booking 524). Held
+  items: WordPress 7.2 final due 15:00 UTC today (release party 15:00
+  UTC, announcement during the 16:00 UTC livestream); Drupal 12 due
+  this week, Drupal 10 end of life 9 December 2026; Chrome 160 stable
+  5 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 635, 636, 637.
+
 ## Pre-publish checklist
 
 The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below are specific to this file.
@@ -11165,7 +11433,7 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    standards source is still needed before the row is written.
    Done when the row passes all quality gates. Re-checked this run (deep editorial 2026-11-17): the transport department's consultation outcome now covers learner-only booking with a limit of two changes and one area move — recorded as a new source record; the licence check before dates, centre choice with distance and earliest date, waiting list, and confirmation contents still have no platform or standards source, so the row stays open. Re-checked this run (deep editorial 2026-11-20): the national booking platform trial of July 2026 tested payments, bookings, and scheduling with real learners, and the 12 November 2026 booking-rules update confirms learner-only booking with at most two changes and one area move — both state booking policy and trial process, with no interface rules published, so the row stays open. Re-checked this run (deep editorial 2026-11-21): the government booking-rules guidance page now states the change-counting rules in full and the ten-full-working-day refund cutoff, recorded as a new source record; the licence check before dates, centre choice with distance and earliest date, waiting list, and confirmation contents still have no platform or standards source, so the row stays open. Re-checked this run (deep editorial 2026-11-21): the transport department bulletin announcing the new rules now in effect adds that booking through a third party is against the law and that online access can be restricted where licence details are misused, recorded as a new source record; the licence check before dates, centre choice with distance and earliest date, waiting list, and confirmation contents still have no platform or standards source, so the row stays open. (Implemented: the row is in `catalog/patterns.md`; reconciled this review — the original action number was never marked when the row was added.)
 
-288. 288. Add a home broadband installation and router setup pattern
+288. Add a home broadband installation and router setup pattern
    row to `catalog/patterns.md`: get a home internet connection
    working — an engineer appointment with a stated time window and an
    adult present at the visit, router placement advice with a signal
@@ -11538,7 +11806,7 @@ The canonical publishing checklist lives in `CONTRIBUTING.md`; the checks below 
    registration is still needed before the row is written. Done
    when the row passes all quality gates.
 
-308. 308. Add a vehicle registration renewal and car tax payment
+308. Add a vehicle registration renewal and car tax payment
    pattern row to `catalog/patterns.md`: renew a vehicle registration
    and pay the tax online — renewal by registration number with the
    vehicle and its class looked up, the fee stated by vehicle class
@@ -13512,7 +13780,7 @@ row passes all quality gates. (Implemented this run.)
    standards source is still needed before the row is written. Done
    when the row passes all quality gates.
 
-425. 425. Add a book-on-behalf pattern row to `catalog/patterns.md`:
+425. Add a book-on-behalf pattern row to `catalog/patterns.md`:
    choose who the booking is for first — a household member, a child,
    a pet, or an extra driver — with each person's details and notes
    carried into the booking, one checkout covering every person

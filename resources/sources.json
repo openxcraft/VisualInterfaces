@@ -14785,6 +14785,54 @@
    "type": "article",
    "accessed": "2026-12-08",
    "notes": "A Chrome 159 release note, opened and verified live: AccentColor and AccentColorText now follow the page's own accent-color declaration instead of only the operating system's default, aligning with the CSS Color Module Level 4 pairing; the fix is a Chromium-only guarantee until other engines confirm matching behaviour; feature-detect by comparing the computed AccentColor value against the accent-color set, and fall back to a custom property where they diverge."
+  },
+  {
+   "title": "IVR Menu Design Best Practices: A Practical Guide",
+   "url": "https://robottino.ai/en/guides/ivr-menu-design-best-practices/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-08",
+   "notes": "An interactive voice response menu design guide, opened and verified live: the menu built from the reasons people call, three to five options per level and two levels at most, reason-before-key wording, the always-available option to speak to a person, barge-in, retry and no-input handling, out-of-hours behaviour with a callback alternative, and testing by calling every path."
+  },
+  {
+   "title": "Table of Contents Component Guide",
+   "url": "https://projects.jflamb.app/fdic-design-system/components/table-of-contents",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-08",
+   "notes": "A table-of-contents component guide, opened and verified live: the three-section threshold for showing a contents list, the inline and persistent-rail variants, the current-section marker with a single primary position, the narrow-viewport collapsed control that opens as an overlay, focus-moving jump links, and the back-to-top link after each section."
+  },
+  {
+   "title": "What Is the Best Way to Show 'Recently Viewed' on Mobile?",
+   "url": "https://technivorz.com/what-is-the-best-way-to-show-recently-viewed-on-mobile/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-08",
+   "notes": "A recently-viewed-on-mobile guide, opened and verified live: the four-to-six-item limit on small screens, the swipeable rail, grouping by the person's context with plain-words labels, separation from saved items, the stated scope and retention, and the privacy and consent handling for recorded views."
+  },
+  {
+   "title": "Search history UX Pattern",
+   "url": "http://uxpatternsguide.com/patterns/search-history/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-08",
+   "notes": "A search-history pattern guide, opened and verified live: the management-surface framing, per-entry query, source and scope metadata, source and date filters, delete-one, delete-range and clear-all with stated consequences, pause and resume handling that keeps old entries until deleted, and managed-account, retention, sync and shared-device constraints."
+  },
+  {
+   "title": "What Is Progressive Onboarding? (+Examples)",
+   "url": "https://useronboarding.academy/post/progressive-onboarding",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-08",
+   "notes": "A progressive onboarding guide, opened and verified live: the teach-only-the-first-core-task rule, the named-trigger test for every later lesson, lessons in pieces of one to three steps, one guidance element on screen at a time, empty states as the teaching surface, three-to-five-item checklists, and the skip-and-find-later rule."
+  },
+  {
+   "title": "Destructive confirmation",
+   "url": "https://docs.invoca.com/invoca-design-system/patterns/destructive-confirmation",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-08",
+   "notes": "A destructive-confirmation pattern guide, opened and verified live: the undo-or-confirm decision, three tiers of friction matched to consequence, the named-object title and outcome-stated body, the restating confirm control with cancel first, initial focus on cancel, no stacked confirmations, cascade naming for deleted or orphaned dependents, and the failure-keeps-dialog-open rule."
   }
  ]
 }
