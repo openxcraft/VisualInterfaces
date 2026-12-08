@@ -10501,19 +10501,19 @@ Done when the row passes all quality gates. (Implemented this run.)
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
   631, 632, 633, 634.
 
-- Completed this review (deep editorial 2026-12-08, third cycle of the
-  day): three row extensions in `catalog/patterns.md` — Phone voice
-  menu, Long-document navigation, and Recently viewed — completing
-  roadmap actions 632, 633, and 634. The extensions follow the three
-  pattern guides recorded with the actions when they were written: an
-  interactive voice response menu design guide, a table-of-contents
-  component guide, and a recently-viewed-on-mobile guide. Three new
-  improvement actions added (635 Search history extension, 636
-  Onboarding extension, 637 Sensitive-action re-confirmation
+- Completed this review (deep editorial 2026-12-08, third cycle of
+  the day): three row extensions in `catalog/patterns.md` — Phone
+  voice menu, Long-document navigation, and Recently viewed —
+  completing roadmap actions 632, 633, and 634. The extensions follow
+  the three pattern guides recorded with the actions when they were
+  written: an interactive voice response menu design guide, a table-
+  of-contents component guide, and a recently-viewed-on-mobile guide.
+  Three new improvement actions added (635 Search history extension,
+  636 Onboarding extension, 637 Sensitive-action re-confirmation
   extension), the three thinnest pattern rows without an open action,
   at 1083, 1088, and 1089 characters against a median of 1563;
   whitespace-tolerant dedup confirmed no existing action for any of
-  the three. 3 new source records (1854 total); the three pattern
+  the three. 4 new source records (1855 total); the three pattern
   guides behind the new actions — a search-history pattern guide, a
   progressive onboarding guide, and a destructive-confirmation pattern
   guide — were opened and verified live this cycle. Research: the
@@ -10523,11 +10523,14 @@ Done when the row passes all quality gates. (Implemented this run.)
   batch, and a major release of a public-sector system whose headline
   change is a header component improvement — so no new library row;
   booking-flow gaps already carry open actions (MOT test booking 527,
-  campsite pitch booking 523, swimming lesson booking 524). Held
-  items: WordPress 7.2 final due 15:00 UTC today (release party 15:00
-  UTC, announcement during the 16:00 UTC livestream); Drupal 12 due
-  this week, Drupal 10 end of life 9 December 2026; Chrome 160 stable
-  5 January 2027.
+  campsite pitch booking 523, swimming lesson booking 524). Research
+  update during this run: WordPress 7.2 released 8 December 2026 — the
+  final release, announced during the release livestream after the
+  15:00 UTC party — with a new default theme, emoji reactions on
+  editor Notes, refreshed admin icons, a random-post endpoint, and PHP
+  8.6 support; the official announcement was opened and verified live.
+  Held items: Drupal 12 due this week, Drupal 10 end of life 9
+  December 2026; Chrome 160 stable 5 January 2027.
   Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
   305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
   343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,

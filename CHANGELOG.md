@@ -12,11 +12,13 @@ version, with Added, Changed, and Fixed sections where they apply.
   Three new improvement actions added — 635 Search history extension,
   636 Onboarding extension, and 637 Sensitive-action re-confirmation
   extension — the three thinnest pattern rows without an open action.
-  3 new source records (1854 total); the three pattern guides behind
-  the new actions were opened and verified live. Research: no new
-  substantive finding from the design-system scan; held items
-  (WordPress 7.2 final due 15:00 UTC today; Drupal 12 due this week,
-  Drupal 10 end of life 9 December).
+  4 new source records (1855 total); the three pattern guides behind
+  the new actions were opened and verified live. Research: WordPress
+  7.2 released 8 December 2026 — new default theme, emoji reactions on
+  editor Notes, refreshed admin icons, a random-post endpoint, and PHP
+  8.6 support; the design-system scan surfaced no other substantive
+  finding. Held items (Drupal 12 due this week, Drupal 10 end of life
+  9 December).
 
 - Row extensions: Store pickup, Annotation and comment thread, and
   Account merge — completing roadmap actions 626, 627, and 628. Three

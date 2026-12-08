@@ -14833,6 +14833,14 @@
    "type": "guide",
    "accessed": "2026-12-08",
    "notes": "A destructive-confirmation pattern guide, opened and verified live: the undo-or-confirm decision, three tiers of friction matched to consequence, the named-object title and outcome-stated body, the restating confirm control with cancel first, initial focus on cancel, no stacked confirmations, cascade naming for deleted or orphaned dependents, and the failure-keeps-dialog-open rule."
+  },
+  {
+   "title": "WordPress 7.2 Vince",
+   "url": "https://wordpress.org/news/2026/12/vince/",
+   "category": "platform",
+   "type": "release-notes",
+   "accessed": "2026-12-08",
+   "notes": "The official release announcement, opened and verified live: the new default theme, emoji reactions on editor Notes with interface refinements, a refreshed admin icon set, a random-post endpoint, form styling in the global styles, and PHP 8.6 support, with accessibility work on keyboard focus, admin toolbar navigation, and reduced-motion handling in the new theme."
   }
  ]
 }
