@@ -6807,6 +6807,123 @@ Done when the row passes all quality gates. (Implemented this run.)
    cooling-off period with an audit record, recorded as a new source
    record. Done when the extended row passes all quality gates.
 
+629. Extend the Bulk action row in `catalog/patterns.md` with the full
+   pattern depth the row now lacks: define the selection set in one
+   sentence beside the control — this page only, all matching items,
+   or a manual multi-page selection with a persistent count and a
+   view-selected entry — and never let Select all mean one thing in
+   the control and another in the person's head; when filters change,
+   clear the selection or warn that selected items may no longer
+   match, and snapshot the selection by primary key rather than row
+   position. Write the confirmation as a sentence the person can
+   verify, naming the count and type, the action, the scope, and
+   whether it can be undone and for how long, and name items that
+   cannot run before confirming, with the reason. Tier the
+   confirmation by danger, with typed confirmation for irreversible
+   actions, and keep the safest choice the default focus. During
+   execution show progress as Processed X of Y items and support
+   background running with a completion notice beyond ten seconds;
+   count succeeded, failed, and skipped separately, naming each failed
+   item with its cause and a retry path, and keep failed items
+   selected for that retry. Treat the three no-change cases
+   differently — an empty selection blocked before execution, an all-
+   skipped run presenting the skip reasons, a no-op stating that every
+   item is already in the target state. Offer whole-batch undo by
+   default with individual retries on failed items, keep deletions
+   recoverable for a stated soft-delete period, and keep a reviewable
+   record of who acted, when, the filter conditions, and the three
+   result counts — distinct from the bulk selection row, which covers
+   choosing items rather than acting on them, and from the
+   confirmation row, which covers confirming one action rather than a
+   batch. Sources so far are a bulk actions guide, with the three
+   selection shapes, the filter-change rule, the snapshot by primary
+   key, the four-part confirmation sentence, the tiered confirmations
+   with typed confirmation for irreversible actions, the progress
+   copy, the succeeded, failed, and skipped counts with locatable
+   failures, the three no-change cases, the whole-batch undo with a
+   stated soft-delete period, and the audit record carrying the
+   selection-set definition, recorded as a new source record. Done
+   when the extended row passes all quality gates. (Implemented this
+   run.)
+
+630. Extend the Bill explanation row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: make every usage line
+   verifiable without help — meter name, billable quantity after
+   exclusions, the rating rule that applied, and the calculation, with
+   a drill-down link to the same meter and period on the dashboard —
+   and give each line a stable identifier that appears on both the
+   bill and the dashboard, so a screenshot matches a record in one
+   step. State any allowance on the line itself rather than burying it
+   in a plan description, and keep one line per meter per period with
+   a short calculation string rather than twenty sub-lines. Bill on
+   the event's effective timestamp and keep an acceptance window of
+   roughly 24 to 72 hours past period end before closing, publishing
+   the window so a customer knows why end-of-month figures shift
+   slightly before finalisation; carry late usage into the next period
+   as a labelled prior-period line or issue a small adjustment memo,
+   never silently rewriting a closed bill. Give every credit a story
+   on the line — which bill or meter it applies to, which rule it came
+   from, and who authorised it — with an identifier, a period
+   reference, and a reason code, and name any duplicates removed with
+   their event identifiers. Alert on spend pace and projected end-of-
+   period cost at 50% and 80% of allowance and when overage becomes
+   likely, through both the dashboard and email with a link to the
+   same filtered view the bill will use, and pair each alert with a
+   self-serve control for the customer's own soft limit. Build the
+   dashboard so its filters map one-to-one to bill lines, its open
+   period is labelled provisional with its cutoff date visible, and
+   its last billed period is immutable and labelled finalised, with
+   totals carrying the same exclusions as the bill — distinct from the
+   billing overview row, which summarises recurring charges across a
+   period, and from the transaction dispute row, which disputes a
+   charge already paid. Sources so far are a usage-based bill
+   explanation guide, with the four visible facts and drill-down link
+   on each line, the stable line identifier, the allowance stated on
+   the line, the effective-timestamp billing with a published
+   acceptance window, the labelled prior-period line for late usage,
+   the credit with source, identifier, and reason code, the threshold
+   ladder with projected cost, and the dashboard that reconciles line
+   by line, recorded as a new source record. Done when the extended
+   row passes all quality gates.
+
+631. Extend the Colour picker row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: lead with named swatches at
+   24 by 24 pixels with a 6-pixel gap, marking selection with a ring
+   plus a check so the state never depends on colour alone, and give
+   pale swatches a 1-pixel edge so a white swatch on a white panel
+   stays visible. Keep the spectrum secondary at 80 pixels tall as the
+   escape hatch for a colour outside the set, never the primary
+   interface, and always include a monospace hex field in uppercase as
+   the exact, shareable value, kept in sync both ways, with an invalid
+   entry keeping the previous choice and naming the problem in text.
+   Show a contrast readout against the surface the colour will
+   actually sit on, stating a pass-or-fail verdict with the ratio
+   rather than a bare number, and where the colour carries text warn
+   or block a choice below the readable threshold and offer the
+   nearest passing alternative. Suggest an accessible neighbour when a
+   chosen colour fails contrast, and preview the colour where it will
+   actually be used rather than only as a swatch. Never let users pick
+   status colours, since that breaks the meaning of failure and
+   warning across every surface, and offer an alpha control only where
+   transparency is genuinely used. Make the swatch grid one tab stop
+   with roving focus and arrow-key movement that wraps across rows,
+   give the spectrum arrow-key stepping as the non-dragging
+   alternative, and announce each swatch as name, value, and position,
+   with the contrast verdict announced when it changes. Show recently
+   used colours below the swatches, keep one canonical format in state
+   however the value was entered, and feature-detect the eyedropper
+   rather than showing a dead control where the capability does not
+   exist — distinct from the theme selection row, which chooses a
+   whole scheme rather than one colour, and from the product variant
+   selection row, which chooses among fixed product options rather
+   than an open colour value. Sources so far are a colour picker
+   guide, with the named swatch grid, the ring-plus-check selection,
+   the pale-swatch edge, the secondary spectrum, the monospace hex
+   field, the contrast readout with verdict, the accessible-neighbour
+   suggestion, the status-colour rule, the roving-focus keyboard
+   pattern, and the feature-detected eyedropper, recorded as a new
+   source record. Done when the extended row passes all quality gates.
+
 ## Review notes
 
 - Completed this review (deep editorial 2026-11-18): three new
@@ -10124,6 +10241,36 @@ Done when the row passes all quality gates. (Implemented this run.)
   497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 626,
   627, 628.
+
+- Completed this review (daily planning 2026-12-08): three new
+  improvement actions added (629 Bulk action extension, 630 Bill
+  explanation extension, 631 Colour picker extension), the three
+  thinnest pattern rows without an open action, at 1049, 1050, and
+  1052 characters against a median of 1556; whitespace-tolerant dedup
+  confirmed no existing action for any of the three. Action 629
+  implemented in the same run — the Bulk action row extension is one
+  file section — with the full depth from the bulk actions guide. 4
+  new source records (1848 total); the three pattern guides behind the
+  new actions and the Chrome 159 AccentColor article were opened and
+  verified live this cycle. Research: Firefox 162 released 8 December
+  2026, confirming the staged standards outlook entry; Chrome 159 full
+  stable confirmed 8 December 2026 (159.0.8154.59), and its
+  AccentColor alignment is now noted in the standards outlook; held
+  items (WordPress 7.2 final due 15:00 UTC today; Drupal 12 due 9
+  December). This publish also carries the staged Firefox 162
+  standards outlook entry and source record from the deep cycle, with
+  its held-items line corrected for the Chrome 159 confirmation.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 626,
+  627, 628, 630, 631.
 
 ## Pre-publish checklist
 

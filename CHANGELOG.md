@@ -7,6 +7,31 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extension: Bulk action — completing roadmap action 629, added
+  and implemented in this run. Two further improvement actions added —
+  630 Bill explanation extension and 631 Colour picker extension; the
+  three are the thinnest pattern rows without an open action.
+  Standards outlook: Chrome 159 (8 December 2026) makes AccentColor
+  and AccentColorText follow the page's accent-color declaration, a
+  single-engine addition until other engines confirm matching
+  behaviour. 4 new source records (1848 total); the three pattern
+  guides behind the new actions and the Chrome 159 AccentColor article
+  were opened and verified live. Research: Firefox 162 released 8
+  December 2026, confirming the staged standards outlook entry; Chrome
+  159 full stable confirmed 8 December 2026 (159.0.8154.59); held
+  items (WordPress 7.2 final due 15:00 UTC today; Drupal 12 due 9
+  December).
+
+- - Standards outlook: cross-document view transitions now complete
+  across the major engines — Firefox 162, released 8 December 2026,
+  enables them by default with the `@view-transition` at-rule, after
+  Chrome 126 and Safari 18.2; the same release adds Declarative Web
+  Push, subscribing with a link element instead of a service worker.
+  One new source record (1844 total). Chrome 159 full stable is now
+  confirmed for 8 December 2026 (159.0.8154.59); its AccentColor
+  alignment is noted in the standards outlook. Held items: WordPress
+  7.2 final due 15:00 UTC today; Drupal 12 due 9 December.
+
 - Row extensions: Rating and review submission, Date-range picker, and
   File preview — completing roadmap actions 623, 624, and 625. Three
   new improvement actions added — 626 Store pickup extension, 627

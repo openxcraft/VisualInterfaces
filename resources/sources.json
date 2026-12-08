@@ -14307,6 +14307,14 @@
    "notes": "CSS Typed OM now supported: scripts read and write style values as typed objects through Element.computedStyleMap() and HTMLElement.attributeStyleMap instead of strings; colour value interfaces such as CSSColorValue and CSSRGB are not supported in any engine yet. Also records CSS random() support."
   },
   {
+   "title": "Firefox 162 release notes for developers",
+   "url": "https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Releases/162",
+   "category": "trends",
+   "type": "reference",
+   "accessed": "2026-12-08",
+   "notes": "Cross-document view transitions now supported by default with the @view-transition at-rule, completing the feature across the major engines after Chrome 126 and Safari 18.2; Declarative Web Push supported, so a page subscribes with a link element instead of a service worker; headingoffset enabled by default and sectionheader and sectionfooter ARIA roles supported. Opened and verified live."
+  },
+  {
    "title": "Bulk Actions UX Pattern",
    "url": "https://statecraftux.com/patterns/bulk-actions",
    "category": "patterns",
@@ -14745,6 +14753,38 @@
    "type": "guide",
    "accessed": "2026-12-08",
    "notes": "An account merging guide, opened and verified live: merging distinguished from rebinding, deletion, and adding a login method; three judgment questions before confirmation; ownership of each account verified separately inside a short-lived session; a seven-category conflict table with a rule for each; freeze, pre-merge snapshot, and batched migration with money last; rollback to the snapshot on failure; and a cooling-off period with a manual appeal channel and a standalone audit record."
+  },
+  {
+   "title": "Fifty Items at Once Without Panic: Bulk Actions for Vibe Projects",
+   "url": "https://vibefix.work/en/explore/vibe-project-batch-actions-guide",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-08",
+   "notes": "A bulk actions guide, opened and verified live: three selection shapes — this page, all matching, manual multi-page — with the scope definition written beside the control; the filter-change rule; the snapshot by primary key; the four-part confirmation sentence with the object count, action, scope, and undo window; tiered confirmations with typed confirmation for irreversible actions; Processed X of Y items progress with background execution beyond ten seconds; succeeded, failed, and skipped counts with locatable failures and individual retries; the three no-change cases; whole-batch undo with a stated soft-delete period; and an audit record carrying the selection-set definition."
+  },
+  {
+   "title": "How to Explain a Usage-Based Bill to a Customer",
+   "url": "https://www.quantaintelligence.ai/blog/how-to-explain-a-usage-based-bill-to-a-customer",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-08",
+   "notes": "A usage-based bill explanation guide, opened and verified live: each line carrying the meter name, billable quantity, rating rule, calculation, and drill-down link, with a stable identifier shared by the bill and the dashboard; the allowance stated on the line; billing on the effective timestamp with a published 24-to-72-hour acceptance window; late usage carried as a labelled prior-period line; credits with source, identifier, and reason code; the threshold ladder at 50% and 80% of allowance with projected cost; and a dashboard whose filters map one-to-one to bill lines with the last billed period immutable and labelled finalised."
+  },
+  {
+   "title": "Color Picker — UI Bible",
+   "url": "https://ui.skylanex.com/color-picker",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-08",
+   "notes": "A colour picker guide, opened and verified live: named swatches at 24 by 24 pixels with a ring-plus-check selection and a 1-pixel edge on pale swatches; the spectrum kept secondary at 80 pixels tall; a monospace uppercase hex field kept in sync both ways; a contrast readout stating a pass-or-fail verdict against the real surface; an accessible-neighbour suggestion on failure; the status-colour rule; the roving-focus keyboard pattern with arrow-key spectrum stepping; and a feature-detected eyedropper."
+  },
+  {
+   "title": "Chrome 159 Fixes AccentColor to Match CSS, Not the OS",
+   "url": "https://elementary-group-standards.com/blog/chrome-159-accentcolor-css-color-level-4-2026.html",
+   "category": "trends",
+   "type": "article",
+   "accessed": "2026-12-08",
+   "notes": "A Chrome 159 release note, opened and verified live: AccentColor and AccentColorText now follow the page's own accent-color declaration instead of only the operating system's default, aligning with the CSS Color Module Level 4 pairing; the fix is a Chromium-only guarantee until other engines confirm matching behaviour; feature-detect by comparing the computed AccentColor value against the accent-color set, and fall back to a custom property where they diverge."
   }
  ]
 }
