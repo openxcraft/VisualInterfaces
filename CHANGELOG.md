@@ -7,6 +7,30 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Rating and review submission, Date-range picker, and
+  File preview — completing roadmap actions 623, 624, and 625. Three
+  new improvement actions added — 626 Store pickup extension, 627
+  Annotation and comment thread extension, and 628 Account merge
+  extension — the three thinnest pattern rows without an open action.
+  3 new source records (1843 total); the three pattern guides behind
+  the new actions were opened and verified live. Research: booking-
+  flow gaps already carry open actions (MOT test booking, campsite
+  pitch booking, swimming lesson booking); held items (Firefox 162 /
+  Chrome 159 stable 8 December; WordPress 7.2 final 8 December; Drupal
+  12 due 9 December). This publish also carries the staged Nigerian
+  Design System addition from the light cycle (source record, library
+  row, and changelog bullet).
+
+- Nigerian Design System added to `resources/libraries.md` and
+  `resources/sources.json` (1840 total): a national design system for
+  government websites and online services, launched 7 December 2026 —
+  seven design principles, 30+ reusable components, WordPress and
+  component-framework starter kits, a documentation portal, and a
+  Government Web Quality Index; accessibility baseline WCAG 2.2 AA, a
+  700 KB page-weight budget, and a 3-second target for essential content
+  on 3G. Research: Firefox 162 and WordPress 7.2 both due later today,
+  Drupal 12 due this week — all held until confirmed released.
+
 - Row extensions: Map comparison, Guided tour, and Comparison —
   completing roadmap actions 620, 621, and 622. New pattern row: Sign-
   to-text input (569 pattern rows; Full 580; Gap 65). Three new
@@ -28,7 +52,7 @@ version, with Added, Changed, and Fixed sections where they apply.
   and OpenBridge library rows).
 
 - OpenBridge added to `resources/libraries.md` and `resources/sources.json`
-  (1835 total): an open-source design system for maritime and industrial
+  (1839 total): an open-source design system for maritime and industrial
   workplaces — standardised bridge and workplace components, a design
   toolkit, front-end code libraries and a dedicated icon set, aligned
   with maritime standards for bridge equipment and class notations.

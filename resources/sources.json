@@ -1,6 +1,6 @@
 {
  "version": "0.1.0",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "sources": [
   {
    "title": "Design trends overview for 2026",
@@ -14713,6 +14713,38 @@
    "type": "guide",
    "accessed": "2026-12-07",
    "notes": "A file preview pattern guide, opened and verified live: an overlay on desktop and full-screen on mobile with the name, size, position, Download, and close always visible; navigation through the file set with preloaded neighbours; per-type rendering with progressive loading; a fallback card with Download for unsupported types; loading, generating, and failed states; and user files served from a separate domain so active content is never rendered inline."
+  },
+  {
+   "title": "Nigerian Design System",
+   "url": "https://design.gov.ng",
+   "category": "resources",
+   "type": "listing",
+   "accessed": "2026-12-08",
+   "notes": "A national design system for government websites and online services, launched 7 December 2026: seven design principles, 30+ reusable components, WordPress and React starter kits, a documentation portal, and a Government Web Quality Index scoring sites on performance, accessibility, technical foundations and discoverability. Accessibility baseline WCAG 2.2 AA, a 700 KB page-weight budget, and a 3-second target for essential content on 3G. No open licence published yet; the WordPress kit is limited to approved government teams."
+  },
+  {
+   "title": "Designing BOPIS Workflows: Buy Online, Pick Up In Store",
+   "url": "https://www.yeshbe.com/blog/designing-bopis-workflows-buy-online-pick-up-in-store",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-08",
+   "notes": "A buy-online-pick-up-in-store workflow guide, opened and verified live: the end-to-end loop from store selection and availability to reservation, picking and staging, ready notification, check-in by code, QR, or PIN with a curbside option, identity-checked handoff, and hold expiry that cancels and restocks; reservations held distinct from stock on hand; the promised ready window computed from store hours; substitutions only with consent; and an audit log of every state change."
+  },
+  {
+   "title": "Inline Comment Threads in Web Editor Code Sample (2026)",
+   "url": "https://www.loopindex.com/blog/inline-comment-threads-web-editor-code-sample/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-08",
+   "notes": "An inline comment thread guide, opened and verified live: a discussion anchored to a text selection, with only a thread identifier stored in the marker and comment data kept in a separate server-side store; sidebar, balloon, and adaptive display modes; the create, reply, resolve, reopen, edit, and delete lifecycle; overlapping-range handling by splitting text nodes; anchor drift when edits move the anchored text; and lazy loading of thread data."
+  },
+  {
+   "title": "Two Accounts Into One: The Account Merging Guide for Vibe Projects",
+   "url": "https://vibefix.work/en/explore/vibe-project-account-merge-guide",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-08",
+   "notes": "An account merging guide, opened and verified live: merging distinguished from rebinding, deletion, and adding a login method; three judgment questions before confirmation; ownership of each account verified separately inside a short-lived session; a seven-category conflict table with a rule for each; freeze, pre-merge snapshot, and batched migration with money last; rollback to the snapshot on failure; and a cooling-off period with a manual appeal channel and a standalone audit record."
   }
  ]
 }

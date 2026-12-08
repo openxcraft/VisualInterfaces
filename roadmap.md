@@ -6630,7 +6630,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    draft on failure, the concise confirmation with an edit route, and
    the personal score kept distinct from the aggregate summary,
    recorded as a new source record. Done when the extended row passes
-   all quality gates.
+   all quality gates. (Implemented this run.)
 
 624. Extend the Date-range picker row in `catalog/patterns.md` with
    the full pattern depth the row now lacks: give the start and end
@@ -6664,7 +6664,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    the boundary validation that preserves the valid side, the
    deliberate Apply and Cancel, and the announced states, recorded as
    a new source record. Done when the extended row passes all quality
-   gates.
+   gates. (Implemented this run.)
 
 625. Extend the File preview row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: open the preview in an
@@ -6700,7 +6700,112 @@ Done when the row passes all quality gates. (Implemented this run.)
    fallback card for unsupported types, the loading, generating, and
    failed states, and the separate-domain rule for active content,
    recorded as a new source record. Done when the extended row passes
-   all quality gates.
+   all quality gates. (Implemented this run.)
+
+626. Extend the Store pickup row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: reserve the units at the
+   chosen store when the order is placed, so the same unit cannot be
+   sold to a walk-in customer or a second order, and confirm the order
+   only once that reservation succeeds. State the promised ready
+   window from the store's hours and a stated service level, rolling
+   to the next open window for orders placed after hours, and show a
+   conservative window until picking starts rather than a precise time
+   the store cannot keep. Trigger the ready notification from the
+   staged scan, not from a timer, and include directions, hours, what
+   to bring, and the hold length. On arrival, let the person check in
+   with a code, a QR scan, or a PIN, and offer a curbside option
+   naming the stall or vehicle details without requiring location
+   permission. At handoff, verify identity, and for age-restricted or
+   high-value items require identification matching the order name,
+   marking the order collected only after the handoff is complete.
+   Where a picked item is unavailable, offer a substitution only with
+   the person's consent, and where only some lines are ready say so
+   plainly rather than holding the whole order silent. Before the hold
+   expires, send a reminder with an option to extend or cancel; on
+   expiry, cancel and restock with a plain reason and the refund
+   timing — distinct from the pickup point selection row, which
+   collects from a third-party point, and from the in-store
+   availability check row, which checks stock before a visit without
+   placing an order. Sources so far are a buy-online-pick-up-in-store
+   workflow guide, with the end-to-end loop from store selection to
+   handoff, the reservation held distinct from stock on hand, the
+   promised ready window from store hours, the ready notification from
+   the staged scan, the check-in by code, QR, or PIN with a curbside
+   option, the identity check at handoff, and the hold expiry that
+   cancels and restocks, recorded as a new source record. Done when
+   the extended row passes all quality gates.
+
+627. Extend the Annotation and comment thread row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: create a thread from a text selection, so the selected range
+   becomes the anchor and the comment action sits in the same place as
+   the formatting actions, opening a composer near the range without
+   moving the page. Store only a thread identifier in the anchor,
+   keeping the comment text, author, timestamps, and state in a
+   separate store, so editing the document cannot rewrite another
+   person's comment. Show the thread beside the content on wide
+   screens and as a balloon near the highlight on narrow ones,
+   switching by width, and let clicking either the highlight or the
+   thread reconnect both. Carry the full lifecycle — create, reply,
+   resolve, reopen, edit one comment, delete one comment, delete the
+   whole thread — with reopening restoring the history intact, and
+   hide resolved threads by default so a document with many threads
+   stays readable. Where two ranges overlap, split the text so each
+   thread keeps its own anchor, and where edits move or delete the
+   anchored text, keep the thread bound to its original selection and
+   mark it, never silently dropping the discussion. Load thread data
+   lazily so a heavily commented document stays fast — distinct from
+   the chat and messaging row, which covers conversation without an
+   anchor, and from the collaborative editing presence row, which
+   shows who is in the document rather than what is being discussed.
+   Sources so far are an inline comment thread guide, with the
+   selection as anchor, the thread identifier stored in the marker
+   with comment data kept separate, the sidebar and balloon display
+   modes, the create, reply, resolve, reopen, edit, and delete
+   lifecycle, the overlapping-range handling, and the lazy loading of
+   thread data, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
+628. Extend the Account merge row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: name the operation plainly as
+   a merge at every entry point, and first confirm which operation the
+   person wants — merging is not rebinding, not deletion, and not
+   adding a login method — stating in plain writing what happens to
+   the absorbed account: deleted, frozen, or kept as a read-only
+   archive. Ask three judgment questions before any confirmation: are
+   both accounts theirs, does either hold content or relationships
+   that are not theirs, does the absorbed account hold an active
+   subscription, balance, or pending item; stop and route to manual
+   review where any answer is unclear, and never merge accounts
+   belonging to different people or an account carrying an unresolved
+   dispute. Verify ownership of each account separately at the
+   strength of a password change, inside one short-lived verification
+   session, and restart the flow from the beginning if any credential
+   expires mid-flow. Put every data category on the table before
+   merging — identity, subscriptions and balances, content,
+   collaboration relationships, third-party bindings, notifications
+   and preferences, pending items — with a stated rule for each,
+   showing money rules with concrete numbers, the merged subscription
+   expiry date and balance, that must match before confirmation
+   proceeds. Freeze both accounts during the merge, take a recoverable
+   pre-merge snapshot, migrate in batches with resumable checkpoints,
+   and move money last; show the merged result inventory for
+   confirmation and close out the absorbed account in the way
+   promised, with a clear merged-into notice where the old sign-in
+   was. On failure, roll back to the snapshot and say which step
+   failed, what state both accounts are in, and what to do next, never
+   leaving a half-merged state; keep the absorbed account's data
+   recoverable for a cooling-off period with a manual appeal channel,
+   and keep a standalone audit record of the merge event — distinct
+   from the account switcher row, which moves between accounts, and
+   from the account deletion row, which closes an account. Sources so
+   far are an account merging guide, with the merge distinguished from
+   rebinding, deletion, and adding a login method, the three judgment
+   questions, the per-account ownership verification, the seven-
+   category conflict table, the freeze, snapshot, and batched
+   migration with money last, the rollback to snapshot, and the
+   cooling-off period with an audit record, recorded as a new source
+   record. Done when the extended row passes all quality gates.
 
 ## Review notes
 
@@ -9978,6 +10083,47 @@ Done when the row passes all quality gates. (Implemented this run.)
   497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 623,
   624, 625.
+
+- Completed this review (deep editorial 2026-12-08, first cycle of the
+  day): three row extensions in `catalog/patterns.md` — Rating and
+  review submission, Date-range picker, and File preview — completing
+  roadmap actions 623, 624, and 625. The extensions follow the three
+  pattern guides recorded with the actions when they were written: a
+  rating interface guide, a date-range picker pattern guide, and a
+  file preview pattern guide, all opened and verified live at that
+  time. Three new improvement actions added (626 Store pickup
+  extension, 627 Annotation and comment thread extension, 628 Account
+  merge extension), the three thinnest pattern rows without an open
+  action, at 1036, 1040, and 1045 characters against a median of 1553;
+  whitespace-tolerant dedup confirmed no existing action for any of
+  the three. 3 new source records (1843 total); the three pattern
+  guides behind the new actions — a buy-online-pick-up-in-store
+  workflow guide, an inline comment thread guide, and an account
+  merging guide — were opened and verified live this cycle. Research:
+  booking-flow gaps already carry open actions (MOT test booking 527,
+  campsite pitch booking 523, swimming lesson booking 524), so no new
+  row actions were added for them; the government MOT centre finder
+  address from search results returned a not-found response on a text
+  fetch and was not needed, since the booking flow is already covered
+  by action 527; one buy-online-pick-up-in-store guide was blocked by
+  its host firewall and was replaced by a second guide verified live.
+  Held items: Firefox 162 / Chrome 159 stable 8 December 2026;
+  WordPress 7.2 final 8 December 2026; Drupal 12 due 9 December 2026;
+  Chrome 160 stable 5 January 2027. This publish also carries the
+  staged work from the light cycle (Nigerian Design System source
+  record, library row, and changelog bullet), verified against the
+  remote head before pushing.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 626,
+  627, 628.
 
 ## Pre-publish checklist
 
