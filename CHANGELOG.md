@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Search history, Onboarding, and Sensitive-action re-
+  confirmation — completing roadmap actions 635, 636, and 637. Three
+  new improvement actions added — 638 Offline download extension, 639
+  Home energy usage dashboard extension, and 640 Job application
+  portal extension — the three thinnest pattern rows without an open
+  action. 3 new source records (1858 total); the three pattern guides
+  behind the new actions were opened and verified live. Research: no
+  new substantive finding from the design-system scan; held items
+  (Drupal 12 due 9 December 2026, Drupal 10 end of life 9 December
+  2026; Chrome 160 stable 5 January 2027).
+
 - Row extensions: Phone voice menu, Long-document navigation, and
   Recently viewed — completing roadmap actions 632, 633, and 634.
   Three new improvement actions added — 635 Search history extension,

@@ -7053,6 +7053,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    clear-all with stated consequences, pause and resume handling, and
    managed-account and shared-device constraints, recorded as a new
    source record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 636. Extend the Onboarding row in `catalog/patterns.md` with the full
    pattern depth the row now lacks: teach only what the first core
@@ -7079,7 +7080,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    test for every lesson, the one-guidance-element limit, empty states
    as teaching, three-to-five-item checklists, and the skip-and-find-
    later rule, recorded as a new source record. Done when the extended
-   row passes all quality gates.
+   row passes all quality gates. (Implemented this run.)
 
 637. Extend the Sensitive-action re-confirmation row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -7113,7 +7114,102 @@ Done when the row passes all quality gates. (Implemented this run.)
    restating confirm control with cancel first, focus on cancel, no
    stacked confirmations, cascade naming, and the failure-keeps-
    dialog-open rule, recorded as a new source record. Done when the
-   extended row passes all quality gates.
+   extended row passes all quality gates. (Implemented this run.)
+
+638. Extend the Offline download row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: define exactly what offline
+   use includes before anything is fetched — the complete package for
+   the task, such as the media, the captions, the reference documents
+   and the progress recording — and show that scope before starting,
+   naming what stays online-only, since saving one file does not make
+   a whole lesson usable away from a connection. Show a truthful
+   download lifecycle with states the person can tell apart — queued,
+   transferring, paused, failed and ready — and verify completion
+   before changing the status to available offline, so a visible item
+   never implies data that is not there. Explain what happens when the
+   app closes or the connection changes, give a deliberate retry
+   route, and never start a duplicate transfer when the person
+   returns; where part of a package fails, name the missing component
+   and say whether the rest remains usable. Make storage manageable: a
+   clear list of saved items, with removal separate from deleting the
+   underlying account content, and a plan for insufficient space
+   before and during transfer that preserves completed useful work,
+   explains the interruption, and offers a route to free space or
+   choose fewer items. Define freshness and access changes: whether
+   the stored copy is replaced automatically, prompted for an update,
+   or marked as a saved revision distinct from a verified current one,
+   and what happens after sign-out, membership removal or an
+   entitlement ending, including while the device is offline. Test
+   without a network from the start: download the material, close the
+   app, disable connectivity and reopen the intended task, including
+   an interrupted package and a later update to the source content —
+   distinct from the offline-first sync row, which queues changes made
+   without a connection, and from the file upload row, which sends
+   content rather than fetching it. Sources so far are an offline-
+   download lifecycle guide, with the complete-package definition, the
+   truthful lifecycle states, storage management, freshness and
+   access-change rules, and the test-without-a-network rule, recorded
+   as a new source record. Done when the extended row passes all
+   quality gates.
+
+639. Extend the Home energy usage dashboard row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: start from the audience and the goal — homeowners who want
+   to see real-time use per appliance, find the energy-hungry devices,
+   and cut use — and lay the screen out in modules: an overall
+   summary, per-appliance use, historical trends, and a place for
+   goals. Choose visualisations that fit live data: real-time line and
+   area charts for instant power, circular progress bars for daily or
+   monthly goals, heatmaps for use by time of day or week, and ranking
+   lists that name the largest loads first. Make the screen
+   interactive rather than a static report: tooltips that reveal per-
+   appliance figures and saving tips, simulation toggles that forecast
+   the saving from switching a device off, personalised targets with
+   alerts when they are met or missed, custom views by appliance or
+   timeline, and challenges with progress bars and badges that reward
+   sustained reduction. Keep the figures live where the meter reports
+   them and state how fresh they are where they lag, so a stale figure
+   is never read as a live one. Keep the screen usable by everyone:
+   contrast that holds, keyboard navigation, screen-reader labels on
+   every chart, and animations that stop where reduced motion is
+   preferred — distinct from the smart home dashboard row, which
+   controls devices rather than explaining usage, and from the billing
+   overview row, which explains one bill rather than use over time.
+   Sources so far are a real-time energy dashboard design guide, with
+   the audience-and-goal start, the modular layout, the live-data
+   visualisations, the interactive forecasting and goal features, and
+   the accessibility rules, recorded as a new source record. Done when
+   the extended row passes all quality gates.
+
+640. Extend the Job application portal row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: keep the first step
+   short — only the information needed at that stage, completable in
+   five to ten minutes — and move non-critical questions to later
+   stages, since a long first form is the commonest reason candidates
+   abandon an application. Give clear instructions for each section,
+   with tooltips or brief explanations where a field needs one, and
+   prefill from an uploaded resume or profile wherever possible so
+   candidates are never asked to retype what they already supplied.
+   Design mobile-first: a responsive form that loads fast, with large
+   touch targets and no field that only works with a mouse. Show
+   progress across the whole application at every step, let a draft be
+   saved at any time and returned to later from the account, and set
+   expectations before submission: an overview of the process,
+   expected timelines, and the next steps after applying, with an
+   automated acknowledgment on submission that states what happens
+   next. Keep the form usable by everyone: screen-reader
+   compatibility, keyboard navigation, alt text, and readable colours
+   and type. Test across devices and browsers before launch, gather
+   feedback from candidates, and follow up promptly after submission,
+   whether to schedule an interview or to state the outcome — distinct
+   from the form flow row, which covers a form without the hiring
+   decision, and from the wizard row, which covers a stepped flow
+   without the application. Sources so far are a user-friendly job
+   application guide, with the short-first-step rule, clear per-
+   section instructions, resume and profile prefilling, mobile-first
+   design, progress indicators, save and continue, process
+   transparency, and accessibility rules, recorded as a new source
+   record. Done when the extended row passes all quality gates.
 
 ## Review notes
 
@@ -10542,6 +10638,46 @@ Done when the row passes all quality gates. (Implemented this run.)
   497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
   631, 635, 636, 637.
+
+- Completed this review (deep editorial 2026-12-08, fourth cycle of
+  the day): three row extensions in `catalog/patterns.md` — Search
+  history, Onboarding, and Sensitive-action re-confirmation —
+  completing roadmap actions 635, 636, and 637. The extensions follow
+  the three pattern guides recorded with the actions when they were
+  written: a search-history pattern guide, a progressive onboarding
+  guide, and a destructive-confirmation pattern guide. Three new
+  improvement actions added (638 Offline download extension, 639 Home
+  energy usage dashboard extension, 640 Job application portal
+  extension), the three thinnest pattern rows without an open action,
+  at 1089, 1093, and 1095 characters against a median of 1565;
+  whitespace-tolerant dedup confirmed no existing action for any of
+  the three. 3 new source records (1858 total); the three pattern
+  guides behind the new actions — an offline-download lifecycle guide,
+  a real-time energy dashboard design guide, and a user-friendly job
+  application guide — were opened and verified live this cycle.
+  Research: the design-system scan surfaced only items already judged
+  below the bar or incremental — a single-vendor kit's December menus
+  and templates release, a maintenance-only changelog, a Pro-gated
+  component batch, a research-infrastructure system's December
+  release, a fan-project component set, and a single-vendor agent-
+  tooling kit with Pro-gated live workflows — so no new library row;
+  booking-flow gaps already carry open actions (MOT test booking 527,
+  campsite pitch booking 523, swimming lesson booking 524). Held
+  items: Drupal 12 due 9 December 2026, Drupal 10 end of life 9
+  December 2026; Chrome 160 stable 5 January 2027; Grounded UI launch
+  still unconfirmed — this cycle's search surfaced only an unrelated
+  game and an unrelated product.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 638, 639, 640.
 
 ## Pre-publish checklist
 

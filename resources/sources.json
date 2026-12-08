@@ -14841,6 +14841,30 @@
    "type": "release-notes",
    "accessed": "2026-12-08",
    "notes": "The official release announcement, opened and verified live: the new default theme, emoji reactions on editor Notes with interface refinements, a refreshed admin icon set, a random-post endpoint, form styling in the global styles, and PHP 8.6 support, with accessibility work on keyboard focus, admin toolbar navigation, and reduced-motion handling in the new theme."
+  },
+  {
+   "title": "Offline Downloads: Make Availability More Than a Badge",
+   "url": "https://www.vantexia.com/blog/mobile-offline-download-lifecycle",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-08",
+   "notes": "An offline-download lifecycle guide, opened and verified live: the complete-package definition of what offline use includes, the truthful lifecycle states of queued, transferring, paused, failed and ready with completion verified before marking ready, storage management with removal separate from deleting account content, freshness and access-change rules, and the test-without-a-network rule."
+  },
+  {
+   "title": "Designing an Interactive, User-Friendly Dashboard to Visually Track Real-Time Energy Consumption of Smart Home Appliances with Playful Gaming Animations",
+   "url": "https://www.zigpoll.com/content/how-can-we-design-an-interactive-userfriendly-dashboard-that-visually-tracks-realtime-energy-consumption-of-smart-home-appliances-while-incorporating-playful-animations-that-reflect-our-brands-gaming-heritage",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-08",
+   "notes": "A real-time energy dashboard design guide, opened and verified live: the audience-and-goal start, the modular layout of summary, per-appliance use and historical trends, live-data visualisations of line and area charts, circular progress bars, heatmaps and ranking lists, interactive forecasting toggles, personalised targets and challenges, and the accessibility rules."
+  },
+  {
+   "title": "How to Create a User-Friendly Job Application Process",
+   "url": "https://digitalcube-cs.com/blog/how-to-create-a-user-friendly-job-application-process/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-08",
+   "notes": "A user-friendly job application guide, opened and verified live: the short-first-step rule of five to ten minutes, clear per-section instructions, resume and profile prefilling, mobile-first design, progress indicators, save and continue, process transparency with automated acknowledgment on submission, and accessibility rules."
   }
  ]
 }
