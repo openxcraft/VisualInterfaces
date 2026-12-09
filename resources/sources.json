@@ -14913,6 +14913,62 @@
    "type": "guide",
    "accessed": "2026-12-09",
    "notes": "A pull-to-refresh pattern guide, opened and verified live: constrain the gesture to the top of the relevant scroll container with pull progress and a release threshold; run one scoped refresh request at a time; preserve existing content and position; expose status messages and last-updated copy; provide an equivalent manual refresh control; name the states from idle through pulling, threshold reached, refreshing, success, no new data, failed, offline, and rate-limited; and never use the gesture as the only path to freshness or for a destructive action."
+  },
+  {
+   "title": "Best Identity Verification Practices for Secure Onboarding",
+   "url": "https://ondato.com/blog/identity-verification-best-practices/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-09",
+   "notes": "An identity verification practices guide, opened and verified live: the risk-based rule grading checks by risk with a light check for low-risk people and a step-up for high-risk actions; the explain-why rule beside each request in plain words; the capture-instruction and instant-feedback rules for document photos; the frustration-free retake rule naming the exact fault without forcing a full restart; the multiple-methods rule covering document, face match, chip reading, registry checks and a manual fallback; the liveness rule; the automate-and-review-exceptions rule; and the collect-only-what-is-needed rule with short retention."
+  },
+  {
+   "title": "Accessible Accordion UI Design Guide",
+   "url": "https://heyreliable.com/the-accordion-stages-a-comeback-what-good-design-has-in-common-with-the-lawrence-welk-show/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-09",
+   "notes": "An accessible accordion design guide, opened and verified live: the when-it-helps and when-it-hurts rules; the specific-heading and whole-header-clickable rules; the rotating caret state indicator and visible separation rules; the single-versus-multiple-open rule decided up front; the expand-all rule for long reference content; the native details and summary rule with the shared name for exclusive opening; the button-pattern rule with the expanded state and the panel it controls named; the keyboard rules with focus kept on the header; and the reduced-motion and content-in-page rules."
+  },
+  {
+   "title": "Ordering together: one cart, everyone adds their own",
+   "url": "https://www.moseyfoodfinder.com/guides/ordering-together-as-a-group/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-09",
+   "notes": "A group ordering guide, opened and verified live: the one-organiser-invites rule with everyone adding their own items from their own phone and the organiser placing one order; the per-person editing rules with the organiser able to edit anything; the organiser-only checkout rule; the separate-lines rule for identical items; the split-the-bill rule with each person paying their own share from their own card; the lock-during-split rule; the deadline rule; and the check-the-whole-cart rule."
+  },
+  {
+   "title": "Dynamic Pricing Controls: Prevent Checkout and Disclosure Incidents",
+   "url": "http://cloudspress.com/dynamic-pricing-how-to-change-prices-without-a-checkout-incident/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-09",
+   "notes": "A dynamic pricing controls guide, opened and verified live: the never-change-while-paying rule with no pressure for a snap decision; the state-the-promise rule for fixed, reserved-for-a-stated-period, or subject-to-change pricing; the single-transaction-boundary rule with one consistent rule for changes after that point across cart, checkout, payment authorisation and support views; the material-facts-at-the-decision-point rule covering whether the price can change, what can change it, the expected price or range, eligibility and promotion terms, and from when the price is held; the show-the-new-total rule letting the person decide before payment; the consistency-across-steps rule across product page, cart, checkout, payment record and support view; the operating-boundaries rule with floors, ceilings, maximum movement per interval and triggers for human review; and the revalidate-before-payment rule with failure-case testing for stale inputs, partial publication, retries, pause and rollback."
+  },
+  {
+   "title": "Design a Live Poll / Voting Widget",
+   "url": "https://www.jsbits.com/frontend-design/design-a-poll-widget",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-09",
+   "notes": "A live poll design guide, opened and verified live: the two-systems rule keeping the person's own vote and the public tally stream independent and merging only at render; the state-machine rule with idle, voting, voted, closed and error states; the optimistic-vote rule with reconciliation against the authoritative tally snapshot and rollback with retry on failure; the overlay-not-mutation rule with the displayed count as server tally plus overlay; the layered double-vote rule with immediate client-side disabling and server-side enforcement by account or signed ballot token; the results-visibility rule with hidden-until-voted, always-visible and revealed-at-close modes; the snapshot-stream rule; the batching rule binding rendering to frame rate with width transitions; the clean-close rule freezing the tally and showing final results read-only; and the keyboard and announcement rules with radio-group semantics, hidden result bars, and a single live-region announcement."
+  },
+  {
+   "title": "In-App Feedback: When to Ask and Which Prompt to Use",
+   "url": "https://surveyninja.io/blog/in-app-feedback",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-09",
+   "notes": "An in-app feedback timing guide, opened and verified live: the two-mechanisms rule keeping the in-app feedback question separate from the store review prompt; the ask-after-completion rule with the prompt within a second or two of the success screen; the never-ask moments rule covering launch, mid-task, after a crash, next to a paywall and on a brand-new build; the qualify-before-store rule offering the store path only to people who just said they are happy; the route-negatives-to-support rule with a real route to a human and diagnostics attached; the frequency-cap rule with at most one prompt per person per 30 to 60 days, 90 days after an answer, and suppression after two dismissals in a row; the minimum-age-and-sampling rule; the server-side-eligibility rule; the match-the-pattern-to-the-moment rule with slide-up card, full-screen and inline placements and a persistent Send feedback entry in settings; and the short-and-specific rule with one question plus one conditional follow-up."
+  },
+  {
+   "title": "CodeAtlas UI 5.0.0 changelog",
+   "url": "https://ui.codeatlas.com.br/changelog/5.0.0/",
+   "category": "resources",
+   "type": "changelog",
+   "accessed": "2026-12-09",
+   "notes": "Major release 5.0.0 (4 December 2026): a registry of 119 interface rules, each with a check, a reason and a fix, measured on the rendered page from 320 to 1280 px in light and dark modes; one command wires the rule registry, a tool server and a check after every edit into the coding agent in use; defaults keep text readable on any brand colour, labels uncut at 200% text size, and pages no wider than the phone they are on; 272 components across 79 entry points, including a canvas and flow editor, rich text and email, chat blocks, offline apps and label printing."
   }
  ]
 }

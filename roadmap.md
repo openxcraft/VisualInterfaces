@@ -7238,7 +7238,8 @@ Done when the row passes all quality gates. (Implemented this run.)
    guide, with the complete-list rule, the local-time framing, the
    autocomplete and current-time rules, the detect-and-suggest rule,
    and the alphabetical sorting rule, recorded as a new source record.
-   Done when the extended row passes all quality gates.
+   Done when the extended row passes all quality gates. (Implemented
+   this run.)
 
 642. Extend the Modal dialog row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: decide first whether a modal
@@ -7276,7 +7277,8 @@ Done when the row passes all quality gates. (Implemented this run.)
    dialog guide, with the modal-or-not decision, the native dialog
    rule, the naming and focus-placement rules, the focus-visibility
    rule, and the urgent-dialog rule, recorded as a new source record.
-   Done when the extended row passes all quality gates.
+   Done when the extended row passes all quality gates. (Implemented
+   this run.)
 
 643. Extend the In-app update prompt row in `catalog/patterns.md` with
    the full pattern depth the row now lacks: separate version
@@ -7309,7 +7311,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    the two-threshold rule, the forced-as-emergency rule, the polite
    optional prompt with recorded dismissal, and the test-and-rollout
    rules, recorded as a new source record. Done when the extended row
-   passes all quality gates.
+   passes all quality gates. (Implemented this run.)
 
 644. Extend the Delivery address validation row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -7425,6 +7427,229 @@ Done when the row passes all quality gates. (Implemented this run.)
    method, the live-region announcement, the preserved scroll position
    and content, and the never-use rules, recorded as a new source
    record. Done when the extended row passes all quality gates.
+
+647. Extend the Identity verification onboarding row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: grade the checks by risk, so a low-risk person meets a light
+   check and a high-risk action steps up to stronger proof, rather
+   than putting every person through the same heavy flow. Explain
+   beside each request why it is needed and what happens to the data,
+   in plain words, never as a legal excerpt, and keep the full terms
+   available on demand beside a short summary. Give clear human
+   instructions before a document photo, such as good light and no
+   glare, with instant feedback for a blurry or incomplete image, and
+   where a capture fails state the exact cause in plain language with
+   a retry that does not force a full restart. Offer more than one way
+   to prove identity: a document, a face match against the document, a
+   chip read where the document carries one, a registry check, and a
+   manual fallback, so no single method blocks people who lack it.
+   Check liveness where a face is matched, so a photo or a replayed
+   video cannot stand in for the person. Automate the routine cases so
+   most checks complete in seconds, and send only the ambiguous cases,
+   such as a damaged document or a mismatch, to a human reviewer.
+   Collect only what is needed, keep it only as long as required, and
+   state the retention plainly, keeping only the validated result
+   where that is enough. Test and measure the flow: completion, drop-
+   off, and time to verify, with failures analysed by cause and by
+   device. Sources so far are an identity verification practices
+   guide, with the risk-based rule, the explain-why rule, the capture-
+   instruction and instant-feedback rules, the frustration-free retake
+   rule, the multiple-methods rule, the liveness rule, the automate-
+   and-review-exceptions rule, and the collect-only-what-is-needed
+   rule, recorded as a new source record. Done when the extended row
+   passes all quality gates. (Implemented this run.)
+
+648. Extend the Accordion disclosure row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: use an accordion only
+   where people need one or two sections from a longer set, such as a
+   list of questions, product details, or policy sections, and never
+   where most people need most of the content, where only two or three
+   short sections exist, where content must be compared across
+   sections, where the content is a required step or a critical
+   warning, or where accordions would nest inside accordions. Write
+   specific headings that predict the panel, such as shipping times
+   and costs rather than shipping, and make the whole header clickable
+   with a generous tap target, not only the icon. Show the state
+   clearly with a caret or chevron that rotates when the panel opens,
+   placed consistently, and separate items visibly with dividers or
+   spacing. Decide up front whether several panels may be open at
+   once, and state the rule before anyone opens a second section;
+   allow several open unless space is tight. Offer an expand-all
+   control for long reference content, so the whole page can be
+   printed or searched. Prefer the native details and summary
+   elements, which give keyboard support, the open and closed state,
+   and screen-reader announcements with no scripting, and give several
+   of them the same name where opening one should close the others;
+   use the button pattern, a real button inside a heading with the
+   expanded state and the panel it controls named, where full control
+   over heading levels, animation, or behaviour is needed. Keep every
+   header reachable by keyboard and togglable with the usual keys,
+   with a visible focus indicator, keep focus on the header when a
+   panel opens, and support moving between headers without a pointer.
+   Keep animation short and honour the reduced-motion preference, and
+   keep the panel content in the page when it loads so it stays
+   available without scripts and is indexed. Cross-check the scrolling
+   tab bar row and the tooltip primitive. Sources so far are an
+   accessible accordion design guide, with the when-it-helps and when-
+   it-hurts rules, the specific-heading and whole-header rules, the
+   state-indicator and separation rules, the single-versus-multiple-
+   open rule, the expand-all rule, the native-elements rule, the
+   button-pattern rule, the keyboard rules, and the reduced-motion and
+   content-in-page rules, recorded as a new source record. Done when
+   the extended row passes all quality gates. (Implemented this run.)
+
+649. Extend the Group checkout row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: let one person open the cart
+   and invite the others, so everyone adds their own items from their
+   own phone and the organiser sees the whole cart come together and
+   places it as one order. Set the editing rules plainly: each person
+   edits or removes only what they added, the organiser can edit
+   anything so a mistake can be fixed, and only the organiser places
+   the order, since a cart anyone can check out is checked out while
+   people are still choosing. Keep two people adding the same item as
+   two separate lines, since a change to one of them must not touch
+   the other. Let the group split the bill so everyone pays their own
+   share from their own card and nobody fronts the whole total and
+   chases it back, and lock the cart once a split is under way, since
+   people pay against a total and a total that can change while they
+   pay is not a total. Set a deadline before sharing the cart, since
+   people choose faster against one, and order ahead where a pickup
+   slot applies so the order is ready when the group arrives. Have the
+   organiser check the whole cart before placing it, since the
+   organiser is the only one who can and the one collecting it.
+   Sources so far are a group ordering guide, with the one-organiser-
+   invites rule, the per-person editing rules, the organiser-only
+   checkout rule, the separate-lines rule, the split-the-bill rule,
+   the lock-during-split rule, the deadline rule, and the check-the-
+   whole-cart rule, recorded as a new source record. Done when the
+   extended row passes all quality gates. (Implemented this run.)
+
+650. Extend the Checkout price-change confirmation row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: never change the price while the person is paying, and never
+   design the flow to pressure a snap decision at that point. Decide
+   what the displayed price promises — fixed, reserved for a stated
+   period, or subject to change — and state it explicitly, so the
+   interface never implies a guarantee the system does not honour.
+   Choose one point in the journey where the price is committed and
+   apply one consistent rule for changes after that point across the
+   cart, checkout, payment authorisation, and support views. Put the
+   material facts at the decision point, not only in terms pages:
+   whether the price can change, what can change it, what price or
+   range to expect, which eligibility or promotion terms apply, and
+   from when the price is held. Where a price has changed, show the
+   new total before payment and let the person decide; a disclosure
+   cannot repair a flow that charges a different amount from the one
+   shown at the decision point. Keep the price consistent across every
+   channel and step — product page, cart, checkout, payment record,
+   and support view — since a mismatch between any two is the core
+   failure. Set operating boundaries: floors, ceilings, maximum
+   movement per interval, and triggers for human review, and define
+   behaviour for missing, delayed, or inconsistent price inputs. Re-
+   check and validate the price before payment rather than taking
+   payment on a stale cached price, and test the failure cases — stale
+   inputs, partial publication, retries, pause and rollback — checking
+   what the person sees in each. Sources so far are a dynamic pricing
+   controls guide, with the never-change-while-paying rule, the state-
+   the-promise rule, the single-transaction-boundary rule, the
+   material-facts-at-the-decision-point rule, the show-the-new-total
+   rule, the consistency-across-steps rule, the operating-boundaries
+   rule, and the revalidate-before-payment rule, recorded as a new
+   source record. Done when the extended row passes all quality gates.
+
+651. Extend the Live poll row in `catalog/patterns.md` with the full
+   pattern depth the row now lacks: treat a live poll as two separate
+   systems in one component — the person's own vote, which must feel
+   instant, and the public tally stream, which never stops moving —
+   keep them independent and merge only at render. Treat voting as an
+   explicit state machine: idle, voting, voted, and closed, plus
+   error, and never conflate voting with voted, or the poll double-
+   submits or flashes the wrong bars. Apply the vote optimistically —
+   show the choice and move the bar at once, without waiting for the
+   server — then reconcile against the server's authoritative tally
+   snapshot; on failure, roll back, restore the prior state, and offer
+   retry. Keep the optimistic vote as a separate overlay and never
+   mutate the server tally: the displayed count is the server tally
+   plus the overlay, and on confirmation the tally is replaced with
+   the server snapshot and the overlay dropped, since adding the
+   optimistic vote to a tally that already includes it counts twice.
+   Prevent double votes in layers: disable the options at once on
+   voting for feel, but enforce one vote per person on the server, by
+   account or by a signed ballot token where the poll is anonymous,
+   and treat an already-voted response as a graceful jump to the voted
+   state showing the existing choice. Choose the results-visibility
+   mode deliberately: hidden until voted, which prevents anchoring,
+   always visible, or revealed only at close, and show counts or
+   percentages with the leading option highlighted. Stream tallies as
+   full snapshots, not deltas, so a dropped message is corrected by
+   the next one, and batch high-frequency updates so rendering is
+   bound by frame rate rather than message rate; animate bars with
+   width transitions rather than a scripted loop, and honour the
+   reduced-motion preference. Close cleanly: a close time or a close
+   event freezes the tally, disables inputs, and shows final results
+   read-only. Make the poll usable by keyboard with radio-group
+   semantics and arrow-key movement, hide result bars from screen
+   readers, and announce the vote confirmation once through a live
+   region, never announcing every streaming tally tick. Sources so far
+   are a live poll design guide, with the two-systems rule, the state-
+   machine rule, the optimistic-vote rule, the overlay-not-mutation
+   rule, the layered double-vote rule, the results-visibility rule,
+   the snapshot-stream rule, the batching rule, the clean-close rule,
+   and the keyboard and announcement rules, recorded as a new source
+   record. Done when the extended row passes all quality gates.
+
+652. Extend the Review prompt row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: keep the two mechanisms
+   separate — the in-app feedback question, a private answer fully
+   under the product's control, and the store review prompt, a system
+   dialog with a platform cap and a public star rating that cannot be
+   read in advance or answered privately — and never wire the store
+   prompt where the aim is to collect information. Ask only right
+   after a completed action, on the success screen — payment went
+   through, file exported, ride ended, level finished — within a
+   second or two of that screen appearing, never screens later; other
+   good moments are a usage milestone, such as a seventh session, the
+   end of the first week, or a first renewal, and a resolved support
+   thread. Never ask on launch, mid-task, straight after a crash, next
+   to a paywall, or on a brand-new build; after a failure, ask only a
+   narrow diagnostic question about what the person was trying to do.
+   Never trigger the store review prompt from a negative or unknown
+   signal: qualify with the product's own question first and offer the
+   store path only to people who have just said they are happy. Route
+   negative answers to support, not the store: a low score opens a
+   follow-up asking what went wrong, then offers a real route to a
+   human — a support thread, a bug report, or a callback — with
+   diagnostics attached automatically, and the unhappy path must never
+   be hidden. Cap frequency in code, globally across all surveys: at
+   most one prompt per person per 30 to 60 days, at least 90 days
+   after someone answers, one dismissal pushing the next eligible date
+   out, and two dismissals in a row suppressing that person for six
+   months. Set a minimum account age and session count so first-day
+   users are never asked, pause all prompts during an incident, and on
+   a large base sample only a fraction of eligible users. Store
+   eligibility state on the server, not only on the device, since
+   local counters reset on reinstall and do not travel between a phone
+   and a tablet. Match the pattern to the moment: a slide-up card or
+   bottom sheet is the low-interruption default after a completed
+   action, with one question plus a conditional follow-up; full-screen
+   only for terminal moments such as a milestone, an onboarding wrap-
+   up, or a cancellation; an inline block for slow-burning questions;
+   and a persistent Send feedback entry in settings is mandatory, so
+   frustrated users can reach support without going to the store. Keep
+   it short and specific: one question plus one conditional follow-up
+   in-app, three at most and only in full-screen milestone prompts,
+   the question under roughly 60 characters naming the thing asked
+   about, answer options in one row with tap targets of at least 44
+   points and at most five or six choices, never writing the answer
+   into the question, and always making dismissal trivially easy with
+   a visible close control. Sources so far are an in-app feedback
+   timing guide, with the two-mechanisms rule, the ask-after-
+   completion rule, the never-ask moments rule, the qualify-before-
+   store rule, the route-negatives-to-support rule, the frequency-cap
+   rule, the minimum-age-and-sampling rule, the server-side-
+   eligibility rule, the match-the-pattern-to-the-moment rule, and the
+   short-and-specific rule, recorded as a new source record. Done when
+   the extended row passes all quality gates.
 
 ## Review notes
 
@@ -9524,7 +9749,7 @@ Done when the row passes all quality gates. (Implemented this run.)
   508, 509, 513, 514, 515, 516, 517, 518, 557, 558, 559, 560,
   561, 562.
 
-- - Completed this review (deep editorial 2026-12-03): three new
+- Completed this review (deep editorial 2026-12-03): three new
   pattern rows in `catalog/patterns.md` — Roof cleaning booking, Tree
   surgery booking, and Septic tank emptying booking — completing
   roadmap actions 557, 558, and 559; the platform source for 557 is a
@@ -10418,7 +10643,7 @@ Done when the row passes all quality gates. (Implemented this run.)
   497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 608, 609, 610.
 
-- - Completed this review (deep editorial 2026-12-07, first cycle of
+- Completed this review (deep editorial 2026-12-07, first cycle of
   the day): three row extensions in `catalog/patterns.md` — Loyalty
   points expiry warning, Breadcrumb navigation, and Call forwarding —
   completing roadmap actions 608, 609, and 610. The loyalty points
@@ -10894,7 +11119,7 @@ Done when the row passes all quality gates. (Implemented this run.)
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
   631, 638, 639, 640.
 
-- - Completed this review (deep editorial 2026-12-09, first cycle of
+- Completed this review (deep editorial 2026-12-09, first cycle of
   the day): three row extensions in `catalog/patterns.md` — Offline
   download, Home energy usage dashboard, and Job application portal —
   completing roadmap actions 638, 639, and 640. The extensions follow
@@ -10965,6 +11190,89 @@ Done when the row passes all quality gates. (Implemented this run.)
   497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
   631, 641, 642, 643, 645, 646.
+
+- Completed this review (deep editorial 2026-12-09, second cycle of
+  the day): three row extensions in `catalog/patterns.md` — Time-zone
+  picker, Modal dialog, and In-app update prompt — completing roadmap
+  actions 641, 642, and 643. The extensions follow the three pattern
+  guides recorded with the actions when they were written: a time-zone
+  selection guide, an accessible modal dialog guide, and an app update
+  prompt guide. Three new improvement actions added (647 Identity
+  verification onboarding extension, 648 Accordion disclosure
+  extension, 649 Group checkout extension), the three thinnest pattern
+  rows without an open action, at 1113, 1119, and 1121 characters
+  against a median of 1580; whitespace-tolerant dedup confirmed no
+  existing action for any of the three. 3 new source records (1867
+  total); the three pattern guides behind the new actions — an
+  identity verification practices guide, an accessible accordion
+  design guide, and a group ordering guide — were opened and verified
+  live this cycle. Also fixed the doubled bullets in three earlier
+  review notes. Research: the design-system scan surfaced only items
+  already judged below the bar or incremental — a paid-tier component
+  batch, a single-organisation design system update, a research-
+  infrastructure system's December release, a single-vendor token
+  release, a single-vendor transport system release, and a single-
+  vendor design system reaching a second major version — so no new
+  library row; booking-flow gaps already carry open actions (MOT test
+  booking 527, campsite pitch booking 523, swimming lesson booking
+  524). Held items: Drupal 12 launch still unconfirmed by the package
+  source — a live package-source check at 09:53 UTC still lists
+  12.0.0-rc1 as latest, so it stays held per the package-source rule;
+  Drupal 10 reaches end of life today, 9 December 2026, with no atlas
+  record following since the atlas holds no platform-version row for
+  it; Chrome 160 early stable reported today by trackers only,
+  official release notes silent, full stable 5 January 2027; Firefox
+  163 beta only; Grounded UI launch still unconfirmed — this cycle's
+  design-system scan surfaced no launch.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 645, 646, 647, 648, 649.
+
+- Completed this review (deep editorial 2026-12-09, third cycle of the
+  day): three row extensions in `catalog/patterns.md` — Identity
+  verification onboarding, Accordion disclosure, and Group checkout —
+  completing roadmap actions 647, 648, and 649. The extensions follow
+  the three pattern guides recorded with the actions when they were
+  written: an identity verification practices guide, an accessible
+  accordion design guide, and a group ordering guide. Three new
+  improvement actions added (650 Checkout price-change confirmation
+  extension, 651 Live poll extension, 652 Review prompt extension),
+  the three thinnest pattern rows without an open action, at 1126,
+  1127, and 1128 characters against a median of 1588; whitespace-
+  tolerant dedup confirmed no existing action for any of the three. 3
+  new source records (1870 total); the three pattern guides behind the
+  new actions — a dynamic pricing controls guide, a live poll design
+  guide, and an in-app feedback timing guide — were opened and
+  verified live this cycle. Research: no new substantive finding from
+  the design-system scan — the only major version bump surfaced was a
+  single-organisation system release, with the rest single-vendor or
+  incremental, so no new library row. Held items: Drupal 12 launch
+  still unconfirmed by the package source — a live package-source
+  check at 14:13 UTC still lists 12.0.0-rc1 as latest, so it stays
+  held per the package-source rule; Drupal 10 reached end of life
+  today, 9 December 2026, with no atlas record following since the
+  atlas holds no platform-version row for it; Chrome 160 early stable
+  today, full stable 5 January 2027; Firefox 162 shipped 8 December
+  2026 and 163 is scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 645, 646, 650, 651, 652.
 
 ## Pre-publish checklist
 

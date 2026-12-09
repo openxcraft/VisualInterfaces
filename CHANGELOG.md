@@ -7,6 +7,44 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- New library listing: CodeAtlas UI 5.0.0 (December 2026) added to
+  resources/libraries.md — a styled component set with a registry of 119
+  interface rules checked on the rendered page, and 272 components across
+  79 entry points. 1 new source record (1871 total). Research: Maplat
+  December 2026 release and Element UI v3.65 already recorded or below
+  the bar; beUI December 2026 line and the agent-office pattern already
+  recorded; AiMY UI 2.2.2 is a patch release of a niche set, below the
+  bar; held items (Drupal 12 — not yet confirmed released, package
+  source still lists 12.0.0-rc1; Drupal 10 end of life 9 December 2026;
+  Chrome 160 early stable today, full stable 5 January 2027; Firefox
+  163 scheduled 12 January 2027).
+
+- Row extensions: Identity verification onboarding, Accordion
+  disclosure, and Group checkout — completing roadmap actions 647,
+  648, and 649. Three new improvement actions added — 650 Checkout
+  price-change confirmation extension, 651 Live poll extension, and
+  652 Review prompt extension — the three thinnest pattern rows
+  without an open action. 3 new source records (1870 total); the three
+  pattern guides behind the new actions were opened and verified live.
+  Research: no new substantive finding from the design-system scan;
+  held items (Drupal 12 — not yet confirmed released, package source
+  still lists 12.0.0-rc1 as of 14:13 UTC today; Drupal 10 end of life
+  9 December 2026; Chrome 160 early stable today, full stable 5
+  January 2027; Firefox 163 scheduled 12 January 2027).
+
+- Row extensions: Time-zone picker, Modal dialog, and In-app update
+  prompt — completing roadmap actions 641, 642, and 643. Three new
+  improvement actions added — 647 Identity verification onboarding
+  extension, 648 Accordion disclosure extension, and 649 Group
+  checkout extension — the three thinnest pattern rows without an open
+  action. 3 new source records (1867 total); the three pattern guides
+  behind the new actions were opened and verified live. Also fixed the
+  doubled bullets in three earlier review notes. Research: no new
+  substantive finding from the design-system scan; held items (Drupal
+  12 — not yet confirmed released, package source still lists
+  12.0.0-rc1 as of 09:53 UTC today; Drupal 10 end of life 9 December
+  2026; Chrome 160 early stable today, full stable 5 January 2027).
+
 - Row extension: Delivery address validation — completing roadmap
   action 644, added and implemented in this run. Two further
   improvement actions added — 645 Product recall notice extension and
