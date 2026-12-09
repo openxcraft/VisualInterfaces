@@ -10894,8 +10894,8 @@ Done when the row passes all quality gates. (Implemented this run.)
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
   631, 638, 639, 640.
 
-- Completed this review (deep editorial 2026-12-09, first cycle of the
-  day): three row extensions in `catalog/patterns.md` — Offline
+- - Completed this review (deep editorial 2026-12-09, first cycle of
+  the day): three row extensions in `catalog/patterns.md` — Offline
   download, Home energy usage dashboard, and Job application portal —
   completing roadmap actions 638, 639, and 640. The extensions follow
   the three pattern guides recorded with the actions when they were
@@ -10917,11 +10917,14 @@ Done when the row passes all quality gates. (Implemented this run.)
   single-vendor transport system release — so no new library row;
   booking-flow gaps already carry open actions (MOT test booking 527,
   campsite pitch booking 523, swimming lesson booking 524). Held
-  items: Drupal 12 launched in the week of 7 December 2026 and Drupal
-  10 reaches end of life today, 9 December 2026, with no atlas record
-  following since the atlas holds no platform-version row for it;
-  Chrome 160 stable 5 January 2027; Grounded UI launch still
-  unconfirmed — this cycle's design-system scan surfaced no launch.
+  items: Drupal 12 launch still unconfirmed by the package source —
+  secondary coverage dated 7 December claims a launch, but a live
+  package-source check at 05:52 UTC still lists 12.0.0-rc1 as latest,
+  so it stays held per the package-source rule; Drupal 10 reaches end
+  of life today, 9 December 2026, with no atlas record following since
+  the atlas holds no platform-version row for it; Chrome 160 stable 5
+  January 2027; Grounded UI launch still unconfirmed — this cycle's
+  design-system scan surfaced no launch.
   Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
   305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
   343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
