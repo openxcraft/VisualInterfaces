@@ -1,6 +1,6 @@
 {
  "version": "0.1.0",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "sources": [
   {
    "title": "Design trends overview for 2026",
@@ -14865,6 +14865,54 @@
    "type": "guide",
    "accessed": "2026-12-08",
    "notes": "A user-friendly job application guide, opened and verified live: the short-first-step rule of five to ten minutes, clear per-section instructions, resume and profile prefilling, mobile-first design, progress indicators, save and continue, process transparency with automated acknowledgment on submission, and accessibility rules."
+  },
+  {
+   "title": "Designing A Time Zone Selection UX",
+   "url": "https://smart-interface-design-patterns.com/articles/time-zone-selection-ux/?text=Designing A Time Zone Selection UX",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-09",
+   "notes": "A time-zone selection guide, opened and verified live: the complete-list rule from a maintained database, the local-time framing with current times shown beside each place, the autocomplete rule matching city, country, locality, zone name and offset, the detect-and-suggest rule with an overridable suggestion, and the alphabetical sorting rule by country and large city."
+  },
+  {
+   "title": "Accessible Modal Dialog: <dialog>, Focus & ARIA Code",
+   "url": "https://accessibility.build/guides/accessible-dialog",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-09",
+   "notes": "An accessible modal dialog guide, opened and verified live: the modal-or-not decision, the native dialog rule with the modal opening giving the top layer, inert background, backdrop, Escape to close and focus restoration, the naming rule pointing the label at the visible heading, the deliberate focus-placement rules, the focus-visibility rule at 400% zoom, the urgent-dialog rule, and the hand-built fallback, all mapped to WCAG 2.2."
+  },
+  {
+   "title": "Implementing App Update Prompts And Forced Upgrades Cleanly",
+   "url": "https://vibe-studio.ai/insights/implementing-app-update-prompts-and-forced-upgrades-cleanly",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-09",
+   "notes": "An app update prompt guide, opened and verified live: the server-driven version contract returning the latest version, minimum supported version, release notes and store link, the two-threshold rule separating forced from optional, the forced-as-emergency rule with a non-dismissable cold-start screen and an offline explanatory screen with retry, the polite optional prompt with a recorded dismissal, and the test-and-rollout rules."
+  },
+  {
+   "title": "Address Validation Best Practices",
+   "url": "https://www.experian.com/blogs/data-quality/address-validation-best-practices/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-09",
+   "notes": "An address validation guide, opened and verified live: validate each contact section as entered rather than only at submission; validate against the postal or carrier approved address list and return a verified-or-unverified status with the reason in plain words; guide the person with prompts and always offer the keep-original choice beside a suggested correction; minimise fields, label address lines plainly, and allow free text; keep a natural field order for the locale; use delivery-point validation and a residential-or-commercial indicator to assign the right carrier; and re-verify contact data before accepting each order, even for returning customers."
+  },
+  {
+   "title": "A Product Safety Notices Page for Your Website",
+   "url": "https://venvider.com/product-safety-notices-page/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-09",
+   "notes": "A product safety notices page guide, opened and verified live: prepare the page in advance as a permanent page with a plain address linked from the footer of every page; each notice readable on its own with the product and issue named, the notice and update dates, photos of the product and of the label showing the identifier, the exact affected identifiers, the risk in plain words, and the instruction first; an affected-item checker returning a clear yes or no; notices kept visible with their status and last-update date and older notices archived on the same page; newest information first with a dated update history; a short banner during the active notice; and advance ownership, approval, and template rules."
+  },
+  {
+   "title": "Pull to refresh",
+   "url": "http://uxpatternsguide.com/patterns/pull-to-refresh/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-09",
+   "notes": "A pull-to-refresh pattern guide, opened and verified live: constrain the gesture to the top of the relevant scroll container with pull progress and a release threshold; run one scoped refresh request at a time; preserve existing content and position; expose status messages and last-updated copy; provide an equivalent manual refresh control; name the states from idle through pulling, threshold reached, refreshing, success, no new data, failed, offline, and rate-limited; and never use the gesture as the only path to freshness or for a destructive action."
   }
  ]
 }

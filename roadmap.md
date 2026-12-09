@@ -7150,7 +7150,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    truthful lifecycle states, storage management, freshness and
    access-change rules, and the test-without-a-network rule, recorded
    as a new source record. Done when the extended row passes all
-   quality gates.
+   quality gates. (Implemented this run.)
 
 639. Extend the Home energy usage dashboard row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -7179,7 +7179,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    the audience-and-goal start, the modular layout, the live-data
    visualisations, the interactive forecasting and goal features, and
    the accessibility rules, recorded as a new source record. Done when
-   the extended row passes all quality gates.
+   the extended row passes all quality gates. (Implemented this run.)
 
 640. Extend the Job application portal row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: keep the first step
@@ -7209,6 +7209,221 @@ Done when the row passes all quality gates. (Implemented this run.)
    section instructions, resume and profile prefilling, mobile-first
    design, progress indicators, save and continue, process
    transparency, and accessibility rules, recorded as a new source
+   record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
+
+641. Extend the Time-zone picker row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: use a complete list of zones
+   from a maintained database and keep it current, since zones change
+   and are added or removed over time, and never show a zone the
+   database no longer lists. Frame the choice in local time: show the
+   current local time beside each place, since people think in their
+   city or region rather than in an offset, and show the zone name
+   beside the place so the choice reads as a place first and a number
+   second. Let people type instead of scroll: an autocomplete that
+   matches city, country, locality, zone name, and offset, with a
+   placeholder that invites typing rather than selecting, and where a
+   country has more than one zone, show the distinct zones for that
+   match. Detect and suggest the person's zone at the top of the list
+   with a plain statement that it was detected, and always keep the
+   suggestion overridable, since detection is never certain. Sort
+   alphabetically by country and large city, grouped by region where
+   the list is long, and never sort by offset alone. Surface what
+   matters for the decision beside the choice, such as the date the
+   choice applies to and whether the zone follows clock changes, with
+   the next change date shown where one is near — distinct from the
+   cross-zone scheduling rules, which cover how booked times are shown
+   to attendees, and from the world clock row, which shows times
+   without choosing a zone. Sources so far are a time-zone selection
+   guide, with the complete-list rule, the local-time framing, the
+   autocomplete and current-time rules, the detect-and-suggest rule,
+   and the alphabetical sorting rule, recorded as a new source record.
+   Done when the extended row passes all quality gates.
+
+642. Extend the Modal dialog row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: decide first whether a modal
+   is needed at all — use one only where the person must respond
+   before continuing; a floating panel that can be ignored while
+   working is a non-modal dialog, a dropdown of commands is a menu,
+   expandable content is a disclosure, and a whole form is usually a
+   page — and apply the test that if the person could reasonably want
+   to read or copy something from the page behind, it should not be
+   modal. Prefer the native dialog element: opening it as a modal
+   gives the top layer, an inert background, a backdrop, Escape to
+   close, and focus moved in on opening and restored on closing, with
+   no hand-built focus trap to maintain; the non-modal opening gives
+   none of these and the bare open state never gives modal behaviour.
+   Name the dialog by pointing its label at the visible heading, so
+   the name can never drift from what is shown — an unnamed dialog is
+   announced as only a dialog, with no reason given. Place initial
+   focus deliberately: on the control the person came for in a mostly
+   interactive dialog, on the heading for reading-heavy content so
+   nothing scrolls past unread, on the least destructive option for a
+   destructive action so a reflex keypress cancels rather than
+   destroys, and on the single action for a simple confirmation —
+   never leave it to fall on the close button. Keep the focused
+   control visible at 400% zoom and narrow widths: the dialog scrolls
+   in one direction and a sticky action row never covers the control
+   focus just reached. Reserve the urgent-dialog role for cases that
+   demand an immediate response, with message text and at least one
+   focusable control. Where the native element cannot be used, rebuild
+   each behaviour by hand: the dialog role, the modal state, a label
+   pointing at the heading, a tab loop, an inert background, Escape,
+   and focus restoration — distinct from the confirmation row, which
+   covers the decision to confirm rather than the dialog container,
+   and from the sensitive-action re-confirmation row, which grades
+   friction by consequence. Sources so far are an accessible modal
+   dialog guide, with the modal-or-not decision, the native dialog
+   rule, the naming and focus-placement rules, the focus-visibility
+   rule, and the urgent-dialog rule, recorded as a new source record.
+   Done when the extended row passes all quality gates.
+
+643. Extend the In-app update prompt row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: separate version
+   detection from presentation with a server-driven contract that
+   returns the latest version, the minimum supported version, release
+   notes, and a store link, so policy changes without shipping a
+   client update, and compare versions semantically under one central
+   rule that yields up to date, optional, or forced. Keep the two
+   thresholds apart: below the minimum supported version the app
+   blocks, between the minimum and the latest it suggests, and at the
+   latest it stays silent. Treat a forced update as an emergency
+   measure only: non-dismissable, shown at cold start, blocking core
+   use until the update is installed, with a direct store link and a
+   short statement of why — a security fix or a critical fault — and
+   an explanatory screen with a retry where the device is offline.
+   Keep an optional prompt polite: a non-blocking banner or dialog
+   with Update and Later, the choice respected for the session, a
+   delayed prompt after a few launches rather than at once, and a
+   recorded dismissal so the same prompt does not repeat within a
+   short window. Check early in the launch sequence and route once,
+   and keep presentation in one place so the rest of the interface
+   does not carry update policy. Test the branches: in range, optional
+   with dismissal persistence, forced with a working store link, odd
+   version formats, slow networks and offline; roll out gradually
+   behind a flag and watch store metrics and crash reports — distinct
+   from the what's-new announcement row, which reports changes rather
+   than requiring an update, and from the install prompt row, which
+   brings a new app in rather than updating one. Sources so far are an
+   app update prompt guide, with the server-driven version contract,
+   the two-threshold rule, the forced-as-emergency rule, the polite
+   optional prompt with recorded dismissal, and the test-and-rollout
+   rules, recorded as a new source record. Done when the extended row
+   passes all quality gates.
+
+644. Extend the Delivery address validation row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: validate each section as it is entered, not only at
+   submission — run the address check right after the address fields
+   are entered, so the person is still looking at the fields when a
+   problem is named, rather than scrolling back from a summary at the
+   end. Validate against the postal or carrier approved address list
+   and return a plain-words status, verified or unverified, with the
+   reason translated from the response code, so an error names the
+   field and the problem instead of a bare invalid entry. Check
+   whether the address accepts deliveries at all, and record whether
+   it is residential or commercial, so the right carrier is assigned
+   without asking the person. Keep the form short — do not split the
+   street address into separate house-number and suite fields, label
+   address lines plainly, allow free text where formats vary, keep the
+   field order natural for the locale, and handle P.O. boxes, military
+   addresses, and international formats rather than rejecting them.
+   Re-verify before accepting each order, even for returning
+   customers, since a stored address may have been entered wrong or
+   gone stale, and carry the confirmed address into the order
+   confirmation unchanged — distinct from the address entry row, which
+   collects an address, and from the saved address selection row,
+   which reuses a stored address. Sources so far are an address
+   validation guide, with the validate-as-entered rule, the plain-
+   words verified-or-unverified status with the reason translated from
+   the response code, the delivery-point and residential-or-commercial
+   checks, the short-form rules with plain address-line labels and
+   free text, the P.O. box, military, and international handling, and
+   the re-verify-before-every-order rule, recorded as a new source
+   record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
+
+645. Extend the Product recall notice row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: prepare the page in
+   advance — a permanent page with a plain address, linked from the
+   footer of every page next to the support and warranty links — so
+   nobody designs it on the day it is needed, and when no notice is
+   active say so in one calm sentence with how people would be
+   informed if there were one. Write each notice to stand alone, since
+   many readers arrive from a shared link: a headline naming the
+   product and the issue, the notice date and the date of any update,
+   photos of the product and of the label showing the identifier, the
+   exact product numbers, batch numbers, or date ranges affected, the
+   risk in plain words, what to do at once and what not to do, and the
+   contact route. Put the instruction near the top, before any
+   background: stop using the product, unplug it, return it, wait for
+   a technician, or install a free replacement part. Help people
+   answer whether theirs is affected: show where the identifier is
+   printed, with a photo, explain how to read a batch or date code,
+   and offer a checker where a typed serial number returns a clear yes
+   or no; where owners registered the product, reach them directly.
+   Keep notices visible for as long as affected products may still be
+   in use, mark each with its current status and the date of the last
+   update, and move older notices to an archive section on the same
+   page rather than removing them. Put the newest information at the
+   top of the notice and a short dated history of updates at the
+   bottom, and update every language version at the same time. During
+   an active notice, show a short banner on the home page and the
+   relevant product pages linking to it, and remove the banner when
+   the urgent phase ends while the notice itself stays. Decide in
+   advance who may publish, who must approve the text, and how quickly
+   it can go live, prepare a template with the headings already in
+   place, and prepare the support team with a short script, the
+   affected identifiers, and the answers to likely questions —
+   distinct from the service status notice row, which reports
+   availability, and from the warranty claim row, which starts a claim
+   for a fault. Sources so far are a product safety notices page
+   guide, with the permanent page and footer link, the stand-alone
+   notice contents, the instruction-first order, the affected-item
+   checker, the long visibility and archive rule, the newest-first
+   updates with a dated history, the active-notice banner, and the
+   advance ownership and template rules, recorded as a new source
+   record. Done when the extended row passes all quality gates.
+
+646. Extend the Pull-to-refresh row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: scope the gesture to the top
+   of the intended scroll container only — it begins when that
+   container is at its top boundary and the person drags downward
+   beyond normal scroll tolerance — and never fire it from the middle
+   of a list or inside the wrong nested scroller; name the data scope
+   refreshed, such as the current inbox filter or the current feed,
+   and define which scroller owns the gesture before building it. Run
+   the gesture through named states with visible copy: idle with the
+   current content and a last-updated timestamp where freshness
+   matters, pulling under threshold with progress feedback and no
+   request started, threshold reached with Release to refresh copy,
+   refreshing with one in-flight request and duplicate activation
+   disabled, success with the updated timestamp, no new data
+   confirming the refresh completed without changing the list, failed
+   with the old list kept and a retry offered, offline with the cached
+   data labelled stale and no endless spinner, and rate-limited with
+   the wait reason and the next possible refresh time. Let one refresh
+   run per data scope at a time, with duplicate pulls, manual refresh,
+   and automatic refresh sharing the same in-flight guard, and never
+   clear existing content during a refresh. Give every gesture an
+   equivalent manual refresh control in the toolbar, overflow menu, or
+   command area that calls the same refresh method, reachable by
+   keyboard, switch, and screen reader, with the refresh start and
+   result announced through a live region without moving focus.
+   Preserve scroll position, existing content, item identity, focus,
+   selected item, filters, read state, and cached data across the
+   refresh, and keep the manual control usable at large text sizes
+   without overlapping the indicator. Never use the gesture as the
+   only path to freshness, for a destructive, reset, submit, payment,
+   account, security, or consent action, or as a replacement for
+   pagination or live updates, and respect reduced-motion preferences
+   for the indicator — distinct from the offline-first sync row, which
+   covers queued changes rather than re-reading content. Sources so
+   far are a pull-to-refresh pattern guide, with the top-of-container
+   scope rule, the named refresh states with their copy, the one-in-
+   flight guard, the manual refresh equivalent calling the same
+   method, the live-region announcement, the preserved scroll position
+   and content, and the never-use rules, recorded as a new source
    record. Done when the extended row passes all quality gates.
 
 ## Review notes
@@ -10678,6 +10893,75 @@ Done when the row passes all quality gates. (Implemented this run.)
   497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
   631, 638, 639, 640.
+
+- Completed this review (deep editorial 2026-12-09, first cycle of the
+  day): three row extensions in `catalog/patterns.md` — Offline
+  download, Home energy usage dashboard, and Job application portal —
+  completing roadmap actions 638, 639, and 640. The extensions follow
+  the three pattern guides recorded with the actions when they were
+  written: an offline-download lifecycle guide, a real-time energy
+  dashboard design guide, and a user-friendly job application guide.
+  Three new improvement actions added (641 Time-zone picker extension,
+  642 Modal dialog extension, 643 In-app update prompt extension), the
+  three thinnest pattern rows without an open action, at 1098, 1104,
+  and 1105 characters against a median of 1572; whitespace-tolerant
+  dedup confirmed no existing action for any of the three. 3 new
+  source records (1861 total); the three pattern guides behind the new
+  actions — a time-zone selection guide, an accessible modal dialog
+  guide, and an app update prompt guide — were opened and verified
+  live this cycle. Research: the design-system scan surfaced only
+  items already judged below the bar or incremental — a single-vendor
+  chart-token changelog, a research-infrastructure system's December
+  release, a Pro-gated component batch, a single-vendor token release,
+  a single-vendor agent-tooling kit release already judged, and a
+  single-vendor transport system release — so no new library row;
+  booking-flow gaps already carry open actions (MOT test booking 527,
+  campsite pitch booking 523, swimming lesson booking 524). Held
+  items: Drupal 12 launched in the week of 7 December 2026 and Drupal
+  10 reaches end of life today, 9 December 2026, with no atlas record
+  following since the atlas holds no platform-version row for it;
+  Chrome 160 stable 5 January 2027; Grounded UI launch still
+  unconfirmed — this cycle's design-system scan surfaced no launch.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 641, 642, 643.
+
+- Completed this review (daily planning 2026-12-09): three new
+  improvement actions added (644 Delivery address validation
+  extension, 645 Product recall notice extension, 646 Pull-to-refresh
+  extension), the three thinnest pattern rows without an open action,
+  at 1107, 1107, and 1110 characters against a median of 1577;
+  whitespace-tolerant dedup confirmed no existing action for any of
+  the three. Action 644 implemented in the same run — the Delivery
+  address validation row extension is one file section — with the full
+  depth from the address validation guide. 3 new source records (1864
+  total); the three pattern guides behind the new actions were opened
+  and verified live this cycle. Research: no new substantive finding
+  from the design-system scan; held items (Drupal 12 due week of 7
+  December 2026 — not yet confirmed released, package source still
+  lists 12.0.0-rc1 as of 05:52 UTC today; Drupal 10 end of life 9
+  December 2026; Chrome 160 early stable today, full stable 5 January
+  2027). This publish also carries the staged deep-cycle batch
+  (actions 638–640 implemented, actions 641–643 added).
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 641, 642, 643, 645, 646.
 
 ## Pre-publish checklist
 

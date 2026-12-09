@@ -7,6 +7,32 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extension: Delivery address validation — completing roadmap
+  action 644, added and implemented in this run. Two further
+  improvement actions added — 645 Product recall notice extension and
+  646 Pull-to-refresh extension; the three are the thinnest pattern
+  rows without an open action. 3 new source records (1864 total); the
+  three pattern guides behind the new actions were opened and verified
+  live. Research: no new substantive finding from the design-system
+  scan; held items (Drupal 12 due week of 7 December 2026 — not yet
+  confirmed released, package source still lists 12.0.0-rc1 as of
+  05:52 UTC today; Drupal 10 end of life 9 December 2026; Chrome 160
+  early stable today, full stable 5 January 2027). This publish also
+  carries the staged deep-cycle batch (actions 638–640 implemented,
+  actions 641–643 added).
+
+- Row extensions: Offline download, Home energy usage dashboard, and
+  Job application portal — completing roadmap actions 638, 639, and
+  640. Three new improvement actions added — 641 Time-zone picker
+  extension, 642 Modal dialog extension, and 643 In-app update prompt
+  extension — the three thinnest pattern rows without an open action.
+  3 new source records (1861 total); the three pattern guides behind
+  the new actions were opened and verified live. Research: no new
+  substantive finding from the design-system scan; held items
+  (Drupal 12 due week of 7 December 2026 — not yet confirmed released,
+  package source still lists 12.0.0-rc1; Drupal 10 end of life
+  9 December 2026; Chrome 160 stable 5 January 2027).
+
 - Row extensions: Search history, Onboarding, and Sensitive-action re-
   confirmation — completing roadmap actions 635, 636, and 637. Three
   new improvement actions added — 638 Offline download extension, 639
