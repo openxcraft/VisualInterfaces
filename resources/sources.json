@@ -14969,6 +14969,38 @@
    "type": "changelog",
    "accessed": "2026-12-09",
    "notes": "Major release 5.0.0 (4 December 2026): a registry of 119 interface rules, each with a check, a reason and a fix, measured on the rendered page from 320 to 1280 px in light and dark modes; one command wires the rule registry, a tool server and a check after every edit into the coding agent in use; defaults keep text readable on any brand colour, labels uncut at 200% text size, and pages no wider than the phone they are on; 272 components across 79 entry points, including a canvas and flow editor, rich text and email, chat blocks, offline apps and label printing."
+  },
+  {
+   "title": "Meet Lumen 6: One Design Language for Web, Native, and Figma",
+   "url": "https://towardsdev.com/meet-lumen-6-one-design-language-for-web-native-and-figma-9d6ca5288e6a",
+   "category": "resources",
+   "type": "article",
+   "accessed": "2026-12-09",
+   "notes": "Lumen 6 launch (9 December 2026): an open-source UI library under the MIT licence with a shared design language across web, native platforms, and Figma — semantic colours, typography, surfaces, and interaction intent across Astro, React, web components, React Native, SwiftUI, Jetpack Compose, and Rust native targets; four themes (Studio, Paper, Aura, Classic), a public Figma library, and editable starters and templates."
+  },
+  {
+   "title": "Feature Gate design pattern: examples and best practices",
+   "url": "https://ui-patterns.com/patterns/FeatureGate",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-09",
+   "notes": "A feature gate pattern guide, opened and verified live: the mark-in-place rule keeping the feature visible with a small consistent mark so people learn what the paid plan includes in context; the preview-what-it-would-do rule showing the feature with the person's own work or a convincing sample, with a short trial; the name-the-plan-and-price rule naming the plan, the price after any trial, and when the trial ends, with a reminder before it ends; the continue-without-it rule with an easy close and a return to the task; the use-only-where-it-helps rule against gating a first experience of value or a feature the free product cannot do without; the keep-gates-sparse rule; the gate-not-paywall rule; and the measure-each-gate rule tracking upgrade rate, complaints, and drop-off."
+  },
+  {
+   "title": "Accessibility and Discoverability for Voice Messages",
+   "url": "https://voicemail.live/accessibility-and-discoverability-making-voice-messages-work",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-09",
+   "notes": "A voice message accessibility guide, opened and verified live: the more-than-a-wall-of-text rule with speaker labels and preserved cues; the mark-machine-generated rule with accuracy matched to the use; the format-for-assistive-technology rule with short paragraphs, punctuation, and plain copyable text; the captions-or-transcript rule with captions for playback and the transcript for index and storage; the let-people-choose rule with transcript-first, audio-first, and hybrid views; the progressive-disclosure rule; the keyboard-and-screen-reader rule; the retention-and-consent rule covering access, retention, deletion, and consent language; and the make-messages-findable rule with indexed text, entities, summaries, and action flags."
+  },
+  {
+   "title": "Appointment Cancellation Policy: Tips, Examples & Templates",
+   "url": "https://wpamelia.com/appointment-cancellation-policy/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-09",
+   "notes": "An appointment cancellation policy guide, opened and verified live: the separate-event-types rule with free-window, late-cancellation, and no-show consequences kept apart; the notice-window rule set to the time needed to refill the slot, measured in hours before the scheduled start; the fee-tied-to-price rule charging a late cancellation less than a no-show, by flat fee, percentage, or full price; the rescheduling-terms rule; the collection-method rule with card on file, deposit, or prepayment; the named-waivers rule with documented emergency, illness, severe weather, and a first late cancellation waived once; the show-before-booking rule with the policy on the booking page, in the form, in the confirmation, and in every reminder, with agreement recorded; and the after-the-event-steps rule confirming times, checking waivers, charging or waiving with a written reason, notifying, and logging."
   }
  ]
 }

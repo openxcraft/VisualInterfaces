@@ -7556,6 +7556,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the consistency-across-steps rule, the operating-boundaries
    rule, and the revalidate-before-payment rule, recorded as a new
    source record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 651. Extend the Live poll row in `catalog/patterns.md` with the full
    pattern depth the row now lacks: treat a live poll as two separate
@@ -7597,6 +7598,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    the snapshot-stream rule, the batching rule, the clean-close rule,
    and the keyboard and announcement rules, recorded as a new source
    record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 652. Extend the Review prompt row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: keep the two mechanisms
@@ -7649,7 +7651,126 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the minimum-age-and-sampling rule, the server-side-
    eligibility rule, the match-the-pattern-to-the-moment rule, and the
    short-and-specific rule, recorded as a new source record. Done when
-   the extended row passes all quality gates.
+   the extended row passes all quality gates. (Implemented this run.)
+
+653. Extend the Gated feature entry row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: show the feature where it
+   would be used, marked in place with a small consistent mark such as
+   a label or a lock, so people learn what the paid plan includes by
+   seeing it in context rather than by reading a pricing page. When
+   the person tries a gated feature, preview what it would do with
+   their own work or with a convincing sample, since a dialog that
+   lists benefits next to the feature in use is stronger than a list
+   alone, and offer a short trial so the person feels the feature
+   before paying. Name the plan that unlocks the feature, the price
+   after any trial, and when the trial ends, and promise a reminder
+   before the trial ends. Offer a way to continue without it: make
+   closing easy and return the person to the task they were on, with
+   the free plan's options intact. Use a gate only where a paid
+   feature would clearly help with the person's current task and where
+   the free product still feels complete without it; never gate where
+   it would interrupt a first experience of value, and never hide a
+   feature the free product cannot do without. Keep gates sparse,
+   since gates scattered across the interface make the free product
+   feel like an advertisement, and gate only features that add clear
+   value for the people who need them. Keep the gate distinct from a
+   paywall: a paywall stops the person at a fixed point until they pay
+   or register, while a gate leaves the rest of the product open and
+   asks only at the moment the person reaches for a specific paid
+   feature. Measure each gate by its upgrade rate and by complaints
+   and drop-off after gate encounters. Sources so far are a feature
+   gate pattern guide, with the mark-in-place rule, the preview-what-
+   it-would-do rule, the name-the-plan-and-price rule, the continue-
+   without-it rule, the use-only-where-it-helps rule, the keep-gates-
+   sparse rule, the gate-not-paywall rule, and the measure-each-gate
+   rule, recorded as a new source record. Done when the extended row
+   passes all quality gates.
+
+654. Extend the Voice message transcript row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: make the transcript
+   more than a raw wall of text — identify the speaker, capture the
+   message content faithfully, and preserve useful cues such as
+   pauses, numbers, timestamps, and corrections. Mark a machine-
+   generated transcript as such where it has not yet been reviewed,
+   and match the accuracy to the use: a transcript that captures the
+   gist is enough for search, triage, and accessibility, while
+   sensitive contexts need higher accuracy and human review. Format
+   for readability and assistive technology: short paragraphs,
+   punctuation, and clear speaker labels, as plain text that can be
+   copied, highlighted, and resized, never embedded in an inaccessible
+   widget or a canvas viewer. Use time-aligned captions where timing
+   and emphasis matter, such as a testimonial clip or a snippet inside
+   a feed, and a full transcript where the whole message needs to be
+   searched or reviewed in detail; in many systems the best answer is
+   both, captions for playback and the transcript for index and
+   storage. Let people choose the mode: transcript-first, audio-first,
+   or a hybrid view, with settings for caption size, playback speed,
+   and default expansion, since some people want to scan text before
+   listening and others want to hear tone and emphasis first. Disclose
+   progressively: sender, summary, and key metadata first, then expand
+   into the transcript, timestamps, and related actions, so a voice
+   inbox never overwhelms with all the data at once. Keep playback
+   controls keyboard and screen-reader friendly, with visible focus, a
+   logical tab order, and proper labels, so the person can always tell
+   what is playing and where the transcript lives. State retention and
+   access plainly: who can access transcripts, how long audio and text
+   are kept, and whether deletion removes both, and write consent
+   language that explains what happens to the audio and to its text
+   derivatives. Make messages findable: a transcript turns each
+   message into indexed text searchable by phrase, speaker, and tag,
+   and extracted entities, short summaries, and action flags improve
+   navigation further. Sources so far are a voice message
+   accessibility guide, with the more-than-a-wall-of-text rule, the
+   mark-machine-generated rule, the format-for-assistive-technology
+   rule, the captions-or-transcript rule, the let-people-choose rule,
+   the progressive-disclosure rule, the keyboard-and-screen-reader
+   rule, the retention-and-consent rule, and the make-messages-
+   findable rule, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
+655. Extend the Appointment late-cancellation and no-show policy row
+   in `catalog/patterns.md` with the full pattern depth the row now
+   lacks: write the event types separately, since each carries a
+   different consequence — a cancellation inside the free window costs
+   nothing, a late cancellation triggers a fee, and a no-show is the
+   costliest, since there was no notice at all and the slot is gone
+   with no chance to refill it. Set the notice window to the time
+   needed to refill the slot: 24 hours for short sessions, 48 for
+   longer or costlier appointments, 72 or more where preparation,
+   travel, or a team is involved, and measure it in hours before the
+   scheduled start, counted on the clock. Charge a late cancellation
+   less than a no-show, and tie both to the service price rather than
+   a number picked by feel: a flat fee for uniform services, a
+   percentage where the price list is mixed, and the full price for
+   long high-value slots, anchored to what the empty slot costs.
+   Settle the rescheduling terms in the same place: whether a late
+   reschedule counts as a late cancellation, how many free reschedules
+   each booking gets, and the deadline for picking a new date. Choose
+   how the fee is collected and state it: a card on file charged only
+   when the policy applies, a deposit with the kept, returned, or
+   moved terms stated plainly, or prepayment of the full price up
+   front, and confirm before publishing that the booking tool can
+   enforce the chosen rules. Name the waiver cases inside the policy
+   itself — a documented emergency, illness, severe weather, and a
+   first late cancellation waived once — and apply the policy the same
+   way every time, letting the written waiver rules decide the
+   exceptions, stating a waiver and its reason rather than silently
+   dropping the charge. Show the policy before booking: on the booking
+   page before a slot is picked, in the booking form with an explicit
+   agreement recorded, repeated in the confirmation and in every
+   reminder, since a policy the person never accepted is hard to
+   enforce. After a late cancellation or a no-show, confirm the
+   booking time, the cancellation timestamp, and the policy version
+   accepted, check the waiver rules against what the person said,
+   charge or waive and write down the reason, send a short written
+   notice with the amount charged or the waiver applied, and log the
+   event so repeat patterns show up before the third miss. Sources so
+   far are an appointment cancellation policy guide, with the
+   separate-event-types rule, the notice-window rule, the fee-tied-to-
+   price rule, the rescheduling-terms rule, the collection-method
+   rule, the named-waivers rule, the show-before-booking rule, and the
+   after-the-event-steps rule, recorded as a new source record. Done
+   when the extended row passes all quality gates.
 
 ## Review notes
 
@@ -11273,6 +11394,45 @@ Done when the row passes all quality gates. (Implemented this run.)
   497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
   631, 645, 646, 650, 651, 652.
+
+- Completed this review (deep editorial 2026-12-09, fourth cycle of
+  the day): three row extensions in `catalog/patterns.md` — Checkout
+  price-change confirmation, Live poll, and Review prompt — completing
+  roadmap actions 650, 651, and 652. The extensions follow the three
+  pattern guides recorded with the actions when they were written: a
+  dynamic pricing controls guide, a live poll design guide, and an in-
+  app feedback timing guide. Three new improvement actions added (653
+  Gated feature entry extension, 654 Voice message transcript
+  extension, 655 Appointment late-cancellation and no-show policy
+  extension), the three thinnest pattern rows without an open action,
+  at 1130, 1135, and 1137 characters against a median of 1589;
+  whitespace-tolerant dedup confirmed no existing action for any of
+  the three. 3 new source records (1875 total); the three pattern
+  guides behind the new actions — a feature gate pattern guide, a
+  voice message accessibility guide, and an appointment cancellation
+  policy guide — were opened and verified live this cycle. Research:
+  no new substantive finding from the design-system scan — the only
+  items surfaced were a single-organisation system changelog and a
+  year-in-review showcase, both already recorded or below the bar, so
+  no new library row. Held items: Drupal 12 launch still unconfirmed
+  by the package source — a live package-source check at 20:18 UTC
+  still lists 12.0.0-rc1 as latest, so it stays held per the package-
+  source rule; Drupal 10 reached end of life today, 9 December 2026,
+  with no atlas record following since the atlas holds no platform-
+  version row for it; Chrome 160 in beta, full stable 5 January 2027;
+  Firefox 162 shipped 8 December 2026 and 163 is scheduled 12 January
+  2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 645, 646, 653, 654, 655.
 
 ## Pre-publish checklist
 

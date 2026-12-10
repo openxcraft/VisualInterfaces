@@ -7,6 +7,30 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Checkout price-change confirmation, Live poll, and
+  Review prompt — completing roadmap actions 650, 651, and 652. Three
+  new improvement actions added — 653 Gated feature entry extension,
+  654 Voice message transcript extension, and 655 Appointment late-
+  cancellation and no-show policy extension — the three thinnest
+  pattern rows without an open action. 3 new source records (1875
+  total); the three pattern guides behind the new actions were opened
+  and verified live. Research: no new substantive finding from the
+  design-system scan; held items (Drupal 12 — not yet confirmed
+  released, package source still lists 12.0.0-rc1 as of 20:18 UTC
+  today; Drupal 10 end of life 9 December 2026; Chrome 160 in beta,
+  full stable 5 January 2027; Firefox 163 scheduled 12 January 2027).
+
+- New library listing: Lumen 6 (December 2026) added to
+  resources/libraries.md — an open-source styled component set under
+  the MIT licence with one shared design language across web and
+  native platforms. 1 new source record (1872 total). Research:
+  held items (Drupal 12 — not yet confirmed released, package source
+  still lists 12.0.0-rc1; Drupal 10 end of life 9 December 2026;
+  Chrome 160 early stable today, full stable 5 January 2027; Firefox
+  163 scheduled 12 January 2027); Maplat December 2026 release, Astro
+  Components Kit 0.10.2, Element UI v3.65, and CSS Wrapped 2026
+  already recorded or below the bar.
+
 - New library listing: CodeAtlas UI 5.0.0 (December 2026) added to
   resources/libraries.md — a styled component set with a registry of 119
   interface rules checked on the rendered page, and 272 components across
