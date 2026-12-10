@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- New source record: NitroUI launch (1 December 2026, v0.3.0) — a
+  framework that runs components directly on the main UI
+  thread of iOS and Android through a custom renderer, so a tap, a
+  render and a native view update finish synchronously in one frame;
+  experimental at launch, with benchmarks not yet published and web
+  support undated.
+  1 new source record (1888 total). Research: Element UI v3.65 and
+  CodeAtlas UI 5.0.0 already recorded; the uibrik December 10
+  components, Rift DS 1.44.0–1.48.0, Maplat December 2026 release,
+  CaptivateIQ interface refresh and Prevu3D redesign are
+  single-vendor or niche items below the bar; the December trend and
+  platform roundups repeat recorded material (calm interfaces,
+  adaptive density, transparent reasoning, agentic trails, Liquid
+  Glass, Material 3 Expressive, Android 18 Beta 1 system-font swap).
+
 - Row extensions: Guest checkout, Saved-cart recovery, and Cooking
   mode — completing roadmap actions 662, 663, and 664. Three new
   improvement actions added — 665 Delivery instructions extension, 666

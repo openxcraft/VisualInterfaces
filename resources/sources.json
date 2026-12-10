@@ -15097,6 +15097,14 @@
    "type": "guide",
    "accessed": "2026-12-10",
    "notes": "A profile picture upload guide, opened and verified live: the instant-preview rule showing a local preview the moment a file is chosen, before anything touches the network; the crop-as-rectangle rule storing coordinates and zoom as data so the crop can be regenerated at any size; the identical-maths rule keeping the crop maths the same between preview and server so the approved photo is the photo that ships; the orientation-first rule fixing rotation metadata before cropping; the safe-zone rule keeping the subject inside a central zone of about four fifths of the side so it survives circle, rounded-square, and plain-square crops; the real-states rule breaking uploading into previewing, uploading, processing, and saved; the one-master rule storing one master image and generating renditions on request; the conversion rule for photo formats some browsers cannot show; and the keyboard-crop rule with arrow keys to move, plus and minus to zoom, and live-region status announcements."
+  },
+  {
+   "title": "NitroUI: React directly on the iOS and Android UI thread, without React Native",
+   "url": "https://neurobober.com/en/digests/it_development/daily/20261205/10-nitroui-react-on-native-ui-thread/",
+   "category": "resources",
+   "type": "article",
+   "accessed": "2026-12-10",
+   "notes": "NitroUI launch (1 December 2026, v0.3.0, MIT licence), opened and verified live: a framework that runs React directly on the main UI thread of iOS and Android, mapping components to native views through a custom renderer, so a tap, a render and a native view update finish synchronously in one frame; layout geometry moves out of style into a separate layout prop, with a new layout engine as the default and the previous engine switchable; release builds compile React and the renderer to native machine code while app code stays in bytecode for fast refresh and over-the-air updates; libraries built for the async-bridge framework do not carry over, only pure hooks, business logic and native modules; experimental at launch, with memory and bundle benchmarks not yet published, web support undated, and iOS builds requiring Apple Silicon and current tooling."
   }
  ]
 }
