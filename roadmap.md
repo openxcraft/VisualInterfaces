@@ -7809,7 +7809,8 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the metadata-at-a-glance rule, the four-questions rule, the
    never-hide-basic-details rule, the weakest-hardware rule, and the
    one-design-never-fits rule, recorded as a new source record. Done
-   when the extended row passes all quality gates.
+   when the extended row passes all quality gates. (Implemented this
+   run.)
 
 657. Extend the Meeting and event creation row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -7855,7 +7856,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the recurring-series-scope rule, the reschedule-keeps-context
    rule, the never-send-stale rule, the outcome-states rule, and the
    announce-and-reach rule, recorded as a new source record. Done when
-   the extended row passes all quality gates.
+   the extended row passes all quality gates. (Implemented this run.)
 
 658. Extend the Travel itinerary view row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: after booking, the
@@ -7893,6 +7894,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the offline rule, the live-updates rule, the honest-price
    rule, and the confirmation-carries-all rule, recorded as a new
    source record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 659. Extend the Carousel row in `catalog/patterns.md` with the full
    pattern depth the row now lacks: decide first whether a carousel is
@@ -8016,6 +8018,154 @@ Done when the row passes all quality gates. (Implemented this run.)
    the contextual mic-to-send swap, and the failed-send retry rule,
    recorded as a new source record. Done when the extended row passes
    all quality gates.
+
+662. Extend the Guest checkout row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: offer the guest path beside
+   sign-in rather than behind it, and ask only for what fulfilment
+   needs — contact, delivery, and payment details — with no password
+   field before the order is placed. Lead with a single email or phone
+   entry instead of a two-column gate: one field checks gently whether
+   an account already exists and defaults to guest, and where the
+   system recognises a returning person, offer a non-blocking one-tap
+   verification or sign-in link that prefills saved addresses while
+   still letting the person continue as a guest. Where a fork screen
+   is unavoidable, make the guest route the visual priority: a clear,
+   high-contrast button at the top, never a faint link below the login
+   buttons. Keep verification contextual and optional: never demand a
+   code before showing shipping costs unless fraud prevention
+   genuinely requires verification at the final confirmation step,
+   since delivery delays stall checkout where the signal is weak. Move
+   account creation to the confirmation page: once the order is placed
+   and the reference is shown, offer one optional step with a single
+   password field or a one-tap save and every other field already
+   prefilled, since a person who skips it never costs the order while
+   a person who accepts converts cleanly with almost no extra typing.
+   Never trap guest buyers out of order tracking: pair every guest
+   order with a signed tracking link sent by email or message, or
+   allow tracking by order reference plus email or phone, and never
+   redirect a guest to a login wall for an account that was never
+   created. Where the email already belongs to an account, never throw
+   a blocking error: let the person continue as a guest, or offer an
+   optional inline prompt to verify and load saved addresses. Where an
+   account is genuinely required — for a recurring plan or a regulated
+   purchase — say why before checkout starts, and preserve the order
+   if sign-in interrupts it. State the difference from signed-in
+   checkout plainly before payment: a guest order has no saved details
+   or order history, and the receipt link is the route to track,
+   change, or return the order. Sources so far are a guest checkout
+   guide, with the guest-beside-sign-in rule, the email-or-phone-first
+   rule, the guest-as-visual-priority rule, the contextual-
+   verification rule, the account-after-confirmation rule, the never-
+   trap-tracking rule, the existing-email-without-blocking rule, and
+   the genuinely-required-account rule, recorded as a new source
+   record. Done when the extended row passes all quality gates.
+
+663. Extend the Saved-cart recovery row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: match the interface to
+   the abandonment state, since a person who only viewed a product, a
+   person who added to a cart, and a person who started checkout
+   stopped for different reasons and need different routes back — view
+   the product, review the cart, or return to checkout — and never
+   call every state an abandoned cart inside the workflow. Build one
+   recovery decision card: a state confirmation that says the checkout
+   is saved, without manufactured urgency; one short sentence saying
+   the person can continue where they stopped; order context with
+   image, product, variant, quantity, and current display price so the
+   purchase is recognised at once; one dominant primary action that
+   returns to checkout, placed immediately after the summary; quiet
+   help for delivery, returns, and contact that never competes with
+   the action; and an expectation note that availability and the final
+   price are confirmed at checkout, so the message never pretends to
+   be live inventory. On return to a saved cart, state what is still
+   available, what changed in price or availability, and what expired,
+   before any checkout step — never let the person discover a change
+   at payment — and keep the rest of the order intact: offer a one-
+   action removal for each unavailable or expired item, never silently
+   drop an item or silently swap it for a different one, and where an
+   alternative exists, offer it as an explicit choice beside the
+   removed item. Recalculate totals after every change and show the
+   new total before checkout, with each price change marked beside the
+   item it affects. Define the component states before launch: an
+   order completed before sending suppresses the message; an
+   unavailable product suppresses it or uses an approved fallback,
+   explained on the destination; a changed price or discount means no
+   stale promotional claim, with the current total confirmed at
+   checkout; an invalid recovery link is never sent when the problem
+   is known before dispatch, and otherwise routes to a safe cart or
+   support fallback; more than five items shows a concise subset plus
+   the count, with the full checkout as the source of truth; blocked
+   images or dark mode still leave the text explaining the product and
+   the action, with the action readable and functional; a failed
+   consent or audience rule suppresses the message and records the
+   exclusion reason. Adapt the hierarchy for small screens: the
+   product row becomes a vertical card, the action becomes full width,
+   and help links become stacked tap targets, with the action visible
+   without a long promotional preamble; use live text for the
+   headline, summary, price note, and button label, give product
+   images descriptive alternative text, and never make the image the
+   only link back. Set a wait period that matches the buying cycle and
+   document it instead of treating timing as a universal benchmark,
+   stop the sequence when the order completes, and measure completed
+   recovery as the outcome with clicks as diagnostics, keeping a
+   holdout that receives no message where traffic supports it, while
+   guarding against higher unsubscribes, complaints, support contacts,
+   and discount cost. Never deploy recovery messaging where the
+   checkout failure comes from a known payment, shipping, tax,
+   inventory, or performance defect — fix the defect first — and skip
+   the pattern for low-consideration purchases where the help layer
+   adds more choice than value, for channels without a valid recovery
+   trigger, and where destination links and suppression rules cannot
+   be maintained. State plainly how long a saved cart is kept, and
+   warn before that period ends where the cart still holds items.
+   Sources so far are an abandoned-checkout recovery guide, with the
+   match-the-state rule, the one-recovery-decision-card rule, the
+   state-before-checkout rule, the component-states rule, the small-
+   screen-hierarchy rule, the wait-period-and-measurement rule, the
+   fix-the-defect-first rule, and the kept-period rule, recorded as a
+   new source record. Done when the extended row passes all quality
+   gates.
+
+664. Extend the Cooking mode row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: design for two very different
+   moments — browsing on the sofa and cooking at the counter — since
+   browsing needs fast search, strong photos, and honest filters,
+   while cooking needs huge text, one step at a time, inline timers,
+   ingredient amounts inside each step, and a screen that stays awake.
+   Show one step per screen in large type readable at counter
+   distance, around 24 to 28 points with a line height near 1.35 and
+   high contrast, while still honouring the person's font-scale
+   setting, with progress shown as the step number plus a thin
+   progress bar, and move between steps with full-height tap zones or
+   large buttons at least 64 points tall, with swipe as an extra route
+   and never the only one. Put the ingredient amounts inside each
+   step, so the step reads as a complete instruction, and offer a
+   panel with the full ingredient list grouped by component; keep a
+   servings stepper with a metric or US unit toggle, scale numbers
+   then round to kitchen-friendly values, and never scale everything
+   linearly — salt, spices, baking times, and pan sizes need a note
+   rather than a multiplier — while always showing the original
+   servings as a reference. Let a time in the text be tapped to start
+   a timer, and support several named timers at once, each labelled
+   with what it times, so a finished timer can state plainly which
+   dish is done. Keep the screen awake only while cooking is in
+   progress and say so plainly, with a visible indicator that the
+   screen will stay on. Save the current step and every timer on the
+   device, and restore them after the app is backgrounded or the
+   device sleeps, so an interruption never restarts the recipe. Where
+   voice control is offered, keep the command set small and kitchen-
+   specific, answer from this recipe and this step rather than from a
+   general search, show a clear listening indicator with an easy way
+   to turn it off, and confirm before any voice action changes a timer
+   or moves a step, while always keeping a touch route for the same
+   action. Keep the screen free of clutter: the interface stays quiet
+   so the step does the work, and in dark mode the step text stays at
+   high contrast for evening kitchens. Sources so far are a recipe app
+   design guide, with the two-moments rule, the one-step-large-type
+   rule, the amounts-inside-the-step rule, the scaling rule, the
+   tappable-timers rule, the screen-stays-awake rule, the save-and-
+   restore rule, the small-voice-command-set rule, and the quiet-
+   screen rule, recorded as a new source record. Done when the
+   extended row passes all quality gates.
 
 ## Review notes
 
@@ -11751,6 +11901,44 @@ Done when the row passes all quality gates. (Implemented this run.)
   497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
   631, 645, 646, 656, 657, 658, 660, 661.
+
+- Completed this review (deep editorial 2026-12-10, second cycle of
+  the day): three row extensions in `catalog/patterns.md` — Smart TV
+  programme guide, Meeting and event creation, and Travel itinerary
+  view — completing roadmap actions 656, 657, and 658. The extensions
+  follow the three pattern guides recorded with the actions when they
+  were written: a smart television design guide, a scheduling pattern
+  guide, and a travel app design guide. Three new improvement actions
+  added (662 Guest checkout extension, 663 Saved-cart recovery
+  extension, 664 Cooking mode extension), the three thinnest pattern
+  rows without an open action, at 1146, 1148, and 1151 characters
+  against a median of 1600; whitespace-tolerant dedup confirmed no
+  existing action for any of the three. 3 new source records (1884
+  total); the three pattern guides behind the new actions — a guest
+  checkout guide, an abandoned-checkout recovery guide, and a recipe
+  app design guide — were opened and verified live this cycle (crawled
+  08:45 UTC). Research: no new substantive finding from the design-
+  system scan — the items surfaced were single-vendor changelogs
+  already recorded or below the bar, so no new library row. Held
+  items: Drupal 12 launch still unconfirmed by the package source — a
+  live package-source check at 08:45 UTC still lists 12.0.0-rc1 as
+  latest, so it stays held per the package-source rule despite third-
+  party pieces claiming a 7/9 Dec launch; Drupal 10 reached end of
+  life 9 December 2026, with no atlas record following since the atlas
+  holds no platform-version row for it; Chrome 160 in early stable
+  since 9 December, full stable 5 January 2027; Firefox 163 scheduled
+  12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 645, 646, 660, 661, 662, 663, 664.
 
 ## Pre-publish checklist
 

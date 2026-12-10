@@ -15049,6 +15049,30 @@
    "type": "guide",
    "accessed": "2026-12-10",
    "notes": "A chat app design guide, opened and verified live: voice notes with a waveform, play and pause control, scrubber, and playback speed toggle, with speed and scrubbing essential for messages above about 30 seconds; the composer swaps the microphone for a send control once text or an attachment is present; a failed send shows a retry control on the bubble itself; delivery receipts, presence, and timestamps exist to remove anxiety; message grouping, threaded replies, and per-message timestamps keep a thread readable; and accessibility by default with semantic order and focus management throughout."
+  },
+  {
+   "title": "Guest Checkout vs. Forced Login UX",
+   "url": "https://akashui.framer.ai/blog/guest-checkout-vs-account-wall-conversion",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-10",
+   "notes": "A guest checkout guide, opened and verified live: the guest-beside-sign-in rule with only fulfilment details asked before the order; the email-or-phone-first rule with a single entry that checks gently and defaults to guest, and a non-blocking one-tap verification for a recognised person; the guest-as-visual-priority rule with a clear high-contrast button, never a faint link below login buttons; the contextual-verification rule that never demands a code before shipping costs are shown unless fraud prevention requires it at final confirmation; the account-after-confirmation rule with one optional step and every field prefilled; the never-trap-tracking rule with a signed tracking link or reference-plus-contact lookup; the existing-email-without-blocking rule; and the genuinely-required-account rule with the reason stated before checkout and the order preserved through sign-in."
+  },
+  {
+   "title": "Abandoned Cart Email UX: A Recovery Layout",
+   "url": "https://inficial.com/journal/abandoned-cart-email-ux-recovery-layout/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-10",
+   "notes": "An abandoned-checkout recovery guide, opened and verified live: the match-the-state rule separating viewed, added-to-cart, and started-checkout with a different route back for each; the one-recovery-decision-card rule with a state confirmation without manufactured urgency, one short sentence, order context, one dominant action, quiet help, and an expectation note that availability and price are confirmed at checkout; the state-before-checkout rule with one-action removal, never a silent drop or swap, and an alternative offered as an explicit choice; the component-states rule covering completed orders, unavailable products, changed prices, invalid links, more than five items, blocked images and dark mode, and failed consent rules; the small-screen-hierarchy rule with a vertical card, full-width action, and stacked help; the wait-period-and-measurement rule with a documented period matched to the buying cycle, completed recovery as the outcome, and a holdout where traffic supports it; the fix-the-defect-first rule; and the kept-period rule with a warning before expiry."
+  },
+  {
+   "title": "Recipe App Design: Search, Cook Mode and Lists",
+   "url": "https://www.floow.design/blog/how-to-design-a-recipe-app",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-10",
+   "notes": "A recipe app design guide, opened and verified live: the two-moments rule separating browsing on the sofa from cooking at the counter; the one-step-large-type rule with 24 to 28 point type, a line height near 1.35, high contrast, the step number plus a thin progress bar, and tap zones at least 64 points tall; the amounts-inside-the-step rule with a full ingredient list grouped by component; the scaling rule rounding to kitchen-friendly values, never scaling salt, spices, baking times, or pan sizes linearly, and always showing the original servings; the tappable-timers rule with several named timers at once; the screen-stays-awake rule with a visible indicator; the save-and-restore rule keeping the step and every timer after backgrounding or sleep; the small-voice-command-set rule answering from this recipe and this step with a clear listening indicator and confirmation before any change; and the quiet-screen rule keeping the interface calm and the step text at high contrast in dark mode."
   }
  ]
 }
