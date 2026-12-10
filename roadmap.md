@@ -7684,7 +7684,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    without-it rule, the use-only-where-it-helps rule, the keep-gates-
    sparse rule, the gate-not-paywall rule, and the measure-each-gate
    rule, recorded as a new source record. Done when the extended row
-   passes all quality gates.
+   passes all quality gates. (Implemented this run.)
 
 654. Extend the Voice message transcript row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: make the transcript
@@ -7726,7 +7726,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    the progressive-disclosure rule, the keyboard-and-screen-reader
    rule, the retention-and-consent rule, and the make-messages-
    findable rule, recorded as a new source record. Done when the
-   extended row passes all quality gates.
+   extended row passes all quality gates. (Implemented this run.)
 
 655. Extend the Appointment late-cancellation and no-show policy row
    in `catalog/patterns.md` with the full pattern depth the row now
@@ -7770,7 +7770,252 @@ Done when the row passes all quality gates. (Implemented this run.)
    price rule, the rescheduling-terms rule, the collection-method
    rule, the named-waivers rule, the show-before-booking rule, and the
    after-the-event-steps rule, recorded as a new source record. Done
+   when the extended row passes all quality gates. (Implemented this
+   run.)
+
+656. Extend the Smart TV programme guide row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: design for lean-back
+   viewing from several metres away, with a remote as the only control
+   and a tired viewer who glances rather than studies, so the screen
+   must be understood at once. Keep the screen simple: few elements
+   per screen, clear spacing, a hierarchy readable at distance, and no
+   decoration that competes with real content. Keep the path to
+   content short: three presses or fewer from the guide to playback,
+   with live and continue-watching close to the starting point,
+   shallow navigation, and a Back button that always behaves the same
+   way. Move slow work off the remote: offer voice search where the
+   person knows what they want, and hand typing, sign-in, and long
+   search queries to a companion phone or tablet. Surface what the
+   person is likely to want before they search: in-progress shows at
+   the top, fresh episodes, genres, and rails shaped by viewing
+   behaviour. Show the facts that let a viewer judge a programme at a
+   glance: whether it is new, in progress, live, or on demand, its
+   duration, its genre, and why it was suggested. Make the guide
+   itself answer the four questions that decide tune-in: what is on
+   now, what is next, what can be caught up on, and how long the
+   current programme lasts, all visible from the sofa without extra
+   presses. Never hide basic details such as duration, genre, or
+   catch-up availability behind extra steps, since each extra press
+   breaks the flow. Design for the weakest hardware in the home, not
+   the newest set: heavy animation and dense grids stutter or freeze
+   on older sets with limited memory, so keep motion light and the
+   grid cheap to render. Accept that one design never fits every
+   platform: focus logic and certification rules differ between
+   television platforms, so test the guide on real devices rather than
+   assuming one layout behaves the same everywhere. Sources so far are
+   a smart television design guide, with the lean-back viewing rule,
+   the keep-the-screen-simple rule, the short-path-to-content rule,
+   the move-slow-work-off-the-remote rule, the surface-what-they-want
+   rule, the metadata-at-a-glance rule, the four-questions rule, the
+   never-hide-basic-details rule, the weakest-hardware rule, and the
+   one-design-never-fits rule, recorded as a new source record. Done
    when the extended row passes all quality gates.
+
+657. Extend the Meeting and event creation row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: treat scheduling as a workflow that joins actions across
+   time, people, and systems, where each step gives the person enough
+   context to continue, review, pause, or recover. Gather the full
+   event before confirming: title, attendees with required and
+   optional roles, date, start and end time, timezone, recurrence,
+   location or conferencing link, reminders, and which calendar
+   receives it. Recompute availability on every change: changing the
+   date, time, duration, attendees, resources, timezone, recurrence,
+   or checked calendars recomputes free and busy before anything is
+   sent. Show conflicts as explicit states, not as silent failures:
+   which required person or resource is unavailable and for which part
+   of the time, which calendars are hidden, which buffer, minimum-
+   notice, or maximum-booking rule blocks the slot, and offer a
+   suggested time that names why it works — which people and rooms are
+   free, in which timezone. Let required-attendee and resource
+   conflicts block or warn before sending, while optional-attendee
+   conflicts are marked as optional and never block. Keep save and
+   send distinct: saving to a personal calendar and sending
+   invitations are separate actions, and the person must always know
+   whether they are drafting, saving only, sending, or rescheduling.
+   For a recurring event, show the pattern, the timezone, the end
+   condition, and the exceptions, and always ask whether an edit
+   touches one occurrence or the whole series, since a change that
+   silently shifts every event is the common failure. Rescheduling
+   keeps the agenda, conferencing, attachments, reminders, attendees,
+   and response history unless the person changes them, and
+   cancellation explains whether notifications go out and whether
+   rooms and slots are released. Never send on stale availability:
+   recheck the slot before sending, since a suggested time claimed by
+   another event in the meantime must not go out. Distinguish the
+   outcome states plainly: draft, saved only, invitation sent, pending
+   responses, accepted, declined, tentative, rescheduled, cancelled,
+   and failed send. Announce loading, conflicts, suggested times,
+   sent, saved, and response updates through status text, keep every
+   control keyboard reachable, and tie each conflict message to the
+   field that caused it. Sources so far are a scheduling pattern
+   guide, with the workflow rule, the gather-the-full-event rule, the
+   recompute-on-every-change rule, the conflicts-as-states rule, the
+   required-blocks-optional-marks rule, the save-and-send-distinct
+   rule, the recurring-series-scope rule, the reschedule-keeps-context
+   rule, the never-send-stale rule, the outcome-states rule, and the
+   announce-and-reach rule, recorded as a new source record. Done when
+   the extended row passes all quality gates.
+
+658. Extend the Travel itinerary view row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: after booking, the
+   app turns from a shopping tool into a travel companion, so the
+   itinerary must carry the trip rather than sell it. Group trips into
+   upcoming and past, with the next trip at the top, and show each
+   trip as a timeline by day: flights, check-in, and activities in
+   time order, each time in the local timezone of its place, labelled
+   clearly so a clock change never silently moves a booking. Give each
+   booking type its own visual treatment — a flight card, a hotel
+   card, and an activity card that read differently at a glance — so
+   the shape of a day is clear before a single word is read. On the
+   day of travel, show only today's events above the fold with the
+   time to the next event prominent, followed by the rest of that day
+   and a short look at tomorrow. Show transfers between stops as real
+   travel time, not implied gaps, and keep empty space visible: a day
+   with one stop is a buffer or a forgotten plan, and the interface
+   should make which one it is obvious. Put tickets and boarding
+   passes one tap from the trip, show addresses in the local language
+   as well as the traveller's own so they can be shown to a driver,
+   and keep the whole itinerary, tickets, and key details available
+   without a connection, since coverage fails on the road. Push live
+   updates for gate changes and delays, and state any change plainly
+   on the affected day, naming every booking it touches. Keep prices
+   honest: show the total including mandatory fees as early as
+   possible, per night or per person labelled as such, so the price
+   decided on is the price paid. The confirmation gives everything
+   needed with no further taps: booking reference, dates, address or
+   flight numbers, and next steps such as check-in time and how to get
+   the key, with add-to-calendar and share-trip close by. Sources so
+   far are a travel app design guide, with the companion-not-shop
+   rule, the trips-grouped rule, the timeline-by-day rule, the
+   distinct-booking-types rule, the today-first rule, the real-travel-
+   time rule, the one-tap-tickets rule, the local-language-address
+   rule, the offline rule, the live-updates rule, the honest-price
+   rule, and the confirmation-carries-all rule, recorded as a new
+   source record. Done when the extended row passes all quality gates.
+
+659. Extend the Carousel row in `catalog/patterns.md` with the full
+   pattern depth the row now lacks: decide first whether a carousel is
+   justified at all — use it only where a small set of peer slides
+   must share one constrained slot, never where every item matters,
+   where comparing items is the job, where the content is required
+   such as a form, a warning, legal terms, or primary navigation,
+   where there are many items or an unknown total that needs
+   pagination or a list, or to mask weak prioritisation, where one
+   message matters most, show it directly instead. Name every slide
+   picker — use labelled thumbnails or named controls, since dots
+   without names leave the target unknown — and state the wrap rule
+   plainly: a finite set disables the previous control on the first
+   slide and the next control on the last, while a looping set says
+   so. Put the pause or stop control first in tab order, before the
+   slide-changing controls, so it is reachable before any motion, and
+   announce slide changes only for moves the person made, never for
+   automatic motion. Keep focus on the control that was activated
+   after a slide change, never move focus into a hidden slide, and
+   keep the controls inside hidden slides out of the tab order. Keep
+   the current slide stable while the person reads or interacts with
+   it, and never change a slide while its content is being used.
+   Handle loading and failed slides with stable controls and no
+   skipped focus, name the first and last slide boundary states, and
+   keep controls reachable and slide content readable at a small
+   viewport. Keep the links and buttons inside a slide as ordinary
+   interactive controls that never conflict with carousel navigation,
+   and keep swipe as an enhancement, never the only route — distinct
+   from the media viewer row, which inspects one item at a larger
+   size, and from the image gallery viewer row, which browses many
+   images one at a time. Sources so far are a carousel pattern guide,
+   with the decide-first rule, the named picker and wrap rules, the
+   pause-first tab order, the announce-only-user-moves rule, the focus
+   and hidden-slide rules, the stable-slide rule, the loading and
+   failed slide states, the boundary and small-viewport states, and
+   the ordinary-controls and swipe-as-enhancement rules, recorded as a
+   new source record. Done when the extended row passes all quality
+   gates. (Implemented this run.)
+
+660. Extend the List reorder row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: set the order contract before
+   drawing a drag handle — decide what the order means, personal to
+   one person, shared by a team, or a temporary sort in one session,
+   and decide whether each move saves at once or waits for an explicit
+   save action, since mixing the two approaches leaves cards
+   rearranged on screen while a reload restores the old sequence
+   without explanation. Keep the meaning of position visible even
+   where labels are long: numbered positions in a short queue, a
+   grouping label in a long backlog, never colour alone. Show the
+   insertion point before the drop with a placeholder at the former
+   position and an insertion line between two rows, and never let the
+   preview imply the card will replace the row below it or open it; as
+   the item passes each row, show the proposed order continuously, and
+   where the list scrolls, keep the destination view stable with
+   gentle automatic scrolling. Show a pinned, locked, or out-of-
+   permission item's constraint before the person attempts the drop,
+   in the same language as the rest of the interface, and never show a
+   valid insertion line and reject the move only after release unless
+   the restriction genuinely depends on a late server check. At the
+   first and last positions, disable or omit the unavailable move
+   commands consistently, never silently do nothing. Make the pointer
+   and keyboard paths reach the same persisted order, never a
+   keyboard-only visual copy that needs a hidden extra confirmation.
+   After the move, confirm the new order and its save state: where
+   saving is automatic, show a short pending state followed by
+   confirmation once the server accepts it, and never call a local
+   rearrangement saved while the request is still pending; where the
+   person must save, show an unsaved-change indicator and make the
+   save action hard to overlook before navigation. Offer an undo that
+   restores the previous sequence, not merely an animation that leaves
+   the stored order changed. Where a teammate has edited a shared list
+   in the meantime, explain which version is authoritative and let the
+   person review the latest order and reapply the intended move rather
+   than silently overwriting the teammate's changes — distinct from
+   the sync-conflict resolution row, which covers field-level merging
+   of a divergent record. For a failed save, choose and communicate
+   one honest approach: keep the proposed order marked as unsaved with
+   retry and discard, or restore the last confirmed order with a clear
+   explanation, and never rely on a transient notice that disappears
+   while the cards stay in an uncommitted order — distinct from the
+   data table row, which compares structured rows, and from the drag-
+   between-panes rules in layouts/tablet.md, which move items between
+   panes rather than reordering one list. Sources so far are a list
+   reordering guide, with the order-contract rule, the visible-
+   position rule, the insertion-point rule, the constraint-before-drop
+   rule, the same-persisted-order rule, the pending-then-confirmed
+   save rule, the undo rule, the shared-list conflict rule, and the
+   failed-save approaches, recorded as a new source record. Done when
+   the extended row passes all quality gates.
+
+661. Extend the Voice message row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: name the recording limits
+   before recording starts — a maximum length, and what happens at the
+   limit, stopping with send and discard offered rather than cutting
+   the message off silently — and treat a press shorter than a brief
+   threshold as a mistake, explaining that holding records and
+   releasing sends, so an accidental tap sends nothing. Where
+   microphone permission is refused, say so in plain words with a
+   route to the setting that grants it, and keep text input available
+   so the conversation can continue. Where recording is interrupted,
+   such as by an incoming call, pause and keep the partial recording,
+   offering resume or discard rather than losing it. Send the waveform
+   and duration with the message so the bubble renders at once even
+   while a long recording still uploads on a slow connection, and show
+   upload progress on the bubble rather than leaving it looking sent;
+   a failed send carries a retry control on the bubble itself, like
+   any other failed message. In a group conversation, name the sender
+   on each voice bubble so a listener knows whose voice it is without
+   playing it. State the playback rules plainly: whether the chosen
+   speed stays for the next message or resets, whether playback
+   continues to the next voice message or stops at the end of one, and
+   whether playback keeps going with the screen locked or the app in
+   the background. Offer a speaker and earpiece choice where the
+   device supports one, so a private message is never forced through
+   the loudspeaker. Keep every voice bubble in the thread's reading
+   order with its duration announced — distinct from the voice message
+   transcript row, which reads the message as text, and from the media
+   controls primitive, which covers playback controls in general.
+   Sources so far are a chat app design guide, with the waveform,
+   scrubber, and speed-toggle rules, the long-message friction rule,
+   the contextual mic-to-send swap, and the failed-send retry rule,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates.
 
 ## Review notes
 
@@ -11433,6 +11678,79 @@ Done when the row passes all quality gates. (Implemented this run.)
   497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
   631, 645, 646, 653, 654, 655.
+
+- Completed this review (deep editorial 2026-12-10, first cycle of the
+  day): three row extensions in `catalog/patterns.md` — Gated feature
+  entry, Voice message transcript, and Appointment late-cancellation
+  and no-show policy — completing roadmap actions 653, 654, and 655.
+  The extensions follow the three pattern guides recorded with the
+  actions when they were written: a feature gate pattern guide, a
+  voice message accessibility guide, and an appointment cancellation
+  policy guide. Three new improvement actions added (656 Smart TV
+  programme guide extension, 657 Meeting and event creation extension,
+  658 Travel itinerary view extension), the three thinnest pattern
+  rows without an open action, at 1137, 1139, and 1140 characters
+  against a median of 1595; whitespace-tolerant dedup confirmed no
+  existing action for any of the three. 3 new source records (1878
+  total); the three pattern guides behind the new actions — a smart
+  television design guide, a scheduling pattern guide, and a travel
+  app design guide — were opened and verified live this cycle (crawled
+  03:13 UTC). Research: no new substantive finding from the design-
+  system scan — the items surfaced were single-vendor or single-
+  organisation changelogs already recorded or below the bar, so no new
+  library row. Held items: Drupal 12 launch still unconfirmed by the
+  package source — a live package-source check at 03:13 UTC still
+  lists 12.0.0-rc1 as latest, so it stays held per the package-source
+  rule despite third-party pieces claiming a 7/9 Dec launch; Drupal 10
+  reached end of life 9 December 2026, with no atlas record following
+  since the atlas holds no platform-version row for it; Chrome 160 in
+  beta, full stable 5 January 2027; Firefox 163 scheduled 12 January
+  2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 645, 646, 656, 657, 658.
+
+- Completed this review (daily planning 2026-12-10): three new
+  improvement actions added (659 Carousel extension, 660 List reorder
+  extension, 661 Voice message extension), the three thinnest pattern
+  rows without an open action, at 1144, 1145, and 1146 characters
+  against a median of 1600; whitespace-tolerant dedup confirmed no
+  existing action for any of the three. Action 659 implemented in the
+  same run — the Carousel row extension is one file section — with the
+  full depth from the carousel pattern guide. 3 new source records
+  (1881 total); the three pattern guides behind the new actions were
+  opened and verified live this cycle. Research: no new substantive
+  finding from the design-system scan; held items (Drupal 12 — not yet
+  confirmed released, package source still lists 12.0.0-rc1 as of
+  05:54 UTC today; Drupal 10 end of life 9 December 2026 — passed,
+  already recorded; Chrome 160 early stable 9 December, full stable 5
+  January 2027; Firefox 163 scheduled 12 January 2027; machine-
+  readable marking duties in application from 2 December 2026 —
+  pattern area already covered in the conversational and machine-
+  experience trend files; uibrik 9 December batch, CoreAI 0.12.1,
+  Element UI v3.65, and single-organisation design-system updates
+  already judged below the bar or already recorded). This publish also
+  carries the staged deep-cycle batch (actions 653–655 implemented,
+  actions 656–658 added).
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 645, 646, 656, 657, 658, 660, 661.
 
 ## Pre-publish checklist
 

@@ -7,6 +7,34 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extension: Carousel — completing roadmap action 659, added and
+  implemented in this run. Two further improvement actions added — 660
+  List reorder extension and 661 Voice message extension; the three
+  are the thinnest pattern rows without an open action. 3 new source
+  records (1881 total); the three pattern guides behind the new
+  actions were opened and verified live. Research: no new substantive
+  finding from the design-system scan; held items (Drupal 12 — not yet
+  confirmed released, package source still lists 12.0.0-rc1 as of
+  05:54 UTC today; Drupal 10 end of life 9 December 2026 — passed,
+  already recorded; Chrome 160 early stable 9 December, full stable 5
+  January 2027; Firefox 163 scheduled 12 January 2027). This publish
+  also carries the staged deep-cycle batch (actions 653–655
+  implemented, actions 656–658 added).
+
+- Row extensions: Gated feature entry, Voice message transcript, and
+  Appointment late-cancellation and no-show policy — completing
+  roadmap actions 653, 654, and 655. Three new improvement actions
+  added — 656 Smart TV programme guide extension, 657 Meeting and
+  event creation extension, and 658 Travel itinerary view extension —
+  the three thinnest pattern rows without an open action. 3 new source
+  records (1878 total); the three pattern guides behind the new
+  actions were opened and verified live. Research: no new substantive
+  finding from the design-system scan; held items (Drupal 12 — not yet
+  confirmed released, package source still lists 12.0.0-rc1 as of
+  03:13 UTC today; Drupal 10 end of life 9 December 2026; Chrome 160
+  in beta, full stable 5 January 2027; Firefox 163 scheduled 12
+  January 2027).
+
 - Row extensions: Checkout price-change confirmation, Live poll, and
   Review prompt — completing roadmap actions 650, 651, and 652. Three
   new improvement actions added — 653 Gated feature entry extension,

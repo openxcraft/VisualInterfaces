@@ -1,6 +1,6 @@
 {
  "version": "0.1.0",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "sources": [
   {
    "title": "Design trends overview for 2026",
@@ -15001,6 +15001,54 @@
    "type": "guide",
    "accessed": "2026-12-09",
    "notes": "An appointment cancellation policy guide, opened and verified live: the separate-event-types rule with free-window, late-cancellation, and no-show consequences kept apart; the notice-window rule set to the time needed to refill the slot, measured in hours before the scheduled start; the fee-tied-to-price rule charging a late cancellation less than a no-show, by flat fee, percentage, or full price; the rescheduling-terms rule; the collection-method rule with card on file, deposit, or prepayment; the named-waivers rule with documented emergency, illness, severe weather, and a first late cancellation waived once; the show-before-booking rule with the policy on the booking page, in the form, in the confirmation, and in every reminder, with agreement recorded; and the after-the-event-steps rule confirming times, checking waivers, charging or waiving with a written reason, notifying, and logging."
+  },
+  {
+   "title": "Smart TV Design: Smart TV App, Interface and UI Design",
+   "url": "https://www.oxagile.com/article/smart-tv-design/",
+   "category": "television design",
+   "type": "guide",
+   "accessed": "2026-12-10",
+   "notes": "A smart television design guide, opened and verified live: the lean-back viewing rule with remote-only control and a viewer who glances rather than studies; the keep-the-screen-simple rule with few elements, clear spacing, and a hierarchy readable at distance; the short-path-to-content rule with live and continue-watching close to the start and a predictable Back button; the move-slow-work-off-the-remote rule with voice search and companion devices for typing and sign-in; the surface-what-they-want rule with in-progress shows, fresh episodes, genres, and behaviour-shaped rails; the metadata-at-a-glance rule with status, duration, genre, and reason suggested; the four-questions rule showing now, next, catch-up, and how long the current programme lasts; the never-hide-basic-details rule; the weakest-hardware rule keeping motion light and the grid cheap to render on older sets; and the one-design-never-fits rule with platform focus and certification rules differing, tested on real devices."
+  },
+  {
+   "title": "Scheduling UX Pattern",
+   "url": "http://uxpatternsguide.com/patterns/scheduling/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-10",
+   "notes": "A scheduling pattern guide, opened and verified live: the workflow rule joining actions across time, people, and systems; the gather-the-full-event rule with title, attendees and roles, date, times, timezone, recurrence, location or conferencing, reminders, and calendar; the recompute-on-every-change rule; the conflicts-as-states rule naming who or what is unavailable and for which part of the time; the required-blocks-optional-marks rule; the save-and-send-distinct rule; the recurring-series-scope rule with pattern, timezone, end condition, exceptions, and one-occurrence-or-series choice; the reschedule-keeps-context rule; the never-send-stale rule; the outcome-states rule from draft to failed send; and the announce-and-reach rule with status text, keyboard-reachable controls, and conflict messages tied to the field that caused them."
+  },
+  {
+   "title": "Travel App Design: Search, Itinerary and Booking Screens",
+   "url": "https://www.floow.design/blog/how-to-design-a-travel-app",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-10",
+   "notes": "A travel app design guide, opened and verified live: the companion-not-shop rule with the app turning into a travel companion after booking; the trips-grouped rule with upcoming and past and the next trip first; the timeline-by-day rule with times in the local timezone of each event, labelled clearly; the distinct-booking-types rule with flight, hotel, and activity cards reading differently at a glance; the today-first rule with the time to the next event prominent; the real-travel-time rule showing transfers as real time; the one-tap-tickets rule; the local-language-address rule; the offline rule keeping itinerary, tickets, and key details available without a connection; the live-updates rule for gate changes and delays; the honest-price rule with totals including mandatory fees shown early and labelled; and the confirmation-carries-all rule with reference, times, address, and next steps."
+  },
+  {
+   "title": "Carousel UX Pattern",
+   "url": "http://uxpatternsguide.com/patterns/carousel/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-10",
+   "notes": "A carousel pattern guide, opened and verified live: use a carousel only for a small peer slide set with explicit navigation and rotation controls, current position and slide identity exposed, and unwanted motion stopped, using static or list-based layouts where content is important, comparable, or numerous; decide first with use-when and avoid-when rules; name every slide picker and state the wrap rule; put the pause or stop control first in tab order; announce only user-initiated slide changes; keep focus on the activated control and hidden-slide controls out of tab order; keep the current slide stable while read or used; handle loading and failed slides with stable controls; and keep swipe as an enhancement, never the only route."
+  },
+  {
+   "title": "Drag-and-Drop List Reordering UX: Keyboard and Save States",
+   "url": "https://pixso.net/articles/list-reordering-ux/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-10",
+   "notes": "A list reordering guide, opened and verified live: set the order contract before drawing a drag handle — what the order means and whether each move saves at once or waits for an explicit save; keep the meaning of position visible with numbered positions or grouping labels, never colour alone; show the insertion point before the drop with a placeholder and an insertion line; show pinned, locked, or out-of-permission constraints before the drop is attempted; provide a complete non-pointer route with move-up, move-down, and move-to-position commands; announce the outcome with item and position; confirm the new order and its save state with pending then confirmed, or an unsaved-change indicator; offer an undo that restores the previous sequence; handle shared-list conflicts by showing the authoritative version and letting the person reapply the move; and choose one honest approach for a failed save — keep the proposed order marked unsaved with retry and discard, or restore the last confirmed order."
+  },
+  {
+   "title": "Chat App UI/UX: Design Patterns That Make Users Stay",
+   "url": "https://ethora.com/blog/chat-app-ui-ux-design/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-10",
+   "notes": "A chat app design guide, opened and verified live: voice notes with a waveform, play and pause control, scrubber, and playback speed toggle, with speed and scrubbing essential for messages above about 30 seconds; the composer swaps the microphone for a send control once text or an attachment is present; a failed send shows a retry control on the bubble itself; delivery receipts, presence, and timestamps exist to remove anxiety; message grouping, threaded replies, and per-message timestamps keep a thread readable; and accessibility by default with semantic order and focus management throughout."
   }
  ]
 }
