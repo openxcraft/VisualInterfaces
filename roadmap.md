@@ -8059,6 +8059,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    trap-tracking rule, the existing-email-without-blocking rule, and
    the genuinely-required-account rule, recorded as a new source
    record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 663. Extend the Saved-cart recovery row in `catalog/patterns.md` with
    the full pattern depth the row now lacks: match the interface to
@@ -8123,7 +8124,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    screen-hierarchy rule, the wait-period-and-measurement rule, the
    fix-the-defect-first rule, and the kept-period rule, recorded as a
    new source record. Done when the extended row passes all quality
-   gates.
+   gates. (Implemented this run.)
 
 664. Extend the Cooking mode row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: design for two very different
@@ -8165,7 +8166,112 @@ Done when the row passes all quality gates. (Implemented this run.)
    tappable-timers rule, the screen-stays-awake rule, the save-and-
    restore rule, the small-voice-command-set rule, and the quiet-
    screen rule, recorded as a new source record. Done when the
-   extended row passes all quality gates.
+   extended row passes all quality gates. (Implemented this run.)
+
+665. Extend the Delivery instructions row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: replace the free-
+   form paragraph with structured fields that a courier can scan at a
+   glance — building name, unit, buzzer or dial code, whether the
+   lobby needs identification, and where to leave bags if the lift is
+   slow — since a gate code buried inside a paragraph about allergies
+   will be missed. Offer two bundles matched to the place: a high-rise
+   bundle with tower name, unit, buzzer code, lift note, and an
+   alternate lobby when building work reroutes visitors, and a low-
+   density bundle with a pinned map link, gate colour, dog alert, a
+   safe drop spot for rain, and a photo of the mailbox where units
+   share a cluster. Show building fields only when a local delivery or
+   courier method is chosen, and keep them hidden for nationwide
+   shipping, tying visibility to the delivery method rather than a
+   brittle place list, so a gift sent nationwide never inherits
+   downtown prompts. Place the prompts after the delivery-method
+   choice but before payment, grouped with address verification, since
+   fields that appear once payment feels done are skipped. Prefer
+   short choices over paragraphs where the courier must decide in
+   seconds: a dropdown for hand-to-customer versus leave-in-vestibule,
+   a capped note for cold-chain handling, and a short line beside the
+   field when identification is required at the door, with an honest
+   fork between meeting at the lobby and rescheduling. Offer a compact
+   weather-preference choice with lobby handoff or call-on-arrival for
+   bad weather, and for deliveries booked days ahead, reconfirm the
+   access detail on the morning of fulfilment, since building work
+   rotates faster than shop copy. Decide what prints and what stays
+   digital: buzzer codes belong on the driver record and the customer
+   receipt, while staff-only notes stay off both. Treat delivery
+   instructions as requests, not guarantees, and never promise a drop-
+   off the carrier cannot honour. Sources so far are a delivery
+   access-fields guide, with the structured-fields rule, the two-
+   bundles rule, the method-trigger rule, the place-before-payment
+   rule, the short-choices rule, the weather-preference rule, the
+   morning-reconfirmation rule, the print-versus-digital rule, and the
+   requests-not-guarantees rule, recorded as a new source record. Done
+   when the extended row passes all quality gates.
+
+666. Extend the Sync-conflict resolution row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: choose the strategy
+   per field, not per screen, since one record rarely conflicts evenly
+   — last-write-wins only where speed matters more than accuracy and
+   the cost of being wrong is low, manual review for high-impact
+   fields where the system must not guess, and field-level merge as
+   the usual default where different people update different parts.
+   Write one sentence of merge rule per field and treat it as the
+   source of truth: notes and comments keep both with author and time,
+   tags merge as a union, attachments merge as a union, timestamps
+   keep the latest, while status, assignee, totals, approval flags,
+   and inventory counts always ask. Show three values per field on the
+   review screen — the person's edit, the server's current value, and
+   the shared starting point — so the choice is visible instead of
+   guessed. Keep the review screen focused: show only the fields that
+   truly conflict, keep the rest read-only, and limit actions to keep
+   mine, keep theirs, edit final, and review field-by-field only when
+   needed, with the safest option preselected so the person can
+   confirm and move on. State what happens if the person leaves: the
+   local version stays saved and sync retries later, or the record
+   stays marked as needing review and visible in the list, so
+   conflicts never get lost. Decide the delete-versus-edit rule in
+   advance: whether a delete on one side beats an edit on the other,
+   or whether a delete becomes an archived state that can be undone.
+   Handle two devices creating the same thing offline as a duplicate
+   to merge, not as two records. Keep Saved meaning saved locally and
+   Synced a separate explicit state, and never order changes by the
+   device clock alone, since clocks drift and people adjust them.
+   Sources so far are an offline-first conflict-resolution guide, with
+   the strategy-per-field rule, the one-sentence-per-field rule, the
+   three-values rule, the focused-review rule, the leave-state rule,
+   the delete-versus-edit rule, the duplicate-merge rule, and the
+   saved-versus-synced rule, recorded as a new source record. Done
+   when the extended row passes all quality gates.
+
+667. Extend the Profile photo upload and crop row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: show a local preview the instant a file is chosen, before
+   anything touches the network, since the first seconds decide
+   whether the flow feels smooth or frustrating. Store the crop as a
+   rectangle of coordinates and a zoom factor, not as a rendered
+   image, so the same crop can be regenerated at any size without
+   asking the person to crop again. Keep the crop maths identical
+   between what the person previews and what the server delivers, so
+   the photo approved is the photo that ships, and never let the
+   preview and the saved image drift apart. Fix orientation before
+   cropping, since phone photos often store rotation as metadata that
+   canvas drawing ignores, leaving a sideways crop. Treat the circle
+   as a mask over a square rectangle, not as the crop itself, and keep
+   the subject inside a safe central zone of about four fifths of the
+   side, so the photo survives a circle, a rounded square, and a plain
+   square without a clipped forehead. Break uploading into real states
+   — previewing, uploading, processing, saved — instead of a single
+   spinner, so the person trusts the progress. Store one master image
+   and generate smaller renditions on request, so a new size never
+   needs a new upload. Where the person's photos arrive in a format
+   some browsers cannot show, convert them before cropping rather than
+   failing silently. Offer keyboard crop controls — arrow keys to
+   move, plus and minus to zoom — with a live-region announcement of
+   each status change, so keyboard users can adjust the crop as
+   precisely as pointer users. Sources so far are a profile picture
+   upload guide, with the instant-preview rule, the crop-as-rectangle
+   rule, the identical-maths rule, the orientation-first rule, the
+   safe-zone rule, the real-states rule, the one-master rule, the
+   conversion rule, and the keyboard-crop rule, recorded as a new
+   source record. Done when the extended row passes all quality gates.
 
 ## Review notes
 
@@ -11939,6 +12045,53 @@ Done when the row passes all quality gates. (Implemented this run.)
   497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
   631, 645, 646, 660, 661, 662, 663, 664.
+
+- Completed this review (deep editorial 2026-12-10, third cycle of the
+  day): three row extensions in `catalog/patterns.md` — Guest
+  checkout, Saved-cart recovery, and Cooking mode — completing roadmap
+  actions 662, 663, and 664. The extensions follow the three pattern
+  guides recorded with the actions when they were written: a guest
+  checkout guide, an abandoned-checkout recovery guide, and a recipe
+  app design guide. Three new improvement actions added (665 Delivery
+  instructions extension, 666 Sync-conflict resolution extension, 667
+  Profile photo upload and crop extension), the three thinnest pattern
+  rows without an open action, at 1154, 1160, and 1160 characters
+  against a median of 1604; whitespace-tolerant dedup confirmed no
+  existing action for any of the three. 3 new source records (1887
+  total); the three pattern guides behind the new actions — a delivery
+  access-fields guide, an offline-first conflict-resolution guide, and
+  a profile picture upload guide — were opened and verified live this
+  cycle (crawled 14:15–14:25 UTC). Research: no new substantive
+  finding from the design-system scan — the items surfaced were
+  single-vendor changelogs already recorded or below the bar
+  (Livingston DDS v4.4, Element UI v3.65, Stellar Dec 8 changelog,
+  BetterOne v2.0, DB UX v6.6.0, CodeAtlas UI 5.0.0), trend roundups
+  and pattern essays covering already-recorded material (skeleton
+  screens, focus rings, hover states, disabled buttons, empty states,
+  toast feedback, bento layouts, calm interfaces, adaptive density,
+  transparent reasoning), and a breadcrumb pattern study (8 December)
+  whose two-level norm corroborates the existing breadcrumb navigation
+  row. Held items: Drupal 12 launch still unconfirmed by the package
+  source — Packagist fetched live, crawled 14:19 UTC, still lists
+  12.0.0-rc1 (27 Nov) as latest, no 12.0.0 or 11.5.0 package, and the
+  12.0.0 release page on the package source returns not found (live-
+  browser check 14:18 UTC) — so it stays held per the package-source
+  rule despite third-party pieces claiming a 7 December launch; Drupal
+  10 reached end of life 9 December 2026, with no atlas record
+  following since the atlas holds no platform-version row for it;
+  Chrome 160 in early stable since 9 December, full stable 5 January
+  2027; Firefox 163 scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 645, 646, 660, 661, 665, 666, 667.
 
 ## Pre-publish checklist
 

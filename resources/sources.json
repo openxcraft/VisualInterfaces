@@ -15073,6 +15073,30 @@
    "type": "guide",
    "accessed": "2026-12-10",
    "notes": "A recipe app design guide, opened and verified live: the two-moments rule separating browsing on the sofa from cooking at the counter; the one-step-large-type rule with 24 to 28 point type, a line height near 1.35, high contrast, the step number plus a thin progress bar, and tap zones at least 64 points tall; the amounts-inside-the-step rule with a full ingredient list grouped by component; the scaling rule rounding to kitchen-friendly values, never scaling salt, spices, baking times, or pan sizes linearly, and always showing the original servings; the tappable-timers rule with several named timers at once; the screen-stays-awake rule with a visible indicator; the save-and-restore rule keeping the step and every timer after backgrounding or sleep; the small-voice-command-set rule answering from this recipe and this step with a clear listening indicator and confirmation before any change; and the quiet-screen rule keeping the interface calm and the step text at high contrast in dark mode."
+  },
+  {
+   "title": "Restaurant, Grocery, and Courier Delivery: Building Access Fields That Match Real Drop-Offs",
+   "url": "https://nexuwp.com/restaurant-grocery-and-courier-deliverybuilding-access-fields-that-match-real-drop-offs/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-10",
+   "notes": "A delivery access-fields guide, opened and verified live: the structured-fields rule splitting building name, unit, buzzer code, lobby identification, and staging spot into scan-friendly lines instead of a free-form paragraph; the two-bundles rule with a high-rise bundle and a low-density bundle matched to the place; the method-trigger rule showing building fields only when a local delivery or courier method is chosen and hiding them for nationwide shipping; the place-before-payment rule grouping prompts with address verification after the delivery-method choice; the short-choices rule with dropdowns for hand-to-customer versus leave-in-vestibule and capped notes for cold-chain handling; the compliance-wording rule stating identification needs beside the field; the weather-preference rule with lobby handoff or call-on-arrival; the morning-reconfirmation rule for deliveries booked days ahead; the print-versus-digital rule deciding what lands on the driver record and the receipt; and the requests-not-guarantees rule never promising a drop-off the carrier cannot honour."
+  },
+  {
+   "title": "Offline-First Mobile Apps: Building Bidirectional Sync with an Outbox, Cursors and Conflict Resolution",
+   "url": "https://dev.to/pedro_kt/offline-first-mobile-apps-building-bidirectional-sync-with-an-outbox-cursors-and-conflict-1i55",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-10",
+   "notes": "An offline-first sync guide, opened and verified live: the local-first rule with the UI reading and writing only the local store while one sync engine owns the network; the outbox rule saving every write with its outbox entry in one transaction, with an idempotency key per change and retries made safe; the version-detection rule with a server-assigned version per record so a stale base version returns a conflict instead of an overwrite; the four-strategies rule — last-write-wins for low-value fields, server wins for backend-owned data, field-level merge as the usual default, and ask the user where losing an edit hurts — chosen per field, not per screen; the three-way-merge rule comparing the person's edit, the server's current value, and the shared starting point, with a per-field policy for fields both sides touched; the tombstone rule marking deletes instead of removing rows so other devices learn of them; the never-trust-device-clocks rule ordering by server versions and sequence numbers; the push-before-pull rule with one sync at a time; and the visible-sync-state rule showing what is not synced yet and what failed."
+  },
+  {
+   "title": "Profile Picture Upload UI with Cropping, Preview and Instant Feedback",
+   "url": "https://blog.filestack.com/profile-picture-upload-ui/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-10",
+   "notes": "A profile picture upload guide, opened and verified live: the instant-preview rule showing a local preview the moment a file is chosen, before anything touches the network; the crop-as-rectangle rule storing coordinates and zoom as data so the crop can be regenerated at any size; the identical-maths rule keeping the crop maths the same between preview and server so the approved photo is the photo that ships; the orientation-first rule fixing rotation metadata before cropping; the safe-zone rule keeping the subject inside a central zone of about four fifths of the side so it survives circle, rounded-square, and plain-square crops; the real-states rule breaking uploading into previewing, uploading, processing, and saved; the one-master rule storing one master image and generating renditions on request; the conversion rule for photo formats some browsers cannot show; and the keyboard-crop rule with arrow keys to move, plus and minus to zoom, and live-region status announcements."
   }
  ]
 }

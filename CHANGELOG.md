@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Guest checkout, Saved-cart recovery, and Cooking
+  mode — completing roadmap actions 662, 663, and 664. Three new
+  improvement actions added — 665 Delivery instructions extension, 666
+  Sync-conflict resolution extension, and 667 Profile photo upload and
+  crop extension — the three thinnest pattern rows without an open
+  action. 3 new source records (1887 total); the three pattern guides
+  behind the new actions were opened and verified live. Research: no
+  new substantive finding from the design-system scan; held items
+  (Drupal 12 — not yet confirmed released, Packagist still lists
+  12.0.0-rc1 as of 14:19 UTC today and the 12.0.0 release page returns
+  not found; Drupal 10 end of life 9 December 2026; Chrome 160 early
+  stable 9 December, full stable 5 January 2027; Firefox 163 scheduled
+  12 January 2027).
+
 - Row extensions: Smart TV programme guide, Meeting and event
   creation, and Travel itinerary view — completing roadmap actions
   656, 657, and 658. Three new improvement actions added — 662 Guest
