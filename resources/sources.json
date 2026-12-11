@@ -15113,6 +15113,30 @@
    "type": "release-notes",
    "accessed": "2026-12-11",
    "notes": "The official release notes, opened and verified live: a feature minor release of Drupal 11, released 10 December 2026 and ready for production use, with security support until August 2027; the Default Admin theme replaces the deprecated Claro theme as the core administration theme, the Toolbar module is deprecated in favour of the Navigation module, and the navigation sidebar toggle contrast fix in light mode; security support for 11.3.x and 10.6.x ends with this release and the release of 12.0.0, which is still unreleased."
+  },
+  {
+   "title": "Onboarding Patterns",
+   "url": "https://theuxshop.com/patterns/onboarding/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-11",
+   "notes": "An onboarding patterns guide, opened and verified live: the short-list rule keeping a setup checklist to five to seven items at most; the ordered-tasks rule by importance and logical sequence; the progress-count rule showing the count done of the total in text as well as shape; the skippable-items rule letting items be skipped and returned to later; the return-later rule saving progress so a person can resume where they stopped; the completion-celebration rule marking the end with a clear next action; the hide-after-completion rule so finished setup stops taking space; and the outcomes-not-tour rule mapping each item to an outcome that moves the person toward first value."
+  },
+  {
+   "title": "Building a Telehealth Waiting Room: Withhold the Token, Not Just the Video",
+   "url": "https://www.covekit.net/blog/telehealth-waiting-room-webrtc",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-11",
+   "notes": "A waiting-room guide, opened and verified live: the door-not-curtain rule that a waiting participant holds no media credentials until the host admits them; the server-gate rule keeping the waiting state in the control plane and issuing no join token before admission; the admit-and-deny rule with a waiting list oldest first; the denied-message rule treating a denial as a normal outcome with a clear message; the short-lived-token rule issuing a token that expires soon after it is issued; the early-arrival rule rejecting arrivals more than a short window early with a message saying how long to wait; the expiring-host-link rule setting an end for every meeting; the dropped-participant rule stopping a dropped participant from showing as present within about half a minute; and the one-meeting rule building one meeting per appointment rather than one long room with a line in front of it."
+  },
+  {
+   "title": "Scroll Progress Indicator: When It Helps and How to Build It",
+   "url": "https://horizonx.so/blog/scroll-progress-indicator",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-11",
+   "notes": "A scroll progress guide, opened and verified live: the long-linear rule adding the indicator only where the page is long and linear enough that how much is left is a useful question; the track-the-article rule measuring the article rather than the whole document; the placement rule with a three to four pixel top edge bar, a ring around a back-to-top control, or a per-section line beside a table of contents; the scroll-driven rule building it with a scroll-driven animation plus a small scripted fallback; the transform-not-width rule animating the transform so layout is not recalculated on every scroll; the feature-check rule wrapping the animation so unsupported browsers show no bar until the fallback runs; the decorative rule hiding it from screen readers and never announcing percentage changes; and the no-smoothing rule adding no smoothing or spring effects."
   }
  ]
 }

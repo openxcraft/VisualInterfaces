@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Delivery instructions, Sync-conflict resolution, and
+  Profile photo upload and crop — completing roadmap actions 665, 666,
+  and 667. Three new improvement actions added — 668 Setup checklist
+  extension, 669 Video-call waiting room extension, and 670 Reading
+  progress indicator extension — the three thinnest pattern rows
+  without an open action. 3 new source records (1892 total); the three
+  pattern guides behind the new actions were opened and verified live.
+  Research: no new substantive finding from the design-system scan;
+  held items (Drupal 12 — not yet confirmed released, Packagist still
+  lists 12.0.0-rc1 as of 02:16 UTC today and no 12.0.0 package, two
+  days after the claimed 9 Dec launch; Drupal 11.5.0 released 10
+  December and recorded; Drupal 10 end of life 9 December 2026; Chrome
+  160 early stable 9 December, full stable 5 January 2027; Firefox 163
+  scheduled 12 January 2027).
+
 - New source record: Drupal 11.5.0 (released 10 December 2026) — a
   feature minor release with the Default Admin theme replacing the
   deprecated Claro theme as the core administration theme, the

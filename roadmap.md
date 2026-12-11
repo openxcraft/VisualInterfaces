@@ -8204,7 +8204,8 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the short-choices rule, the weather-preference rule, the
    morning-reconfirmation rule, the print-versus-digital rule, and the
    requests-not-guarantees rule, recorded as a new source record. Done
-   when the extended row passes all quality gates.
+   when the extended row passes all quality gates. (Implemented this
+   run.)
 
 666. Extend the Sync-conflict resolution row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: choose the strategy
@@ -8239,7 +8240,8 @@ Done when the row passes all quality gates. (Implemented this run.)
    three-values rule, the focused-review rule, the leave-state rule,
    the delete-versus-edit rule, the duplicate-merge rule, and the
    saved-versus-synced rule, recorded as a new source record. Done
-   when the extended row passes all quality gates.
+   when the extended row passes all quality gates. (Implemented this
+   run.)
 
 667. Extend the Profile photo upload and crop row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -8272,6 +8274,90 @@ Done when the row passes all quality gates. (Implemented this run.)
    safe-zone rule, the real-states rule, the one-master rule, the
    conversion rule, and the keyboard-crop rule, recorded as a new
    source record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
+
+668. Extend the Setup checklist row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: keep the list short — five to
+   seven items at most — ordered by importance and logical sequence,
+   each item mapping to an outcome that moves the person toward first
+   value, never a tour of arbitrary features. Show completion progress
+   as a count done of the total, in text as well as in shape, so
+   progress is plain at a glance, and let each item link directly to
+   the task it names so completing it happens in place rather than
+   reading about it. Allow items to be skipped, and make it easy to
+   return to skipped items later, since forced setup inflates
+   abandonment; save progress so a person who leaves can resume where
+   they stopped. Celebrate completion with a clear next action, and
+   consider hiding the list once it is done so finished setup stops
+   taking space. Place the checklist on an otherwise empty dashboard
+   where it shows value and a clear path, and use it only where setup
+   spans several separate actions — where there is only one thing to
+   do, a single prompt replaces it. Sources so far are an onboarding
+   patterns guide, with the short-list rule, the ordered-tasks rule,
+   the progress-count rule, the skippable-items rule, the return-later
+   rule, the completion-celebration rule, the hide-after-completion
+   rule, and the outcomes-not-tour rule, recorded as a new source
+   record. Done when the extended row passes all quality gates.
+
+669. Extend the Video-call waiting room row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: treat the waiting
+   room as a door, not a curtain — a waiting participant must hold no
+   media credentials until the host admits them, since a waiting
+   screen the client can ignore is no gate at all. Keep the waiting
+   state in the control plane, not in the client: joining records a
+   session as waiting and returns only a session reference, and the
+   next status check returns a short-lived join token only once the
+   session says admitted. Show the host a waiting list, oldest first,
+   with admit and deny controls, and treat a denial as a normal
+   outcome with a clear message, never a silent hang. Reject arrivals
+   more than a short window early with a message saying how long to
+   wait, so the room does not fill hours ahead, and set an end for
+   every meeting so host links expire with it. Keep host tokens out of
+   anything a participant can see, and out of logs where possible,
+   since a host link in a shared address carries entry with it. Poll
+   for status every few seconds, and handle a denied join as a normal
+   outcome; when a participant drops, stop showing them as present
+   within about half a minute, so the host's view stays honest. Build
+   one meeting per appointment rather than one long room with a line
+   in front of it, since a queue in front of a shared room is not a
+   waiting room at all. Sources so far are a waiting-room guide, with
+   the door-not-curtain rule, the server-gate rule, the admit-and-deny
+   rule, the denied-message rule, the short-lived-token rule, the
+   early-arrival rule, the expiring-host-link rule, the dropped-
+   participant rule, and the one-meeting rule, recorded as a new
+   source record. Done when the extended row passes all quality gates.
+
+670. Extend the Reading progress indicator row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: add it only where the page is long and linear enough that
+   how much is left is a useful question — a long article, a tutorial,
+   or a single-topic docs page read from top to bottom — and leave it
+   off short pages, growing feeds, and app screens, where a bar that
+   fills after two flicks or jumps backwards as more content loads
+   adds motion without information. Track the article, not the whole
+   document, so the bar reads full when the reading is done instead of
+   stopping short at the comments and footer. Place it as a three to
+   four pixel bar along the top edge, directly under a sticky header
+   where one exists, as a ring around a back-to-top control, or as a
+   thin line beside a table of contents that fills per section on long
+   documentation. Build it with a scroll-driven animation plus a small
+   scripted fallback, animating the transform rather than the width so
+   the browser does not recalculate layout on every scroll, and wrap
+   the animation in a feature check so browsers without support show
+   no bar until the fallback runs. Keep it decorative for assistive
+   technology, hiding it from screen readers and never announcing
+   every percentage change, and give it no pointer response where it
+   overlaps anything clickable, keeping it clear of focus outlines.
+   Use a colour with clear contrast against the header in both light
+   and dark themes, add no smoothing or spring effects, and on right-
+   to-left pages grow the bar from the right; where remaining length
+   is genuinely useful, write it as text near the title, such as a
+   minutes-to-read label, where everyone can find it. Sources so far
+   are a scroll progress guide, with the long-linear rule, the track-
+   the-article rule, the placement rule, the scroll-driven rule, the
+   transform-not-width rule, the feature-check rule, the decorative
+   rule, and the no-smoothing rule, recorded as a new source record.
+   Done when the extended row passes all quality gates.
 
 ## Review notes
 
@@ -12092,6 +12178,52 @@ Done when the row passes all quality gates. (Implemented this run.)
   497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
   631, 645, 646, 660, 661, 665, 666, 667.
+
+- Completed this review (deep editorial 2026-12-11, first cycle of the
+  day): three row extensions in `catalog/patterns.md` — Delivery
+  instructions, Sync-conflict resolution, and Profile photo upload and
+  crop — completing roadmap actions 665, 666, and 667. The extensions
+  follow the three pattern guides recorded with the actions when they
+  were written: a delivery access-fields guide, an offline-first
+  conflict-resolution guide, and a profile picture upload guide. Three
+  new improvement actions added (668 Setup checklist extension, 669
+  Video-call waiting room extension, 670 Reading progress indicator
+  extension), the three thinnest pattern rows without an open action,
+  at 1161, 1161, and 1170 characters against a median of 1612;
+  whitespace-tolerant dedup confirmed no existing action for any of
+  the three. 3 new source records (1892 total); the three pattern
+  guides behind the new actions — an onboarding patterns guide, a
+  waiting-room guide, and a scroll progress guide — were opened and
+  verified live this cycle (crawled 02:15–02:16 UTC). Research: no new
+  substantive finding from the design-system scan — the items surfaced
+  were single-vendor changelogs already recorded or below the bar
+  (Livingston DDS v4.4, EBRAINS 3.5.1, Design For Humans 1.4.0,
+  Stellar 8 Dec, uibrik Dec 10 batch), and trend roundups covering
+  already-recorded material (calm interfaces, adaptive density,
+  transparent reasoning, agentic activity trails, generative UI,
+  bento, Liquid Glass correction, Material 3 Expressive, EAA, voice
+  and conversational, dark mode, kinetic typography, serif revival,
+  spatial principles). Held items: Drupal 12 launch still unconfirmed
+  by the package source — Packagist fetched live, crawled 02:16 UTC,
+  still lists 12.0.0-rc1 (27 Nov) as latest, no 12.0.0 package, two
+  days after the claimed 9 Dec launch — so it stays held per the
+  package-source rule despite third-party pieces claiming a 7 or 9
+  December launch; Drupal 11.5.0 was released 10 December and
+  recorded; Drupal 10 reached end of life 9 December 2026, with no
+  atlas record following since the atlas holds no platform-version row
+  for it; Chrome 160 in early stable since 9 December, full stable 5
+  January 2027; Firefox 163 scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 645, 646, 660, 661, 668, 669, 670.
 
 ## Pre-publish checklist
 
