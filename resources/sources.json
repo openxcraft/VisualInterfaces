@@ -15137,6 +15137,30 @@
    "type": "guide",
    "accessed": "2026-12-11",
    "notes": "A scroll progress guide, opened and verified live: the long-linear rule adding the indicator only where the page is long and linear enough that how much is left is a useful question; the track-the-article rule measuring the article rather than the whole document; the placement rule with a three to four pixel top edge bar, a ring around a back-to-top control, or a per-section line beside a table of contents; the scroll-driven rule building it with a scroll-driven animation plus a small scripted fallback; the transform-not-width rule animating the transform so layout is not recalculated on every scroll; the feature-check rule wrapping the animation so unsupported browsers show no bar until the fallback runs; the decorative rule hiding it from screen readers and never announcing percentage changes; and the no-smoothing rule adding no smoothing or spring effects."
+  },
+  {
+   "title": "How to show price history on Shopify",
+   "url": "https://www.pricehistory.io/guides/how-to-show-price-history-on-shopify/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-11",
+   "notes": "A price history guide, opened and verified live: show the history as a chart with range tabs, a short summary of the last 30 days, and an optional list of changes, on the page or in a side panel, with the same chart behind a button where space is tight; mark a recent price drop with a small badge and a prior-price note showing the saving as a percentage worked out from the prior price; check crossed-out prices against the lowest price in at least the 30 days before a reduction and fix mismatches; record every price change automatically, including compare-at prices, and fill in past prices so the history starts complete; show prices in the shopper's currency and choose who sees the history and how far back it reaches; and keep the history honest by including falls as well as rises with the reason for each change."
+  },
+  {
+   "title": "How to add trial notifications to your subscriptions",
+   "url": "https://www.revenuecat.com/blog/engineering/how-to-add-trial-notifications-to-your-subscriptions",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-11",
+   "notes": "A trial notification guide, opened and verified live: send three reminders tied to the trial's real end date — an activation nudge on the first day, a mid-trial reminder two days before the end, and a trial-ending alert eight hours before expiry — so the reminder a day or two before conversion changes the dynamic and the person feels respected, not tricked; anchor every reminder to the end date rather than signup so extensions move the reminders; state the exact end date, what happens next, and the next action; unschedule reminders the moment the trial is cancelled or converts, and recheck eligibility before every reminder; and use local notifications where no backend exists or remote notifications where the schedule must update without the app being opened."
+  },
+  {
+   "title": "Data display and selection",
+   "url": "https://www.skillopedia.ai/skills/data-display-and-selection",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-11",
+   "notes": "A data display and selection guide, opened and verified live: different tasks call for different views — browsing benefits from a grid, comparing details from a list or table, bulk management from a dense table with mass actions; choose the default by the task, with grid for visually distinct items, list where a key piece of text or metadata drives selection, and table where several columns must be compared; place the view toggle at the top-right of the collection, adjacent to sort and filter controls, and persist the choice; on small screens collapse to the view that works best for the content and do not offer a toggle unless both views are genuinely usable; past roughly six items, drop cards to a table, except where a card holds a composition a row cannot; and make the entire row or card the selection target, with the checkbox as a visual indicator rather than the only way to select."
   }
  ]
 }

@@ -8359,6 +8359,88 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, and the no-smoothing rule, recorded as a new source record.
    Done when the extended row passes all quality gates.
 
+671. Extend the Price history display row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: show the history as
+   a chart with range tabs, a short summary of the recent period, and
+   an optional list of changes, on the page or in a panel that slides
+   in, with the same chart behind a button where space is tight. Mark
+   a recent price drop with a small badge and a prior-price note
+   showing the saving as a percentage, worked out from the prior
+   price. Where a crossed-out price is shown, check it against the
+   lowest price in at least the 30 days before the reduction and fix
+   any mismatch, since a crossed-out price above that low misstates
+   the saving. Record every price change automatically, including
+   compare-at prices, and let past prices be filled in so the history
+   starts complete rather than drawing a flat line through a gap. Show
+   prices in the shopper's currency, and choose who sees the history
+   and how far back it reaches. Keep the history honest: include price
+   rises and falls alike, with the reason for each change where known,
+   and keep every reason current, since a stale reason is worse than
+   none — distinct from the price-drop alert row, which watches for a
+   future fall, and from the converted-price display row, which
+   restates a price in a second currency. Sources so far are a price
+   history guide, with the chart-and-range-tabs rule, the recent-
+   period summary rule, the price-drop badge and prior-price note, the
+   30-day-low check, the automatic-recording rule, the fill-past-
+   prices rule, the shopper-currency rule, and the honest-history
+   rule, recorded as a new source record. Done when the extended row
+   passes all quality gates. (Implemented this run.)
+
+672. Extend the Trial-end reminder row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: send three reminders tied
+   to the trial's real end date — an activation nudge on the first
+   day, a mid-trial reminder two days before the end, and a trial-
+   ending alert eight hours before expiry — and anchor every reminder
+   to that end date, not to signup, so an extension moves the
+   reminders with it. Each reminder states the exact end date, what
+   happens next, and the next action, split by what the trial becomes:
+   where an upgrade is required to continue, when access changes and
+   how to continue; where the trial becomes a paid subscription, when
+   billing begins, the amount, and how to manage it; where it moves to
+   a free plan, what stays available and which limits change. With a
+   card on file, the reminder works as a charge notice first: date,
+   amount, and how to cancel. Stop reminders the moment the trial
+   converts, is cancelled, or the plan changes, and recheck
+   eligibility before every reminder so no message goes out for a
+   trial that no longer exists. Write the date as a recognisable date,
+   such as the weekday and day, rather than a relative count that goes
+   stale when the message is opened late. Keep the cancel route in the
+   reminder and working before the charge, and confirm cancellation in
+   writing with the date billing stops — distinct from the paywall and
+   upgrade prompt row, which offers the trial, and from the
+   subscription cancellation row, which ends a paid plan. Sources so
+   far are a trial notification guide, with the three-reminder
+   cadence, the end-date anchor, the split-by-outcome rule, the
+   charge-notice-first rule, the stop-on-change rule, the recheck-
+   eligibility rule, and the recognisable-date rule, recorded as a new
+   source record. Done when the extended row passes all quality gates.
+
+673. Extend the View switcher row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: choose the default view by
+   the task — a grid where items are visually distinct and browsing is
+   the task, a list where a key piece of text or metadata drives
+   selection, a table where several columns must be compared — and
+   where a collection grows past a handful of items, use a dense table
+   in place of cards, except where a card holds a composition a row
+   cannot, such as an image, a chart, or a per-item control set. Place
+   the switch at the top of the collection beside the sort and filter
+   controls, so the choice sits where the collection is shaped.
+   Remember the choice per collection, so each folder or collection
+   keeps its own view, as well as across sessions. On small screens,
+   keep the view that works best for the content and hide the switch
+   unless both views are genuinely usable there. Keep selection
+   working the same way in every view, with the whole row or card as
+   the selection target and the checkbox as a visual indicator rather
+   than the only way to select, and keep keyboard selection working in
+   every view — distinct from the List navigation row, which pages
+   through a long list, and from the Button group primitive, which
+   supplies the control shape. Sources so far are a data display and
+   selection guide, with the view-by-task defaults, the past-a-handful
+   table rule, the card-composition exception, the placement rule, the
+   per-collection memory rule, the small-screen collapse rule, and the
+   whole-row selection rule, recorded as a new source record. Done
+   when the extended row passes all quality gates.
+
 ## Review notes
 
 - Completed this review (deep editorial 2026-11-18): three new
@@ -12224,6 +12306,39 @@ Done when the row passes all quality gates. (Implemented this run.)
   497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
   631, 645, 646, 660, 661, 668, 669, 670.
+
+- Completed this review (daily planning 2026-12-11): three new
+  improvement actions added (671 Price history display extension, 672
+  Trial-end reminder extension, 673 View switcher extension), the
+  three thinnest pattern rows without an open action, at 1176, 1178,
+  and 1181 characters against a median of 1625; whitespace-tolerant
+  dedup confirmed no existing action for any of the three. Action 671
+  implemented in the same run — the Price history display row
+  extension is one file section — with the full depth from the price
+  history guide. 3 new source records (1895 total); the three pattern
+  guides behind the new actions were opened and verified live this
+  cycle (crawled 05:54–06:01 UTC). Research: no new substantive
+  finding from the design-system scan; held items (Drupal 12 — not yet
+  confirmed released, package source still lists 12.0.0-rc1 as of
+  05:54 UTC today, despite secondary pieces claiming a 9 December
+  launch; Drupal 11.5.0 released 10 December and recorded; Drupal 10
+  end of life 9 December 2026 — passed, already recorded; Chrome 160
+  early stable 9 December, full stable 5 January 2027; Firefox 163
+  scheduled 12 January 2027). The first candidate set wrongly included
+  Pass or ticket transfer — open action 331 already covers that row,
+  so the ticket transfer guide found in research was not recorded and
+  no action was added for it.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 645, 646, 660, 661, 668, 669, 670, 672, 673.
 
 ## Pre-publish checklist
 
