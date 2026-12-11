@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- New source record: Drupal 11.5.0 (released 10 December 2026) — a
+  feature minor release with the Default Admin theme replacing the
+  deprecated Claro theme as the core administration theme, the
+  Toolbar module deprecated in favour of the Navigation module, and
+  a contrast fix for the navigation sidebar toggle in light mode;
+  security support runs until August 2027. 1 new source record
+  (1889 total). Research: the December trend roundups repeat
+  recorded material (calm interfaces, adaptive density, transparent
+  reasoning, agentic trails, Liquid Glass, Material 3 Expressive);
+  CodeAtlas UI 5.0.0, Element UI v3.65, the uibrik December 10
+  batch, Maplat December 2026 release and Little Design System are
+  already recorded or single-vendor items below the bar; held items
+  (Drupal 12.0.0 — still not confirmed released, Packagist still
+  lists 12.0.0-rc1 as of 00:13 UTC today despite secondary pieces
+  claiming a 7 December launch; Drupal 10 end of life 9 December
+  2026 — passed; Chrome 160 early stable, full stable 5 January
+  2027).
+
 - New source record: NitroUI launch (1 December 2026, v0.3.0) — a
   framework that runs components directly on the main UI
   thread of iOS and Android through a custom renderer, so a tap, a

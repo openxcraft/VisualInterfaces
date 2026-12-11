@@ -1,6 +1,6 @@
 {
  "version": "0.1.0",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "sources": [
   {
    "title": "Design trends overview for 2026",
@@ -15105,6 +15105,14 @@
    "type": "article",
    "accessed": "2026-12-10",
    "notes": "NitroUI launch (1 December 2026, v0.3.0, MIT licence), opened and verified live: a framework that runs React directly on the main UI thread of iOS and Android, mapping components to native views through a custom renderer, so a tap, a render and a native view update finish synchronously in one frame; layout geometry moves out of style into a separate layout prop, with a new layout engine as the default and the previous engine switchable; release builds compile React and the renderer to native machine code while app code stays in bytecode for fast refresh and over-the-air updates; libraries built for the async-bridge framework do not carry over, only pure hooks, business logic and native modules; experimental at launch, with memory and bundle benchmarks not yet published, web support undated, and iOS builds requiring Apple Silicon and current tooling."
+  },
+  {
+   "title": "Drupal 11.5.0",
+   "url": "https://www.drupal.org/project/drupal/releases/11.5.0",
+   "category": "platform",
+   "type": "release-notes",
+   "accessed": "2026-12-11",
+   "notes": "The official release notes, opened and verified live: a feature minor release of Drupal 11, released 10 December 2026 and ready for production use, with security support until August 2027; the Default Admin theme replaces the deprecated Claro theme as the core administration theme, the Toolbar module is deprecated in favour of the Navigation module, and the navigation sidebar toggle contrast fix in light mode; security support for 11.3.x and 10.6.x ends with this release and the release of 12.0.0, which is still unreleased."
   }
  ]
 }
