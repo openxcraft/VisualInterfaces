@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Setup checklist, Video-call waiting room, and
+  Reading progress indicator — completing roadmap actions 668, 669,
+  and 670. Three new improvement actions added — 674 Aggregate rating
+  display extension, 675 Page not found extension, and 676 Public
+  library borrowing extension — the three thinnest pattern rows
+  without an open action. 3 new source records (1898 total); the three
+  pattern guides behind the new actions were opened and verified live.
+  Research: no new substantive finding from the design-system scan;
+  held items (Drupal 12 — not yet confirmed released, Packagist still
+  lists 12.0.0-rc1 as of 08:15 UTC today and no 12.0.0 package, two
+  days after the claimed 9 Dec launch; Drupal 11.5.0 released 10
+  December and recorded; Drupal 10 end of life 9 December 2026; Chrome
+  160 early stable 9 December, full stable 5 January 2027; Firefox 163
+  scheduled 12 January 2027).
+
 - Row extension: Price history display — completing roadmap action
   671, added and implemented in this run. Two further improvement
   actions added — 672 Trial-end reminder extension and 673 View

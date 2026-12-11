@@ -15161,6 +15161,30 @@
    "type": "guide",
    "accessed": "2026-12-11",
    "notes": "A data display and selection guide, opened and verified live: different tasks call for different views — browsing benefits from a grid, comparing details from a list or table, bulk management from a dense table with mass actions; choose the default by the task, with grid for visually distinct items, list where a key piece of text or metadata drives selection, and table where several columns must be compared; place the view toggle at the top-right of the collection, adjacent to sort and filter controls, and persist the choice; on small screens collapse to the view that works best for the content and do not offer a toggle unless both views are genuinely usable; past roughly six items, drop cards to a table, except where a card holds a composition a row cannot; and make the entire row or card the selection target, with the checkbox as a visual indicator rather than the only way to select."
+  },
+  {
+   "title": "Frontend System Design: Star Rating Widget",
+   "url": "https://javascriptbit.com/frontend-system-design-star-rating/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-11",
+   "notes": "A star rating widget guide, opened and verified live: the average-and-count rule showing the average to one decimal with the total count beside it; the partial-star overlay rule rendering a fractional average with a clipped overlay layer; the low-count honesty rule keeping the count next to the average since a high average from few ratings misleads; the no-layout-shift rule reserving the widget's size before data arrives; the read-only-display rule keeping the summary visibly separate from the input; the right-to-left mirroring rule with the decimal formatted the local way; and the update-in-place rule patching the aggregate after a submission without a full reload."
+  },
+  {
+   "title": "404 Page Best Practices: The 2026 Playbook",
+   "url": "https://www.webtonic.io/blog/404-page-best-practices/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-11",
+   "notes": "A 404 page best-practices guide, opened and verified live: the plain-language rule stating in plain words that the page could not be found; the no-blame rule never implying the mistake is the visitor's, being precise about what went wrong and constructive about what to do next; the kept-navigation rule keeping the same header, navigation, and footer; the search-box rule offering a search box where the site has search; the few-links rule offering two to four helpful links rather than a long list; the true-status rule returning a true not-found status and never a success status behind an error-looking page; the scripted-render rule making sure the server still sends the true status where error content is rendered by script after the page loads; the no-blanket-redirect rule against redirecting every missing address to the home page; the prevent-first rule redirecting moved pages and auditing internal links regularly; the track-and-fix rule monitoring which missing addresses people reach; and the gone-status rule using the gone status for a page removed for good."
+  },
+  {
+   "title": "How to Create an App Like Libby: Library ebook and audiobook borrowing",
+   "url": "https://www.retrocube.com/blog/how-to-create-an-app-like-libby-library-ebook-and-audiobook-borrowing/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-11",
+   "notes": "A library borrowing guide, opened and verified live: the library-beside-action rule naming the library behind every borrow action; the plain-availability rule stating borrow now, place a hold, or unavailable through this library; the estimates-labelled rule labelling estimated waits as estimates; the one-shelf rule bringing active loans and holds together with remaining loan time; the early-return rule letting a reader return an item early where the library supports it; the automatic-return rule returning digital loans at expiry with the due date shown; the hold-deadline rule highlighting the deadline to act when a hold becomes available; the renewal-distinct rule keeping renewal distinct from a new loan; the offline-status rule showing download status, file size, and expiry; the position-preserved rule preserving a listening position when a loan expires; and the multi-card rule naming the card and institution behind every action."
   }
  ]
 }

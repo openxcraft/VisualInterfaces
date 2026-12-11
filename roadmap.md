@@ -8298,6 +8298,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the completion-celebration rule, the hide-after-completion
    rule, and the outcomes-not-tour rule, recorded as a new source
    record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 669. Extend the Video-call waiting room row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: treat the waiting
@@ -8326,6 +8327,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    early-arrival rule, the expiring-host-link rule, the dropped-
    participant rule, and the one-meeting rule, recorded as a new
    source record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 670. Extend the Reading progress indicator row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -8357,7 +8359,8 @@ Done when the row passes all quality gates. (Implemented this run.)
    the-article rule, the placement rule, the scroll-driven rule, the
    transform-not-width rule, the feature-check rule, the decorative
    rule, and the no-smoothing rule, recorded as a new source record.
-   Done when the extended row passes all quality gates.
+   Done when the extended row passes all quality gates. (Implemented
+   this run.)
 
 671. Extend the Price history display row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: show the history as
@@ -8440,6 +8443,96 @@ Done when the row passes all quality gates. (Implemented this run.)
    per-collection memory rule, the small-screen collapse rule, and the
    whole-row selection rule, recorded as a new source record. Done
    when the extended row passes all quality gates.
+
+674. Extend the Aggregate rating display row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: show the average
+   rounded to one decimal with the total count beside it, such as 4.3
+   from 12,847 ratings, since an average without a count hides whether
+   two people or two thousand answered. Render a partial average
+   honestly — 4.3 reads as four full stars and a partly filled fifth,
+   never as four stars with the remainder dropped — using a clipped
+   overlay layer rather than per-star conditions. Reserve the
+   summary's size before the data arrives so a late rating never
+   shoves the content below it down the page, and render the summary
+   with the page so it is visible in the first load rather than
+   appearing only after data arrives. Keep the display read-only and
+   visibly so: a summary that looks like a control invites an
+   accidental rating, and collecting a rating belongs to the
+   submission row. Mirror the star row on right-to-left pages and
+   format the decimal the local way, so 4,3 reads as a number and not
+   a fault. After a person rates, update the aggregate in place
+   without a full reload, and keep the display and the input as
+   separate components so the two never drift apart. Sources so far
+   are a star rating widget guide, with the average-and-count rule,
+   the partial-star overlay rule, the low-count honesty rule, the no-
+   layout-shift rule, the read-only-display rule, the right-to-left
+   mirroring rule, and the update-in-place rule, recorded as a new
+   source record. Done when the extended row passes all quality gates.
+
+675. Extend the Page not found row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: say what happened in plain
+   words — the page could not be found — rather than a bare error code
+   as the only message, and never imply the mistake is the visitor's:
+   be precise about what went wrong and constructive about what to do
+   next. Keep the page inside the site with the same header,
+   navigation, and footer, so the person knows they have not left.
+   Offer a search box where the site has search, since a person who
+   landed on a broken link often knows what they were after, and two
+   to four helpful links — the home page, popular content, or the
+   category the old address most resembled — rather than a long list
+   that turns a dead end into a new maze. Return a true not-found
+   status, never a success status behind an error-looking page, and
+   where the error content is rendered by script after the page loads,
+   make sure the server still sends the true not-found status, since a
+   success status behind script-rendered error content is the same
+   soft error. Never redirect every missing address to the home page,
+   since that hides the error from search engines and confuses the
+   person further. Prevent the error first: redirect moved pages to
+   their new address, audit internal links regularly, and track which
+   missing addresses people actually reach, so the most-visited dead
+   ends are fixed first. For a page removed for good, use the gone
+   status rather than the not-found one, so search engines stop asking
+   for it. Keep the page light and fast, with brand voice consistent
+   and any decoration small and never in the way of the way out.
+   Sources so far are a 404 page best-practices guide, with the plain-
+   language rule, the no-blame rule, the kept-navigation rule, the
+   search-box rule, the few-links rule, the true-status rule, the
+   scripted-render rule, the no-blanket-redirect rule, the prevent-
+   first rule, the track-and-fix rule, and the gone-status rule,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates.
+
+676. Extend the Public library borrowing row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: show the library
+   beside every borrow action, since a title may be available at one
+   library and waitlisted at another, and never imply an item is
+   available everywhere because it appears in search. State
+   availability per title in plain words — borrow now, place a hold,
+   or unavailable through this library — and label estimated waits as
+   estimates, since waits change when other readers suspend or cancel
+   holds. Bring active loans and holds together on one shelf, showing
+   remaining loan time and the due date, and let a reader return an
+   item early where the library supports it; digital loans return
+   themselves at expiry, with the due date shown on the shelf and
+   inside the reading view. Show a hold's place in line only where the
+   system can provide it, and when a hold becomes available, highlight
+   the deadline to act and offer borrow, suspend, or cancel; keep
+   automatic borrowing optional and subject to the library's rules.
+   Keep renewal distinct from a new loan, and explain when renewal is
+   unavailable because another reader is waiting. Show download
+   status, file size, and expiry for offline reading, and preserve a
+   listening position when a loan expires so it can be restored if the
+   title is borrowed again. Where a reader holds cards from several
+   libraries, name the card and institution behind every action, and
+   route card problems — expiry, verification, residency — to the
+   issuing library, never asking for a card number or PIN through the
+   app. Sources so far are a library borrowing guide, with the
+   library-beside-action rule, the plain-availability rule, the
+   estimates-labelled rule, the one-shelf rule, the early-return rule,
+   the automatic-return rule, the hold-deadline rule, the renewal-
+   distinct rule, the offline-status rule, the position-preserved
+   rule, and the multi-card rule, recorded as a new source record.
+   Done when the extended row passes all quality gates.
 
 ## Review notes
 
@@ -12339,6 +12432,51 @@ Done when the row passes all quality gates. (Implemented this run.)
   497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
   631, 645, 646, 660, 661, 668, 669, 670, 672, 673.
+
+- Completed this review (deep editorial 2026-12-11, second cycle of
+  the day): three row extensions in `catalog/patterns.md` — Setup
+  checklist, Video-call waiting room, and Reading progress indicator —
+  completing roadmap actions 668, 669, and 670. The extensions follow
+  the three pattern guides recorded with the actions when they were
+  written: an onboarding patterns guide, a waiting-room guide, and a
+  scroll progress guide. Three new improvement actions added (674
+  Aggregate rating display extension, 675 Page not found extension,
+  676 Public library borrowing extension), the three thinnest pattern
+  rows without an open action, at 1181, 1186, and 1186 characters
+  against a median of 1625; whitespace-tolerant dedup confirmed no
+  existing action for any of the three. 3 new source records (1898
+  total); the three pattern guides behind the new actions — a star
+  rating widget guide, a 404 page best-practices guide, and a library
+  borrowing guide — were opened and verified live this cycle (crawled
+  08:15–08:21 UTC). Research: no new substantive finding from the
+  design-system scan — the items surfaced were single-vendor
+  changelogs already recorded or below the bar (Livingston DDS v4.4,
+  EBRAINS 3.5.x, Design For Humans 1.4.0, Element UI v3.7, uibrik Dec
+  10 batch), and trend roundups covering already-recorded material
+  (calm interfaces, adaptive density, transparent reasoning, agentic
+  activity trails, generative interfaces, bento, Liquid Glass
+  correction, Material 3 Expressive, accessibility law, voice and
+  conversational, dark mode, kinetic typography, serif revival,
+  spatial principles). Held items: Drupal 12 launch still unconfirmed
+  by the package source — Packagist fetched live, crawled 08:15 UTC,
+  still lists 12.0.0-rc1 (27 Nov) as latest, no 12.0.0 package, two
+  days after the claimed 9 Dec launch — so it stays held per the
+  package-source rule despite third-party pieces claiming a 7 or 9
+  December launch; Drupal 11.5.0 was released 10 December and
+  recorded; Drupal 10 reached end of life 9 December 2026; Chrome 160
+  in early stable since 9 December, full stable 5 January 2027;
+  Firefox 163 scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 645, 646, 660, 661, 672, 673, 674, 675, 676.
 
 ## Pre-publish checklist
 
