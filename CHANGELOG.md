@@ -7,6 +7,12 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Resources: added a native cross-platform toolkit entry for the
+  3.4.0 stable line (12 December 2026) — first stable dark mode on
+  Windows, improved Wayland support, pinned and multi-row docking
+  tabs, ribbon keyboard navigation, code-editor minimap, and improved
+  accessibility support. 1 new source record (1918 total).
+
 - Row extensions: Saved address selection, Pickup point selection, and
   Commercial content disclosure — completing roadmap actions 684, 685,
   and 687. Three new improvement actions added — 692 Neuro-inclusive

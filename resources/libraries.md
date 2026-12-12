@@ -54,6 +54,8 @@ When to avoid:
 | ArtisanPack UI | Styled component set | A design system (1.0, November 2026) shared by Livewire, React, and Vue component libraries, with one markup, one API, and one set of styles; tokens rebuilt on the W3C Design Tokens format with theme and density modes, and upgrade tools supplied for the breaking changes in the companion major releases. Check the current version and its migration notes before adopting. |
 | Lumen | Styled component set | An open-source set under the MIT licence with one shared design language across web, native platforms, and Figma: semantic colours, typography, surfaces, and interaction intent carried across Astro, React, web components, React Native, SwiftUI, Jetpack Compose, and Rust native targets, each keeping its own authoring conventions. Version 6 (December 2026) adds four themes — Studio, Paper, Aura, and Classic — a public Figma library with variables and component mappings, and editable starters and templates. Check the current version and licence terms before adopting. |
 
+| wxWidgets | Native cross-platform toolkit | A long-standing native toolkit whose 3.4.0 stable line (12 December 2026, the first stable series after 3.2) adds dark mode support on Windows, significantly improved Wayland support, a Chromium-based web view backend, docking improvements with pinned and multi-row tabs plus pane minimising and layout save/restore, ribbon keyboard navigation with high-DPI and dark-mode appearance, a code-editor minimap, and improved accessibility and input-method support across platforms. Check the current version, its incompatible-changes notes, and licence terms before adopting. |
+
 ## Layout and responsive rules
 
 - Prefer options that expose every state in `catalog/states.md`.

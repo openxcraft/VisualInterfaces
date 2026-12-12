@@ -15337,6 +15337,14 @@
    "type": "guide",
    "accessed": "2026-12-12",
    "notes": "A directions help pattern, opened and verified live: the preview rule letting the whole route be reviewed step by step before it is followed, with recognisable landmarks at each decision point; the direction-frames rule offering relative terms with a second always-available left-right indicator and cardinal directions tied to a static object, in the frame and units the person understands; the distance-sense rule stating progress in plain terms such as halfway there beside the measured figure; the reorientation rule saying where the person is relative to the route and how to rejoin, rather than assuming the expected location; the no-unwanted-change rule offering a reroute with its saving stated instead of changing a prepared route automatically for a few minutes; and the detail-level rule matching detail from summary to full step-by-step directions without changing the route."
+  },
+  {
+   "title": "wxWidgets 3.4.0 Released",
+   "url": "http://wxwidgets.org/news/2026/12/wxwidgets-3.4.0-released/",
+   "category": "resources",
+   "type": "article",
+   "accessed": "2026-12-12",
+   "notes": "First release in the new 3.4 stable series, 12 December 2026, after more than four years since the 3.2 series: first stable dark mode support under MSW, significantly improved Wayland support, new Chromium-based web view backend, docking improvements including pinned and multi-row tabs and layout save/restore, ribbon keyboard navigation, code-editor minimap, and improved accessibility and IME support on all platforms."
   }
  ]
 }
