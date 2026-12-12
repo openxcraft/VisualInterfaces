@@ -8417,6 +8417,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    charge-notice-first rule, the stop-on-change rule, the recheck-
    eligibility rule, and the recognisable-date rule, recorded as a new
    source record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 673. Extend the View switcher row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: choose the default view by
@@ -8442,7 +8443,8 @@ Done when the row passes all quality gates. (Implemented this run.)
    table rule, the card-composition exception, the placement rule, the
    per-collection memory rule, the small-screen collapse rule, and the
    whole-row selection rule, recorded as a new source record. Done
-   when the extended row passes all quality gates.
+   when the extended row passes all quality gates. (Implemented this
+   run.)
 
 674. Extend the Aggregate rating display row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: show the average
@@ -8468,6 +8470,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    layout-shift rule, the read-only-display rule, the right-to-left
    mirroring rule, and the update-in-place rule, recorded as a new
    source record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 675. Extend the Page not found row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: say what happened in plain
@@ -8500,7 +8503,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    scripted-render rule, the no-blanket-redirect rule, the prevent-
    first rule, the track-and-fix rule, and the gone-status rule,
    recorded as a new source record. Done when the extended row passes
-   all quality gates.
+   all quality gates. (Implemented this run.)
 
 676. Extend the Public library borrowing row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: show the library
@@ -8532,7 +8535,202 @@ Done when the row passes all quality gates. (Implemented this run.)
    the automatic-return rule, the hold-deadline rule, the renewal-
    distinct rule, the offline-status rule, the position-preserved
    rule, and the multi-card rule, recorded as a new source record.
+   Done when the extended row passes all quality gates. (Implemented
+   this run.)
+
+677. Extend the External-link departure row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: show the full
+   departure warning when the person is in the middle of a task or
+   application, so they can decide before leaving the current site or
+   process. Reserve the warning for that mid-task case and use the
+   regular link style for routine links, adding a file-type suffix
+   such as (PDF) where the destination is a document. State plainly in
+   the notice that the person is leaving the current site or process,
+   so the change of context is explicit before they continue. Give
+   every external link unique, descriptive text that makes the
+   destination clear, and avoid generic phrases such as read more.
+   Offer a clear way to stay, so the person can remain in the current
+   task instead of continuing to the external destination. Treat every
+   link outside the trusted domain family as external, with no
+   exceptions even for familiar or related destinations. Keep the
+   notice focused on the single stay-or-leave decision, without extra
+   explanation or unrelated content. Make the warning reachable and
+   operable by keyboard, with visible focus. Announce the departure to
+   screen-reader users by including external link or opens in a new
+   window in the link text. Link only to secure destinations, open
+   them in a new tab or window so the current task stays open, and
+   check regularly that external links still work and still point
+   where intended — distinct from the share link row, which sends the
+   person's own item elsewhere, and from the in-product help row,
+   which opens help in place. Sources so far are a third-party
+   external link guide, with the mid-task warning rule, the routine-
+   link rule, the plain-departure rule, the descriptive-text rule, the
+   way-to-stay rule, the trusted-domain rule, the single-decision
+   rule, the keyboard rule, the announced-departure rule, and the
+   secure-destination rule, recorded as a new source record. Done when
+   the extended row passes all quality gates. (Implemented this run.)
+
+678. Extend the Scrolling tab bar row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: when a tab is selected,
+   keyboard focus moves, or the page opens from a direct link, scroll
+   the strip so the selected tab is visible and, where possible, near
+   the centre, accepting that the first and last tabs cannot always
+   sit exactly in the centre when they are at the container's edges.
+   Give every tab a unique, stable identifier safe to use in a URL
+   fragment, match that fragment to a tab on load, and update the
+   address on selection without adding a history entry for every
+   selection, or use a history entry per selection where Back and
+   Forward should restore previous selections. Use roving tabindex so
+   entry focuses the selected tab and arrowing moves the focusable tab
+   along, and give the tab list an accessible name, each tab a clear
+   label, and each panel its controlling tab. Mark the active tab
+   selected and hide inactive panels, keeping the announced state in
+   sync with the visual change. Use automatic activation when the
+   associated panel appears without noticeable delay, and prefer
+   manual activation where panels load slowly, so moving focus through
+   the tabs does not trigger lagging operations. Respect reduced
+   motion, so centring and smooth scrolling do not interfere where the
+   person asked for less motion. Hide the scrollbar only when touch
+   and keyboard scrolling remain available, and never clip the active
+   tab's label or focus indicator — distinct from the primary
+   navigation row, which moves between top-level sections, and from
+   the bottom tab bar, which is a fixed control rather than a
+   scrolling list. Sources so far are a single-standard tabs guide,
+   with the centre-the-selected-tab rule, the deep-link rule, the
+   roving-tabindex rule, the accessible-name rule, the activation-mode
+   rule, the reduced-motion rule, and the scrollbar-hiding rule,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates.
+
+679. Extend the Shared item access row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: name the exact item being
+   shared and show who already has access before offering any new
+   access. State each person's name together with the level granted,
+   in plain words describing what that person can do. Offer view for
+   reading only, comment for feedback without changing the item, and
+   edit only for people who must change it. Treat a named invitation
+   and a shareable link as separate actions, since a link can be
+   passed on while a named grant stays tied to one person. Keep the
+   link scope visible and narrow by default, so copying a link never
+   silently widens access to the item. Set an expiry date or a clear
+   removal step for temporary access, and keep revoke, link deletion,
+   and stop-sharing controls as easy to find as the share action
+   itself. Show a summary of who gains access, what they can do, and
+   who will be notified before the change is confirmed, with extra
+   review for broad or external sharing. Tell the sharer what the
+   invited person will receive and see, including whether a message is
+   sent and whether the person can download, copy, or pass the item
+   on. Share only the single chosen item, and never reveal other
+   items, inherited folder access, or other people's contact details
+   through the sharing view — distinct from the share link row, which
+   opens an item through a link rather than a named invitation, and
+   from the household member management row, which manages membership
+   of a household rather than access to one item. Sources so far are a
+   share dialog guide, with the named-item rule, the plain-levels
+   rule, the view-comment-edit rule, the invitation-vs-link rule, the
+   narrow-link rule, the expiry-and-revoke rule, the confirm-summary
+   rule, the what-they-receive rule, and the single-item-only rule,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates.
+
+680. Extend the Text-selection action menu row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: show the menu beside the selection, never covering the
+   selected text, and keep the selection visible while the menu is
+   open, since the menu must never hide the only visible confirmation
+   of what it acts on. Order the actions by frequency and risk, with
+   the safest and most frequent first — copy, share, and define — and
+   further actions behind a single secondary step, labelling every
+   action in words rather than by an icon alone, and separating
+   actions that change data from those that only read it. On touch
+   surfaces, place a handle at each end of the selection so its bounds
+   can be adjusted, and expand the selection in steps (word, then
+   passage, then all) on repeated taps inside it. Dismiss the menu by
+   tapping elsewhere or pressing escape, and return focus to the text
+   without moving the view. Where the selection is editable text,
+   include cut and paste alongside copy; where it is read-only, leave
+   cut and paste out rather than showing actions that cannot run. Give
+   the menu a keyboard route that does not depend on a pointer
+   gesture, and where an action is unavailable, state the reason
+   plainly instead of showing a disabled control with no explanation —
+   distinct from the inline assistant actions row, which acts on a
+   selected object rather than on selected text, and from the bulk
+   selection row, which acts on chosen items. Sources so far are a
+   context menu guide, with the beside-the-selection rule, the
+   frequency-and-risk ordering rule, the word-labels rule, the touch-
+   handles rule, the step-expansion rule, the dismiss-and-return-focus
+   rule, the editable-only rule, the keyboard-route rule, and the
+   explained-unavailability rule, recorded as a new source record.
    Done when the extended row passes all quality gates.
+
+681. Extend the Version history and restore row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: keep a dated list of saved versions, newest first, grouped
+   by person and stretch of time, each with its time and what changed,
+   and fold rapid saves from one session into one entry so the list
+   stays readable, while milestone saves — publishing and restoring —
+   always get their own entry, and let important versions be named,
+   with named versions never merged away. Let the person preview a
+   version and compare it with the current one, with additions and
+   removals marked in text as well as in shape, and report a moved
+   block as a move with its original author kept, before any restore.
+   Restoring saves the current version first, then makes the restored
+   version the new current one, so restore is never a one-way door; a
+   restore adds a new version rather than rewinding history, deletes
+   only what the restorer saw, and tells the restorer about edits that
+   survived, while a retried restore never applies twice. State
+   plainly what restore brings back and what it does not — content,
+   and settings or linked items only where stated. Where only part of
+   an old version is needed, offer copying that part instead of
+   restoring the whole version, and let a version be restored, one
+   block restored, or text copied out of an old version. State the
+   retention rule plainly — how many versions are kept and for how
+   long — and keep the earliest version reachable where a return to
+   the start matters. Keep working while other people edit: new
+   versions appear in the list, but the version on screen does not
+   change under the reader — distinct from the draft autosave and
+   recovery row, which recovers unsaved work, and from the sync-
+   conflict resolution row, which reconciles two diverging copies.
+   Sources so far are a version history viewer design guide, with the
+   grouped-list rule, the named-versions rule, the move-as-move rule,
+   the restore-as-new-version rule, the survived-edits rule, the no-
+   double-restore rule, the partial-restore rule, and the stable-view
+   rule, recorded as a new source record. Done when the extended row
+   passes all quality gates.
+
+682. Extend the Reorder past order row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: offer a reorder control
+   on each past order and on its detail view, and a per-item control
+   for repeating one item alone, so a whole order and a single item
+   are both repeatable without re-entering choices. Treat the first
+   screen as a confirmation of context — who is buying, for which
+   account, at which price, for which destination and under which
+   approval rules — and make speed come from pre-filling a decision
+   the buyer can inspect, not from hiding the decisions. Before
+   payment, show the repeated items as a cart to review, with current
+   prices and any changed options stated, rather than charging the old
+   total silently, and show the previous price beside the current
+   price wherever a price changed. Where an item is no longer
+   available, state which item and why, keep it visible as an
+   exception rather than letting it disappear silently, keep the rest
+   of the order repeatable, and offer the nearest available
+   alternative where one exists, showing the original, the
+   replacement, and the rule or person approving it, rather than
+   blocking the whole reorder. Keep items already in the cart when
+   reorder items are added, and state plainly what was added and what
+   was left out. Where a past order used a discount or stored value,
+   state whether it still applies rather than assuming it does.
+   Populate a basket rather than submitting an order, revalidate stock
+   and price at submission, and explain any change before the order is
+   accepted, so a retry after a timeout cannot create a duplicate
+   order — distinct from the saved-cart recovery row, which revisits
+   an unfinished cart, and from the order tracking row, which follows
+   an order forward. Sources so far are a reordering journeys guide,
+   with the confirm-context rule, the inspectable-prefill rule, the
+   price-change rule, the visible-exception rule, the approved-
+   substitution rule, the basket-not-order rule, and the revalidate-
+   at-submission rule, recorded as a new source record. Done when the
+   extended row passes all quality gates.
 
 ## Review notes
 
@@ -12477,6 +12675,100 @@ Done when the row passes all quality gates. (Implemented this run.)
   497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
   631, 645, 646, 660, 661, 672, 673, 674, 675, 676.
+
+- Completed this review (deep editorial 2026-12-11, third cycle of the
+  day): three row extensions in `catalog/patterns.md` — Trial-end
+  reminder, View switcher, and Aggregate rating display — completing
+  roadmap actions 672, 673, and 674. The extensions follow the three
+  pattern guides recorded with the actions when they were written: a
+  trial notification guide, a data display and selection guide, and a
+  star rating widget guide. Three new improvement actions added (677
+  External-link departure extension, 678 Scrolling tab bar extension,
+  679 Shared item access extension), the three thinnest pattern rows
+  without an open action, at 1187, 1190, and 1191 characters against a
+  median of 1631; whitespace-tolerant dedup confirmed no existing
+  action for any of the three. 3 new source records (1902 total); the
+  three pattern guides behind the new actions — a third-party external
+  link guide, a single-standard tabs guide, and a share dialog guide —
+  were opened and verified live this cycle (crawled 14:17–14:23 UTC).
+  Coverage matrix unchanged by this review (569 pattern rows, Full
+  580, Gap 65; row extensions add depth, not rows). Research: no new
+  substantive finding from the design-system scan — the items surfaced
+  were single-vendor changelogs already recorded or below the bar
+  (Livingston DDS v4.4, EBRAINS 3.5.x, uibrik Dec 10 batch, CoreAI),
+  and trend roundups covering already-recorded material (calm
+  interfaces, adaptive density, transparent reasoning, agentic
+  activity trails, generative interfaces, bento, Liquid Glass
+  correction, Material 3 Expressive, accessibility law, voice and
+  conversational, dark mode, kinetic typography, serif revival,
+  spatial principles, personalisation). Held items: Drupal 12.0.0
+  CONFIRMED released — Packagist crawled 09:13 UTC lists 12.0.0
+  published 08:33 UTC; recorded by the light cycle (source 1899) and
+  published by this cycle's push, resolving the long-held item; Drupal
+  11.5.0 released 10 December and recorded; Drupal 10 reached end of
+  life 9 December 2026; Chrome 160 in early stable since 9 December,
+  full stable 5 January 2027; Firefox 163 scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 645, 646, 660, 661, 675, 676, 677, 678, 679.
+
+- Completed this review (deep editorial 2026-12-11, fourth cycle of
+  the day): three row extensions in `catalog/patterns.md` — Page not
+  found, Public library borrowing, and External-link departure —
+  completing roadmap actions 675, 676, and 677. Correction to the
+  previous cycle's record: actions 675 and 676 were logged as
+  implemented, but their row extensions were never written — both rows
+  still measured 1186 characters with none of the specified depth — so
+  this cycle implements them from their action bodies; the guides
+  behind them were already recorded as source records when the actions
+  were written. The External-link departure extension follows the
+  third-party external link guide recorded with the action when it was
+  written. Three new improvement actions added (680 Text-selection
+  action menu extension, 681 Version history and restore extension,
+  682 Reorder past order extension), the three thinnest pattern rows
+  without an open action, at 1192, 1192, and 1194 characters against a
+  median of 1644; whitespace-tolerant dedup confirmed no existing
+  action for any of the three. 3 new source records (1905 total); the
+  three pattern guides behind the new actions — a context menu guide,
+  a version history viewer design guide, and a reordering journeys
+  guide — were opened and verified live this cycle (crawled 20:14
+  UTC). Coverage matrix unchanged by this review (569 pattern rows,
+  Full 580, Gap 65; row extensions add depth, not rows). Research: no
+  new substantive finding from the design-system scan — the items
+  surfaced were single-vendor changelogs already recorded or below the
+  bar (Livingston DDS v4.4, Percent 0.27.1, EBRAINS 3.5.x, uibrik Dec
+  10 batch, Adjust Atlas 27.22.0), and trend roundups covering
+  already-recorded material (calm interfaces, adaptive density,
+  transparent reasoning, agentic activity trails, generative
+  interfaces, bento, Liquid Glass correction, Material 3 Expressive,
+  accessibility law, voice and conversational, dark mode, kinetic
+  typography, serif revival, spatial principles, personalisation).
+  Held items: Drupal 12.0.0 CONFIRMED released — Packagist crawled
+  09:13 UTC lists 12.0.0 published 08:33 UTC; recorded by the light
+  cycle (source 1899) and published by this cycle's push, resolving
+  the long-held item; Drupal 11.5.0 released 10 December and recorded;
+  Drupal 10 reached end of life 9 December 2026; Chrome 160 in early
+  stable since 9 December, full stable 5 January 2027; Firefox 163
+  scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 645, 646, 660, 661, 678, 679, 680, 681, 682.
 
 ## Pre-publish checklist
 

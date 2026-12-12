@@ -7,6 +7,50 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Page not found, Public library borrowing, and
+  External-link departure — completing roadmap actions 675, 676, and
+  677. Actions 675 and 676 complete the extensions left unwritten by
+  the previous cycle; their guides were recorded as source records
+  when the actions were written. Three new improvement actions added —
+  680 Text-selection action menu extension, 681 Version history and
+  restore extension, and 682 Reorder past order extension — the three
+  thinnest pattern rows without an open action. 3 new source records
+  (1905 total); the three pattern guides behind the new actions were
+  opened and verified live. Research: no new substantive finding from
+  the design-system scan; held items (Drupal 12.0.0 confirmed
+  released, recorded by the light cycle and published by this cycle's
+  push; Drupal 11.5.0 released 10 December and recorded; Drupal 10 end
+  of life 9 December 2026; Chrome 160 early stable 9 December, full
+  stable 5 January 2027; Firefox 163 scheduled 12 January 2027).
+
+- Row extensions: Trial-end reminder, View switcher, and Aggregate
+  rating display — completing roadmap actions 672, 673, and 674. Three
+  new improvement actions added — 677 External-link departure
+  extension, 678 Scrolling tab bar extension, and 679 Shared item
+  access extension — the three thinnest pattern rows without an open
+  action. 3 new source records (1902 total); the three pattern guides
+  behind the new actions were opened and verified live. Research: no
+  new substantive finding from the design-system scan; held items
+  (Drupal 12.0.0 confirmed released, recorded by the light cycle and
+  published by this cycle's push; Drupal 11.5.0 released 10 December
+  and recorded; Drupal 10 end of life 9 December 2026; Chrome 160
+  early stable 9 December, full stable 5 January 2027; Firefox 163
+  scheduled 12 January 2027).
+
+- New source record: Drupal 12.0.0 (released 11 December 2026,
+  confirmed by the package source, which lists 12.0.0 published at
+  08:33 UTC) — a major release requiring PHP 8.5 or later, removing
+  eleven core modules and three core themes, and dropping all upgrade
+  paths below 11.3.0; security support runs until early December
+  2030, and security support for 11.3.x and 10.6.x ends with this
+  release. 1 new source record (1899 total). Research: the December
+  trend roundups repeat recorded material (calm interfaces, adaptive
+  density, transparent reasoning, agentic trails, Liquid Glass,
+  Material 3 Expressive); the December library batches (Livingston
+  DDS v4.4, uibrik 10 December, Design for Humans 1.4.0, Element UI
+  v3.7, EBRAINS 3.5.x) are single-vendor items below the bar; no
+  other substantive finding.
+
 - Row extensions: Setup checklist, Video-call waiting room, and
   Reading progress indicator — completing roadmap actions 668, 669,
   and 670. Three new improvement actions added — 674 Aggregate rating

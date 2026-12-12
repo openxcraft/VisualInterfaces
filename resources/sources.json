@@ -15185,6 +15185,62 @@
    "type": "guide",
    "accessed": "2026-12-11",
    "notes": "A library borrowing guide, opened and verified live: the library-beside-action rule naming the library behind every borrow action; the plain-availability rule stating borrow now, place a hold, or unavailable through this library; the estimates-labelled rule labelling estimated waits as estimates; the one-shelf rule bringing active loans and holds together with remaining loan time; the early-return rule letting a reader return an item early where the library supports it; the automatic-return rule returning digital loans at expiry with the due date shown; the hold-deadline rule highlighting the deadline to act when a hold becomes available; the renewal-distinct rule keeping renewal distinct from a new loan; the offline-status rule showing download status, file size, and expiry; the position-preserved rule preserving a listening position when a loan expires; and the multi-card rule naming the card and institution behind every action."
+  },
+  {
+   "title": "Drupal 12.0.0",
+   "url": "https://www.drupal.org/project/drupal/releases/12.0.0",
+   "category": "platform",
+   "type": "release-notes",
+   "accessed": "2026-12-11",
+   "notes": "The official release notes for a major release, published 11 December 2026 and confirmed by the package source, which lists 12.0.0 published at 08:33 UTC; requires PHP 8.5 or later and raises the database minimums, removes eleven core modules and three core themes, and drops all upgrade paths below 11.3.0; security support runs until early December 2030, and security support for 11.3.x and 10.6.x ends with this release."
+  },
+  {
+   "title": "Third Party External Link",
+   "url": "https://design.cms.gov/components/third-party-external-link/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-11",
+   "notes": "A third-party external link guide, opened and verified live: the mid-task warning rule showing the full departure warning when the person is in the middle of a task or application; the routine-link rule using the regular link style for routine links, adding a file-type suffix such as (PDF) where the destination is a document; the plain-departure rule stating plainly that the person is leaving the current site or process; the descriptive-text rule giving every external link unique, descriptive text that makes the destination clear; the way-to-stay rule offering a clear way to stay; the trusted-domain rule treating every link outside the trusted domain family as external; the single-decision rule keeping the notice focused on the stay-or-leave decision; the keyboard rule making the warning reachable and operable by keyboard, with visible focus; the announced-departure rule including external link or opens in a new window in the link text for screen-reader users; and the secure-destination rule linking only to secure destinations, opening them in a new tab or window, and checking regularly that external links still work."
+  },
+  {
+   "title": "SST-A - Single Standard for Tabs",
+   "url": "https://www.nikkeyl.com/en/articles/standards/sst-a-single-standard-for-tabs",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-11",
+   "notes": "A single-standard tabs guide, opened and verified live: the centre-the-selected-tab rule scrolling the strip so the selected tab is visible and, where possible, near the centre; the deep-link rule giving every tab a unique, stable identifier safe for a URL fragment, matching the fragment on load, and updating the address on selection; the roving-tabindex rule so entry focuses the selected tab and arrowing moves the focusable tab along; the accessible-name rule giving the tab list an accessible name, each tab a clear label, and each panel its controlling tab; the activation-mode rule using automatic activation when panels appear without delay and manual activation where panels load slowly; the reduced-motion rule keeping centring and smooth scrolling from interfering where less motion was asked for; and the scrollbar-hiding rule hiding the scrollbar only when touch and keyboard scrolling remain available, never clipping the active tab's label or focus indicator."
+  },
+  {
+   "title": "Share dialog UX Pattern",
+   "url": "http://uxpatternsguide.com/patterns/share-dialog/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-11",
+   "notes": "A share dialog guide, opened and verified live: the named-item rule naming the exact item being shared and showing who already has access; the plain-levels rule stating each person's name together with the level granted in plain words; the view-comment-edit rule offering view for reading only, comment for feedback, and edit only for people who must change the item; the invitation-vs-link rule treating a named invitation and a shareable link as separate actions; the narrow-link rule keeping the link scope visible and narrow by default; the expiry-and-revoke rule setting an expiry date or a clear removal step and keeping revoke controls as easy to find as the share action; the confirm-summary rule showing who gains access, what they can do, and who will be notified before confirmation; the what-they-receive rule telling the sharer what the invited person will receive and see; and the single-item-only rule sharing only the single chosen item and never revealing other items or other people's contact details."
+  },
+  {
+   "title": "Context Menu UX: Design Secondary Actions That Stay Findable",
+   "url": "https://pixso.net/articles/context-menu-ux/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-11",
+   "notes": "A context menu guide, opened and verified live: the choose-the-job rule starting from the action and its object rather than the trigger; the discoverable-trigger rule placing the trigger beside the object it controls, with a visible label where the icon's meaning is uncertain; the frequency-and-risk rule listing the safest, most frequent actions first and separating actions that change ownership, access, or data; the word-labels rule keeping labels short, specific, and parallel; the input-parity rule giving pointer, touch, and keyboard routes, with the menu closing on escape and focus returning to the trigger; the viewport rule keeping the menu inside the viewport and never covering the only visible confirmation of what is selected; the explained-unavailability rule stating the reason plainly where an action cannot run; and the recovery rule designing the result as carefully as the menu, with an undo route for a defined period."
+  },
+  {
+   "title": "Design a Version History Viewer",
+   "url": "https://uiready.dev/system-design/version-history-viewer",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-11",
+   "notes": "A version history viewer design guide, opened and verified live: the grouped-list rule listing revisions newest first, grouped by person and stretch of time, with names on important versions; the append-only rule where history only grows and a restore is a new revision, never a rewind; the move-as-move rule comparing versions by block and character identity so a moved block is reported as a move with its original author kept; the read-only-preview rule opening any version read-only with changes highlighted and the author of each change shown; the compare-any-two rule comparing any two versions, including versions far apart; the restore rules where a restore deletes only what the restorer saw, tells the restorer about edits that survived, and never applies twice on retry; the partial-restore rule restoring a whole version, one block, or copying text out of an old version; and the stable-view rule where new revisions appear in the list but the version on screen does not change under the reader."
+  },
+  {
+   "title": "Designing B2B reordering journeys account managers trust",
+   "url": "https://www.iweb.co.uk/the-record/designing-b2b-reordering-journeys-account-managers-trust",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-11",
+   "notes": "A reordering journeys guide, opened and verified live: the confirm-context rule treating the first screen as a confirmation of who is buying, for which account, at which price, for which destination and under which approval rules; the inspectable-prefill rule making speed come from pre-filling a decision the buyer can inspect, not from hiding the decisions; the exact-repeat rule rebuilding the previous order as a new basket with live validation and explicit changes; the visible-change rule showing the previous price beside the current price, keeping an unavailable item visible as an exception, and attaching a changed delivery date to the affected line; the approved-substitution rule showing the original product, the replacement, and the rule or person approving it; the basket-not-order rule populating a basket rather than submitting an order; and the revalidate-at-submission rule revalidating stock and price at submission, explaining any change before the order is accepted, and guarding retries so the same reorder cannot create duplicate orders."
   }
  ]
 }
