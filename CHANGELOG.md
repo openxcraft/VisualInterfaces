@@ -7,6 +7,27 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extension: Habit streak — completing roadmap action 686, added
+  and implemented in this run. Two further improvement actions added —
+  687 Commercial content disclosure extension and 688 Profile and
+  account menu extension; the three are the thinnest pattern rows
+  without an open action. 3 new source records (1911 total); the three
+  pattern guides behind the new actions were opened and verified live.
+  Research: no new substantive finding from the design-system scan;
+  held items (Chrome 160 early stable 9 December, full stable 5
+  January 2027; Firefox 163 scheduled 12 January 2027).
+
+- Row extensions: Scrolling tab bar, Shared item access, and Text-
+  selection action menu — completing roadmap actions 678, 679, and
+  680. Three new improvement actions added — 683 Translated content
+  extension, 684 Saved address selection extension, and 685 Pickup
+  point selection extension — the three thinnest pattern rows without
+  an open action. 3 new source records (1908 total); the three pattern
+  guides behind the new actions were opened and verified live.
+  Research: no new substantive finding from the design-system scan;
+  held items (Chrome 160 early stable 9 December, full stable 5
+  January 2027; Firefox 163 scheduled 12 January 2027).
+
 - Row extensions: Page not found, Public library borrowing, and
   External-link departure — completing roadmap actions 675, 676, and
   677. Actions 675 and 676 complete the extensions left unwritten by

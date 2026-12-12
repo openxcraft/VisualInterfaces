@@ -1,6 +1,6 @@
 {
  "version": "0.1.0",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "sources": [
   {
    "title": "Design trends overview for 2026",
@@ -15241,6 +15241,54 @@
    "type": "guide",
    "accessed": "2026-12-11",
    "notes": "A reordering journeys guide, opened and verified live: the confirm-context rule treating the first screen as a confirmation of who is buying, for which account, at which price, for which destination and under which approval rules; the inspectable-prefill rule making speed come from pre-filling a decision the buyer can inspect, not from hiding the decisions; the exact-repeat rule rebuilding the previous order as a new basket with live validation and explicit changes; the visible-change rule showing the previous price beside the current price, keeping an unavailable item visible as an exception, and attaching a changed delivery date to the affected line; the approved-substitution rule showing the original product, the replacement, and the rule or person approving it; the basket-not-order rule populating a basket rather than submitting an order; and the revalidate-at-submission rule revalidating stock and price at submission, explaining any change before the order is accepted, and guarding retries so the same reorder cannot create duplicate orders."
+  },
+  {
+   "title": "On-Device Translation for User-Generated App Content",
+   "url": "https://i18nagent.ai/en/blog/add-on-device-translation-user-generated-app-content",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-12",
+   "notes": "An on-device translation guide, opened and verified live: the derived-view rule treating a translation as a reader-controlled view of source content that stays authoritative and is never overwritten; the explicit-action rule preferring a stated translate action over silently translating everything in view, with automatic translation only as a preference on the same rules; the original-until-success rule keeping the original visible until a complete result arrives, with progress while availability is checked or language data is fetched; the labelled-translation rule labelling translated text and offering the original afterwards, with a separate clearing action; the unknown-source rule treating an uncertain source language as unknown rather than guessing; the failure-mapping rule separating an unsupported pair, offline state, cancellation, and an edited source into distinct responses; and the invalidate-on-change rule removing a translation when the source changes, the content is deleted, or access is revoked."
+  },
+  {
+   "title": "10 Mobile Address Entry Examples",
+   "url": "https://screensdesign.com/articles/mobile-app-address-entry-screen-examples/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-12",
+   "notes": "A mobile address entry guide, opened and verified live: the named-purpose rule stating whether an address is for delivery, billing, pickup, or account identity, above the form and again at confirmation; the separate-roles rule keeping address roles apart so copying creates a stated relationship or snapshot, never an invisible alias; the country-adapted-fields rule adapting field order and labels to the selected country while preserving the person's own text; the manual-entry rule offering entry by hand when suggestions fail and never forcing a recognised but wrong suggestion; the eligibility rule separating formatting help from delivery eligibility and showing restrictions before payment; and the saved-address rule making selection, default, editing, and deletion explicit, confirming deletion where active orders or defaults are affected, and keeping each placed order's address as its own snapshot."
+  },
+  {
+   "title": "Delivery or collection: a choice that changes the rest of an order",
+   "url": "https://blog.aeneia.pl/en/dostawa-i-odbior-osobisty-w-sklepie-en",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-12",
+   "notes": "A delivery-or-collection guide, opened and verified live: the unambiguous-point rule naming each collection point with city, address, and distinguishing detail rather than internal branch names; the list-beside-map rule keeping an equivalent list showing the same places and preserving the selected point; the no-forced-location rule keeping city entry and manual browsing after a location refusal; the point-kind rule distinguishing the seller's own points, partner-operated locations, and other handover methods; the hours-versus-preparation rule separating opening hours from preparation time, stating when counting begins, and refreshing relative words; the transfer-date rule giving the resulting date where stock must move to the point; the split-order rule showing which items belong to each part or explaining why an order cannot split; and the method-change rule keeping entered information without letting hidden fields block progress."
+  },
+  {
+   "title": "10 Mobile App Streak Design Examples: Progress, Freezes, and Repair",
+   "url": "https://screensdesign.com/articles/mobile-app-streak-design-examples/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-12",
+   "notes": "A streak design guide, opened and verified live: label the qualifying action and the period shown, and show current streak, best streak, and completed days separately, paired with a calendar; at zero prioritise the first achievable task and at one explain what keeps the streak alive tomorrow; state whether freeze or repair protection is automatic or manual, how many items remain, which missed day each covers, and whether the count continues, showing cost or earning rules before the deadline; publish the reset interval, monthly allowance, expiry, and behaviour when protection runs out near the calendar; use milestones as orientation, preserve past bests, avoid wording that frames rest or illness as failure, and let prompts be disabled; keep one day boundary across time zones, travel, offline completion, delayed sync, and multiple devices so a day never reads as both completed and at risk; and never let repair disguise missing activity as completed work or silently rewrite unrelated history."
+  },
+  {
+   "title": "Advertisement labels readers can recognize before they tap",
+   "url": "https://praxnet.ai/blogs/advertisement-labels",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-12",
+   "notes": "An advertisement label guide, opened and verified live: decide what the label describes, since a paid card, a long paid article, and sponsorship of an independently chosen event are different relationships that one vague word cannot cover; put the label inside the placement near its headline or first action, readable before the first tap in every layout state, with each paid card labelled on its own rather than one heading over a mixed row; repeat the disclosure near the title at the destination and check the shared preview; test with real headline lengths, enlarged text, translated disclosures, and long sponsor names so the label never truncates or vanishes; state commercial status in text rather than colour alone, keep it readable against its background, and identify the paid item in accessible wording; and render label and headline together through loading, refresh, and fallback, withholding a paid unit whose disclosure is missing."
+  },
+  {
+   "title": "4 SaaS Profile Menu UI Design Examples",
+   "url": "https://www.saasframe.io/patterns/profile-menu",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-12",
+   "notes": "A profile menu guide, opened and verified live: open with the current identity before the actions, showing the name and the address, organisation, or plan cue that distinguishes the session without exposing unnecessary personal detail; decide each item's scope and label personal and workspace settings separately; group by consequence and scope, with personal preferences, organisation administration, support, and session exit apart; keep routine work in the main navigation rather than behind the account trigger, and keep the menu distinct from a profile page; give the trigger a recognisable purpose and accessible label, with initials or a neutral symbol when no portrait exists; omit or explain role-unavailable actions without treating hiding as the permission check, name the billing scope, and keep deleting an account distinct from leaving a workspace; make sign-out predictable in scope, unsaved-work handling, and destination; match the interaction to the contents, keep focus visible, and keep hidden links out of the tab sequence; and retain the identity header, grouping, and exit route on narrow screens."
   }
  ]
 }

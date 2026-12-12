@@ -8600,7 +8600,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    roving-tabindex rule, the accessible-name rule, the activation-mode
    rule, the reduced-motion rule, and the scrollbar-hiding rule,
    recorded as a new source record. Done when the extended row passes
-   all quality gates.
+   all quality gates. (Implemented this run.)
 
 679. Extend the Shared item access row in `catalog/patterns.md` with
    the full pattern depth the row now lacks: name the exact item being
@@ -8631,7 +8631,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    narrow-link rule, the expiry-and-revoke rule, the confirm-summary
    rule, the what-they-receive rule, and the single-item-only rule,
    recorded as a new source record. Done when the extended row passes
-   all quality gates.
+   all quality gates. (Implemented this run.)
 
 680. Extend the Text-selection action menu row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -8661,7 +8661,8 @@ Done when the row passes all quality gates. (Implemented this run.)
    handles rule, the step-expansion rule, the dismiss-and-return-focus
    rule, the editable-only rule, the keyboard-route rule, and the
    explained-unavailability rule, recorded as a new source record.
-   Done when the extended row passes all quality gates.
+   Done when the extended row passes all quality gates. (Implemented
+   this run.)
 
 681. Extend the Version history and restore row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -8730,6 +8731,231 @@ Done when the row passes all quality gates. (Implemented this run.)
    price-change rule, the visible-exception rule, the approved-
    substitution rule, the basket-not-order rule, and the revalidate-
    at-submission rule, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
+683. Extend the Translated content row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: treat a translation as a
+   reader-controlled view of the source, which stays authoritative and
+   is never overwritten by the translated text. Offer an explicit
+   translate action rather than silently translating everything in
+   view, since scrolling would then start requests the reader never
+   made; automatic translation may exist only as a stated preference
+   following the same rules. Keep the original visible until a
+   complete translation arrives, show progress while availability is
+   checked or language data is fetched, and state plainly what is
+   being fetched and whether a connection is required rather than
+   hiding a large download behind a translating spinner. Label
+   translated text so it cannot be mistaken for the author's exact
+   words, offer showing the original after success, and provide a
+   separate clearing action. Where the source language is uncertain,
+   treat it as unknown rather than guessing, and ask the reader to
+   choose where it matters; where a language pair is unsupported or
+   the device is offline, keep the original visible and say which case
+   applies, since an unsupported pair is stable, offline is temporary,
+   and cancellation is not an error. Remove or invalidate a
+   translation when the source changes, the content is deleted, or
+   access is revoked, so a stale result never stands in for current
+   text, and never treat translated text as authoritative evidence
+   where a decision depends on exact wording — distinct from the
+   language and locale selection row, which chooses the interface
+   language, and from the live captions row, which renders spoken
+   content as text. Sources so far are an on-device translation guide,
+   with the derived-view rule, the explicit-action rule, the original-
+   until-success rule, the labelled-translation rule, the unknown-
+   source rule, the unsupported-versus-offline rule, and the
+   invalidate-on-change rule, recorded as a new source record. Done
+   when the extended row passes all quality gates.
+
+684. Extend the Saved address selection row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: name the address
+   purpose — delivery, billing, pickup, or account identity — above
+   the list and repeat it at confirmation, since the same fields carry
+   different consequences and eligibility rules. Keep address roles
+   separate: copying values between roles creates a stated
+   relationship or a snapshot, never an invisible alias that later
+   edits unpredictably, and where billing can match delivery, offer
+   that relationship explicitly. Make each saved card recognisable
+   without exposing more personal data than necessary, showing
+   recipient, concise street or locality, role, and selection state,
+   with edit placed near the card without making it easy to select
+   accidentally. Confirm deletion where the address affects active
+   orders or the default, and explain that editing a saved address
+   does not change an order already placed, since each order keeps its
+   own address snapshot. Adapt field order and labels to the selected
+   country when adding or editing, preserve the person's own text for
+   labels and delivery, and offer manual entry when suggestions fail
+   rather than forcing a recognised but wrong suggestion. Separate
+   formatting help from delivery eligibility, showing restrictions
+   before payment, and preserve every valid field when one component
+   needs correction — distinct from the location selection row, which
+   picks a place on a map, and from the gift option row, which takes a
+   separate recipient address for one order. Sources so far are a
+   mobile address entry guide, with the named-purpose rule, the
+   separate-roles rule, the recognisable-card rule, the confirmed-
+   deletion rule, the order-snapshot rule, the country-adapted-fields
+   rule, and the manual-entry rule, recorded as a new source record.
+   Done when the extended row passes all quality gates.
+
+685. Extend the Pickup point selection row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: identify each point
+   unambiguously with its city, address, and whatever distinguishes
+   similar points, never relying on internal branch names alone. Offer
+   a list beside any map, with both routes showing the same places and
+   preserving the selected point, so choosing works by keyboard and on
+   a slow connection where the map loads late. Do not require device
+   location to show all points: after a refusal, city entry and manual
+   browsing still work, since the buyer may be ordering for someone in
+   another city. Distinguish the seller's own points, partner-operated
+   locations, and locker handover, which need different information
+   and readiness confirmation, rather than combining them under one
+   label. State when counting begins for any ready estimate,
+   distinguish opening hours from preparation time at each point, and
+   refresh relative words such as today so a page left open does not
+   keep an old promise beside a current button. Show the practical
+   conditions for the chosen point — entrance, check-in, or point-
+   specific instructions — without copying another location's
+   description. Where an item needs transfer to the point, give the
+   resulting date or what can be confirmed, never presenting it as
+   ready for collection, and check availability for the exact variant
+   chosen. Where an order splits between methods, show which items
+   belong to each part before the final choice, and where it cannot
+   split, explain the limit before customers discover no common
+   option. Changing method keeps previously entered information
+   available without letting a hidden field block progress, and any
+   cost change is shown before the next confirmation — distinct from
+   the delivery slot picker row, which chooses when a delivery
+   arrives, and from the saved address selection row, which chooses a
+   stored address. Sources so far are a delivery-or-collection guide,
+   with the unambiguous-point rule, the list-beside-map rule, the no-
+   forced-location rule, the point-kind rule, the hours-versus-
+   preparation rule, the transfer-date rule, and the split-order rule,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates.
+
+686. Extend the Habit streak row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: define the qualifying action
+   precisely — opening the service, starting a task, completing it,
+   logging data, and reaching a duration threshold build different
+   habits — label that action and the period shown, and show progress
+   toward today's requirement, with the simplest next action named
+   where several activities qualify. Show the current count, the best
+   count, and completed days separately, paired with the calendar, so
+   one large number never stands without its purpose. At zero, put the
+   first achievable task first; at one, explain what keeps the run
+   alive tomorrow, without celebration that suggests a long habit
+   after a single step. Keep one day boundary across local time,
+   travel, clock changes, offline completion, delayed sync, and
+   activity on another device, so the same day never reads as both
+   completed and at risk, and late-arriving activity updates the
+   record without accusing the person of failure. State whether
+   protection is automatic or manual, how many passes or repairs
+   remain, which missed day each covers, and whether the count
+   continues; where repair is paid or earned, show the cost or earning
+   rule and its deadline before the run is lost, and publish the reset
+   interval, allowance, expiry, and what happens when protection runs
+   out near the calendar, not only after a loss. A repair preserves
+   continuity without disguising missing activity as completed work,
+   and a repaired calendar never silently rewrites unrelated history.
+   Use milestones that match the product's cadence as orientation —
+   current achievement and next step, not an endless ladder — preserve
+   past bests after a run ends, avoid wording that frames rest or
+   illness as failure, and let streak prompts be reduced or turned off
+   where appropriate. Where a streak is shared, state whether both
+   people must act and how time zones are resolved, and never expose a
+   partner's activity beyond the agreed shared context — distinct from
+   the activity feed row, which lists past activity, and from the
+   setup checklist row, which tracks one-off setup steps. Sources so
+   far are a streak design guide, with the qualifying-action rule, the
+   separate-counts rule, the zero-and-one rule, the one-day-boundary
+   rule, the protection-terms rule, the honest-repair rule, the
+   milestone rule, and the shared-streak rule, recorded as a new
+   source record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
+
+687. Extend the Commercial content disclosure row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: decide what each label describes before placing it, since a
+   paid card, a long paid article, and sponsorship of an independently
+   chosen event are different relationships, and one vague word for
+   all three asks the reader to infer who paid, who wrote the
+   material, and whether it is recommended. Put the label inside the
+   placement, near its headline or first action, readable before the
+   first tap in every layout state that can change the order, and give
+   each paid card its own label rather than one heading over a mixed
+   row that leaves readers guessing which card it covers. Repeat the
+   disclosure near the title at the destination, so a reader arriving
+   directly learns the commercial origin, and check the shared
+   preview, where a copied headline must not still read as independent
+   reporting. Test with real headline lengths, enlarged text, a
+   translated disclosure, and a long sponsor name: let less important
+   details move, but never let the label shrink, truncate, or vanish
+   behind a gradient. State the commercial status in text, with colour
+   or border only as reinforcement that can disappear in dark or high-
+   contrast settings, keep the label readable against its background,
+   and make the accessible wording identify the paid item when its
+   link is met outside the surrounding text, without repeating the
+   disclosure at every step. Render label and paid headline together
+   through loading, refresh, and fallback: an unfilled slot takes its
+   label with it, an unpaid replacement drops the previous sponsor's
+   identity, a paid replacement completes its treatment before the
+   click target activates, and a missing disclosure withholds the paid
+   unit rather than publishing it bare — distinct from the
+   personalized-content disclosure row, which states the signal behind
+   an adaptation, and from the machine-composed content disclosure
+   row, which labels content the system composed. Sources so far are
+   an advertisement label guide, with the label-object rule, the
+   before-the-first-action rule, the per-card rule, the destination-
+   and-preview rule, the real-lengths rule, the text-not-colour rule,
+   the accessible-wording rule, and the loading-and-fallback rule,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates.
+
+688. Extend the Profile and account menu row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: answer who is signed
+   in and where the account is managed before offering actions,
+   opening with the identity — name, and the address, organisation, or
+   plan cue that distinguishes this session — showing only the detail
+   needed to verify the context, never extra personal detail in a
+   compact surface. Decide each item's scope before arranging it,
+   labelling personal and workspace settings separately where both
+   exist, and group by consequence and scope — personal preferences,
+   organisation administration, support, and session exit apart — with
+   dividers that reflect those groups rather than breaking a long list
+   into equal chunks. Keep routine work in the main navigation, so
+   everyday areas are never discoverable only behind the account
+   trigger, and keep the menu distinct from a profile page, which
+   describes a person, while the menu offers signed-in actions and may
+   link to that page. Give the trigger a recognisable purpose through
+   its place and accessible label, keep the entry point when no
+   portrait exists, with initials or a neutral symbol beside the name,
+   show that it opens a surface, and keep the operable area practical
+   on touch even where the visible image is small. Where roles differ,
+   omit or explain unavailable actions according to whether knowing
+   about them helps, never treating hidden items as the permission
+   check itself, name the billing scope where a shared plan makes
+   'your subscription' misleading, and keep deleting an account and
+   leaving a workspace distinct. Make sign-out predictable: separate
+   it from ordinary navigation, state its scope where signing out,
+   removing a remembered account, and ending other sessions differ,
+   preserve or explain unsaved work without warning where nothing is
+   at risk, and land on a coherent destination rather than a stale
+   signed-in view. Match the interaction to the contents rather than
+   the shape, keep focus visible and return it sensibly on dismissal,
+   and never leave a hidden panel's links in the tab sequence. On
+   narrow screens keep the identity header, grouping, and exit route
+   in a sheet or panel instead of shrinking labels away, allow long
+   names, translated labels, and enlarged text to wrap without hiding
+   the distinguishing identifier, and where the session has expired,
+   preserve the intended destination and explain the transition
+   instead of leaving a familiar trigger that only leads to errors —
+   distinct from the account switcher row, which moves between signed-
+   in accounts, and from the settings layout, which is a full page
+   rather than a menu. Sources so far are a profile menu guide, with
+   the identity-before-actions rule, the scope-labelling rule, the
+   group-by-consequence rule, the routine-work rule, the trigger-
+   purpose rule, the role-and-billing-scope rule, the predictable-
+   sign-out rule, the interaction-matches-contents rule, and the
+   narrow-screen rule, recorded as a new source record. Done when the
    extended row passes all quality gates.
 
 ## Review notes
@@ -12769,6 +12995,75 @@ Done when the row passes all quality gates. (Implemented this run.)
   497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
   631, 645, 646, 660, 661, 678, 679, 680, 681, 682.
+
+- Completed this review (deep editorial 2026-12-12, first cycle of the
+  day): three row extensions in `catalog/patterns.md` — Scrolling tab
+  bar, Shared item access, and Text-selection action menu — completing
+  roadmap actions 678, 679, and 680. The Scrolling tab bar extension
+  follows the single-standard tabs guide recorded with the action when
+  it was written; the Shared item access extension follows the share
+  dialog guide recorded with its action; the Text-selection action
+  menu extension follows the context menu guide recorded with its
+  action. Three new improvement actions added (683 Translated content
+  extension, 684 Saved address selection extension, 685 Pickup point
+  selection extension), the three thinnest pattern rows without an
+  open action, at 1197, 1198, and 1198 characters against a median of
+  1649; whitespace-tolerant dedup confirmed no existing action for any
+  of the three. 3 new source records (1908 total); the three pattern
+  guides behind the new actions — an on-device translation guide, a
+  mobile address entry guide, and a delivery-or-collection guide —
+  were opened and verified live this cycle (crawled 02:13 UTC).
+  Coverage matrix unchanged by this review (569 pattern rows, Full
+  580, Gap 65; row extensions add depth, not rows). Research: no new
+  substantive finding from the design-system scan — the items surfaced
+  were single-vendor or niche releases below the bar or already
+  recorded, and trend roundups covering already-recorded material.
+  Held items: Chrome 160 in early stable since 9 December, full stable
+  5 January 2027; Firefox 163 scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 645, 646, 660, 661, 681, 682, 683, 684, 685.
+
+- Completed this review (daily planning 2026-12-12): the staged deep-
+  cycle batch was applied first this run — row extensions completing
+  roadmap actions 678, 679, and 680, with actions 683, 684, and 685
+  added; its outcome is recorded in the changelog entry below this
+  one. Three new improvement actions then added (686 Habit streak
+  extension, 687 Commercial content disclosure extension, 688 Profile
+  and account menu extension), the three thinnest pattern rows without
+  an open action, at 1200, 1202, and 1206 characters against a median
+  of 1653; whitespace-tolerant dedup confirmed no existing action for
+  any of the three. Action 686 implemented in the same run — the Habit
+  streak row extension is one file section — with the full depth from
+  the streak design guide. 3 new source records (1911 total); the
+  three pattern guides behind the new actions were opened and verified
+  live this cycle (crawled 05:50 UTC). Coverage matrix unchanged by
+  this review (569 pattern rows, Full 580, Gap 65; row extensions add
+  depth, not rows). Research: no new substantive finding from the
+  design-system scan — December trend roundups repeat recorded
+  material, and the platform pieces surfaced are proposals or testable
+  previews rather than shipped pattern content. Held items: Chrome 160
+  early stable 9 December, full stable 5 January 2027; Firefox 163
+  scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 645, 646, 660, 661, 681, 682, 683, 684, 685, 687, 688.
 
 ## Pre-publish checklist
 
