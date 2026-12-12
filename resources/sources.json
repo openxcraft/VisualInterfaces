@@ -15313,6 +15313,30 @@
    "type": "guide",
    "accessed": "2026-12-12",
    "notes": "A virtual background guide, opened and verified live: the different-choices rule treating blur, a still replacement, and a moving replacement as separate choices with different costs, stated in words in preview and during the call; the real-preview rule previewing with the actual camera, lighting, and framing, including edge behaviour when the person moves; the edge-failure rule warning where fine detail, fast movement, or similar colours make the outline flicker; the one-action-off rule keeping the original scene one action away, including mid-call; the stated-degradation rule stepping down from moving to still to blur to camera-off rather than freezing; and the private-upload rule keeping a custom image private, stating storage and deletion, and never applying a background chosen elsewhere without showing it first."
+  },
+  {
+   "title": "Design Guide | Making Content Usable for People with Cognitive and Learning Disabilities",
+   "url": "https://www.w3.org/TR/coga-usable/design_guide.html",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-12",
+   "notes": "A cognitive accessibility design guide, opened and verified live: the clear-purpose rule heading every page with what the person is doing there, so returning after a distraction reorients without rereading; the familiar-hierarchy rule using conventional controls in expected places; the consistent-design rule keeping the same function in the same look, label, location, and focus style across pages; the each-step-clear rule showing steps completed, current, and pending with important choices already made; the identifiable-controls rule with clear borders, labels stating what will happen, and non-interactive content never looking like a control; the plain-language rule defining unfamiliar terms where they first appear; and the no-interruption rule avoiding unexpected dialogs and content that changes without being asked."
+  },
+  {
+   "title": "Poll UI component",
+   "url": "https://ui.master.co/components/poll",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-12",
+   "notes": "A poll component guide, opened and verified live: the question-as-group rule grouping the answers under the question so it is announced with each answer; the control-matches-choice rule behaving as a single-choice group with arrow-key movement for one answer and independent toggles for several; the whole-answer-target rule making the whole answer the target with the focus ring around it; the figures-as-text rule keeping result figures as text hidden from everyone, including assistive technology, until results are revealed; the chosen-mark rule marking the chosen answer with a check and stronger outline as well as a tint, surviving forced-colour settings; the denominator rule counting several-answer shares against the people who answered, so they may add up to more than a hundred percent; and the legible-closed rule keeping a finished poll readable with the reader's own choice still marked and nothing left choosable."
+  },
+  {
+   "title": "Provide Help with Directions",
+   "url": "https://www.w3.org/WAI/WCAG2/supplemental/patterns/o7p06-supported-wayfinding/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-12",
+   "notes": "A directions help pattern, opened and verified live: the preview rule letting the whole route be reviewed step by step before it is followed, with recognisable landmarks at each decision point; the direction-frames rule offering relative terms with a second always-available left-right indicator and cardinal directions tied to a static object, in the frame and units the person understands; the distance-sense rule stating progress in plain terms such as halfway there beside the measured figure; the reorientation rule saying where the person is relative to the route and how to rejoin, rather than assuming the expected location; the no-unwanted-change rule offering a reroute with its saving stated instead of changing a prepared route automatically for a few minutes; and the detail-level rule matching detail from summary to full step-by-step directions without changing the route."
   }
  ]
 }

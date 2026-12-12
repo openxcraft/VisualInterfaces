@@ -8795,7 +8795,8 @@ Done when the row passes all quality gates. (Implemented this run.)
    separate-roles rule, the recognisable-card rule, the confirmed-
    deletion rule, the order-snapshot rule, the country-adapted-fields
    rule, and the manual-entry rule, recorded as a new source record.
-   Done when the extended row passes all quality gates.
+   Done when the extended row passes all quality gates. (Implemented
+   this run.)
 
 685. Extend the Pickup point selection row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: identify each point
@@ -8831,7 +8832,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    forced-location rule, the point-kind rule, the hours-versus-
    preparation rule, the transfer-date rule, and the split-order rule,
    recorded as a new source record. Done when the extended row passes
-   all quality gates.
+   all quality gates. (Implemented this run.)
 
 686. Extend the Habit streak row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: define the qualifying action
@@ -8909,7 +8910,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    and-preview rule, the real-lengths rule, the text-not-colour rule,
    the accessible-wording rule, and the loading-and-fallback rule,
    recorded as a new source record. Done when the extended row passes
-   all quality gates.
+   all quality gates. (Implemented this run.)
 
 688. Extend the Profile and account menu row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: answer who is signed
@@ -9069,6 +9070,99 @@ Done when the row passes all quality gates. (Implemented this run.)
    edge-failure rule, the one-action-off rule, the stated-degradation
    rule, and the private-upload rule, recorded as a new source record.
    Done when the extended row passes all quality gates.
+
+692. Extend the Neuro-inclusive design row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: make the purpose of
+   every page and section clear with a heading that says what the
+   person is doing there, so someone returning after a distraction can
+   reorient without rereading the whole screen. Use a familiar
+   hierarchy and conventional controls in expected places, and keep
+   the visual design consistent across pages — the same function keeps
+   the same look, label, location, and focus style — since relearning
+   a layout on each page exhausts attention and memory. Make each step
+   of a longer task clear: show steps completed, the current step,
+   steps pending, and important choices already made, with a route
+   back that does not hide completed choices inside collapsed
+   sections. Identify controls clearly, with borders and labels that
+   say what will happen, large enough to use without hitting a
+   neighbour, and never let non-interactive content look like a
+   control. Write in plain language with short sentences, define
+   unfamiliar terms where they first appear, and give instructions
+   beside the task rather than on a separate page. Avoid interruptions
+   that steal attention — unexpected dialogs, autoplaying movement,
+   and content that changes without being asked — and let the person
+   pause, extend, or turn off anything that moves or times out. Make
+   help easy to find from every step, offer personalisation of
+   spacing, text, and density that persists, and prevent errors by
+   confirming consequences before irreversible actions and making
+   recovery a stated route rather than a restart — distinct from the
+   simplified view row, which hides non-essential features on demand,
+   and from the accessibility preferences row, which stores individual
+   settings. Sources so far are a cognitive accessibility design
+   guide, with the clear-purpose rule, the familiar-hierarchy rule,
+   the consistent-design rule, the each-step-clear rule, the
+   identifiable-controls rule, the plain-language rule, and the no-
+   interruption rule, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
+693. Extend the Poll row in `catalog/patterns.md` with the full
+   pattern depth the row now lacks: group the answers under the
+   question itself, so the question is announced with each answer and
+   never has to be remembered while choosing. Match the control to the
+   choice rule — one answer only behaves as a single-choice group with
+   arrow-key movement, several answers as independent toggles — and
+   make the whole answer the target, with the focus ring drawn around
+   the answer rather than a small mark inside it. Keep result figures
+   as text beside each answer, hidden from everyone, including
+   assistive technology, until results are revealed, so nobody reads a
+   share early through a side channel. Mark the chosen answer with a
+   check and a stronger outline as well as a tint, so the choice
+   survives forced-colour settings and never rests on colour alone.
+   When a vote is recorded, update the shares and figures to include
+   it and ease them to the new values rather than jumping, and state
+   the denominator: for several-answer polls, shares are of the people
+   who answered and may add up to more than a hundred percent, never
+   of the boxes checked. Show how many votes have been cast and how
+   long remains beside the question, and when voting ends keep the
+   result readable from the start, the answers as legible as before,
+   and the reader's own choice still marked, with nothing left
+   choosable — distinct from the live poll row, which streams tallies
+   during an event, and from the group scheduling poll row, which
+   collects availability rather than a decision. Sources so far are a
+   poll component guide, with the question-as-group rule, the control-
+   matches-choice rule, the whole-answer-target rule, the figures-as-
+   text rule, the chosen-mark rule, the denominator rule, and the
+   legible-closed rule, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
+694. Extend the Route planning row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: let the whole route be
+   previewed before it is followed, step by step, with recognisable
+   landmarks at each decision point, so recognition replaces
+   memorising the route in advance. Offer direction words in more than
+   one frame — relative terms such as left and right with a second
+   always-available indicator, and cardinal directions tied to a
+   static object — and let the person keep the frame and the distance
+   units they understand, applied consistently to every step. Support
+   different ways of sensing distance, stating progress in plain terms
+   such as halfway there beside the measured figure. Help the person
+   reorient when they leave the route: say where they are relative to
+   it and how to rejoin, rather than assuming they are at the expected
+   location and repeating the next instruction. Never change the route
+   without asking where the change is small or confusing: an automatic
+   reroute that saves a few minutes can cost the person the route they
+   prepared, so offer the change with its saving stated and keep the
+   original route one choice away. Match detail to need, from a short
+   summary to full step-by-step directions, without changing the route
+   itself between levels, and keep names for places identical between
+   the list, the map, and the spoken directions — distinct from the
+   turn-by-turn guidance row, which instructs during travel, and from
+   the guided route navigation row, which follows a fixed guided path.
+   Sources so far are a directions help pattern, with the preview
+   rule, the landmark rule, the direction-frames rule, the distance-
+   sense rule, the reorientation rule, the no-unwanted-change rule,
+   and the detail-level rule, recorded as a new source record. Done
+   when the extended row passes all quality gates.
 
 ## Review notes
 
@@ -13208,6 +13302,38 @@ Done when the row passes all quality gates. (Implemented this run.)
   497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
   631, 645, 646, 660, 661, 684, 685, 687, 688, 689, 690, 691.
+
+- Completed this review (deep editorial 2026-12-12, third cycle of the
+  day): three row extensions in `catalog/patterns.md` — Saved address
+  selection, Pickup point selection, and Commercial content disclosure
+  — completing roadmap actions 684, 685, and 687. Each extension
+  follows the guide recorded with its action when it was written.
+  Three new improvement actions added (692 Neuro-inclusive design
+  extension, 693 Poll extension, 694 Route planning extension), the
+  three thinnest pattern rows without an open action, at 1209, 1209,
+  and 1212 characters against a median of 1669; whitespace-tolerant
+  dedup confirmed no existing action for any of the three. 3 new
+  source records (1917 total); the three pattern guides behind the new
+  actions — a cognitive accessibility design guide, a poll component
+  guide, and a directions help pattern — were opened and verified live
+  this cycle (crawled 14:13 UTC). Coverage matrix unchanged by this
+  review (569 pattern rows, Full 580, Gap 65; row extensions add
+  depth, not rows). Research: no new substantive finding from the
+  design-system scan — the items surfaced were single-vendor or niche
+  releases below the bar or already recorded. Held items: Chrome 160
+  in early stable since 9 December, full stable 5 January 2027;
+  Firefox 163 scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 645, 646, 660, 661, 688, 689, 690, 691, 692, 693, 694.
 
 ## Pre-publish checklist
 

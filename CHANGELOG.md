@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Saved address selection, Pickup point selection, and
+  Commercial content disclosure — completing roadmap actions 684, 685,
+  and 687. Three new improvement actions added — 692 Neuro-inclusive
+  design extension, 693 Poll extension, and 694 Route planning
+  extension — the three thinnest pattern rows without an open action.
+  3 new source records (1917 total); the three pattern guides behind
+  the new actions were opened and verified live. Research: no new
+  substantive finding from the design-system scan; held items (Chrome
+  160 early stable 9 December, full stable 5 January 2027; Firefox 163
+  scheduled 12 January 2027).
+
 - Row extensions: Version history and restore, Reorder past order, and
   Translated content — completing roadmap actions 681, 682, and 683.
   Three new improvement actions added — 689 Master-detail extension,
