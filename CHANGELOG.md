@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Profile and account menu, Master-detail, and Shared
+  bike and scooter rental — completing roadmap actions 688, 689, and
+  690. Three new improvement actions added — 695 Recording consent
+  extension, 696 Share link extension, and 697 Location selection
+  extension — the three thinnest pattern rows without an open action.
+  3 new source records (1922 total); the three pattern guides behind
+  the new actions were opened and verified. Research: no new
+  substantive finding from the design-system scan; held items (Chrome
+  160 early stable 9 December, full stable 5 January 2027; Firefox 163
+  scheduled 12 January 2027).
+
+- Trends: recorded the December 2026 cross-browser completions
+  for anchor positioning and `background-clip: border-area`
+  (completed by the 8 December 2026 browser release), so anchored
+  overlays and gradient borders no longer need a positioning
+  script or an extra element. 1 new source record (1919 total).
+
 - Resources: added a native cross-platform toolkit entry for the
   3.4.0 stable line (12 December 2026) — first stable dark mode on
   Windows, improved Wayland support, pinned and multi-row docking

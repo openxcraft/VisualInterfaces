@@ -15345,6 +15345,38 @@
    "type": "article",
    "accessed": "2026-12-12",
    "notes": "First release in the new 3.4 stable series, 12 December 2026, after more than four years since the 3.2 series: first stable dark mode support under MSW, significantly improved Wayland support, new Chromium-based web view backend, docking improvements including pinned and multi-row tabs and layout save/restore, ribbon keyboard navigation, code-editor minimap, and improved accessibility and IME support on all platforms."
+  },
+  {
+   "title": "Web features explorer - December 2026 release notes",
+   "url": "https://web-platform-dx.github.io/web-features-explorer/release-notes/december-2026/",
+   "category": "trends",
+   "type": "article",
+   "accessed": "2026-12-12",
+   "notes": "December 2026 newly available across engines: anchor positioning (Firefox 162, 8 December 2026, completing the set after Chrome 157 and Safari 27), background-clip: border-area (Firefox 162, after Chrome 150 and Safari 18.2), cross-document view transitions, blocking=render, multiple import maps, and link rel=expect. Opened and verified live against the newly-available listing."
+  },
+  {
+   "title": "Asking to record a meeting: consent UX patterns that work",
+   "url": "https://clartelo.com/blog/consent-first-recording-ux-patterns?lang=en",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-12",
+   "notes": "A recording consent guide, opened and verified: the announce-beforehand rule putting one line in the invitation so the prompt is expected; the ask-each-person rule giving every participant their own prompt rather than a room banner; the equal-weight rule with both answers the same size and prominence and nothing pre-selected; the no-timeout rule leaving an unanswered prompt unrecorded; the decline-and-stay rule keeping refusal from costing participation; the per-person-state rule showing recorded or not recorded beside each name; the withdraw-from-the-same-place rule making withdrawal one step where consent was given; and the decision-record rule keeping who, which meeting, the answer, the time, and the prompt version."
+  },
+  {
+   "title": "Designing Share Links That Survive a Security Review",
+   "url": "https://safeguard.sh/resources/blog/anyone-with-the-link-is-not-an-access-control",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-12",
+   "notes": "A share link guide, opened and verified live: the bearer-grant rule treating an anyone-with-the-link address as access for whoever presents it, copied by design and unattributable; the narrow-default rule defaulting to people already in the workspace with the wider option described in plain words; the expiry-on rule defaulting expiry on so an indefinite grant becomes bounded; the administrator-ceiling rule letting administrators disable or domain-restrict link sharing; the three-views rule showing access per item, every active link per workspace, and what a departing person shared; the last-access rule surfacing when a link was last opened; the address-leaks rule covering history, referrer headers, logs, and preview fetching; and the real-revocation rule invalidating immediately, including current viewers, with identifier rotation."
+  },
+  {
+   "title": "10 Map and Location Picker Examples",
+   "url": "https://Screensdesign.com/articles/mobile-app-map-location-picker-examples/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-12",
+   "notes": "A map location picker guide, opened and verified live: the entry-by-intent rule leading with search, saved places, or the map according to the task; the benefit-before-prompt rule explaining the exact benefit and requesting the least precise access needed; the submitted-point rule stating whether an address, entrance, coordinate, radius, or area will be submitted, with accuracy visible; the distinct-values rule keeping coordinate, accuracy, place identity, and the person's own label separate; the served-area rule explaining an unsupported place without discarding the selection; the confirmation-repeat rule repeating place, snippet, and purpose with an edit step; and the coarse-visibility rule offering a coarse area when exact coordinates are unnecessary."
   }
  ]
 }

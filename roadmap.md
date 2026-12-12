@@ -8958,7 +8958,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    purpose rule, the role-and-billing-scope rule, the predictable-
    sign-out rule, the interaction-matches-contents rule, and the
    narrow-screen rule, recorded as a new source record. Done when the
-   extended row passes all quality gates.
+   extended row passes all quality gates. (Implemented this run.)
 
 689. Extend the Master-detail row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: separate selection from
@@ -8993,7 +8993,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the container-matches-behaviour rule, the resizable-divider
    rule, the address-history rule, and the asynchronous-detail rule,
    recorded as a new source record. Done when the extended row passes
-   all quality gates.
+   all quality gates. (Implemented this run.)
 
 690. Extend the Shared bike and scooter rental row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -9035,7 +9035,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    uncertain-position rule, the ending-as-its-own-step rule, the
    reconciled-billing rule, and the itemised-receipt rule, recorded as
    a new source record. Done when the extended row passes all quality
-   gates.
+   gates. (Implemented this run.)
 
 691. Extend the Virtual background in video calls row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -9163,6 +9163,124 @@ Done when the row passes all quality gates. (Implemented this run.)
    sense rule, the reorientation rule, the no-unwanted-change rule,
    and the detail-level rule, recorded as a new source record. Done
    when the extended row passes all quality gates.
+
+695. Extend the Recording consent row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: announce the possibility
+   before the meeting in the invitation, so the prompt at joining is
+   an expected step rather than a surprise, and ask each person
+   individually on their own screen — a banner shown to the room
+   informs, but collects nobody's decision. Give both answers equal
+   weight, same size, style, and prominence, side by side, with
+   nothing pre-selected, and never let silence, a timeout, or a pre-
+   ticked box count as agreement: a prompt that disappears unanswered
+   leaves the person unrecorded. Say what is captured, why, who will
+   see the result, how long it is kept, and what happens on declining,
+   in plain words with a link to the full notice, and describe the
+   sound capture, any written transcript, and any summary separately,
+   since agreement to one does not cover the others. Do not block the
+   meeting while someone decides, and never make declining mean
+   leaving: the person who refuses stays and takes part unrecorded, or
+   the choice is not free. Show the state per person beside each name,
+   recorded or not recorded, beside the persistent indicator, paired
+   with text rather than a coloured dot alone, and announce every
+   start, pause, resume, and stop without moving anyone's place. Make
+   withdrawing as easy as accepting, from the same place, in one step,
+   stating what withdrawal does from that moment and how earlier parts
+   can be deleted, and allow a later yes through the same control.
+   Keep a record of each decision — who, which meeting, the answer,
+   the time, and the version and language of the prompt — kept only as
+   long as the capture itself plus a short period for questions. Where
+   capture is legally required rather than chosen, do not offer a
+   choice that will be ignored: inform clearly instead, and name the
+   obligation — distinct from the granular consent row, which governs
+   data-use categories, and from the permission request row, which
+   governs device access. Sources so far are a recording consent
+   guide, with the announce-beforehand rule, the ask-each-person rule,
+   the equal-weight rule, the no-timeout rule, the decline-and-stay
+   rule, the per-person-state rule, the withdraw-from-the-same-place
+   rule, and the decision-record rule, recorded as a new source
+   record. Done when the extended row passes all quality gates.
+
+696. Extend the Share link row in `catalog/patterns.md` with the full
+   pattern depth the row now lacks: treat an anyone-with-the-link
+   address as a bearer grant — whoever presents it gets the access,
+   with no identity involved — copied by design, travelling through
+   channels the sender does not control, and unattributable when
+   opened, so the defaults and surrounding controls carry the whole
+   safety of the feature. Default to the narrowest useful scope,
+   usually people already in the workspace, and make the wider option
+   a deliberate selection described in plain words — anyone who has
+   this address can open it without signing in — never a vague public
+   label. Offer an expiry and default it to on, converting an
+   indefinite grant into a bounded one without anyone managing it, and
+   let administrators set the ceiling, disabling link sharing entirely
+   or restricting it to their own domain where policy requires. Make
+   sharing visible in three views: per item, who has access including
+   links, shown wherever the item is; per workspace, every active link
+   with its item, creator, creation time, and last access; and per
+   person on departure, what they shared, since links created by
+   someone who left keep working unless reviewed. Show the last-
+   accessed time in the interface, the cheapest signal that a long-
+   forgotten link is still being read. Remember the address itself
+   leaks — through history, referrer headers, proxy logs, screen
+   shares, and preview fetching when pasted into a chat tool, where a
+   server may retrieve the content before any human clicks — so bound
+   the window with expiry and require a second check for the most
+   sensitive items rather than treating all shares alike. Make
+   revocation real and reachable: revoking invalidates the link
+   immediately, including for anyone currently viewing, the sender can
+   find and revoke their own links without asking support, and
+   rotating the identifier keeps the item reachable to people who
+   should have it while the old address stops working. Check the link
+   grants no more than it claims: a view link must not quietly permit
+   comment or download through another route — distinct from the
+   system share sheet row, which hands an item to device targets, and
+   from the shared item access row, which governs standing access to a
+   shared item. Sources so far are a share link guide, with the
+   bearer-grant rule, the narrow-default rule, the expiry-on rule, the
+   administrator-ceiling rule, the three-views rule, the last-access
+   rule, the address-leaks rule, and the real-revocation rule,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates.
+
+697. Extend the Location selection row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: name the task the picker
+   serves and lead with the entry method that fits it — search for a
+   known address, saved and recent places for a return, the map for a
+   point without a street name — while keeping the alternatives
+   discoverable, and scope recent and saved places to the correct
+   account. Explain the exact benefit before any system prompt and
+   request the least precise access needed, reading the authorisation
+   state on return and never inferring durable consent from a single
+   coordinate. Make the submitted point and its accuracy visible: a
+   centre pin, a device-position dot, a resolved address, and a place
+   listing can all refer to different points, so state whether the
+   person is choosing an address, an entrance, a coordinate, a radius,
+   or an area, show the resolved label for review as the pin moves,
+   and never let a resolved address silently overwrite text the person
+   typed on purpose. Keep the coordinate, its accuracy, the place
+   identity, and the person's own label as related but distinct
+   values, and distinguish a provider failure from no matches.
+   Validate whether the chosen place is actually served once the point
+   is stable, explain an unsupported area without discarding the
+   selection, and offer the nearest supported alternative, without
+   blurring a location problem into an account or network failure.
+   Repeat the place, a map snippet, and the purpose at confirmation,
+   with an edit step before booking, posting, routing, or sharing, and
+   where the place will be public, preview its visibility and offer a
+   coarse area or privacy zone when exact coordinates are unnecessary,
+   since a place can reveal home, work, and routines. Preserve the
+   person's context through searching, locating, denied, approximate,
+   moved, unsupported, and offline states, and restore the exact
+   context that opened the picker after success or cancellation —
+   distinct from the pickup point selection row, which chooses a
+   collection point, and from the address entry row, which collects a
+   postal address in fields. Sources so far are a map location picker
+   guide, with the entry-by-intent rule, the benefit-before-prompt
+   rule, the submitted-point rule, the distinct-values rule, the
+   served-area rule, the confirmation-repeat rule, and the coarse-
+   visibility rule, recorded as a new source record. Done when the
+   extended row passes all quality gates.
 
 ## Review notes
 
@@ -13334,6 +13452,39 @@ Done when the row passes all quality gates. (Implemented this run.)
   497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
   631, 645, 646, 660, 661, 688, 689, 690, 691, 692, 693, 694.
+
+- Completed this review (deep editorial 2026-12-12, fourth cycle of
+  the day): three row extensions in `catalog/patterns.md` — Profile
+  and account menu, Master-detail, and Shared bike and scooter rental
+  — completing roadmap actions 688, 689, and 690. Each extension
+  follows the guide recorded with its action when it was written.
+  Three new improvement actions added (695 Recording consent
+  extension, 696 Share link extension, 697 Location selection
+  extension), the three thinnest pattern rows without an open action,
+  at 1215, 1217, and 1220 characters against a median of 1672;
+  whitespace-tolerant dedup confirmed no existing action for any of
+  the three. 3 new source records (1922 total, including the December
+  web-features record already in the tree); the three pattern guides
+  behind the new actions — a recording consent guide, a share link
+  guide, and a map location picker guide — were opened and verified
+  this cycle. Coverage matrix unchanged by this review (569 pattern
+  rows, Full 580, Gap 65; row extensions add depth, not rows).
+  Research: no new substantive finding from the design-system scan —
+  the items surfaced were single-vendor or niche releases below the
+  bar or already recorded. Held items: Chrome 160 in early stable
+  since 9 December, full stable 5 January 2027; Firefox 163 scheduled
+  12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 645, 646, 660, 661, 691, 692, 693, 694, 695, 696, 697.
 
 ## Pre-publish checklist
 
