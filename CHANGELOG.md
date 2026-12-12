@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Version history and restore, Reorder past order, and
+  Translated content — completing roadmap actions 681, 682, and 683.
+  Three new improvement actions added — 689 Master-detail extension,
+  690 Shared bike and scooter rental extension, and 691 Virtual
+  background in video calls extension — the three thinnest pattern
+  rows without an open action. 3 new source records (1914 total); the
+  three pattern guides behind the new actions were opened and verified
+  live. Research: no new substantive finding from the design-system
+  scan; held items (Chrome 160 early stable 9 December, full stable 5
+  January 2027; Firefox 163 scheduled 12 January 2027).
+
 - Row extension: Habit streak — completing roadmap action 686, added
   and implemented in this run. Two further improvement actions added —
   687 Commercial content disclosure extension and 688 Profile and

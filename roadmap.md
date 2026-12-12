@@ -8697,7 +8697,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    the restore-as-new-version rule, the survived-edits rule, the no-
    double-restore rule, the partial-restore rule, and the stable-view
    rule, recorded as a new source record. Done when the extended row
-   passes all quality gates.
+   passes all quality gates. (Implemented this run.)
 
 682. Extend the Reorder past order row in `catalog/patterns.md` with
    the full pattern depth the row now lacks: offer a reorder control
@@ -8731,7 +8731,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    price-change rule, the visible-exception rule, the approved-
    substitution rule, the basket-not-order rule, and the revalidate-
    at-submission rule, recorded as a new source record. Done when the
-   extended row passes all quality gates.
+   extended row passes all quality gates. (Implemented this run.)
 
 683. Extend the Translated content row in `catalog/patterns.md` with
    the full pattern depth the row now lacks: treat a translation as a
@@ -8764,7 +8764,8 @@ Done when the row passes all quality gates. (Implemented this run.)
    until-success rule, the labelled-translation rule, the unknown-
    source rule, the unsupported-versus-offline rule, and the
    invalidate-on-change rule, recorded as a new source record. Done
-   when the extended row passes all quality gates.
+   when the extended row passes all quality gates. (Implemented this
+   run.)
 
 684. Extend the Saved address selection row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: name the address
@@ -8957,6 +8958,117 @@ Done when the row passes all quality gates. (Implemented this run.)
    sign-out rule, the interaction-matches-contents rule, and the
    narrow-screen rule, recorded as a new source record. Done when the
    extended row passes all quality gates.
+
+689. Extend the Master-detail row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: separate selection from
+   activation, so moving through the list updates the detail without
+   moving focus out of the list, and only an explicit activation moves
+   focus to a detail heading that names the record, with a clear
+   return step back to the same row, found by its stable identity even
+   after the list refreshes. Name both panes as regions, give the
+   detail a short summary reachable from its row without announcing
+   the whole pane on every move, and provide a direct route between
+   panes that does not require passing through every item in between.
+   Match the detail container to how it behaves: a permanent pane is a
+   region, a panel beside a usable list is non-blocking and never
+   traps focus, and only a truly blocking inspector behaves as a modal
+   dialog, with the return step handled by whatever layer is on top
+   rather than closing two things with one press. Where the divider
+   can move, make it operable without dragging, state the resulting
+   pane size in words, and offer collapse and restore so a magnified
+   view can give one pane the full width. Keep the selected row
+   visible in the list while focus is in the detail, without relying
+   on colour alone. Decide whether selection or only activation
+   changes the address, so moving through many rows does not flood the
+   history, while Back still returns to a meaningful place. While a
+   detail loads, mark the pane busy, keep the list usable, and never
+   move focus into a pane whose heading has not arrived; where the
+   detail holds unsaved edits, selecting another row never discards
+   them silently — distinct from the detail view row, which inspects
+   one item without a sibling list, and from the data table row, which
+   compares rows rather than pairing a list with its detail. Sources
+   so far are an accessible master-detail guide, with the selection-
+   versus-activation rule, the focus-and-return rule, the named-panes
+   rule, the container-matches-behaviour rule, the resizable-divider
+   rule, the address-history rule, and the asynchronous-detail rule,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates.
+
+690. Extend the Shared bike and scooter rental row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: show only vehicles that are actually available, not merely
+   recently reported, with the time of the last status where it
+   matters, and distinguish available, reserved, low on charge, under
+   maintenance, and stale reports rather than one undifferentiated
+   marker. Treat a scan as an intent to start, not proof the lock
+   opened: billing begins only on a confirmed unlock, a failed unlock
+   is never charged, and the rider is offered another attempt, a
+   nearby alternative, or a fault report, with manual entry where the
+   code cannot be read. State each zone kind separately — operating
+   boundary, slow area, no-ride area, no-parking area, and required
+   parking — with a legend and the consequence of entering, rather
+   than one generic shaded overlay, and never issue a severe penalty
+   from one noisy position reading at a boundary; where position is
+   uncertain, ask the rider to move to a clearer place or use a
+   parking marker, and keep a review route for disputed boundaries.
+   Ending is its own step: show nearby permitted parking with walking
+   distance and a text instruction, not colour alone, explain why a
+   ride cannot end in a restricted place, and ask for a photo only
+   where local rules require it, with framing guidance, a retry or
+   human review where the photo cannot be verified, and only the
+   imagery needed kept for a stated period. Where the network fails at
+   the end, say what to do and how billing will be reconciled, keeping
+   ride status separate from payment status so a retry never charges
+   twice. Summarise every charge before unlock — unlock fee, per-
+   minute rate, reservation fee, taxes, and penalty conditions — and
+   keep an itemised receipt with start and end times, duration, and
+   adjustments, with dispute categories for a failed unlock, a vehicle
+   fault, a parking restriction, a ride that did not end, and an
+   unexpected charge. Let a faulty or badly parked vehicle be reported
+   without an account, and remove a reported vehicle from the
+   available set at once — distinct from the ride booking row, which
+   books a ride with a driver, and from the parking session payment
+   row, which pays for a timed stay. Sources so far are a shared
+   scooter and bike rental guide, with the actually-available rule,
+   the confirmed-unlock rule, the separate-zone-kinds rule, the
+   uncertain-position rule, the ending-as-its-own-step rule, the
+   reconciled-billing rule, and the itemised-receipt rule, recorded as
+   a new source record. Done when the extended row passes all quality
+   gates.
+
+691. Extend the Virtual background in video calls row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: treat blur, a still replacement, and a moving replacement as
+   different choices with different costs, and state which is active
+   in words in the preview and during the call, since the person
+   cannot otherwise tell what others see. Preview with the actual
+   camera, lighting, and framing that will be used, including what
+   happens at the edges when the person moves, leans, or holds
+   something up, and warn where fine detail, fast movement, or a
+   background close in colour to clothing makes the outline flicker or
+   cut away parts of the person. Keep the original scene one action
+   away, and make turning the effect off as easy as turning it on,
+   including mid-call, without leaving the call or losing microphone
+   and camera state. Where a custom image is offered, state the size
+   and shape it will be cropped to, show the crop before it is used,
+   keep text and logos away from where the person sits, and never
+   stretch an image to fit. Where the device cannot sustain the
+   effect, degrade in a stated order — moving replacement to still,
+   still to blur, blur to camera-off — rather than freezing the
+   picture or dropping the call, and say plainly when that has
+   happened. Keep any uploaded image private to the person and device
+   unless sharing it is chosen, state where it is stored and how to
+   delete it, and never apply a background chosen by someone else, or
+   carried over from another context, without showing it first. Where
+   a call is recorded or streamed, the preview must show the
+   background as it will be captured, not only as it appears locally —
+   distinct from the live call controls row, which governs microphone,
+   camera, and sharing toggles, and from the recording consent row,
+   which governs capture. Sources so far are a virtual background
+   guide, with the different-choices rule, the real-preview rule, the
+   edge-failure rule, the one-action-off rule, the stated-degradation
+   rule, and the private-upload rule, recorded as a new source record.
+   Done when the extended row passes all quality gates.
 
 ## Review notes
 
@@ -13064,6 +13176,38 @@ Done when the row passes all quality gates. (Implemented this run.)
   497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
   631, 645, 646, 660, 661, 681, 682, 683, 684, 685, 687, 688.
+
+- Completed this review (deep editorial 2026-12-12, second cycle of
+  the day): three row extensions in `catalog/patterns.md` — Version
+  history and restore, Reorder past order, and Translated content —
+  completing roadmap actions 681, 682, and 683. Each extension follows
+  the guide recorded with its action when it was written. Three new
+  improvement actions added (689 Master-detail extension, 690 Shared
+  bike and scooter rental extension, 691 Virtual background in video
+  calls extension), the three thinnest pattern rows without an open
+  action, at 1207, 1207, and 1208 characters against a median of 1653;
+  whitespace-tolerant dedup confirmed no existing action for any of
+  the three. 3 new source records (1914 total); the three pattern
+  guides behind the new actions — an accessible master-detail guide, a
+  shared scooter and bike rental guide, and a virtual background guide
+  — were opened and verified live this cycle (crawled 08:13 UTC).
+  Coverage matrix unchanged by this review (569 pattern rows, Full
+  580, Gap 65; row extensions add depth, not rows). Research: no new
+  substantive finding from the design-system scan — the items surfaced
+  were single-vendor or niche releases below the bar or already
+  recorded. Held items: Chrome 160 in early stable since 9 December,
+  full stable 5 January 2027; Firefox 163 scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 645, 646, 660, 661, 684, 685, 687, 688, 689, 690, 691.
 
 ## Pre-publish checklist
 

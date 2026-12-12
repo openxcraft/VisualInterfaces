@@ -15289,6 +15289,30 @@
    "type": "guide",
    "accessed": "2026-12-12",
    "notes": "A profile menu guide, opened and verified live: open with the current identity before the actions, showing the name and the address, organisation, or plan cue that distinguishes the session without exposing unnecessary personal detail; decide each item's scope and label personal and workspace settings separately; group by consequence and scope, with personal preferences, organisation administration, support, and session exit apart; keep routine work in the main navigation rather than behind the account trigger, and keep the menu distinct from a profile page; give the trigger a recognisable purpose and accessible label, with initials or a neutral symbol when no portrait exists; omit or explain role-unavailable actions without treating hiding as the permission check, name the billing scope, and keep deleting an account distinct from leaving a workspace; make sign-out predictable in scope, unsaved-work handling, and destination; match the interaction to the contents, keep focus visible, and keep hidden links out of the tab sequence; and retain the identity header, grouping, and exit route on narrow screens."
+  },
+  {
+   "title": "Master-Detail & Split Views — Accessible Data Interfaces",
+   "url": "https://www.accessible-data-interfaces.com/accessible-data-tables-grid-systems/master-detail-and-split-views/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-12",
+   "notes": "An accessible master-detail guide, opened and verified live: the selection-versus-activation rule moving through the list without moving focus, with activation focusing a heading that names the record and a return step to the same row by stable identity; the named-panes rule with a short row summary instead of announcing the whole pane; the container-matches-behaviour rule separating a permanent region, a non-blocking panel that never traps focus, and a truly blocking inspector; the resizable-divider rule operable without dragging, stating pane size in words, with collapse and restore for magnified views; the address-history rule keeping Back meaningful; the asynchronous-detail rule marking a loading pane busy without moving focus into it; and the unsaved-edits rule never discarding edits silently on selection change."
+  },
+  {
+   "title": "Shared scooter and bike rentals: from map pin to completed ride",
+   "url": "https://www.retrocube.com/blog/how-to-build-an-app-like-lime-shared-scooter-and-bike-rentals/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-12",
+   "notes": "A shared scooter and bike rental guide, opened and verified live: the actually-available rule showing only vehicles that are truly available, with last-status time and separate states for reserved, low charge, maintenance, and stale reports; the confirmed-unlock rule treating a scan as intent, billing only on a confirmed unlock, and never charging a failed unlock; the separate-zone-kinds rule distinguishing operating boundary, slow, no-ride, no-parking, and required-parking areas with stated consequences; the uncertain-position rule refusing severe penalties from one noisy reading and keeping a dispute review route; the ending-as-its-own-step rule with nearby permitted parking, text instructions, and photo checks only where local rules require them; the reconciled-billing rule separating ride status from payment status; and the itemised-receipt rule with dispute categories."
+  },
+  {
+   "title": "Virtual Background for Video Conferencing: Full Guide [2026]",
+   "url": "https://www.banuba.com/blog/virtual-background-for-video-conferencing",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-12",
+   "notes": "A virtual background guide, opened and verified live: the different-choices rule treating blur, a still replacement, and a moving replacement as separate choices with different costs, stated in words in preview and during the call; the real-preview rule previewing with the actual camera, lighting, and framing, including edge behaviour when the person moves; the edge-failure rule warning where fine detail, fast movement, or similar colours make the outline flicker; the one-action-off rule keeping the original scene one action away, including mid-call; the stated-degradation rule stepping down from moving to still to blur to camera-off rather than freezing; and the private-upload rule keeping a custom image private, stating storage and deletion, and never applying a background chosen elsewhere without showing it first."
   }
  ]
 }
