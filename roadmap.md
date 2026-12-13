@@ -9163,7 +9163,8 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the landmark rule, the direction-frames rule, the distance-
    sense rule, the reorientation rule, the no-unwanted-change rule,
    and the detail-level rule, recorded as a new source record. Done
-   when the extended row passes all quality gates.
+   when the extended row passes all quality gates. (Implemented this
+   run.)
 
 695. Extend the Recording consent row in `catalog/patterns.md` with
    the full pattern depth the row now lacks: announce the possibility
@@ -9201,6 +9202,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the per-person-state rule, the withdraw-from-the-same-place
    rule, and the decision-record rule, recorded as a new source
    record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 696. Extend the Share link row in `catalog/patterns.md` with the full
    pattern depth the row now lacks: treat an anyone-with-the-link
@@ -9242,7 +9244,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    administrator-ceiling rule, the three-views rule, the last-access
    rule, the address-leaks rule, and the real-revocation rule,
    recorded as a new source record. Done when the extended row passes
-   all quality gates.
+   all quality gates. (Implemented this run.)
 
 697. Extend the Location selection row in `catalog/patterns.md` with
    the full pattern depth the row now lacks: name the task the picker
@@ -9391,6 +9393,251 @@ Done when the row passes all quality gates. (Implemented this run.)
    pending-state rule, the truthful-label rule, the chosen-window
    rule, the persistent-path rule, the status-announce rule, the
    harmless-repeat rule, and the purge rule, recorded as a new source
+   record. Done when the extended row passes all quality gates.
+
+701. Extend the Turn-by-turn guidance row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: read the banner in
+   the order the driver asks — how far first, as the largest figure,
+   then onto what, with the following step kept visibly secondary
+   behind its own separation, and the street promoted to the main line
+   only when no distance remains, as on arrival. Set the counting
+   distance in tabular figures so the street name does not shuffle
+   sideways as the number changes several times a second. Draw the
+   manoeuvre glyph, its spoken label, the step list entry, and the
+   lane arrows from one shared vocabulary, so a slight turn never
+   acquires a second meaning between surfaces, and keep the banner
+   legible over any map beneath it, night tiles or pale streets alike,
+   on its own surface rather than bare text over the map. Keep off-
+   route and finding-a-new-route states in the same banner in the same
+   place, never a different surface the driver must re-find, and do
+   not dress rerouting as an error: nothing has failed yet, and an
+   alarm tone tells the driver to act when the only correct action is
+   to keep driving. While off route or rerouting, stop announcing the
+   old manoeuvre, since it is the one instruction that is no longer
+   true. Announce the banner as one utterance — distance, turn,
+   street, then the next turn — with the drawn text hidden from
+   assistive technology so nothing is read twice, and let lane, speed,
+   and arrival readings announce themselves separately rather than
+   folding them into a sentence that changes every few seconds. Show
+   lanes left to right as the driver sees them, numbered from one in
+   the announcement, with two levels only — a lane that may be used
+   and one that may not — plus the preferred arrow where a usable lane
+   also leads elsewhere, and announce the lane count even when none of
+   the lanes is usable. Give arrival time, time remaining, and
+   distance remaining equal weight, since each answers a different
+   question and none answers the other two, and keep the end-
+   navigation action large enough for a thumb in a moving vehicle, on
+   its own visible surface rather than flush with the strip. Where a
+   speed limit is shown, mark exceeding it by a change that survives a
+   glance in daylight, such as a filled sign, and never by flashing,
+   which asks for attention the road needs — distinct from the route
+   planning row, which builds a multi-stop journey before travel, and
+   from the map comparison row, which compares places and layers.
+   Sources so far are a navigation banner guide, with the distance-
+   first rule, the tabular-figures rule, the one-vocabulary rule, the
+   same-banner rule, the rerouting-is-not-an-error rule, the stop-
+   announcing rule, the one-utterance rule, the binary-lanes rule, the
+   equal-arrival-readings rule, and the no-flashing rule, recorded as
+   a new source record. Done when the extended row passes all quality
+   gates. (Implemented this run.)
+
+702. Extend the Sleep timer row in `catalog/patterns.md` with the full
+   pattern depth the row now lacks: treat the timer as a playback
+   boundary rather than a list of durations, separating elapsed clock
+   time from content boundaries, since stopping in fifteen minutes and
+   stopping at the end of this chapter are different instructions, and
+   a playback-speed change must never silently turn a chapter choice
+   into a fixed-duration one. Keep boundary labels specific — end of
+   track, end of chapter, and end of playlist are not interchangeable
+   — never offer a chapter option that secretly behaves like an
+   episode timer where no chapter marks exist, and where the current
+   boundary is almost over, say whether the choice means the current
+   one or the next one. Store the boundary itself with the timer, not
+   only an estimated duration, and state what a skip into another
+   chapter, repeat mode, or a queue change does to the target, since
+   either policy can be sensible but the interface must reflect the
+   one chosen. Make off a state and cancel an action: off describes
+   the timer configuration while cancel or close describes leaving the
+   surface, and the two must not become synonyms while a timer is
+   running. State the save rule through feedback — an immediate picker
+   starts or changes the timer on tap, a transactional picker leaves
+   the current setting unchanged until confirmed, and a drag dismissal
+   never applies what a visible cancel would reject. Reserve turn
+   timer off for cancelling the countdown while leaving playback
+   alone, since stopping the timer and stopping playback are different
+   actions. Show the unit beside every custom value, state the valid
+   range, reject a zero-duration start beside the entry, and read the
+   chosen duration as one value rather than disconnected digits, with
+   presets and custom entry setting the same state. Separate remaining
+   time from the original duration when the control reopens, and label
+   extension by what it does, since adding fifteen minutes and setting
+   fifteen minutes produce different deadlines. Derive the deadline
+   from a reliable time source rather than subtracting a second at
+   each redraw, reconcile it on return from the background, state
+   whether paused playback consumes the timer, and match the countdown
+   wording to that rule. Keep a compact active indicator in the player
+   naming the remaining minutes or the boundary, remove it on expiry,
+   and never restore an expired timer as active merely because the
+   last screen was restored; a remembered preference is a suggested
+   default, not a newly scheduled stop. Promise a fade or a background
+   stop only where the playback itself supports it — distinct from the
+   media chapters row, which marks sections inside one item, and from
+   the playback queue row, which orders items. Sources so far are a
+   sleep timer guide, with the clock-versus-boundary rule, the
+   specific-boundary rule, the stored-boundary rule, the off-state
+   rule, the save-rule rule, the unit-and-range rule, the remaining-
+   versus-original rule, the reliable-deadline rule, and the expired-
+   not-restored rule, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
+703. Extend the Group chat administration row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: keep the two levels
+   of standing apart — a service-wide assignment and a role inside one
+   group — since holding the wider assignment grants no access to
+   other people's conversations and no role in a group joined as an
+   ordinary participant, and a role in one group changes nothing
+   outside it. Show the permission table in words rather than by role
+   name alone: who may read, send, and view participants; who may add
+   people and within what limit; who may remove ordinary participants,
+   who may remove admins, and that nobody removes the owner; who may
+   delete another person's message, with editing another person's
+   message refused to everyone; and who may change the group name or
+   description. Reserve appointing and removing admins, transferring
+   ownership, and removing an admin to the owner, and state what the
+   previous owner becomes after a transfer rather than leaving it to
+   be discovered. Require the owner to transfer ownership before
+   leaving, with an eligible participant added first where nobody else
+   remains, and publish the succession order for an owner who becomes
+   inactive — the longest-standing admin, then a holder of the wider
+   assignment already in the group, then no owner until one is
+   assigned — instead of letting the group fall to whoever joined
+   first. Keep hiding a chat, leaving it, and being removed as three
+   different acts: hiding keeps history and role and the chat
+   reappears on a new message, while leaving or removal ends access,
+   notifications, and management permissions, and rejoining restores
+   no previous role. State what a new participant can see — messages
+   from the time of joining, or earlier history where that is offered
+   — before they are added, and where a whole existing group is added
+   at once, say that it is a snapshot of current members that later
+   changes elsewhere do not update, with duplicates removed. Keep a
+   broadcast-only variant, where only the owner and admins post and
+   others may react, named and governed separately from an ordinary
+   group rather than as a quiet setting inside one — distinct from the
+   group conversation participant management row, which manages who is
+   in a conversation without the role and permission rules, and from
+   the invitation response row, which answers one invitation rather
+   than governing a group. Sources so far are a chat administration
+   guide, with the two-levels rule, the permission-table rule, the
+   owner-only rule, the transfer-before-leaving rule, the succession-
+   order rule, the hide-leave-remove rule, the history-from-joining
+   rule, and the snapshot rule, recorded as a new source record. Done
+   when the extended row passes all quality gates.
+
+704. Extend the Command palette row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: build the palette from a
+   declared catalogue of commands, each with a verb-led name, a scope
+   or path line, alternate words and abbreviations, the permission it
+   needs, and whether it needs a selection, so menus, tooltips, and
+   the palette read the same definitions and never drift apart. Show
+   only commands the person can plausibly run, hide rarely used
+   administration behind permissions or a second step, and check
+   permission again where the command actually runs, since a hidden
+   row is not a guard. Rank by match quality first — exact word,
+   prefix, abbreviation, then loose letter sequence — with recent and
+   frequent commands lifted only where the match is close, and context
+   such as the open item or current selection nudging order slightly
+   rather than reshuffling it, so the top row stays predictable. Keep
+   local commands instant and let slower results arrive below them
+   without moving what is about to be chosen, cancel stale lookups as
+   typing continues, and show at most a screenful with a way to see
+   more. Give commands that need a value a short second step inside
+   the palette — choose the destination, then run — keeping it to two
+   steps before handing over to a full screen. Confirm destructive
+   commands in words that name the scope and offer undo after where
+   one exists, and make a repeated run harmless where a double press
+   could double the effect. Provide a visible trigger and a full-
+   screen sheet with large rows where there is no keyboard, an
+   alternative shortcut where the standard one clashes, and never
+   steal keys from someone typing or composing text. Announce the
+   result count and the highlighted command, keep selection off colour
+   alone, and record which queries found nothing so missing names and
+   synonyms get added — distinct from the search row, which finds
+   content rather than running commands, and from the keyboard
+   shortcuts row, which lists bindings. Sources so far are a command
+   palette guide, with the declared-catalogue rule, the permission-
+   filter rule, the match-quality ranking rule, the stable-arrival
+   rule, the two-step rule, the destructive-confirm rule, the visible-
+   trigger rule, and the unfound-query rule, recorded as a new source
+   record. Done when the extended row passes all quality gates.
+
+705. Extend the Screenshot markup row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: decide what the recipient
+   needs before editing and keep only that, working on a copy while
+   the original stays in controlled storage only where it is
+   authorised or required. Scan the whole frame in zones — main
+   content, title bars and tabs, side panels, notifications and other
+   temporary overlays, thumbnails and repeated values, and encoded
+   marks such as square codes — since a covered value in the main
+   panel can still sit readable in a tab title or inside a code.
+   Prefer a controlled example with invented values over a real
+   record, and recapture a smaller region where several unrelated
+   panels fill the frame. Extend every opaque cover past each
+   character and edge, including descenders and shadows, never a tight
+   box, a translucent highlighter, or a scribble with gaps, and treat
+   blur and pixelation as weak for text however strong they look.
+   Export a separate flattened image rather than sharing the editable
+   project or a renamed working file, check what hidden data travels
+   with the export, and open the exact file to be sent outside the
+   editor, zoomed in, before it goes, with a second reviewer for high-
+   risk shares. Keep automatic detection as a first pass only,
+   reviewed region by region, since it misses project codes, aliases,
+   internal names, and handwritten notes. Never send a sensitive
+   capture to an unapproved online editor for cleanup, since uploading
+   hands over the private content before anything is removed, and
+   where a secret was already exposed, covering it later does not undo
+   the exposure: replace or revoke it — distinct from the media viewer
+   row, which shows an image without changing it, and from the
+   document scanner row, which captures a page rather than explaining
+   a capture. Sources so far are a screenshot redaction guide, with
+   the minimum-information rule, the whole-frame scan rule, the
+   controlled-example rule, the cover-past-the-edges rule, the
+   flattened-export rule, the verify-the-sent-file rule, the detector-
+   first-pass rule, and the no-unapproved-editor rule, recorded as a
+   new source record. Done when the extended row passes all quality
+   gates.
+
+706. Extend the Message reaction row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: keep a reaction informal and
+   reversible, and route anything that needs reasoning, evidence, or a
+   formal decision — approval, assignment, voting, consent, a status
+   change — to a stronger pattern instead of letting a symbol carry
+   it. Name each reaction's meaning in words in the picker and in the
+   cluster, including custom symbols, whose names are shown as text
+   and checked for unclear or offensive meanings before they spread.
+   Give every chip a spoken name with its meaning, count, whether the
+   person has chosen it, and which message it belongs to, and make
+   adding, removing, opening the picker, inspecting who reacted, and
+   closing the list all reachable without hover. Count unique
+   reactions of each kind, update the count after adding, removing,
+   syncing, or a refused change, and never let a repeat press quietly
+   add a duplicate. Disclose any side effect before it happens: where
+   a symbol triggers a workflow, a notification, or a status change,
+   say so in the picker with its scope, since a casual acknowledgement
+   must never silently close or escalate work. Group reaction events
+   in activity views as low-priority items so they never hide mentions
+   or failures, and let the person choose whether reactions notify at
+   all. Collapse a long set without hiding the person's own reaction,
+   show who reacted only where identities may be revealed, and explain
+   hidden or permission-limited reactors without leaking them — a
+   reaction must never reveal that someone viewed restricted content.
+   State the disabled, not-reactable, offline, and sync-failed states
+   in words rather than failing silently — distinct from the poll row,
+   which counts votes on a question, and from the approval row, which
+   records a formal decision. Sources so far are a reactions pattern
+   guide, with the informal-and-reversible rule, the named-meaning
+   rule, the spoken-chip rule, the unique-count rule, the disclosed-
+   side-effect rule, the grouped-activity rule, the collapse-without-
+   hiding rule, and the hidden-reactor rule, recorded as a new source
    record. Done when the extended row passes all quality gates.
 
 ## Review notes
@@ -13627,6 +13874,73 @@ Done when the row passes all quality gates. (Implemented this run.)
   497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
   631, 645, 646, 660, 661, 694, 695, 696, 697, 698, 699, 700.
+
+- Completed this review (daily planning 2026-12-13): since the last
+  daily run the deep cycles completed row extensions for roadmap
+  actions 691, 692, and 693 and added actions 698, 699, and 700; their
+  outcomes are recorded in the changelog entry below this one. Three
+  new improvement actions then added (701 Turn-by-turn guidance
+  extension, 702 Sleep timer extension, 703 Group chat administration
+  extension), the three thinnest pattern rows without an open action,
+  at 1229, 1230, and 1245 characters against a median of 1686;
+  whitespace-tolerant dedup confirmed no existing action for any of
+  the three. Action 701 implemented in the same run — the Turn-by-turn
+  guidance row extension is one file section — with the full depth
+  from the navigation banner guide. 3 new source records (1928 total);
+  the three pattern guides behind the new actions were opened and
+  verified live this cycle (crawled 05:51 UTC). Coverage matrix
+  unchanged by this review (569 pattern rows, Full 580, Gap 65; row
+  extensions add depth, not rows). Research: no new substantive
+  finding from the trend scan — December roundups repeat recorded
+  material (adaptive interfaces, spatial principles, calm and dense
+  layouts, accessibility, conversational flows, selective depth). Held
+  items: Chrome 160 in early stable since 9 December, full stable 5
+  January 2027; Firefox 163 scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 645, 646, 660, 661, 694, 695, 696, 697, 698, 699, 700, 702,
+  703.
+
+- Completed this review (deep editorial 2026-12-13, second cycle of
+  the day): three row extensions in `catalog/patterns.md` — Route
+  planning, Recording consent, and Share link — completing roadmap
+  actions 694, 695, and 696. Each extension follows the guide recorded
+  with its action when it was written. Three new improvement actions
+  added (704 Command palette extension, 705 Screenshot markup
+  extension, and 706 Message reaction extension), the three thinnest
+  pattern rows without an open action, at 1246, 1246, and 1250
+  characters against a median of 1686; whitespace-tolerant dedup
+  confirmed no existing action for any of the three. 3 new source
+  records (1931 total); the three pattern guides behind the new
+  actions — a command palette guide, a screenshot redaction guide, and
+  a reactions pattern guide — were opened and verified live this
+  cycle. Coverage matrix unchanged by this review (569 pattern rows,
+  Full 580, Gap 65; row extensions add depth, not rows). Research: no
+  new substantive finding from the design-system scan — the December
+  releases surfaced were single-vendor or niche kits below the bar or
+  already recorded. Held items: Chrome 160 in early stable since 9
+  December, full stable 5 January 2027; Firefox 163 scheduled 12
+  January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 645, 646, 660, 661, 697, 698, 699, 700, 702, 703, 704, 705,
+  706.
 
 ## Pre-publish checklist
 

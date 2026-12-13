@@ -15401,6 +15401,54 @@
    "type": "guide",
    "accessed": "2026-12-13",
    "notes": "A reversible-actions guide, opened and verified live: the hold-side-effects rule delaying messages, external calls, and payment capture until the window closes; the pending-state rule keeping the pending action with an expiry beyond any one tab or timer; the truthful-label rule saying sending until the action has actually run; the chosen-window rule letting the person trade recovery time against delivery delay; the persistent-path rule refusing a disappearing notice as the only route back; the status-announce rule announcing without moving focus; the harmless-repeat rule making a repeated undo safe and a late undo plainly refused; and the purge rule removing held copies on a stated schedule."
+  },
+  {
+   "title": "Navigation banner component guide",
+   "url": "https://oxy.so/developers/docs/bloom/9.0.0/navigation-banner/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-13",
+   "notes": "A navigation banner guide, opened and verified live: the distance-first rule putting how far as the largest figure with the street under it and the following step behind its own separation; the tabular-figures rule keeping the street name still while the distance counts down; the one-vocabulary rule drawing glyph, spoken label, step list, and lane arrows from a single manoeuvre set; the same-banner rule keeping off-route and rerouting states in the same strip in the same place; the rerouting-is-not-an-error rule refusing an alarm tone while the only correct action is to keep driving; the stop-announcing rule ending the old manoeuvre announcement while off route; the one-utterance rule announcing distance, turn, street, and next turn once, with lane, speed, and arrival readings separate; the binary-lanes rule with a preferred arrow and an announced lane count; the equal-arrival-readings rule; and the no-flashing rule for an exceeded speed limit."
+  },
+  {
+   "title": "Sleep timer UX: make the stop time clear before playback ends",
+   "url": "https://screensdesign.com/articles/audio-app-sleep-timer-ux/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-13",
+   "notes": "A sleep timer guide, opened and verified live: the clock-versus-boundary rule separating elapsed time from chapter, track, and episode endings so a speed change never converts one into the other; the specific-boundary rule refusing a chapter option that secretly behaves like an episode timer; the stored-boundary rule keeping the boundary itself and stating what skips, repeat, and queue changes do to it; the off-state rule separating off as a configuration from cancel as leaving the surface; the save-rule rule distinguishing immediate from transactional pickers; the unit-and-range rule for custom values; the remaining-versus-original rule separating time left from the duration first chosen and adding from setting; the reliable-deadline rule deriving the deadline from a time source and stating whether pause consumes it; and the expired-not-restored rule removing the active indicator on expiry."
+  },
+  {
+   "title": "Manage chat roles and announcements",
+   "url": "https://help.2way.is/help/chat-administration-guide",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-13",
+   "notes": "A chat administration guide, opened and verified live: the two-levels rule keeping a service-wide assignment apart from a role inside one group, with neither granting access to other people's conversations; the permission-table rule stating in words who may add, remove, delete another person's message, and change the group name, with editing another person's message refused to everyone; the owner-only rule reserving appointing and removing admins and transferring ownership to the owner; the transfer-before-leaving rule; the succession-order rule passing ownership to the longest-standing admin, then a wider-assignment holder in the group, then nobody until one is assigned; the hide-leave-remove rule separating hiding, which keeps history and role, from leaving or removal, which ends access and restores no role on rejoining; the history-from-joining rule; and the snapshot rule for adding a whole existing group at once."
+  },
+  {
+   "title": "Designing a Command Palette for Web Apps: Guide",
+   "url": "https://yeshbe.com/blog/designing-a-command-palette-for-web-apps",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-13",
+   "notes": "A command palette guide, opened and verified live: the declared-catalogue rule giving each command a name, scope line, alternate words, permission, and selection need; the permission-filter rule showing only runnable commands and checking again where the command runs; the match-quality ranking rule ordering exact, prefix, and abbreviation matches before loose ones, with recent and frequent use lifting only close matches; the stable-arrival rule letting slower results land below local ones without moving the highlighted row; the two-step rule choosing a value inside the palette before running; the destructive-confirm rule naming scope before a costly command; the visible-trigger rule providing a button and full-screen sheet where there is no keyboard; and the unfound-query rule recording searches that found nothing so synonyms get added."
+  },
+  {
+   "title": "How to Redact Personal Information from a Screenshot",
+   "url": "https://snagitpro.com/redact-personal-information-screenshot/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-13",
+   "notes": "A screenshot redaction guide, opened and verified live: the minimum-information rule keeping only what the recipient needs, on a working copy; the whole-frame scan rule checking main content, title bars and tabs, side panels, temporary overlays, thumbnails, and encoded marks; the controlled-example rule preferring invented values over real records; the cover-past-the-edges rule extending opaque covers beyond every character, with blur and pixelation weak for text; the flattened-export rule sharing a separate flat image rather than the editable project; the verify-the-sent-file rule opening the exact attachment outside the editor before sending; the detector-first-pass rule reviewing automatic detection region by region; and the no-unapproved-editor rule keeping sensitive captures out of unapproved online tools."
+  },
+  {
+   "title": "Reactions UX Pattern",
+   "url": "http://uxpatternsguide.com/patterns/reactions/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-13",
+   "notes": "A reactions pattern guide, opened and verified live: the informal-and-reversible rule routing formal decisions to stronger patterns; the named-meaning rule giving every reaction, including custom symbols, a name in words; the spoken-chip rule naming meaning, count, chosen state, and target message for assistive technology; the unique-count rule counting each person's reaction once and updating after sync or refusal; the disclosed-side-effect rule warning in the picker where a symbol triggers a workflow or status change; the grouped-activity rule filing reaction events as low-priority items; the collapse-without-hiding rule keeping the person's own reaction visible in a long set; and the hidden-reactor rule explaining permission-limited reactors without leaking them."
   }
  ]
 }

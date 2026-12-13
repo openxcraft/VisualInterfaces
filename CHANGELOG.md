@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Route planning, Recording consent, and Share link —
+  completing roadmap actions 694, 695, and 696. Three new improvement
+  actions added — 704 Command palette extension, 705 Screenshot markup
+  extension, and 706 Message reaction extension — the three thinnest
+  pattern rows without an open action. 3 new source records (1931
+  total); the three pattern guides behind the new actions were opened
+  and verified live. Research: no new substantive finding from the
+  design-system scan; held items (Chrome 160 early stable 9 December,
+  full stable 5 January 2027; Firefox 163 scheduled 12 January 2027).
+
+- Row extension: Turn-by-turn guidance — completing roadmap action
+  701, added and implemented in this run. Two further improvement
+  actions added — 702 Sleep timer extension and 703 Group chat
+  administration extension; the three are the thinnest pattern rows
+  without an open action. 3 new source records (1928 total); the three
+  pattern guides behind the new actions were opened and verified live.
+  Research: no new substantive finding from the trend scan; held items
+  (Chrome 160 in early stable since 9 December, full stable 5 January
+  2027; Firefox 163 scheduled 12 January 2027).
+
 - Row extensions: Virtual background in video calls, Neuro-inclusive
   design, and Poll — completing roadmap actions 691, 692, and 693.
   Three new improvement actions added — 698 Loyalty tier progress
