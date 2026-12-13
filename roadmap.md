@@ -9069,7 +9069,8 @@ Done when the row passes all quality gates. (Implemented this run.)
    guide, with the different-choices rule, the real-preview rule, the
    edge-failure rule, the one-action-off rule, the stated-degradation
    rule, and the private-upload rule, recorded as a new source record.
-   Done when the extended row passes all quality gates.
+   Done when the extended row passes all quality gates. (Implemented
+   this run.)
 
 692. Extend the Neuro-inclusive design row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: make the purpose of
@@ -9103,7 +9104,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    the consistent-design rule, the each-step-clear rule, the
    identifiable-controls rule, the plain-language rule, and the no-
    interruption rule, recorded as a new source record. Done when the
-   extended row passes all quality gates.
+   extended row passes all quality gates. (Implemented this run.)
 
 693. Extend the Poll row in `catalog/patterns.md` with the full
    pattern depth the row now lacks: group the answers under the
@@ -9133,7 +9134,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    matches-choice rule, the whole-answer-target rule, the figures-as-
    text rule, the chosen-mark rule, the denominator rule, and the
    legible-closed rule, recorded as a new source record. Done when the
-   extended row passes all quality gates.
+   extended row passes all quality gates. (Implemented this run.)
 
 694. Extend the Route planning row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: let the whole route be
@@ -9281,6 +9282,116 @@ Done when the row passes all quality gates. (Implemented this run.)
    served-area rule, the confirmation-repeat rule, and the coarse-
    visibility rule, recorded as a new source record. Done when the
    extended row passes all quality gates.
+
+698. Extend the Loyalty tier progress row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: show what the person
+   has toward the next tier and what they need to keep the one they
+   are in as two separate lines, since reaching and keeping are
+   different questions with different deadlines. State the qualifying
+   measure in words — spend, points, or orders — and the window it
+   counts inside, rolling months, calendar year, or lifetime, and say
+   plainly that the qualifying total can differ from the spendable
+   balance and from lifetime spend, so the figures are never read as
+   one number. Word the remaining amount in the same measure, with the
+   date it must be reached by where one exists, and show no reach line
+   at all in the top tier, where a full bar and a highest-tier
+   statement replace it. Show the keep line only where membership has
+   an end date and enough has not yet been done, beside the date
+   membership is valid until, and keep the date the oldest activity
+   leaves a rolling window distinct from the date membership ends: a
+   recalculation on its own never changes the tier. Move the person up
+   as soon as they qualify, without waiting for renewal, and move them
+   down only when membership ends, stating any refund exception that
+   can lower a tier sooner. Where a tier is conditional or hidden,
+   show the tier name and its condition in words with no progress bar,
+   rather than an empty or invented bar. As renewal nears, strengthen
+   the forecast in stages — on track to requalify, or the exact amount
+   still needed to keep the tier and the tier fallen to otherwise —
+   early enough to act, not only at the end — distinct from the
+   loyalty rewards row, which earns and spends a points balance, and
+   from the loyalty points expiry warning row, which warns before
+   points expire. Sources so far are a tier progress guide, with the
+   reach-and-keep rule, the qualifying-window rule, the differing-
+   totals rule, the top-tier rule, the separate-dates rule, the move-
+   up-at-once rule, the conditional-tier rule, and the staged-forecast
+   rule, recorded as a new source record. Done when the extended row
+   passes all quality gates.
+
+699. Extend the Playback queue row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: separate current, upcoming,
+   history, and any automatically suggested continuation under their
+   own headings, so the person can predict the next item before
+   rearranging a row and history never looks like future work. Keep
+   the current item stable in its section while upcoming rows move,
+   and say what tapping a row does — play now, add later, or open
+   details — rather than leaving the row's meaning to guesswork. State
+   the scope of clearing beside the action: clearing upcoming while
+   the current item keeps playing is different from stopping playback
+   and clearing everything, and removing from the queue never deletes
+   the item from a collection, downloads, or history, with saving the
+   queue a separate action with a named destination. Offer reordering
+   without dragging — move earlier, move later, or play next from a
+   menu — announce the resulting position, and preserve focus, keeping
+   the insertion point and the moved item's identity legible during a
+   drag. Keep shuffle, repeat, and autoplay state beside the sequence,
+   not in unrelated settings, mark where deliberate choices end and
+   suggestions begin, and define how shuffle and repeat interact with
+   a manual order before the person invests in arranging it. Keep
+   playback controls reachable while the queue is inspected, with
+   pause, editing what comes next, and inspecting an item as separate
+   actions, and distinguish skipping to another item from seeking
+   within the current one in words as well as shape. When the future
+   queue is empty, say what happens when the current item ends — stop,
+   repeat, or continue with suggestions — and give each queue entry a
+   stable identity so a duplicate can appear twice and removing one
+   occurrence leaves the other, reconciling edits that land during a
+   transition or from another device instead of showing an order the
+   player will ignore. Where a queued item becomes unavailable, say
+   whether it will be skipped, retried, or block progression, and
+   preserve the rest of the plan — distinct from the media chapters
+   row, which marks sections inside one item, and from the list
+   reorder row, which reorders a list without playback. Sources so far
+   are a playback queue guide, with the separate-sections rule, the
+   clear-scope rule, the non-drag-reorder rule, the modes-beside-
+   sequence rule, the suggestion-boundary rule, the empty-queue rule,
+   the stable-entry rule, and the unavailable-item rule, recorded as a
+   new source record. Done when the extended row passes all quality
+   gates.
+
+700. Extend the Undo send row in `catalog/patterns.md` with the full
+   pattern depth the row now lacks: hold the message itself, not only
+   its label, for the whole window, and hold every side effect with it
+   — notifications, external calls, and payment capture — until the
+   window closes, since a side effect that has left cannot be taken
+   back and a refund is not an undo. Keep the pending state where it
+   survives closing the tab, losing the connection, and opening a
+   second tab, with an expiry the service decides, so every surface
+   shows the same answer to whether undo is still possible. Label the
+   window truthfully — sending, with the remaining time and the undo
+   control — and only say sent once the message has actually gone. Let
+   the person choose the window length where the trade-off matters,
+   longer recovery against later delivery, and never make a
+   disappearing notice the only route back: keep it until dismissed or
+   moved on from, and offer a persistent path beside it, since a short
+   time limit excludes anyone who needs longer to read or reach it.
+   Announce the offer as a status without moving focus, make undo
+   reachable by keyboard, and on undo return focus and the intact
+   draft to where the person was writing. Make a repeated undo
+   harmless, say plainly and at once when it is too late rather than
+   failing silently, and protect newer work: if the message or its
+   context changed during the window, surface the conflict instead of
+   overwriting it. Keep a record of the send and its undo for later
+   questions, purge held copies on a stated schedule once the window
+   ends, and keep confirmations for the rare sends that genuinely
+   cannot wait or be reversed, naming the recipient and consequence —
+   distinct from the message edit and delete row, which acts on a
+   message already delivered, and from the scheduled action row, which
+   holds an action until a chosen later time. Sources so far are a
+   reversible-actions guide, with the hold-side-effects rule, the
+   pending-state rule, the truthful-label rule, the chosen-window
+   rule, the persistent-path rule, the status-announce rule, the
+   harmless-repeat rule, and the purge rule, recorded as a new source
+   record. Done when the extended row passes all quality gates.
 
 ## Review notes
 
@@ -13485,6 +13596,37 @@ Done when the row passes all quality gates. (Implemented this run.)
   497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
   631, 645, 646, 660, 661, 691, 692, 693, 694, 695, 696, 697.
+
+- Completed this review (deep editorial 2026-12-13, first cycle of the
+  day): three row extensions in `catalog/patterns.md` — Virtual
+  background in video calls, Neuro-inclusive design, and Poll —
+  completing roadmap actions 691, 692, and 693. Each extension follows
+  the guide recorded with its action when it was written. Three new
+  improvement actions added (698 Loyalty tier progress extension, 699
+  Playback queue extension, 700 Undo send extension), the three
+  thinnest pattern rows without an open action, at 1220, 1221, and
+  1222 characters against a median of 1678; whitespace-tolerant dedup
+  confirmed no existing action for any of the three. 3 new source
+  records (1925 total); the three pattern guides behind the new
+  actions — a tier progress guide, a playback queue guide, and a
+  reversible-actions guide — were opened and verified this cycle.
+  Coverage matrix unchanged by this review (569 pattern rows, Full
+  580, Gap 65; row extensions add depth, not rows). Research: no new
+  substantive finding from the design-system scan — the items surfaced
+  were single-vendor or niche releases below the bar or already
+  recorded. Held items: Chrome 160 in early stable since 9 December,
+  full stable 5 January 2027; Firefox 163 scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 645, 646, 660, 661, 694, 695, 696, 697, 698, 699, 700.
 
 ## Pre-publish checklist
 

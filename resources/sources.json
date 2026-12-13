@@ -1,6 +1,6 @@
 {
  "version": "0.1.0",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "sources": [
   {
    "title": "Design trends overview for 2026",
@@ -15377,6 +15377,30 @@
    "type": "guide",
    "accessed": "2026-12-12",
    "notes": "A map location picker guide, opened and verified live: the entry-by-intent rule leading with search, saved places, or the map according to the task; the benefit-before-prompt rule explaining the exact benefit and requesting the least precise access needed; the submitted-point rule stating whether an address, entrance, coordinate, radius, or area will be submitted, with accuracy visible; the distinct-values rule keeping coordinate, accuracy, place identity, and the person's own label separate; the served-area rule explaining an unsupported place without discarding the selection; the confirmation-repeat rule repeating place, snippet, and purpose with an edit step; and the coarse-visibility rule offering a coarse area when exact coordinates are unnecessary."
+  },
+  {
+   "title": "Customer tier progress",
+   "url": "https://help.loyaltylion.com/articles/customer-tier-progress",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-13",
+   "notes": "A tier progress guide, opened and verified: the reach-and-keep rule showing what is needed for the next tier and what is needed to keep the current one as separate lines; the qualifying-window rule counting only activity inside a rolling, calendar-year, or lifetime window; the differing-totals rule separating the qualifying total from the points balance; the top-tier rule replacing the reach line with a highest-tier statement and a full bar; the separate-dates rule keeping the window roll-forward date distinct from the membership end date; the move-up-at-once rule promoting as soon as the person qualifies and demoting only when membership ends; the conditional-tier rule showing name and condition with no bar; and the staged-forecast rule strengthening the renewal forecast as the date nears."
+  },
+  {
+   "title": "Playback queues: make the next item predictable",
+   "url": "https://Screensdesign.com/articles/mobile-playback-up-next-queue-ux/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-13",
+   "notes": "A playback queue guide, opened and verified live: the separate-sections rule dividing current, upcoming, history, and suggested continuation; the clear-scope rule stating whether clearing keeps the current item playing; the non-drag-reorder rule offering move earlier, move later, or play next with the new position announced; the modes-beside-sequence rule keeping shuffle, repeat, and autoplay state beside the list; the suggestion-boundary rule marking where deliberate choices end; the empty-queue rule stating what happens when the current item ends; the stable-entry rule letting duplicates appear twice under separate identities; and the unavailable-item rule stating skip, retry, or block while preserving the rest of the plan."
+  },
+  {
+   "title": "Undo Instead of 'Are You Sure?': Designing Reversible Actions",
+   "url": "https://www.lochana.co/blog/undo-reversible-actions",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-13",
+   "notes": "A reversible-actions guide, opened and verified live: the hold-side-effects rule delaying messages, external calls, and payment capture until the window closes; the pending-state rule keeping the pending action with an expiry beyond any one tab or timer; the truthful-label rule saying sending until the action has actually run; the chosen-window rule letting the person trade recovery time against delivery delay; the persistent-path rule refusing a disappearing notice as the only route back; the status-announce rule announcing without moving focus; the harmless-repeat rule making a repeated undo safe and a late undo plainly refused; and the purge rule removing held copies on a stated schedule."
   }
  ]
 }

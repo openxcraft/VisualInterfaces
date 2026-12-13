@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Virtual background in video calls, Neuro-inclusive
+  design, and Poll — completing roadmap actions 691, 692, and 693.
+  Three new improvement actions added — 698 Loyalty tier progress
+  extension, 699 Playback queue extension, and 700 Undo send extension
+  — the three thinnest pattern rows without an open action. 3 new
+  source records (1925 total); the three pattern guides behind the new
+  actions were opened and verified. Research: no new substantive
+  finding from the design-system scan; held items (Chrome 160 early
+  stable 9 December, full stable 5 January 2027; Firefox 163 scheduled
+  12 January 2027).
+
 - Row extensions: Profile and account menu, Master-detail, and Shared
   bike and scooter rental — completing roadmap actions 688, 689, and
   690. Three new improvement actions added — 695 Recording consent
