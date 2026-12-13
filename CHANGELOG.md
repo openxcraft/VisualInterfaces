@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Undo send, Sleep timer, and Group chat
+  administration — completing roadmap actions 700, 702, and 703. Three
+  new improvement actions added — 710 Content reporting and blocking
+  extension, 711 World clock extension, and 712 Language and locale
+  selection extension — the three thinnest pattern rows without an
+  open action. 3 new source records (1937 total); the three pattern
+  guides behind the new actions were opened and verified live.
+  Research: no new substantive finding from the design-system scan;
+  held items (Chrome 160 early stable 9 December, full stable 5
+  January 2027; Firefox 163 scheduled 12 January 2027).
+
 - Row extensions: Location selection, Loyalty tier progress, and
   Playback queue — completing roadmap actions 697, 698, and 699. Three
   new improvement actions added — 707 Shared cart extension, 708

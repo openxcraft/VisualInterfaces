@@ -9394,6 +9394,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the persistent-path rule, the status-announce rule, the
    harmless-repeat rule, and the purge rule, recorded as a new source
    record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 701. Extend the Turn-by-turn guidance row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: read the banner in
@@ -9488,7 +9489,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the save-rule rule, the unit-and-range rule, the remaining-
    versus-original rule, the reliable-deadline rule, and the expired-
    not-restored rule, recorded as a new source record. Done when the
-   extended row passes all quality gates.
+   extended row passes all quality gates. (Implemented this run.)
 
 703. Extend the Group chat administration row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: keep the two levels
@@ -9531,7 +9532,8 @@ Done when the row passes all quality gates. (Implemented this run.)
    owner-only rule, the transfer-before-leaving rule, the succession-
    order rule, the hide-leave-remove rule, the history-from-joining
    rule, and the snapshot rule, recorded as a new source record. Done
-   when the extended row passes all quality gates.
+   when the extended row passes all quality gates. (Implemented this
+   run.)
 
 704. Extend the Command palette row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: build the palette from a
@@ -9761,6 +9763,179 @@ Done when the row passes all quality gates. (Implemented this run.)
    the change-of-control rule, the suspend-while-examined rule, the
    not-an-authorisation rule, the corroborating-evidence rule, and the
    imitation-guard rule, recorded as a new source record. Done when
+   the extended row passes all quality gates.
+
+710. Extend the Content reporting and blocking row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: ask the person to identify a problem, not to solve the
+   review policy themselves, and never leave them guessing whether
+   report means hide the item, block its author, or request a review,
+   since those are three different effects with three different
+   controls. Fit the reasons to the object being reported — a photo, a
+   review, a message, and an account need different categories — name
+   each reason in words the reporter recognises, explain any category
+   that could be misunderstood beside the choice rather than behind a
+   separate policy page, keep the list short enough that nobody must
+   classify every policy nuance, and include an other path with room
+   for follow-up where no reason fits, keeping the category
+   identifiers stable while the visible wording improves. Keep the
+   reported object identifiable through the whole flow: capture a
+   stable reference when reporting begins so a refreshed list never
+   retargets the report to whichever row now sits in the same
+   position, show a short preview or author where it helps without
+   copying sensitive material unnecessarily, preserve the reason and
+   explanation across context checks and help surfaces, and where the
+   content is removed while the report is being written, explain the
+   change and say whether the report can still be accepted. Make an
+   optional explanation genuinely optional: never label a field
+   optional and then block submission while it is blank, require extra
+   detail only for the category that genuinely needs it and say so
+   after that category is chosen, prompt for the specific detail
+   wanted rather than an empty box, keep limits understandable, and
+   preserve the full draft when a limit is exceeded instead of
+   discarding pasted text without warning. Separate the privacy
+   statement from the review outcome: state only the boundary that can
+   actually be upheld, say who sees the report and whether the
+   reported person receives any information, and never use anonymous
+   as a shortcut where reviewers can identify the reporter or the
+   explanation itself could. Word the confirmation for what has
+   happened — received or submitted — since removed, resolved, and
+   reviewed describe later events, and never promise a removal the
+   interface cannot guarantee or invent a resolution-time estimate the
+   review process does not support. Keep quality feedback, relevance,
+   and policy problems distinguishable in the receiving workflow even
+   behind one entry point, preserve enough surrounding context for
+   review while making the selected object and allegation explicit,
+   and never send a whole thread as though every participant had been
+   reported. Make submission reliable without encouraging repeats:
+   show editing, submitting, received, and failed as explicit states,
+   guard against accidental duplicate taps while a request is pending,
+   give a retry a stable identity so it never creates several
+   indistinguishable reports, preserve the explanation and offer retry
+   after a failure, and reconcile an uncertain response carefully
+   instead of inviting another submission when the first may have been
+   accepted. Where blocking is offered after reporting, explain its
+   personal effect, let it be chosen separately, preserve its
+   independent state, and handle the case where the report succeeds
+   but blocking fails rather than presenting both as one all-or-
+   nothing success — distinct from the conversation mute row, which
+   silences a conversation, and from the sensitive-content preview
+   row, which warns before showing content. Sources so far are a
+   content reporting guide, with the identify-not-solve rule, the
+   reasons-fit-object rule, the stable-target rule, the genuinely-
+   optional rule, the privacy-versus-outcome rule, the receipt-not-
+   removal rule, the reliable-submission rule, and the independent-
+   block rule, recorded as a new source record. Done when the extended
+   row passes all quality gates.
+
+711. Extend the World clock row in `catalog/patterns.md` with the full
+   pattern depth the row now lacks: name the place rather than the
+   difference, since a stored number of hours is a fact with an expiry
+   date — places change their clocks on different dates, governments
+   move transition dates, adopt or abandon seasonal changes, and
+   occasionally shift zone entirely — so each clock resolves from its
+   named zone at the moment of display and no offset is ever stored or
+   calculated by hand. Choose the places for a reason and keep the
+   list short: where the service sits, where its audience is, where a
+   distributed team works, and the person's own time, which makes
+   every other figure comparable, rather than a wall of clocks picked
+   to sound international. Label each clock with the city, never an
+   abbreviation alone, since several abbreviations mean different
+   things in different countries and most people do not know them
+   anyway. Answer the question behind the clock — whether anyone is
+   available now, or when they next will be — with a status line and
+   opening hours in the person's own time above the clocks, keep that
+   status honest through holidays, split hours, and the closing edge
+   where open is technically true and practically misleading, and keep
+   one source of truth for the hours so copies in different places
+   never disagree. Format for the one ambiguity that produces a missed
+   meeting: follow the audience on twelve- or twenty-four-hour
+   display, never write a bare twelve-hour time without its indicator,
+   write noon and midnight as words, include the date wherever zones
+   differ by a day, show the day of the week for anything scheduled,
+   and offer a remembered format toggle where audiences mix. Design
+   for a one-second glance: digital figures read faster and survive
+   small sizes, the city label stays large enough to give the number
+   meaning, seconds stay hidden unless needed, day or night shows in a
+   word or shape and never in colour alone, clocks stack rather than
+   squeeze on narrow screens, and space is reserved from the start so
+   nothing pushes content down when the clock appears. The moment a
+   time becomes an appointment or a deadline, name the zone beside it,
+   show it in the person's own time first with the other zone beside
+   it, carry the date with it, be careful across a seasonal change
+   where a recurring meeting drifts for one side afterwards, and state
+   a deadline in one zone repeated identically everywhere it appears.
+   Keep the ticking display out of live announcements, since a clock
+   announced every second makes a page unusable, present the time as
+   real text with a text alternative for any drawn face, check
+   contrast on the decorative face, and respect a reduced-motion
+   preference by stilling any sweeping hand. Recalculate when the
+   surface becomes visible again rather than resuming from where a
+   throttled background clock stopped, detect the person's own zone
+   rather than guessing it from location, and test around a seasonal
+   transition — distinct from the time-zone picker row, which picks
+   one zone for a single event, and from the calendar and scheduling
+   row, which books the event. Sources so far are a world clock guide,
+   with the named-zone rule, the chosen-places rule, the city-label
+   rule, the availability-answer rule, the honest-hours rule, the
+   unambiguous-format rule, the glanceable-design rule, and the quiet-
+   update rule, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
+712. Extend the Language and locale selection row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: keep the selector in the same persistent, predictable place
+   on every template — header, footer, or a visible entry in the
+   navigation drawer — including checkout, error pages, and the not-
+   found page, since a person who landed in the wrong language must
+   find the control without being able to read the surrounding
+   interface, and a switcher that disappears on some page types
+   strands them. Label every language in its own language and script,
+   with the own-language name first and any name in the current
+   language only as a secondary hint, mark each label with its
+   language so assistive technology pronounces it correctly and
+   suitable fonts are chosen, give right-to-left labels an explicit
+   direction where punctuation and order need it, and never rely on a
+   two-letter abbreviation alone, which is less recognisable than the
+   full name for many readers. Keep flags for country or market
+   selection only, with the country name shown and the language choice
+   kept separate, and where one language is served in several regions,
+   describe the regions explicitly rather than letting a flag imply a
+   language. Take the person to the equivalent page in the new
+   language through a real link that works without scripting, reusing
+   the same page-to-translation mapping that declares the alternatives
+   so the two never drift apart, preserve scroll position and non-
+   sensitive state such as a chosen variant where it is safe, and
+   never carry forward form data that cannot be translated. Where the
+   page has no translation, link to the nearest translated parent or
+   disable that entry for the page and say it is not available, never
+   returning a not-found page and never silently dropping the person
+   on a home screen. Remember an explicit choice as a preference,
+   storing only the language code and nothing identifying, but never
+   let the stored preference override the language of a page the
+   person deliberately opened from a search result or a shared link.
+   Never redirect automatically on a guessed language from browser
+   settings or network location, since the guess is fragile and can
+   hide every other version; offer a small dismissible suggestion in
+   the suggested language instead, remember a dismissal, and keep the
+   manual switcher visible regardless. On small screens, show two or
+   three languages inline and put many behind a button opening a
+   grouped, searchable list with the current language indicated, keep
+   tap targets comfortably large and spaced, and never trigger
+   navigation merely by changing a select control without warning,
+   which surprises keyboard and screen-reader users — prefer links, or
+   a select with an explicit go action. Mark the current language
+   visually and programmatically, and keep the list order stable
+   across pages, alphabetical by own-language name or by stated
+   priority, never reordering it by detected location, so muscle
+   memory works — distinct from the translated content row, which
+   presents content in another language, and from the accessibility
+   preferences row, which holds display and input preferences. Sources
+   so far are a language switcher guide, with the persistent-place
+   rule, the own-name-label rule, the flags-for-markets rule, the
+   equivalent-page rule, the untranslated-fallback rule, the
+   preference-not-redirect rule, the suggestion-not-guess rule, and
+   the stable-order rule, recorded as a new source record. Done when
    the extended row passes all quality gates.
 
 ## Review notes
@@ -14096,6 +14271,39 @@ Done when the row passes all quality gates. (Implemented this run.)
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
   631, 645, 646, 660, 661, 700, 702, 703, 704, 705, 706, 707, 708,
   709.
+
+- Completed this review (deep editorial 2026-12-13, fourth cycle of
+  the day): three row extensions in `catalog/patterns.md` — Undo send,
+  Sleep timer, and Group chat administration — completing roadmap
+  actions 700, 702, and 703. Each extension follows the guide recorded
+  with its action when it was written. Three new improvement actions
+  added (710 Content reporting and blocking extension, 711 World clock
+  extension, and 712 Language and locale selection extension), the
+  three thinnest pattern rows without an open action, at 1255, 1257,
+  and 1263 characters against a median of 1705; whitespace-tolerant
+  dedup confirmed no existing action for any of the three. 3 new
+  source records (1937 total); the three pattern guides behind the new
+  actions — a content reporting guide, a world clock guide, and a
+  language switcher guide — were opened and verified live this cycle.
+  Coverage matrix unchanged by this review (569 pattern rows, Full
+  580, Gap 65; row extensions add depth, not rows). Research: no new
+  substantive finding from the design-system scan — the December
+  releases surfaced were single-vendor or niche kits below the bar or
+  already recorded. Held items: Chrome 160 in early stable since 9
+  December, full stable 5 January 2027; Firefox 163 scheduled 12
+  January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 645, 646, 660, 661, 704, 705, 706, 707, 708, 709, 710, 711,
+  712.
 
 ## Pre-publish checklist
 

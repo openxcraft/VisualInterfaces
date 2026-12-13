@@ -15473,6 +15473,30 @@
    "type": "guide",
    "accessed": "2026-12-13",
    "notes": "A verified badge guide, opened and verified live: the narrow-claim rule that a badge signals a completed identity check and does not prove trustworthiness, authority, or ongoing control; the what-was-checked rule stating what was checked, how often it is revalidated, and what triggers removal; the lifecycle rule managing issuance, review, suspension, and revocation as stated conditions; the change-of-control rule reviewing the badge after takeover, merger, or name change; the suspend-while-examined rule not leaving the mark in place during a serious challenge; the not-an-authorisation rule that the badge grants no role or entitlement by itself; the corroborating-evidence rule pointing to linked official sites and matching domains for consequential decisions; and the imitation-guard rule keeping one consistent appearance that cannot be copied into a display name."
+  },
+  {
+   "title": "Content reporting UX: collect a useful report without losing context",
+   "url": "https://screensdesign.com/articles/mobile-app-content-reporting-flow-ux/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-13",
+   "notes": "A content reporting guide, opened and verified live: the identify-not-solve rule that reporting asks a person to identify a problem rather than solve the review policy, with report, hide, and block kept as separate effects; the reasons-fit-object rule fitting categories to the photo, review, message, or account reported, explained beside the choice, with an other path; the stable-target rule capturing a stable reference when reporting begins so a refreshed list never retargets the report; the genuinely-optional rule that an optional explanation never blocks submission while blank; the privacy-versus-outcome rule stating only the boundary that can be upheld and never using anonymous as a shortcut; the receipt-not-removal rule wording confirmation as received or submitted rather than promising removal; the reliable-submission rule guarding duplicate taps, giving retries a stable identity, and reconciling uncertain responses; and the independent-block rule applying a block separately from the report, including where one succeeds and the other fails."
+  },
+  {
+   "title": "How to Add a World Clock to Your Website",
+   "url": "https://www.commoninja.com/blog/how-to-add-a-world-clock-to-your-website",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-13",
+   "notes": "A world clock guide, opened and verified live: the named-zone rule resolving each clock from its named zone at display time, since a stored offset breaks when places change clocks on different dates or rules change; the chosen-places rule keeping three or four clocks chosen for a reason, including the person's own time; the city-label rule labelling by city rather than abbreviation; the availability-answer rule leading with whether anyone is available now and opening hours in the person's own time; the honest-hours rule reflecting holidays, split hours, and the closing edge from one source of truth; the unambiguous-format rule never writing a bare twelve-hour time, writing noon and midnight as words, and carrying the date and weekday; the glanceable-design rule favouring digital figures, a large city label, hidden seconds, stacked narrow layouts, and reserved space; and the quiet-update rule keeping ticking clocks out of live announcements, recalculating on return to visibility, and stilling motion on request."
+  },
+  {
+   "title": "Language Switcher UX: Best Practices That Work",
+   "url": "https://www.lgtranslate.com/articles/language-switcher-ux-best-practices",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-13",
+   "notes": "A language switcher guide, opened and verified live: the persistent-place rule keeping the selector in the same place on every template, including checkout and error pages; the own-name-label rule labelling each language in its own language and script, marked with its language for assistive technology, never an abbreviation alone; the flags-for-markets rule reserving flags for country or market selection with the country name shown; the equivalent-page rule linking to the same page in the new language through a real link, preserving safe context; the untranslated-fallback rule linking to the nearest translated parent or disabling the entry with a reason; the preference-not-redirect rule remembering an explicit choice without overriding a deliberately opened page; the suggestion-not-guess rule offering a dismissible suggestion instead of redirecting on a guessed language; and the stable-order rule marking the current language and keeping list order stable across pages."
   }
  ]
 }
