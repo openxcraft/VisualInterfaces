@@ -9283,7 +9283,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the submitted-point rule, the distinct-values rule, the
    served-area rule, the confirmation-repeat rule, and the coarse-
    visibility rule, recorded as a new source record. Done when the
-   extended row passes all quality gates.
+   extended row passes all quality gates. (Implemented this run.)
 
 698. Extend the Loyalty tier progress row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: show what the person
@@ -9317,7 +9317,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    totals rule, the top-tier rule, the separate-dates rule, the move-
    up-at-once rule, the conditional-tier rule, and the staged-forecast
    rule, recorded as a new source record. Done when the extended row
-   passes all quality gates.
+   passes all quality gates. (Implemented this run.)
 
 699. Extend the Playback queue row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: separate current, upcoming,
@@ -9358,7 +9358,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    sequence rule, the suggestion-boundary rule, the empty-queue rule,
    the stable-entry rule, and the unavailable-item rule, recorded as a
    new source record. Done when the extended row passes all quality
-   gates.
+   gates. (Implemented this run.)
 
 700. Extend the Undo send row in `catalog/patterns.md` with the full
    pattern depth the row now lacks: hold the message itself, not only
@@ -9639,6 +9639,129 @@ Done when the row passes all quality gates. (Implemented this run.)
    side-effect rule, the grouped-activity rule, the collapse-without-
    hiding rule, and the hidden-reactor rule, recorded as a new source
    record. Done when the extended row passes all quality gates.
+
+707. Extend the Shared cart row in `catalog/patterns.md` with the full
+   pattern depth the row now lacks: assign the role per cart, not per
+   person, so someone can be the buyer in one cart and a contributor
+   in another, and state each role in plain words where it matters —
+   contributors add and maintain only their own items, the buyer sees
+   everything, adjusts quantities and assignments for anyone's items,
+   sets the cart-level details such as delivery date and order note,
+   and places the order. Never leave a cart without a buyer: a shared
+   cart with nobody able to check out cannot be saved in that state,
+   and handing the buyer role over is an explicit step, not a side
+   effect of leaving. Explain a locked function where it sits rather
+   than only disabling it, so a contributor tapping checkout learns
+   that a buyer places the order and who that is, instead of reading a
+   greyed button as a fault. Keep every item traceable to who added it
+   and when, with the contributor's own note — a purpose, a project, a
+   place it is needed — travelling with the item, so the buyer never
+   has to guess whose need an item is. Let the buyer order a part and
+   leave the rest in the cart for the next round, or move an item back
+   to its contributor's personal cart, and say which of the three
+   happened — ordered, left for later, or returned — to the person who
+   added it. Keep budgets attached to the person who caused the need
+   even where someone else orders: show exceeded budgets separately,
+   name the items that exceed them, and block checkout with that
+   reason stated where one member's budget does not cover their items,
+   even when the buyer's own budget is sufficient, while people
+   without permission to see figures get a plain no-access note rather
+   than blank space. Apply the approval route of the person who
+   orders, and say so, so contributors are not left waiting for
+   approval requests that will never arrive. Surface blocking errors
+   in one place with the order control inactive while any remains, and
+   name what cannot enter a shared cart at the point of moving it, not
+   at checkout — distinct from the split payment row, which divides
+   payment after one person orders, and from the saved-item collection
+   row, which keeps items for one person. Sources so far are a shared
+   cart guide, with the role-per-cart rule, the buyer-always-present
+   rule, the locked-function-explained rule, the traceable-item rule,
+   the partial-order rule, the budget-follows-contributor rule, the
+   orderer-approval rule, and the blocking-error rule, recorded as a
+   new source record. Done when the extended row passes all quality
+   gates.
+
+708. Extend the Stored payment method expiry warning row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: treat expiry as the predictable failure it is — the date is
+   already held for every stored method, so the warning is scheduled
+   from that date, not triggered by a decline, and waiting for the
+   failed charge chooses the worst moment to ask for a replacement.
+   Run the check on a fixed cycle over methods expiring inside a
+   stated window, such as the next sixty days, and only where the
+   method backs something that will actually be charged, so dormant
+   methods never generate warnings nobody needs. Where an automatic
+   refresh covers the method, stay silent and let it refresh, and
+   cancel any reminder already queued the moment a refreshed date
+   arrives, since asking for an update that already happened teaches
+   people to ignore the next warning; coverage is not universal, so
+   the absence of a refresh by a stated point is itself the trigger to
+   ask. Ask while charges are still succeeding, timed near a
+   successful charge where possible, with a direct route that updates
+   the method in one step rather than a sign-in and a hunt through
+   settings, and follow up once before the method lapses rather than
+   repeating the same notice. Frame the message as a method problem,
+   not a payment problem — the stored method is expiring, nothing has
+   failed yet — state what happens next and when, offer an alternative
+   method beside the update route, and confirm plainly once the
+   replacement is in place so the person knows the matter is closed.
+   Offer a backup method as the structural fix where recurring charges
+   matter, tried automatically when the first method fails, and say
+   which method was charged when the backup is used. Never ask for
+   full payment details by message or reply, and show only the type,
+   last digits, and expiry month in any warning, so a genuine warning
+   is recognisable and a copied one gains nothing — distinct from the
+   saved payment method selection row, which chooses a method, from
+   the backup payment method row, which holds the fallback, and from
+   the payment failure recovery row, which recovers after a failure.
+   Sources so far are a stored-card guide, with the predictable-expiry
+   rule, the fixed-window-check rule, the silent-refresh rule, the
+   ask-while-working rule, the one-step-update rule, the method-
+   problem-framing rule, the confirm-resolved rule, and the backup-
+   method rule, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
+709. Extend the Verified account badge row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: treat the badge as a
+   narrow claim about a completed check, never as a statement that the
+   account is trustworthy, authorised to act for others, or still
+   under the same control today, and word every surface that explains
+   it inside that scope, since people readily read a checked profile
+   as a safe or official one. State what was actually checked — a
+   document, a contact channel, a domain, a workplace — how often it
+   is revalidated, and what events trigger review or removal, in the
+   detail view the badge opens, because the badge is only the visible
+   outcome of the checking process behind it and carries no more
+   weight than that process. Manage the badge as a lifecycle, not a
+   one-time award: issuance, periodic review, suspension, and
+   revocation each have stated conditions, and a change of ownership,
+   a merger, a name change, or a suspected takeover triggers review at
+   once, since a badge that survives a change of control keeps
+   signalling legitimacy for whoever now holds the account. Remove or
+   suspend the badge while a serious challenge is examined rather than
+   leaving it in place until the examination ends, and tell the
+   account holder what changed, why, and what restores it, with a
+   route to contest a removal made in error. Never let the badge act
+   as an authorisation mechanism: it grants no role, privilege, or
+   entitlement by itself, and screens that decide access check the
+   underlying standing, not the mark beside the name. Point people to
+   corroborating evidence for consequential decisions — a linked
+   official site, a matching domain, consistent naming — and say
+   plainly that the badge is one signal among several and never the
+   only basis for trusting an account with money, access, or sensitive
+   information. Guard the mark against imitation: one consistent
+   appearance everywhere, never a person-supplied image or a look-
+   alike symbol in a display name, and a spoken label that names the
+   check for assistive technology rather than announcing a bare
+   verified with no scope — distinct from the profile and account menu
+   row, which shows who is signed in, and from the second-factor sign-
+   in row, which proves the person at sign-in rather than marking the
+   account. Sources so far are a verified badge guide, with the
+   narrow-claim rule, the what-was-checked rule, the lifecycle rule,
+   the change-of-control rule, the suspend-while-examined rule, the
+   not-an-authorisation rule, the corroborating-evidence rule, and the
+   imitation-guard rule, recorded as a new source record. Done when
+   the extended row passes all quality gates.
 
 ## Review notes
 
@@ -13941,6 +14064,38 @@ Done when the row passes all quality gates. (Implemented this run.)
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
   631, 645, 646, 660, 661, 697, 698, 699, 700, 702, 703, 704, 705,
   706.
+
+- Completed this review (deep editorial 2026-12-13, third cycle of the
+  day): three row extensions in `catalog/patterns.md` — Location
+  selection, Loyalty tier progress, and Playback queue — completing
+  roadmap actions 697, 698, and 699. Each extension follows the guide
+  recorded with its action when it was written. Three new improvement
+  actions added (707 Shared cart extension, 708 Stored payment method
+  expiry warning extension, and 709 Verified account badge extension),
+  the three thinnest pattern rows without an open action, each at 1252
+  characters against a median of 1700; whitespace-tolerant dedup
+  confirmed no existing action for any of the three. 3 new source
+  records (1934 total); the three pattern guides behind the new
+  actions — a shared cart guide, a stored-card guide, and a verified
+  badge guide — were opened and verified live this cycle. Coverage
+  matrix unchanged by this review (569 pattern rows, Full 580, Gap 65;
+  row extensions add depth, not rows). Research: no new substantive
+  finding from the design-system scan — the December releases surfaced
+  were single-vendor or niche kits below the bar or already recorded.
+  Held items: Chrome 160 in early stable since 9 December, full stable
+  5 January 2027; Firefox 163 scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 645, 646, 660, 661, 700, 702, 703, 704, 705, 706, 707, 708,
+  709.
 
 ## Pre-publish checklist
 

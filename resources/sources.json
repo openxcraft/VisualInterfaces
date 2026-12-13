@@ -15449,6 +15449,30 @@
    "type": "guide",
    "accessed": "2026-12-13",
    "notes": "A reactions pattern guide, opened and verified live: the informal-and-reversible rule routing formal decisions to stronger patterns; the named-meaning rule giving every reaction, including custom symbols, a name in words; the spoken-chip rule naming meaning, count, chosen state, and target message for assistive technology; the unique-count rule counting each person's reaction once and updating after sync or refusal; the disclosed-side-effect rule warning in the picker where a symbol triggers a workflow or status change; the grouped-activity rule filing reaction events as low-priority items; the collapse-without-hiding rule keeping the person's own reaction visible in a long set; and the hidden-reactor rule explaining permission-limited reactors without leaking them."
+  },
+  {
+   "title": "What is the shared cart and how does it work?",
+   "url": "https://content.simplesystem.com/en/hilfe/wissensdatenbank/was-ist-der-sammelwarenkorb-und-wie-funktioniert-er-en",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-13",
+   "notes": "A shared cart guide, opened and verified live: the role-per-cart rule assigning buyer and contributor roles per cart rather than per person; the buyer-always-present rule that a cart without a buyer cannot be saved; the locked-function-explained rule explaining at the control why a contributor cannot check out; the traceable-item rule showing who added each item, when, and with what note; the partial-order rule ordering selected items while the rest stay for the next round, or returning an item to its contributor; the budget-follows-contributor rule keeping each member's budget attached to their items and blocking checkout where one is exceeded; the orderer-approval rule applying only the ordering person's approval route; and the blocking-error rule keeping the order control inactive while a blocking error remains."
+  },
+  {
+   "title": "Card on File: Keeping Credentials That Still Work",
+   "url": "https://www.hlhunt.org/uncategorized/card-on-file-keeping-credentials-that-still-work-hl-hunt/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-13",
+   "notes": "A stored-card guide, opened and verified live: the predictable-expiry rule that the expiry date is already held for every stored method, so action is scheduled before any decline; the fixed-window-check rule reporting methods expiring inside the next sixty days; the silent-refresh rule letting an automatic refresh update covered methods without asking, with coverage not universal; the ask-while-working rule requesting an update near a successful charge rather than after a failure; the one-step-update rule giving a direct update route instead of a sign-in; the method-problem-framing rule wording the notice as an expiring method rather than a failed payment, with what happens next stated; the confirm-resolved rule confirming once the replacement is in place; and the backup-method rule holding a second method tried automatically when the first fails."
+  },
+  {
+   "title": "What Is Verified Badge? Definition & Examples",
+   "url": "https://nhimg.org/glossary/verified-badge/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-13",
+   "notes": "A verified badge guide, opened and verified live: the narrow-claim rule that a badge signals a completed identity check and does not prove trustworthiness, authority, or ongoing control; the what-was-checked rule stating what was checked, how often it is revalidated, and what triggers removal; the lifecycle rule managing issuance, review, suspension, and revocation as stated conditions; the change-of-control rule reviewing the badge after takeover, merger, or name change; the suspend-while-examined rule not leaving the mark in place during a serious challenge; the not-an-authorisation rule that the badge grants no role or entitlement by itself; the corroborating-evidence rule pointing to linked official sites and matching domains for consequential decisions; and the imitation-guard rule keeping one consistent appearance that cannot be copied into a display name."
   }
  ]
 }
