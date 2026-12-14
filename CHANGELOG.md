@@ -7,6 +7,28 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extension: App lock — completing roadmap action 716, added and
+  implemented in this run. Two further improvement actions added — 717
+  Swipe-to-reveal actions extension and 718 Offline-first sync
+  extension; the three are the thinnest pattern rows without an open
+  action. 3 new source records (1943 total); the three pattern guides
+  behind the new actions were checked through search extracts, as
+  direct page fetches timed out. Research: no new substantive finding
+  from the trend scan; held items (Chrome 160 in early stable since 9
+  December, full stable 5 January 2027; Firefox 163 scheduled 12
+  January 2027).
+
+- Row extensions: Command palette, Screenshot markup, and Message
+  reaction — completing roadmap actions 704, 705, and 706. Three new
+  improvement actions added — 713 In-store availability check
+  extension, 714 Workspace switcher extension, and 715 Cross-border
+  transfer cost disclosure extension — the three thinnest pattern rows
+  without an open action. 3 new source records (1940 total); the three
+  pattern guides behind the new actions were opened and verified live.
+  Research: no new substantive finding from the design-system scan;
+  held items (Chrome 160 early stable 9 December, full stable 5
+  January 2027; Firefox 163 scheduled 12 January 2027).
+
 - Row extensions: Undo send, Sleep timer, and Group chat
   administration — completing roadmap actions 700, 702, and 703. Three
   new improvement actions added — 710 Content reporting and blocking

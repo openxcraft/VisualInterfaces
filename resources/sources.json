@@ -1,6 +1,6 @@
 {
  "version": "0.1.0",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "sources": [
   {
    "title": "Design trends overview for 2026",
@@ -15497,6 +15497,54 @@
    "type": "guide",
    "accessed": "2026-12-13",
    "notes": "A language switcher guide, opened and verified live: the persistent-place rule keeping the selector in the same place on every template, including checkout and error pages; the own-name-label rule labelling each language in its own language and script, marked with its language for assistive technology, never an abbreviation alone; the flags-for-markets rule reserving flags for country or market selection with the country name shown; the equivalent-page rule linking to the same page in the new language through a real link, preserving safe context; the untranslated-fallback rule linking to the nearest translated parent or disabling the entry with a reason; the preference-not-redirect rule remembering an explicit choice without overriding a deliberately opened page; the suggestion-not-guess rule offering a dismissible suggestion instead of redirecting on a guessed language; and the stable-order rule marking the current language and keeping list order stable across pages."
+  },
+  {
+   "title": "Click and Collect UX: Store Choice, Ready Times and Pickup",
+   "url": "https://www.zspace.in/blogs/click-and-collect-ux",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-14",
+   "notes": "A click and collect guide, opened and verified live: the nearby-and-when rule showing availability and a realistic ready time by store on product pages, line by line in the cart, and at checkout; the seconds-to-choose rule with location search, a distance-sorted list carrying availability and ready time, and a saved preferred store; the states-not-counts rule using clear availability states rather than raw stock counts, with the reason a store is unavailable and the nearest alternative; the workload-ready-time rule deriving ready times from store hours, cut-off times, and current workload, underpromising slightly; the change-without-restart rule presenting pickup beside delivery and letting the store change without restarting checkout; the staged-before-notice rule sending the ready notice only when every item is staged; the problems-before-travel rule offering substitution, delay, delivery, or refund before the person travels; and the complete-confirmation rule confirming code, store, pickup point, hours, what to bring, hold period, and collector change, with the code reachable offline."
+  },
+  {
+   "title": "Multi-Tenant Workspace Switchers: SaaS UX Patterns",
+   "url": "https://builtux.com/multi-tenant-workspace-switchers-saas-ux-patterns/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-14",
+   "notes": "A workspace switcher guide, opened and verified live: the persistent-anchor rule placing the switcher at the top of the primary navigation with a distinct mark per workspace so identical layouts never hide which workspace is being modified; the frequency-matched-form rule choosing a permanent rail, a searchable header or sidebar list, or a keyboard-first route by how often the person switches; the context-preserving rule landing on the equivalent screen in the new workspace, falling back to the nearest parent section with a non-blocking note; the cross-workspace-signal rule surfacing unread counts and pending invitations without forcing a switch; the role-beside-name rule showing the person's role beside each workspace name; the searchable-stable-list rule filtering immediately with recent workspaces first and a stable order; the inactive-group rule grouping suspended or expired workspaces separately with the reason and a reactivation route; and the scoped-data rule keeping every query and cached list scoped to one workspace."
+  },
+  {
+   "title": "Cross-border quote screen: rate, fees, expiry, disclosure",
+   "url": "https://blindpay.com/resources/more/cross-border-quote-screen-fee-disclosure",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-14",
+   "notes": "A cross-border quote guide, opened and verified live: the six-figures rule showing amount sent, itemised fees, total charged, exchange rate, amount received, expiry, and arrival from one firm quote, leaving nothing to compute; the rate-with-direction rule writing the rate with its direction and rounding it consistently; the visible-margin rule making any margin inside the rate visible as a cost; the who-pays-fees rule stating whether fees are added on top or deducted from what arrives, with fixed-send and fixed-receive entry; the expiry-countdown rule driving the countdown from the quote's own expiry and stopping confirmation before zero; the requote-visibly rule disabling, explaining, and showing what changed before a fresh confirmation; the route-based-arrival rule estimating arrival by the route used, adjusted for cut-offs and weekends; and the receipt-repeats-quote rule repeating the exact figures with availability date, reference, plain status, and cancellation and error routes."
+  },
+  {
+   "title": "Biometric login fallback security",
+   "url": "https://www.simpalabs.com/blog/biometric-login-fallback-security",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-14",
+   "notes": "A biometric fallback guide, checked through a search extract crawled within hours: the three-checks rule keeping the unlock prompt, the protected material it releases, and any session the service accepts as separate checks; the fallback-strength rule stating that a device passcode fallback accepts the strength of the device lock screen; the cancel-fail-lockout rule giving cancellation, failure, and lockout different next steps, with a separate account password route never marking the biometric check as passed; and the enrolment-change rule treating released material as untrusted after a new fingerprint or face is enrolled or the device lock screen is removed."
+  },
+  {
+   "title": "Swipe-to-reveal row actions",
+   "url": "https://www.designlounge.live/p/ios-swipe-row-actions",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-14",
+   "notes": "A swipe-to-reveal row actions guide, checked through a search extract crawled within hours: the three-outcomes rule separating a short drag that springs back, a drag past a small threshold that snaps open to the revealed actions, and a long drag past a stated share of the row width that commits on release; the damped-overshoot rule resisting travel beyond the revealed width; the marked-commit-point rule growing the committing action to fill the reveal with a nudge as the threshold is crossed in either direction; the one-row-open rule closing the open row when another drag starts; the keyboard-mirror rule opening each side with arrow keys and closing with escape, with revealed buttons focusable only while shown; and the two-beat removal rule sliding a removed row away before collapsing its height."
+  },
+  {
+   "title": "Offline-First Mobile Apps: Sync and Conflicts",
+   "url": "https://sylantix.com/blog/offline-first-mobile-sync",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-14",
+   "notes": "An offline-first sync guide, checked through a search extract crawled within hours: the per-action scope rule deciding what can be read, edited, or must wait for each kind of change; the stable-identifier rule writing each change and its queue entry together so a retry is recognised and never lands twice; the per-record order rule sending queued operations in order for each record; the conflict-rule-per-data rule choosing last write wins, field-level merge, version check, review, or append-only per kind of data, judged by service ordering rather than a device clock; the tombstone rule carrying deletions with a retention window and a full resync beyond it; and the cursor rule fetching changes since a stored cursor, advanced only after the changes are applied."
   }
  ]
 }

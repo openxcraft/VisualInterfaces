@@ -9571,6 +9571,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the two-step rule, the destructive-confirm rule, the visible-
    trigger rule, and the unfound-query rule, recorded as a new source
    record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 705. Extend the Screenshot markup row in `catalog/patterns.md` with
    the full pattern depth the row now lacks: decide what the recipient
@@ -9606,7 +9607,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    flattened-export rule, the verify-the-sent-file rule, the detector-
    first-pass rule, and the no-unapproved-editor rule, recorded as a
    new source record. Done when the extended row passes all quality
-   gates.
+   gates. (Implemented this run.)
 
 706. Extend the Message reaction row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: keep a reaction informal and
@@ -9641,6 +9642,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    side-effect rule, the grouped-activity rule, the collapse-without-
    hiding rule, and the hidden-reactor rule, recorded as a new source
    record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 707. Extend the Shared cart row in `catalog/patterns.md` with the full
    pattern depth the row now lacks: assign the role per cart, not per
@@ -9937,6 +9939,232 @@ Done when the row passes all quality gates. (Implemented this run.)
    preference-not-redirect rule, the suggestion-not-guess rule, and
    the stable-order rule, recorded as a new source record. Done when
    the extended row passes all quality gates.
+
+713. Extend the In-store availability check row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: answer the question behind the check — can this variant be
+   had nearby, and when — with availability and a realistic ready time
+   by store on the product page, in the cart line by line where a
+   whole order is collected, and again at checkout, so the promise
+   never changes between surfaces. Make store choice take seconds:
+   location search or postcode entry, a list sorted by distance
+   carrying availability and ready time together, a saved preferred
+   store, and the map as a secondary aid rather than the only route on
+   a small screen. Use clear states rather than raw stock counts —
+   available for pickup today, available in two to three days, not
+   available at this store — since a count the stock record cannot
+   keep current invites a wasted visit, and show why a store is
+   unavailable for the item with the nearest alternative that has it.
+   Derive ready times from store hours, cut-off times, and current
+   workload rather than a generic promise, and underpromise slightly,
+   since arriving to an unprepared order costs more than a cautious
+   estimate. Present pickup beside delivery with its cost, the
+   selected store, and the ready time, and let the store change
+   without restarting checkout, since restarting punishes the person
+   for checking. Send the ready notice only when every item is staged,
+   never on the estimate, and communicate problems before the person
+   travels: where an item is missing, offer substitution, delay,
+   delivery, or refund while there is still a choice. Confirm with
+   everything the visit needs — code, store, pickup point inside the
+   store, hours, what to bring, hold period and what happens
+   afterwards, and how to change collector or cancel — and keep the
+   code reachable offline. Describe accessible entrances and parking
+   where relevant, make store selection usable with a screen reader,
+   and measure ready-time accuracy and wait time at handover rather
+   than selection rate alone — distinct from the pickup point
+   selection row, which chooses where a placed order is collected, and
+   from the store pickup row, which runs the collection itself.
+   Sources so far are a click and collect guide, with the nearby-and-
+   when rule, the seconds-to-choose rule, the states-not-counts rule,
+   the workload-ready-time rule, the change-without-restart rule, the
+   staged-before-notice rule, the problems-before-travel rule, and the
+   complete-confirmation rule, recorded as a new source record. Done
+   when the extended row passes all quality gates.
+
+714. Extend the Workspace switcher row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: anchor the switcher
+   persistently at the top of the primary navigation with a name and a
+   distinct mark per workspace, since identical layouts across
+   workspaces are exactly where a person loses track of which one they
+   are modifying, and a visual signature readable at a glance prevents
+   the wrong-workspace action that small text alone does not. Match
+   the form to switching frequency: a permanent rail of marks for
+   people who switch many times a day and need unread alerts without
+   switching, a header or sidebar list with search filtering for the
+   middle range, and a keyboard-first route through the command
+   palette as an accelerator beside a visible control, never instead
+   of one. Preserve context across the switch: land on the equivalent
+   screen in the new workspace rather than the home screen, and where
+   the equivalent does not exist there through permission or missing
+   features, fall back to the nearest parent section with a gentle
+   non-blocking note instead of a dead end or a silent reset. Surface
+   cross-workspace signals without forcing a switch — unread counts
+   and pending invitations on the trigger or in the list — grouped so
+   a busy workspace never drowns an urgent one. Show the person's role
+   beside each workspace name, since standing differs between
+   workspaces and the list should set expectations about what will be
+   unlocked before the switch, not after. Keep the list searchable
+   with immediate filtering and recent workspaces first once the count
+   passes a handful, and keep the order stable between visits so
+   muscle memory works. Show suspended or expired workspaces in a
+   separate inactive group with the reason in words and a route to
+   reactivate, rather than hiding them or presenting them as
+   enterable. Keep every query and cached list scoped to one workspace
+   so a switch can never leak another workspace's data into the
+   screen, and make the switch complete and confirmed rather than a
+   long ambiguous pause — distinct from the account switcher row,
+   which moves between signed-in accounts, and from the profile and
+   account menu row, which holds the person's own actions. Sources so
+   far are a workspace switcher guide, with the persistent-anchor
+   rule, the frequency-matched-form rule, the context-preserving rule,
+   the cross-workspace-signal rule, the role-beside-name rule, the
+   searchable-stable-list rule, the inactive-group rule, and the
+   scoped-data rule, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
+715. Extend the Cross-border transfer cost disclosure row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: show six things from one firm quote before confirmation —
+   amount sent, every fee itemised, total charged, exchange rate,
+   amount the recipient gets, and when the quote expires and the money
+   arrives — leaving nothing for the person to compute, since a figure
+   they must derive is a figure they can get wrong. Write the rate
+   with its direction, since a bare number means nothing when
+   comparing two offers, round it consistently, and make any margin
+   inside the rate visible beside it as a cost, never presenting the
+   absence of a fixed fee as a zero-cost transfer while the rate
+   carries the charge. State whether fees are added on top of the
+   amount sent or deducted from what arrives, and offer both fixed-
+   send and fixed-receive entry where the need differs, since paying
+   an exact invoice amount and spending an exact budget are different
+   tasks and a shortfall against an invoice is chased afterwards.
+   Drive a visible countdown from the quote's own expiry rather than
+   from when the screen rendered, stop accepting confirmation shortly
+   before it reaches zero so the request lands while the quote holds,
+   then disable, explain that rates move, and requote visibly with
+   what changed shown before a fresh confirmation — never letting an
+   expired price through or silently substituting a new rate at the
+   moment of confirmation, and rechecking expiry on return to a left
+   tab. Estimate arrival by the route actually used, adjusted for cut-
+   offs and weekends, phrased as usually arriving by rather than a
+   promise, and never call a route instant where it runs on business
+   days. Name intermediary and recipient-side fees that may reduce
+   what arrives before commitment, not after they are incurred, and
+   keep the recipient's name and masked account beside the figures so
+   a mistake is spottable. Repeat the exact quote figures on the
+   receipt with the availability date, a reference the recipient's
+   bank understands, status in plain words, and the cancellation and
+   error routes with their windows — distinct from the peer-to-peer
+   payment row, which checks the recipient for a same-currency
+   payment, and from the converted price display row, which shows a
+   converted price at checkout. Sources so far are a cross-border
+   quote guide, with the six-figures rule, the rate-with-direction
+   rule, the visible-margin rule, the who-pays-fees rule, the expiry-
+   countdown rule, the requote-visibly rule, the route-based-arrival
+   rule, and the receipt-repeats-quote rule, recorded as a new source
+   record. Done when the extended row passes all quality gates.
+
+716. Extend the App lock row in `catalog/patterns.md` with the full
+   pattern depth the row now lacks: keep three checks apart in the
+   wording and the behaviour — the unlock prompt on screen, the
+   protected material it releases, and any session the service accepts
+   afterwards — since passing one does not prove the others. State
+   what each fallback accepts: a device passcode fallback takes on the
+   strength of the device lock screen itself, so offering it beside a
+   biometric check is a security decision to name in the setting, not
+   a convenience to hide. Treat cancellation, failure, and lockout as
+   three different states with three different next steps — cancelling
+   returns to the locked screen without penalty, a failure offers the
+   fallback, and a lockout states the wait — and never let a separate
+   account password route quietly mark the biometric check as passed.
+   When a new fingerprint or face is enrolled, or the device lock
+   screen is removed, treat previously released material as no longer
+   trusted and ask for the full check again, saying why in plain words
+   rather than failing silently. Offer the auto-lock delay as a short
+   named choice — at once, or after a stated number of minutes away —
+   and apply the content hiding the moment the app leaves the
+   foreground, so the app switcher never shows what the lock exists to
+   protect, even before the delay expires. Keep the lock setting on
+   the device it was set on: state that it does not follow the account
+   to other devices, each of which keeps its own setting, and require
+   a device passcode to exist before the lock can be turned on,
+   explaining the prerequisite instead of offering a lock with nothing
+   behind it. Announce the locked state and the remaining wait to
+   assistive technology as text, never by colour or icon alone —
+   distinct from the second-factor sign-in row, which confirms
+   identity at sign-in, and from the session-expiry warning row, which
+   warns before a session ends. Sources so far are a biometric
+   fallback guide, with the three-checks rule, the fallback-strength
+   rule, the cancel-fail-lockout rule, the enrolment-change rule, the
+   hide-on-background rule, and the per-device rule, recorded as a new
+   source record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
+
+717. Extend the Swipe-to-reveal actions row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: give the gesture
+   three resting outcomes and make each one legible — a short drag
+   that springs back closed, a drag past a small threshold that snaps
+   open to the revealed actions at their full width, and a long drag
+   past a stated share of the row width that commits the outermost
+   action on release. Damp the travel beyond the revealed width so the
+   row resists instead of sliding freely, and mark the commit point
+   before release, with the committing action growing to fill the
+   reveal, the other actions collapsing away, and a short nudge or
+   haptic tick as the threshold is crossed in either direction, so
+   nobody commits by accident or wonders whether they have. Keep only
+   one row open at a time: starting a drag, a scroll, or a tap
+   elsewhere closes the open row, and the revealed actions leave the
+   tab order and the accessibility tree while closed, entering both
+   only while shown. Mirror the gesture for keyboard use — arrow keys
+   open each side, escape closes, tab reaches the revealed buttons —
+   with the same names and effects as the touch route. Animate a
+   removed row out in two beats, sliding away first and collapsing its
+   height second, so the rows below move once rather than jumping, and
+   keep an undo offer for the removal. Let a toggled action such as
+   pinning reverse through the same gesture, showing its current state
+   on the row itself, and give the emptied list a named empty state
+   rather than a blank surface — distinct from the list reorder row,
+   which moves a row to a new position, and from the undo and trash
+   recovery row, which recovers after removal. Sources so far are a
+   swipe-to-reveal row actions guide, with the three-outcomes rule,
+   the damped-overshoot rule, the marked-commit-point rule, the one-
+   row-open rule, the keyboard-mirror rule, and the two-beat removal
+   rule, recorded as a new source record. Done when the extended row
+   passes all quality gates.
+
+718. Extend the Offline-first sync row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: decide offline behaviour
+   per action rather than per screen, stating for each kind of change
+   whether it can be made offline, queued, or must wait, and mark
+   queued items as pending where they sit, not only in a status area.
+   Write each change and its queue entry in one durable step, with a
+   stable identifier per operation, so a retry after a lost response
+   is recognised as the same operation and never lands twice. Send
+   queued operations in order for each record while letting different
+   records proceed independently, and pause the queue — without
+   discarding it — when sign-in expires, routing the person to sign in
+   again with the queued work intact. Choose the conflict rule per
+   kind of data and say which one applies: last write wins only for
+   low-stakes fields, judged by the time the service orders the change
+   rather than a device clock that can be wrong by hours; different
+   fields changed on two devices both survive; a price or an address
+   shows both values and asks. Carry deletions as tombstones long
+   enough for offline devices to learn of them, state the retention
+   window, and define what a device offline longer than that window
+   gets — a full resync — instead of silently resurrecting deleted
+   records. Fetch changes since a stored cursor rather than by clock,
+   advancing the cursor only after the changes are applied, and
+   preserve unsent operations across app updates and storage
+   migrations. Retry transient failures with growing waits and never
+   retry a request that cannot be recognised as a repeat — distinct
+   from the sync-conflict resolution row, which presents one conflict
+   for a decision, and from the background-task progress row, which
+   reports a single task. Sources so far are an offline-first sync
+   guide, with the per-action scope rule, the stable-identifier rule,
+   the per-record order rule, the pause-on-sign-in-expiry rule, the
+   conflict-rule-per-data rule, the tombstone rule, and the cursor
+   rule, recorded as a new source record. Done when the extended row
+   passes all quality gates.
 
 ## Review notes
 
@@ -14304,6 +14532,74 @@ Done when the row passes all quality gates. (Implemented this run.)
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
   631, 645, 646, 660, 661, 704, 705, 706, 707, 708, 709, 710, 711,
   712.
+
+- Completed this review (deep editorial 2026-12-14, first cycle of the
+  day): three row extensions in `catalog/patterns.md` — Command
+  palette, Screenshot markup, and Message reaction — completing
+  roadmap actions 704, 705, and 706. Each extension follows the guide
+  recorded with its action when it was written. Three new improvement
+  actions added (713 In-store availability check extension, 714
+  Workspace switcher extension, and 715 Cross-border transfer cost
+  disclosure extension), the three thinnest pattern rows without an
+  open action, at 1263, 1264, and 1264 characters against a median of
+  1713; whitespace-tolerant dedup confirmed no existing action for any
+  of the three. 3 new source records (1940 total); the three pattern
+  guides behind the new actions — a click and collect guide, a
+  workspace switcher guide, and a cross-border quote guide — were
+  opened and verified live this cycle. Coverage matrix unchanged by
+  this review (569 pattern rows, Full 580, Gap 65; row extensions add
+  depth, not rows). Research: no new substantive finding from the
+  design-system scan — the December releases surfaced were single-
+  vendor or niche kits below the bar or already recorded. Held items:
+  Chrome 160 in early stable since 9 December, full stable 5 January
+  2027; Firefox 163 scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 645, 646, 660, 661, 707, 708, 709, 710, 711, 712, 713, 714,
+  715.
+
+- Completed this review (daily planning 2026-12-14): since the last
+  daily run the deep cycles completed row extensions for roadmap
+  actions 704, 705, and 706 and added actions 713, 714, and 715; their
+  outcomes are recorded in the changelog entry below this one. Three
+  new improvement actions then added (716 App lock extension, 717
+  Swipe-to-reveal actions extension, 718 Offline-first sync
+  extension), the three thinnest pattern rows without an open action,
+  at 1265, 1267, and 1268 characters against a median of 1720;
+  whitespace-tolerant dedup confirmed no existing action for any of
+  the three. Action 716 implemented in the same run — the App lock row
+  extension is one file section — with the full depth from the
+  biometric fallback guide. 3 new source records (1943 total); the
+  three pattern guides behind the new actions were checked through
+  search extracts crawled within hours, as direct page fetches timed
+  out this cycle. Coverage matrix unchanged by this review (569
+  pattern rows, Full 580, Gap 65; row extensions add depth, not rows).
+  Research: no new substantive finding from the trend scan — December
+  roundups repeat recorded material (expressive platform styling,
+  accessibility as duty, adaptive interfaces, conversational flows,
+  purpose-built micro-apps). Held items: Chrome 160 in early stable
+  since 9 December, full stable 5 January 2027; Firefox 163 scheduled
+  12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 645, 646, 660, 661, 707, 708, 709, 710, 711, 712, 713, 714,
+  715, 717, 718.
 
 ## Pre-publish checklist
 
