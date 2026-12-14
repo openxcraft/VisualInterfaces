@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Shared cart, Stored payment method expiry warning,
+  and Verified account badge — completing roadmap actions 707, 708,
+  and 709. Three new improvement actions added — 719 Travel document
+  checklist extension, 720 Described media extension, and 721 Saved
+  reply extension — the three thinnest pattern rows without an open
+  action. 3 new source records (1946 total); the three pattern guides
+  behind the new actions were opened and verified live. Research: no
+  new substantive finding from the design-system scan; held items
+  (Chrome 160 early stable 9 December, full stable 5 January 2027;
+  Firefox 163 scheduled 12 January 2027).
+
 - Row extension: App lock — completing roadmap action 716, added and
   implemented in this run. Two further improvement actions added — 717
   Swipe-to-reveal actions extension and 718 Offline-first sync

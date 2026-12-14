@@ -9683,7 +9683,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    the partial-order rule, the budget-follows-contributor rule, the
    orderer-approval rule, and the blocking-error rule, recorded as a
    new source record. Done when the extended row passes all quality
-   gates.
+   gates. (Implemented this run.)
 
 708. Extend the Stored payment method expiry warning row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -9723,7 +9723,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    ask-while-working rule, the one-step-update rule, the method-
    problem-framing rule, the confirm-resolved rule, and the backup-
    method rule, recorded as a new source record. Done when the
-   extended row passes all quality gates.
+   extended row passes all quality gates. (Implemented this run.)
 
 709. Extend the Verified account badge row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: treat the badge as a
@@ -9765,7 +9765,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    the change-of-control rule, the suspend-while-examined rule, the
    not-an-authorisation rule, the corroborating-evidence rule, and the
    imitation-guard rule, recorded as a new source record. Done when
-   the extended row passes all quality gates.
+   the extended row passes all quality gates. (Implemented this run.)
 
 710. Extend the Content reporting and blocking row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -10165,6 +10165,127 @@ Done when the row passes all quality gates. (Implemented this run.)
    conflict-rule-per-data rule, the tombstone rule, and the cursor
    rule, recorded as a new source record. Done when the extended row
    passes all quality gates.
+
+719. Extend the Travel document checklist row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: start the checklist
+   six to eight weeks before departure, because some documents take
+   weeks or months to obtain or renew, and order the list by what can
+   end the trip at the check-in desk first — a passport expiring too
+   soon, a missing visa or travel authorisation, a child travelling
+   without the right consent letter — ahead of bookings, insurance,
+   money, and copies. Group the documents by kind — identity and
+   entry, bookings, insurance and health, money and cards, driving,
+   copies and backups — with a line for each to note details or what
+   still needs doing, so the state of every item is visible rather
+   than implied by a tick. Show every traveller's documents together
+   on one view, with issue and expiry dates, the date to start
+   renewing, and where each document is kept, since a family's
+   documents expire on different cycles and children's passports often
+   last fewer years than adults', with renewal sometimes needing both
+   parents. Set the start-renewal date well ahead of expiry, allowing
+   for processing times that lengthen before busy travel seasons, and
+   re-check the whole list on a fixed rhythm as well as before each
+   trip. Check validity against every country entered or passed
+   through, including transit stops, using official sources only: many
+   destinations require validity several months beyond departure and
+   blank pages for stamps, and an authorisation may be needed even for
+   a short visit. Where a child travels without both parents, include
+   the consent letter with trip details and contact numbers, state
+   where a specific form or notarisation is asked for, and add a copy
+   of the birth certificate where surnames differ, noting that the
+   checklist is a starting point and not legal advice. Keep copies in
+   layers — originals, a paper copy carried apart from them, and a
+   secure digital copy reachable offline — showing only the last
+   digits of document numbers on shared copies, with emergency contact
+   numbers for lost documents kept with the list — distinct from the
+   travel check-in row, which confirms travel for a booked trip, and
+   from the pass and ticket display row, which presents a pass already
+   held. Sources so far are a travel document checklist guide, with
+   the start-early rule, the trip-ending-first rule, the grouped-with-
+   state rule, the whole-party-one-view rule, the start-renewal-date
+   rule, the every-country-official-source rule, the child-consent
+   rule, and the layered-copies rule, recorded as a new source record.
+   Done when the extended row passes all quality gates.
+
+720. Extend the Described media row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: decide what the description
+   must carry by asking why the visual content is there, what
+   information it presents, and what words would convey the same
+   function and information if it could not be seen, so the
+   description serves the content rather than decorating it. Match the
+   form to the content: a short description where meaning survives
+   without loss, a longer description placed beside the media and
+   referenced from it where it does not, one description for a group
+   of related images rather than the same words repeated on each, and
+   no description at all for purely decorative content, which
+   assistive technology should skip rather than announce. Never name
+   the medium inside the description, since the technology already
+   announces it, and describe a control by its purpose rather than its
+   appearance. For time-based media, offer the alternatives as a set
+   and say which exist: captions for dialogue and important sounds,
+   kept distinct from subtitles that carry dialogue only; an audio
+   description track, selectable beside the main audio, fitting
+   actions, characters, scenes, and on-screen text into pauses in the
+   dialogue, with an extended version where the pauses are too short;
+   and a text alternative that reads like a screenplay, covering
+   actions and expressions beyond the pauses, linked immediately
+   beside the media rather than on a distant page. For audio-only
+   content provide a transcript of the dialogue and significant
+   sounds, and for video-only content a long description of scenery,
+   actions, and expressions, in text or audio. Make every alternative
+   easy to locate from the media itself, with a clear label and a way
+   to skip past a long transcript, and keep the description in step
+   when the media changes, since a stale description misleads more
+   than a missing one — distinct from the live captions row, which
+   transcribes speech as it happens, and from the transcript editing
+   row, which corrects a transcript afterwards. Sources so far are a
+   perceivable-content accessibility guide, with the purpose-questions
+   rule, the form-matched-to-content rule, the decorative-skipped
+   rule, the purpose-not-appearance rule, the alternatives-as-a-set
+   rule, the captions-not-subtitles rule, the screenplay-text-
+   alternative rule, and the easy-to-locate rule, recorded as a new
+   source record. Done when the extended row passes all quality gates.
+
+721. Extend the Saved reply row in `catalog/patterns.md` with the full
+   pattern depth the row now lacks: save a reply only where the
+   question repeats, the answer stays true for weeks, or the wording
+   must be exact, as with refunds and security, and write the rest
+   fresh — including the first reply to an upset person and any
+   judgement about one person's case, where at most a saved paragraph
+   carries the facts. Build each reply from five parts in order —
+   greeting, the person's specific problem in their own terms, the
+   answer, what happens next and who does it, and a way back if it did
+   not work — and lead with the answer in the first or second sentence
+   rather than burying it under preamble. Mark what a person must fill
+   in with visible slots in capitals inside brackets, so an unfilled
+   slot stands out before sending, never a default that reads as
+   normal text when left alone, and keep at least one slot for the
+   situation itself, since no automatic value knows what failed or
+   what was already tried. Keep the reply short — a few short
+   paragraphs in chat, with a link to detail rather than a page of
+   policy — apologise once for the specific thing, name who does what
+   instead of hiding behind passive phrasing, match the tone to the
+   moment, and read the reply aloud before saving it. Write the real
+   terms into replies that state policy — the period, where money
+   goes, how long it takes — with the policy owner's approval, and
+   promise only what actually happens afterwards, never a follow-up
+   nobody sends. Give every reply an owner and tie review to change:
+   search the library at every release for the screens it touched,
+   retire a known-bug reply the day the bug is fixed, update refund
+   and data replies before a policy change goes live, sample sent
+   replies on a fixed rhythm for sentences everyone rewrites and
+   follow-up questions everyone asks, and delete replies nobody uses,
+   since each one is another text that has to stay true. Name each
+   reply starting with the word the writer will type to find it, and
+   state its scope — one project or all — where the picker shows it —
+   distinct from the draft autosave and recovery row, which saves
+   unfinished work, and from the scheduled message send row, which
+   sends a composed message later. Sources so far are a saved replies
+   guide, with the save-only-what-repeats rule, the five-parts rule,
+   the visible-slots rule, the lead-with-the-answer rule, the real-
+   terms rule, the owner-and-review rule, the retire-and-delete rule,
+   and the searchable-name rule, recorded as a new source record. Done
+   when the extended row passes all quality gates.
 
 ## Review notes
 
@@ -14600,6 +14721,39 @@ Done when the row passes all quality gates. (Implemented this run.)
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
   631, 645, 646, 660, 661, 707, 708, 709, 710, 711, 712, 713, 714,
   715, 717, 718.
+
+- Completed this review (deep editorial 2026-12-14, second cycle of
+  the day): three row extensions in `catalog/patterns.md` — Shared
+  cart, Stored payment method expiry warning, and Verified account
+  badge — completing roadmap actions 707, 708, and 709. Each extension
+  follows the guide recorded with its action when it was written.
+  Three new improvement actions added (719 Travel document checklist
+  extension, 720 Described media extension, and 721 Saved reply
+  extension), the three thinnest pattern rows without an open action,
+  at 1268, 1269, and 1271 characters against a median of 1720;
+  whitespace-tolerant dedup confirmed no existing action for any of
+  the three. 3 new source records (1946 total); the three pattern
+  guides behind the new actions — a travel document checklist guide, a
+  perceivable-content accessibility guide, and a saved replies guide —
+  were opened and verified live this cycle. Coverage matrix unchanged
+  by this review (569 pattern rows, Full 580, Gap 65; row extensions
+  add depth, not rows). Research: no new substantive finding from the
+  design-system scan — the December releases surfaced were single-
+  vendor or niche kits below the bar or already recorded. Held items:
+  Chrome 160 in early stable since 9 December, full stable 5 January
+  2027; Firefox 163 scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 645, 646, 660, 661, 710, 711, 712, 713, 714, 715, 717, 718,
+  719, 720, 721.
 
 ## Pre-publish checklist
 

@@ -15545,6 +15545,30 @@
    "type": "guide",
    "accessed": "2026-12-14",
    "notes": "An offline-first sync guide, checked through a search extract crawled within hours: the per-action scope rule deciding what can be read, edited, or must wait for each kind of change; the stable-identifier rule writing each change and its queue entry together so a retry is recognised and never lands twice; the per-record order rule sending queued operations in order for each record; the conflict-rule-per-data rule choosing last write wins, field-level merge, version check, review, or append-only per kind of data, judged by service ordering rather than a device clock; the tombstone rule carrying deletions with a retention window and a full resync beyond it; and the cursor rule fetching changes since a stored cursor, advanced only after the changes are applied."
+  },
+  {
+   "title": "Travel Document Checklist for International Trips",
+   "url": "https://www.officeprintable.com/travel-document-checklist/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-14",
+   "notes": "A travel document checklist guide, opened and verified live: the start-early rule beginning the checklist six to eight weeks before departure because some documents take weeks or months; the trip-ending-first rule ordering by what can end the trip at the check-in desk — a passport expiring too soon, a missing visa or authorisation, a child without the right consent letter; the grouped-with-state rule grouping documents by kind with a line for each to note details or what still needs doing; the whole-party-one-view rule showing every traveller's documents together with issue and expiry dates, the start-renewal date, and where each is kept, noting children's passports often last fewer years; the start-renewal-date rule setting renewal well ahead of expiry allowing for processing times; the every-country-official-source rule checking validity and blank pages against every country entered or passed through, including transit, using official sources only; the child-consent rule including a consent letter with trip details where a child travels without both parents; and the layered-copies rule keeping originals, a paper copy apart from them, and a secure digital copy, with only the last digits of document numbers on shared copies."
+  },
+  {
+   "title": "Accessibility Handbook: Level A Perceivable Guidelines",
+   "url": "https://infinum.com/handbook/accessibility/web/guidelines/level-a/perceivable",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-14",
+   "notes": "A perceivable-content accessibility guide, opened and verified live: the purpose-questions rule deciding what a description must carry by asking why the visual content is there and what words would convey the same function; the form-matched-to-content rule using a short description where meaning survives, a longer referenced description where it does not, and one description for a group of related images; the decorative-skipped rule giving purely decorative content no description so assistive technology skips it; the purpose-not-appearance rule describing a control by its purpose and never naming the medium inside the description; the alternatives-as-a-set rule offering captions, audio description, and a text alternative together and saying which exist; the captions-not-subtitles rule keeping captions, which include important sounds, distinct from subtitles carrying dialogue only; the screenplay-text-alternative rule providing a text version covering actions and expressions beyond the pauses, linked beside the media; and the easy-to-locate rule making every alternative findable from the media itself."
+  },
+  {
+   "title": "Canned responses: write saved replies that sound human",
+   "url": "https://ravenkeep.io/blog/canned-responses",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-14",
+   "notes": "A saved replies guide, opened and verified live: the save-only-what-repeats rule saving a reply only where the question repeats, the answer stays true, or the wording must be exact, and writing the rest fresh; the five-parts rule building each reply from greeting, the person's specific problem, the answer, what happens next, and a way back; the visible-slots rule marking what a person must fill in with capitalised bracketed slots that stand out unfilled; the lead-with-the-answer rule answering in the first or second sentence, apologising once for the specific thing, and naming who does what; the real-terms rule writing the actual policy terms into the reply with the owner's approval and promising only what happens; the owner-and-review rule giving every reply an owner and reviewing at releases, bug fixes, and policy changes; the retire-and-delete rule retiring a known-bug reply the day the bug is fixed and deleting unused replies; and the searchable-name rule starting each title with the word the writer will type."
   }
  ]
 }
