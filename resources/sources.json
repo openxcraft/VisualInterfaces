@@ -15569,6 +15569,30 @@
    "type": "guide",
    "accessed": "2026-12-14",
    "notes": "A saved replies guide, opened and verified live: the save-only-what-repeats rule saving a reply only where the question repeats, the answer stays true, or the wording must be exact, and writing the rest fresh; the five-parts rule building each reply from greeting, the person's specific problem, the answer, what happens next, and a way back; the visible-slots rule marking what a person must fill in with capitalised bracketed slots that stand out unfilled; the lead-with-the-answer rule answering in the first or second sentence, apologising once for the specific thing, and naming who does what; the real-terms rule writing the actual policy terms into the reply with the owner's approval and promising only what happens; the owner-and-review rule giving every reply an owner and reviewing at releases, bug fixes, and policy changes; the retire-and-delete rule retiring a known-bug reply the day the bug is fixed and deleting unused replies; and the searchable-name rule starting each title with the word the writer will type."
+  },
+  {
+   "title": "Payment Terminal UX Design: Principles for Checkout Trust",
+   "url": "https://blog.szzolon.com/tech-ux/designing-trust-ux-principles-for-payment-terminal-interfaces",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-14",
+   "notes": "A payment terminal guide, opened and verified live: the four-stage-glance rule running amount review, tap guidance, processing, and verified confirmation as stages that each read in under two seconds; the exact-total-first rule showing subtotal, tax, tips, and surcharges in a persistent statement with an equal-contrast no-tip choice; the prompt-where-the-reader-sits rule anchoring the tap target over the physical reader spot; the immediate-multi-channel rule answering the tap within a fraction of a second with a hold-still state lock, a distinct tone, and vibration where offered; the held-success-statement rule confirming with a full-screen statement, masked last digits, and immediate receipt options; the plain-words-failure rule replacing raw codes with what happened and the next step, retry preserving the basket; the design-for-glare rule demanding strong contrast, generous type, and large targets; and the timeout-clears-session rule clearing personal data on a stated timeout."
+  },
+  {
+   "title": "Activity feed UX: catch-up, notifications, and audit history",
+   "url": "http://uxpatternsguide.com/patterns/activity-feed/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-14",
+   "notes": "An activity feed guide, opened and verified live: the same-anatomy rule giving every item actor, action, object, scope, timestamp, preview, type, and destination; the exact-destination rule routing to the object itself and keeping opening, marking read, and resolving as different states; the group-without-concealing rule grouping repeated reactions while keeping the decision-changing event findable; the unread-read-cleared rule keeping the three states distinct, clearing never deleting the underlying record, and badge counts in step; the triage-filters rule filtering by unread, mentions, replies, and failures with the current state in text; the retention-not-evidence rule stating retention limits and routing evidence needs to a separate history surface; the noisy-source-control rule muting noisy sources and keeping presence events out; and the polite-announcement rule announcing changes without stealing focus."
+  },
+  {
+   "title": "Ecommerce Returns UX: How to Make Returns Easier",
+   "url": "https://www.zspace.in/blogs/ecommerce-returns-ux",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-14",
+   "notes": "A returns experience guide, opened and verified live: the policy-before-purchase rule summarising window, cost, and refund timing near the buy control and at checkout; the start-anywhere rule starting from the delivery message, order page, or account, with guest lookup by order number; the ineligible-explained-early rule saying why an item cannot be returned before any work; the reasons-route-the-flow rule sending damaged items to a faulty path and size reasons to an exchange suggestion; the outcomes-side-by-side rule presenting exchange with stock, store credit, and refund with timing and costs before confirmation; the no-printer-needed rule offering code-based label-free drop-off, nearby points, and collection for bulky items; the every-stage-reported rule notifying requested, in transit, received, refunded, and exchange shipped with amount, method, and timing; and the faulty-items-kinder-path rule never charging for returning faulty goods."
   }
  ]
 }

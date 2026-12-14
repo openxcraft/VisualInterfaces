@@ -9828,7 +9828,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    optional rule, the privacy-versus-outcome rule, the receipt-not-
    removal rule, the reliable-submission rule, and the independent-
    block rule, recorded as a new source record. Done when the extended
-   row passes all quality gates.
+   row passes all quality gates. (Implemented this run.)
 
 711. Extend the World clock row in `catalog/patterns.md` with the full
    pattern depth the row now lacks: name the place rather than the
@@ -9882,7 +9882,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the availability-answer rule, the honest-hours rule, the
    unambiguous-format rule, the glanceable-design rule, and the quiet-
    update rule, recorded as a new source record. Done when the
-   extended row passes all quality gates.
+   extended row passes all quality gates. (Implemented this run.)
 
 712. Extend the Language and locale selection row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -9938,7 +9938,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    equivalent-page rule, the untranslated-fallback rule, the
    preference-not-redirect rule, the suggestion-not-guess rule, and
    the stable-order rule, recorded as a new source record. Done when
-   the extended row passes all quality gates.
+   the extended row passes all quality gates. (Implemented this run.)
 
 713. Extend the In-store availability check row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -10286,6 +10286,136 @@ Done when the row passes all quality gates. (Implemented this run.)
    terms rule, the owner-and-review rule, the retire-and-delete rule,
    and the searchable-name rule, recorded as a new source record. Done
    when the extended row passes all quality gates.
+
+722. Extend the Contactless payment confirmation row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: run the payment as four stages that each read in a glance —
+   amount review, tap guidance, processing, and verified confirmation
+   — since a person at a terminal with a queue behind them judges
+   safety by clarity and immediacy, and any stage that needs reading
+   twice invites a second tap. Show the exact total prominently before
+   the tap, with subtotal, tax, tips, and surcharges in a persistent
+   statement, and give any no-tip or custom choice the same contrast
+   as the presets, since a surprise fee on the final screen erodes
+   trust faster than a slow reader. Anchor the tap prompt where the
+   reader actually sits, with an animated target over that spot or
+   arrows pointing to it, because hovering a card over the wrong
+   corner is the commonest checkout failure and a prompt drawn away
+   from the reader teaches the wrong place. Answer the tap at once in
+   more than one channel — the pulsing prompt locking into a hold-
+   still progress state, a distinct tone, and a vibration where
+   offered — so nobody pulls the card away early or wonders whether
+   the tap registered, and keep the processing state visibly different
+   from both ready and done. Confirm with a full-screen high-contrast
+   success statement naming the amount and the masked last digits of
+   the method, held long enough to be recognised with confidence, with
+   receipt options — print, code, or message — offered in the same
+   moment rather than after the screen clears. Give failure its own
+   unmistakable signal and plain words: never a raw numeric code, but
+   what happened and the next step — hold steady and try again, or use
+   another method — with a one-tap retry that preserves the basket so
+   nothing is rescanned. Design for the light the terminal actually
+   stands in: strong contrast for totals, generous type and tap
+   targets, and no thin letterforms, since glare and fingerprints are
+   the normal condition of a public screen, not an edge case. Clear
+   personal session data on a stated timeout with a warning before it
+   fires, so the next person in the queue never sees the last person's
+   payment details — distinct from the scan-to-pay row, which presents
+   a code to be read, and from the payment failure recovery row, which
+   recovers a failed online payment. Sources so far are a payment
+   terminal guide, with the four-stage-glance rule, the exact-total-
+   first rule, the prompt-where-the-reader-sits rule, the immediate-
+   multi-channel rule, the held-success-statement rule, the plain-
+   words-failure rule, the design-for-glare rule, and the timeout-
+   clears-session rule, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
+723. Extend the Activity feed row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: give every item the same
+   anatomy — who or what acted, what they did, to which object, in
+   which scope, when, with a preview, a type cue, and a stable
+   destination — since a stream that cannot answer who did what to
+   which thing is a log of noise, not a catch-up surface. Route each
+   item to the exact object it concerns, never a generic home page,
+   and keep opening an item, marking it read, and resolving the
+   underlying request as three different states where they differ, so
+   triage never silently closes work. Group low-value repetition —
+   many reactions, sync churn, duplicate automated posts — into one
+   expandable item that keeps the actors and the count inspectable,
+   while never letting grouping conceal the one event that changes a
+   decision, such as a failure or a mention asking for review. Keep
+   unread, read, and cleared distinct and in step everywhere: opening
+   the feed may clear a badge without marking items read, clearing an
+   item changes only its place in the feed and never deletes the
+   underlying record, and the badge count must agree across surfaces
+   and devices so cleared items never reappear as unread. Offer
+   filters by the types people actually triage — unread, mentions,
+   replies, reactions, failures — with the current filter, layout, and
+   unread state exposed in text, and let dense and detailed layouts
+   change only how much preview shows, never which items exist. State
+   the retention limit plainly and never present the feed as evidence:
+   where a complete, exportable, retained record is needed, route to a
+   separate history surface with those guarantees stated, rather than
+   letting a catch-up list be mistaken for an audit trail. Give noisy
+   sources a mute or suppression control beside the feed, and keep
+   presence and typing events out unless they become meaningful
+   events, so mentions and failures stay findable. Announce new
+   activity, mark-read, clearing, filter counts, and failed refresh
+   politely without stealing focus, name each item fully for assistive
+   technology, and keep filters, grouping, and clearing keyboard
+   reachable — distinct from the notification list row, which holds
+   items awaiting attention, and from the timeline view row, which
+   shows one bounded history. Sources so far are an activity feed
+   guide, with the same-anatomy rule, the exact-destination rule, the
+   group-without-concealing rule, the unread-read-cleared rule, the
+   triage-filters rule, the retention-not-evidence rule, the noisy-
+   source-control rule, and the polite-announcement rule, recorded as
+   a new source record. Done when the extended row passes all quality
+   gates.
+
+724. Extend the Return and exchange request row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: start before purchase, with a plain summary of the return
+   window, cost, and refund timing near the buy control and at
+   checkout, since people check the policy when unsure about size,
+   fit, or quality, and a policy buried in a footer answers after the
+   hesitation. Let the request start from the delivery message, the
+   order page, and the account history, and let a guest start with an
+   order number plus a contact detail, never sending a routine return
+   to a contact form or demanding an account the purchase did not
+   need. Say at the first step which items are not eligible and why,
+   before any work is done, and show eligible items with image, name,
+   variant, and price, with quantity choice for multi-unit lines, so
+   returning some of an order is as easy as returning all of it. Keep
+   the reason list short and make each reason route the flow: arrived
+   damaged goes to a faulty-item path, too small suggests the next
+   size, changed mind goes to the standard return, with an optional
+   comment and never an interrogation. Present exchange, store credit,
+   and refund side by side with what each means — replacement stock
+   shown, any credit bonus stated, refund destination and timing
+   named, and any return-shipping cost shown before confirmation — and
+   never make the refund hard to find where the person is entitled to
+   it. Remove the printer from the path: offer a code for label-free
+   drop-off where supported, nearby drop-off points, and collection
+   for bulky items, with the send-by deadline stated and the label or
+   code also sent somewhere it can be found later. Report every stage
+   without being asked — requested with its deadline, in transit,
+   received with inspection timing, refunded with amount, method, and
+   when it appears, exchange shipped with tracking, and any problem
+   found with what happens next — since silence after posting is what
+   turns a return into a support contact. Give faulty and damaged
+   items a faster, kinder path: photos only where useful, replacement
+   or refund without requiring the item back where return costs
+   outweigh its value, and never a charge for returning faulty goods —
+   distinct from the order cancellation row, which stops an order
+   before delivery, and from the return label and drop-off row, which
+   covers the label itself. Sources so far are a returns experience
+   guide, with the policy-before-purchase rule, the start-anywhere
+   rule, the ineligible-explained-early rule, the reasons-route-the-
+   flow rule, the outcomes-side-by-side rule, the no-printer-needed
+   rule, the every-stage-reported rule, and the faulty-items-kinder-
+   path rule, recorded as a new source record. Done when the extended
+   row passes all quality gates.
 
 ## Review notes
 
@@ -14754,6 +14884,41 @@ Done when the row passes all quality gates. (Implemented this run.)
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
   631, 645, 646, 660, 661, 710, 711, 712, 713, 714, 715, 717, 718,
   719, 720, 721.
+
+- Completed this review (deep editorial 2026-12-14, third cycle of the
+  day): three row extensions in `catalog/patterns.md` — Content
+  reporting and blocking, World clock, and Language and locale
+  selection — completing roadmap actions 710, 711, and 712. Each
+  extension follows the guide recorded with its action when it was
+  written. Three new improvement actions added (722 Contactless
+  payment confirmation extension, 723 Activity feed extension, and 724
+  Return and exchange request extension), the three thinnest pattern
+  rows without an open action, at 1278, 1279, and 1280 characters
+  against a median of 1730; whitespace-tolerant dedup confirmed no
+  existing action for any of the three. 3 new source records (1949
+  total); the three pattern guides behind the new actions — a payment
+  terminal guide, an activity feed guide, and a returns experience
+  guide — were opened and verified live this cycle. Coverage matrix
+  unchanged by this review (569 pattern rows, Full 580, Gap 65; row
+  extensions add depth, not rows). Research: no new substantive
+  finding from the design-system, platform, or trend scans — the
+  December releases surfaced were single-vendor or niche kits below
+  the bar or already recorded, platform items already recorded or
+  held, and trend roundups repeat covered material. Held items: Chrome
+  160 in early stable since 9 December, full stable 5 January 2027;
+  Firefox 163 scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 450, 451, 452, 462,
+  467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496,
+  497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
+  631, 645, 646, 660, 661, 713, 714, 715, 717, 718, 719, 720, 721,
+  722, 723, 724.
 
 ## Pre-publish checklist
 

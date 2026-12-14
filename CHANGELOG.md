@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Content reporting and blocking, World clock, and
+  Language and locale selection — completing roadmap actions 710, 711,
+  and 712. Three new improvement actions added — 722 Contactless
+  payment confirmation extension, 723 Activity feed extension, and 724
+  Return and exchange request extension — the three thinnest pattern
+  rows without an open action. 3 new source records (1949 total); the
+  three pattern guides behind the new actions were opened and verified
+  live. Research: no new substantive finding from the design-system,
+  platform, or trend scans; held items (Chrome 160 early stable 9
+  December, full stable 5 January 2027; Firefox 163 scheduled 12
+  January 2027).
+
 - Row extensions: Shared cart, Stored payment method expiry warning,
   and Verified account badge — completing roadmap actions 707, 708,
   and 709. Three new improvement actions added — 719 Travel document
