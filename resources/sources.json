@@ -15745,6 +15745,14 @@
    "type": "article",
    "accessed": "2026-12-15",
    "notes": "Browser-adapted dark rendering analysis, opened and verified live: a light-only page can be presented as dark by the browser when the person enables the setting (Safari 27.3, December 2026), inverting lightness while keeping hue and aiming for 4.5:1 text contrast, while pages declaring color-scheme light dark are left unchanged and light only opts out; scripts still read the authored light colours, so automated contrast checks do not see the adapted rendering; non-text contrast for borders, icons, toggles, chart lines and focus indicators, colour-carried meaning, transparent-background logos, and unchanged canvas content beside a recoloured legend are the areas to test by eye."
+  },
+  {
+   "title": "Web features explorer - Newly available",
+   "url": "https://web-platform-dx.github.io/web-features-explorer/newly-available/",
+   "category": "trends",
+   "type": "article",
+   "accessed": "2026-12-15",
+   "notes": "blocking=\"render\" and link rel=\"expect\" are Baseline newly available, completed by Firefox 162 (8 December 2026) after Chrome 105 / Safari 18.2 for blocking=\"render\" on link, script, and style elements, and Chrome 124 / Safari 18.2 for rel=\"expect\", which blocks rendering until the referenced element is connected and fully parsed. Opened and verified live."
   }
  ]
 }

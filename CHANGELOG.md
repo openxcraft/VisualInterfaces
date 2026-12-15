@@ -7,6 +7,13 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Standards outlook: first-paint control with `blocking="render"`
+  and `<link rel="expect">` now complete across the major engines
+  (Firefox 162, 8 December 2026), with guidance on reserving
+  render-blocking for critical theme and layout resources and
+  testing the slow-network blank-page trade-off. 1 new source
+  record (1969 total), opened and verified live.
+
 - Dark mode design: browser-adapted dark rendering for light-only
   pages (Safari 27.3, 14 December 2026) — declare `color-scheme` up
   front, ship a real dark token set to keep control, reserve
