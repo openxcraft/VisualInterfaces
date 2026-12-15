@@ -15737,6 +15737,14 @@
    "type": "guide",
    "accessed": "2026-12-15",
    "notes": "A search-results design guide, opened and verified live: the answer-explains-itself rule stating which query was submitted, what matched, what changed, and what can be done next, with the response state in the header and the original query preserved; the distinct-response-states rule never labelling a failed request as zero results and never presenting relaxed or corrected results as exact matches; the labelled-count rule naming an exact total, estimate, loaded count, or page count; the evidence-on-every-result rule showing matched attributes, price, and availability for the exact variant; the variant-preserved rule carrying that variant through the destination; the filters-refine rule keeping applied values visible with one count definition; and the defined-sort rule giving every sort label a data definition with missing-value and tie handling."
+  },
+  {
+   "title": "Safari Adaptive Dark Mode: What It Means for Accessibility",
+   "url": "https://accessibility.build/blog/safari-adaptive-dark-mode-accessibility",
+   "category": "trends",
+   "type": "article",
+   "accessed": "2026-12-15",
+   "notes": "Browser-adapted dark rendering analysis, opened and verified live: a light-only page can be presented as dark by the browser when the person enables the setting (Safari 27.3, December 2026), inverting lightness while keeping hue and aiming for 4.5:1 text contrast, while pages declaring color-scheme light dark are left unchanged and light only opts out; scripts still read the authored light colours, so automated contrast checks do not see the adapted rendering; non-text contrast for borders, icons, toggles, chart lines and focus indicators, colour-carried meaning, transparent-background logos, and unchanged canvas content beside a recoloured legend are the areas to test by eye."
   }
  ]
 }

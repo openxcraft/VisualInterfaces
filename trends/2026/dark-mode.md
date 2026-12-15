@@ -42,6 +42,32 @@ shadows; a theme switch with system default and user override.
 - Build the token contract once: the same semantic token names across
   themes with different values; respect the system colour-scheme
   preference as the default and keep a user override that persists.
+- Plan for browser-adapted dark rendering: since December 2026, one
+  browser (Safari 27.3, 14 December 2026) can present a light-only page
+  as dark when the person turns the setting on and the device is in
+  dark appearance, inverting lightness while keeping hue and aiming
+  for 4.5:1 text contrast. A page that declares
+  `color-scheme: light dark` — meta tag in the head or CSS on the
+  root, declared up front rather than injected later by script — is
+  left exactly as designed, so shipping a real dark token set is how
+  a design keeps control of its dark appearance; declare the pair
+  only once dark styles actually exist, since the declaration also
+  switches browser defaults such as form controls. Where a surface
+  must stay light — exact-colour work such as a colour picker, a map,
+  or a medical image — declare `color-scheme: light only` for that
+  element or page instead of relying on silence, and use the opt-out
+  sparingly, since it returns the bright page to people who chose
+  dark for light sensitivity. Until a dark theme ships, test the
+  adapted rendering by eye, because scripts and automated contrast
+  checks still read the authored light colours: input borders,
+  icon-only buttons, toggle states, chart lines, and focus indicators
+  need 3:1 against their new backgrounds; state tints must stay
+  distinguishable without colour alone; logos and icons work best as
+  SVG or with transparent backgrounds rather than a baked-in light
+  background; canvas content is left unchanged, so a light chart
+  panel can sit inside an adapted page while its HTML legend is
+  recoloured; masks and blend effects may be switched off on
+  recoloured elements.
 - Animate the switch in about 200–300 ms and honour reduced-motion
   settings with an instant swap.
 - Test on emissive, transmissive, and reflective displays: behaviour

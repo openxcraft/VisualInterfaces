@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Dark mode design: browser-adapted dark rendering for light-only
+  pages (Safari 27.3, 14 December 2026) — declare `color-scheme` up
+  front, ship a real dark token set to keep control, reserve
+  `light only` for exact-colour surfaces, and test the adapted
+  rendering by eye since automated checks still read the authored
+  light colours. 1 new source record (1968 total), opened and
+  verified live.
+
 - Row extensions: Activity feed, Return and exchange request, and
   Shared resource booking — completing roadmap actions 723, 724, and
   725. Three new improvement actions added — 737 Delivery reschedule
