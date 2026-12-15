@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Described media, Saved reply, and Contactless
+  payment confirmation — completing roadmap actions 720, 721, and 722.
+  Three new improvement actions added — 734 Shared expense splitting
+  extension, 735 Scheduled action extension, and 736 Picture-in-
+  picture extension — the three thinnest pattern rows without an open
+  action. 3 new source records (1961 total); the three guides behind
+  the new actions were opened and verified live. Research: no new
+  substantive finding from the platform scan; held items (browser
+  release in early stable since 9 December, full stable 5 January
+  2027; next browser release scheduled 12 January 2027).
+
 - Row extension: E-reader and reading app — completing roadmap action
   731, added and implemented in this run. Two further improvement
   actions added — 732 Subscription billing-date change extension and

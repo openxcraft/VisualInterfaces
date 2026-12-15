@@ -15665,6 +15665,30 @@
    "type": "guide",
    "accessed": "2026-12-15",
    "notes": "A subscription product page guide, opened and verified live: the equal-choice rule presenting one-time and recurring options with equal weight and a price on each, with no hidden pre-selection; the honest-saving rule stating the saving against the real one-time price and the amount actually paid per delivery including delivery charges; the first-versus-repeat-price rule showing an introductory price and the repeat price with when it applies; the explained-frequency rule basing a few frequency options on how long the product lasts and explaining the suggested one; the control-promise-beside-the-choice rule stating skip, pause, and cancel beside the choice with a terms link; and the labelled-action rule naming the button for the recurring choice with the interval, price per delivery, and first charge date restated beside it."
+  },
+  {
+   "title": "Design an Expense-Sharing App",
+   "url": "https://bitsandtheory.com/lessons/software-design-practices/low-level-design-case-studies/design-an-expense-sharing-app",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-15",
+   "notes": "An expense-sharing design guide, opened and verified live: the exact-smallest-unit rule keeping money in whole cents so shares always add up to the total; the repeatable-odd-cent rule rounding shares down then giving missing cents to the largest remainders with ties settled the same way every time; the payer-separate-from-participants rule, since the payer need not share the expense; the validate-before-changing rule refusing an expense whose amounts do not add up and leaving balances unchanged; the balances-sum-to-zero rule with positive meaning owed to the person; and the honest-short-settle-list rule pairing largest owed with largest owing, at most one fewer payment than people with a balance, without claiming the fewest possible."
+  },
+  {
+   "title": "How to schedule a campaign",
+   "url": "https://sendbeam.io/docs/campaigns/scheduling",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-15",
+   "notes": "A scheduling guide, opened and verified live: the schedule-from-review rule picking the time on a review step after details are complete, with a stated minimum lead time; the named-time-zone rule using the browser local zone, storing the moment unambiguously, showing it back locally, and warning after travel or around clock changes; the each-recipient-local-time rule reaching everyone at the same local hour with a choice where that hour has passed; the replace-not-duplicate rule editing or cancelling any time before the send, with saving replacing the previous schedule and a cancelled item duplicated into a fresh draft to send again; the re-check-at-run-time rule cancelling with a shown reason where the audience is empty, allowance is exceeded, or sending is paused; and the spread-with-pause rule pacing a send over hours with pause, resume, and stop that never deliver twice."
+  },
+  {
+   "title": "Picture-in-Picture APIs for Resilient Media UX",
+   "url": "https://alexanderburgos.netlify.app/blog/pip-apis-resilient-media-ux",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-15",
+   "notes": "A floating-media guide, opened and verified live: the one-window-from-an-action rule limiting a document to one floating window opened from a user gesture; the check-availability-first rule testing whether the capability is enabled and permitted before offering it; the surface-by-need rule choosing a plain floating video or a floating document carrying custom controls, captions, or a playlist; the one-shared-state rule keeping playback, captions, and mute in a single source reflected on both surfaces; the planned-return rule homing the player back when the window closes through its own control; the focus-and-captions rule keeping keyboard order, rendered captions, and focus restoration to the toggle; and the detect-and-fall-back rule using an in-page floating surface where support is uneven."
   }
  ]
 }

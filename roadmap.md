@@ -10246,6 +10246,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the captions-not-subtitles rule, the screenplay-text-
    alternative rule, and the easy-to-locate rule, recorded as a new
    source record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 721. Extend the Saved reply row in `catalog/patterns.md` with the full
    pattern depth the row now lacks: save a reply only where the
@@ -10286,7 +10287,8 @@ Done when the row passes all quality gates. (Implemented this run.)
    the visible-slots rule, the lead-with-the-answer rule, the real-
    terms rule, the owner-and-review rule, the retire-and-delete rule,
    and the searchable-name rule, recorded as a new source record. Done
-   when the extended row passes all quality gates.
+   when the extended row passes all quality gates. (Implemented this
+   run.)
 
 722. Extend the Contactless payment confirmation row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -10329,7 +10331,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    multi-channel rule, the held-success-statement rule, the plain-
    words-failure rule, the design-for-glare rule, and the timeout-
    clears-session rule, recorded as a new source record. Done when the
-   extended row passes all quality gates.
+   extended row passes all quality gates. (Implemented this run.)
 
 723. Extend the Activity feed row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: give every item the same
@@ -10773,6 +10775,115 @@ Done when the row passes all quality gates. (Implemented this run.)
    control-promise-beside-the-choice rule, and the labelled-action
    rule, recorded as a new source record. Done when the extended row
    passes all quality gates.
+
+734. Extend the Shared expense splitting row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: keep money exact in
+   the smallest unit throughout, so shares always add up to the
+   expense total to the last cent and no rounding loss is hidden in a
+   displayed total. Allocate the odd cents by a stated, repeatable
+   rule — each share rounded down first, the missing cents given one
+   each to the largest remainders, ties settled the same way every
+   time — and show that rule where a member can check a share that
+   differs by a cent from a neighbour's. Name the payer separately
+   from the participants, since the payer need not share the expense,
+   and let each expense name only those who shared it. Validate before
+   anything changes: exact amounts that do not sum to the total,
+   percentages that do not make a whole, or a participant who is not a
+   member refuse the expense and leave every balance exactly as it
+   was, with the reason beside the field that failed. State what a
+   balance sign means in words — owed to this person, or owed by them
+   — and keep all balances summing to zero, so a non-zero total reads
+   as an error to fix rather than a figure to settle. Offer settle-up
+   as a short list of payments after which every balance is zero,
+   pairing the largest amount owed with the largest amount owing so
+   each payment clears at least one person and the list stays within
+   one fewer payment than the number of people with a balance; be
+   honest that a short list is not always the fewest possible, and let
+   a member record a payment outside the suggestion without the plan
+   fighting it. Keep the history that produced each balance reachable
+   from the balance itself, so a disputed figure can be traced to its
+   expenses and repayments — distinct from the split payment row,
+   which divides one order total at checkout, and from the shared cart
+   row, which collects items for one checkout. Sources so far are an
+   expense-sharing design guide, with the exact-smallest-unit rule,
+   the repeatable-odd-cent rule, the payer-separate-from-participants
+   rule, the validate-before-changing rule, the balances-sum-to-zero
+   rule, and the honest-short-settle-list rule, recorded as a new
+   source record. Done when the extended row passes all quality gates.
+
+735. Extend the Scheduled action row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: schedule from a review step
+   that restates what will run, for whom, and when, so the schedule is
+   confirmed against a summary rather than a half-edited form, and
+   state the allowed window in the same view — how soon and how far
+   ahead a time may be set — refusing a time outside it with the
+   reason instead of accepting and failing later. Name whose time zone
+   the chosen time is in — the person's own, a shared workspace zone,
+   or each recipient's — beside the field, store the moment
+   unambiguously, and show it back in the viewer's zone on the
+   scheduled item's own page, with a warning to re-check after
+   travelling or around clock changes, since a device set to an
+   unexpected zone is how a correct-looking time runs at the wrong
+   moment. Where each recipient gets the same local time, say when the
+   run starts, how long it may spread, and what happens where that
+   local time has already passed — at once, or the next day — as a
+   choice made before scheduling, not discovered afterwards. Keep the
+   item editable and cancellable until it runs, reopening the editor
+   with everything filled in; saving from review replaces the previous
+   schedule rather than adding a second one, and cancelling confirms
+   that it will not run and states whether the cancelled item can be
+   revived or must be duplicated into a fresh draft. Re-check the
+   conditions at run time — audience still present, allowance still
+   available, nothing paused — and where a check fails, mark the item
+   cancelled with the reason on its page and tell the people
+   responsible, rather than silently sending nothing. State how
+   promptly the run starts after the chosen time and whether a large
+   run is spread over hours, with pause, resume, and stop controls
+   that never deliver twice — distinct from the scheduled message send
+   row, which sends one composed message, and from the draft autosave
+   and recovery row, which saves unfinished work with no run time.
+   Sources so far are a scheduling guide, with the schedule-from-
+   review rule, the stated-window rule, the named-time-zone rule, the
+   each-recipient-local-time rule, the replace-not-duplicate rule, the
+   re-check-at-run-time rule, and the spread-with-pause rule, recorded
+   as a new source record. Done when the extended row passes all
+   quality gates.
+
+736. Extend the Picture-in-picture row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: allow exactly one
+   floating window at a time and open it only from a person's action —
+   a toggle, leaving the view, or swiping home — never unprompted,
+   checking first whether the capability is available and permitted
+   and hiding or disabling the toggle with a reason where it is not,
+   rather than offering a control that fails. Choose the surface by
+   need: a plain floating video where only playback matters, or a
+   floating document where custom controls, captions, a playlist, or a
+   call layout must travel with it, and keep the floating surface to
+   the video and the few controls that matter at that size, hiding the
+   rest of the interface instead of shrinking it into illegibility.
+   Treat the window as another rendering of the same player, not a
+   second player: one shared state for position, playing, captions,
+   and mute, so a change on either surface is reflected on both at
+   once and the two never disagree. Plan the return before the
+   opening: closing through the window's own close control, swiping it
+   away, or ending playback homes the player back to its place in the
+   main view with position and settings intact, never leaving it lost
+   in a closed window or playing with no visible way to stop it. Keep
+   keyboard and assistive-technology access whole across the move —
+   the window reachable in a logical order, captions rendered inside
+   it where the surface carries them, control names and pressed states
+   exposed, and focus returned to the toggle that opened it when it
+   closes. Detect support and fall back plainly to an in-page floating
+   player or the full player where the floating window is unavailable,
+   since support is uneven and a degraded surface beats a broken one —
+   distinct from the media controls primitive, which operates
+   playback, and from the split-window rules, which divide the screen
+   between tasks. Sources so far are a floating-media guide, with the
+   one-window-from-an-action rule, the check-availability-first rule,
+   the surface-by-need rule, the one-shared-state rule, the planned-
+   return rule, the focus-and-captions rule, and the detect-and-fall-
+   back rule, recorded as a new source record. Done when the extended
+   row passes all quality gates.
 
 ## Review notes
 
@@ -15381,6 +15492,42 @@ Done when the row passes all quality gates. (Implemented this run.)
   536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
   630, 631, 645, 646, 660, 661, 720, 721, 722, 723, 724, 725, 726,
   727, 728, 729, 730, 732, 733.
+
+- Completed this review (deep editorial 2026-12-15, second cycle of
+  the day): three row extensions in `catalog/patterns.md` — Described
+  media, Saved reply, and Contactless payment confirmation —
+  completing roadmap actions 720, 721, and 722. Each extension follows
+  the guide recorded with its action when it was written. Three new
+  improvement actions added (734 Shared expense splitting extension,
+  735 Scheduled action extension, and 736 Picture-in-picture
+  extension), the three thinnest pattern rows without an open action,
+  at 1302, 1305, and 1307 characters against a median of 1766;
+  whitespace-tolerant dedup confirmed no existing action for any of
+  the three. 3 new source records (1961 total); the three guides
+  behind the new actions — an expense-sharing design guide, a
+  scheduling guide, and a floating-media guide — were opened and
+  verified live this cycle. Coverage matrix unchanged by this review
+  (569 pattern rows, Full 580, Gap 65; row extensions add depth, not
+  rows). Research: no new substantive finding from the platform scan —
+  December items (anchor positioning and cross-document view
+  transitions newly available across browsers on 8 December,
+  background-clip border-area, blocking render, multiple import maps,
+  focusgroup, customisable select) are already recorded or held. Held
+  items: the browser release in early stable since 9 December, full
+  stable 5 January 2027; the next browser release scheduled 12 January
+  2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 723, 724, 725, 726, 727, 728, 729,
+  730, 732, 733, 734, 735, 736.
 
 ## Pre-publish checklist
 
