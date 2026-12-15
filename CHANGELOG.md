@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extension: E-reader and reading app — completing roadmap action
+  731, added and implemented in this run. Two further improvement
+  actions added — 732 Subscription billing-date change extension and
+  733 Subscribe-and-save purchase option extension; the three are the
+  thinnest pattern rows without an open action. 3 new source records
+  (1958 total); the three guides behind the new actions were opened
+  and verified live. Research: no new substantive finding from the
+  platform scan; held items (browser release in early stable since 9
+  December, full stable 5 January 2027; next browser release scheduled
+  12 January 2027).
+
 - Row extensions: Swipe-to-reveal actions, Offline-first sync, and
   Travel document checklist — completing roadmap actions 717, 718, and
   719. Three new improvement actions added — 728 Transit card top-up

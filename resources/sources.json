@@ -15641,6 +15641,30 @@
    "type": "guide",
    "accessed": "2026-12-15",
    "notes": "A label-free returns guide, opened and verified live: the name-the-artefact rule distinguishing label-free, paperless, boxless, and returnless handovers and what the person brings for each; the code-tied-to-one-return rule issuing a code bound to that return by message or account; the expiry-with-reminder rule noting codes usually expire and an approved return with no drop-off needs chasing and reissue where policy allows; the only-supporting-points rule routing to counters, kiosks, or lockers that support the chosen artefact in that country; the first-scan-confirmation rule starting tracking and proof at the handover scan; and the refund-clock-stated rule naming whether the refund starts at first scan, warehouse receipt, or inspection."
+  },
+  {
+   "title": "Reading settings that preserve your place",
+   "url": "https://screensdesign.com/articles/mobile-reading-appearance-settings-ux/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-15",
+   "notes": "A reading settings guide, opened and verified live: the controls-beside-the-passage rule judging every adjustment against the actual text with enough of it visible around the sheet; the one-label-per-variable rule keeping type size, line spacing, and margins as distinct controls rather than one bundled comfort slider; the stated-scope rule separating following the system, a reading-only override, and a book-specific exception, with read-aloud settings kept independent; the stable-anchor rule anchoring the place to a paragraph and offset rather than a pixel position or page number across reflow; the reset-scope rule restoring preferences without erasing bookmarks, notes, or progress; and the missing-typeface rule keeping a safe default instead of silently substituted text."
+  },
+  {
+   "title": "Changing a Billing Date",
+   "url": "https://help.apotheo.com/en/article/changing-a-billing-date-ntvwha/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-15",
+   "notes": "A billing-date change guide, opened and verified live: the stated-window rule limiting the new date to a range counted from the current period end, with unavailable dates greyed out; the preview-before-saving rule showing the calculated prorated amount and number of days before the change is saved; the extend-versus-shorten rule charging for extra days when extending and crediting unused days when shortening, with shortening limited to some states; the reset-on-new-date rule switching proration off again whenever a different date is picked; the side-effects-named rule moving a scheduled cancellation or fixed end date by the same number of days; and the unpaid-invoice rule voiding an unpaid invoice from a failed renewal so the charge is not taken twice."
+  },
+  {
+   "title": "Subscription Product Page Design: Presenting Recurring Plans",
+   "url": "https://www.zspace.in/blogs/subscription-product-page-design",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-15",
+   "notes": "A subscription product page guide, opened and verified live: the equal-choice rule presenting one-time and recurring options with equal weight and a price on each, with no hidden pre-selection; the honest-saving rule stating the saving against the real one-time price and the amount actually paid per delivery including delivery charges; the first-versus-repeat-price rule showing an introductory price and the repeat price with when it applies; the explained-frequency rule basing a few frequency options on how long the product lasts and explaining the suggested one; the control-promise-beside-the-choice rule stating skip, pause, and cancel beside the choice with a terms link; and the labelled-action rule naming the button for the recurring choice with the interval, price per delivery, and first charge date restated beside it."
   }
  ]
 }

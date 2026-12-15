@@ -10656,6 +10656,124 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, and the refund-clock-stated rule, recorded as a new source
    record. Done when the extended row passes all quality gates.
 
+731. Extend the E-reader and reading app row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: put the reading
+   controls close to the text and judge every adjustment against the
+   actual passage, leaving enough of it visible around the sheet, so
+   the reader is adjusting and seeing rather than alternating between
+   editing and guessing. Keep one label per variable — type size
+   changes glyph size, line spacing changes the distance between
+   lines, margins change the width of the reading column — and never
+   bundle them into one vague comfort slider whose result cannot be
+   understood or reversed; where a theme bundles settings, let the
+   reader inspect or reset the bundle. State the scope of every
+   choice: whether it follows the system, overrides it for reading
+   only, or applies to this book alone, since a fixed dark page and a
+   system-following theme can look identical now and behave
+   differently later, and keep read-aloud settings independent so a
+   spacing change never resets playback speed or position. Treat
+   reflow as a position-preservation problem: anchor the place to
+   stable content, such as a paragraph and an offset within it, rather
+   than a pixel position or page number that a type change makes
+   meaningless, restore that passage after the layout settles, and
+   test the change near a chapter end and across a switch between
+   scrolling and pages, where a small error can skip the remaining
+   text. Name the scope of reset so it restores preferences without
+   erasing bookmarks, notes, highlights, or progress, keep a safe
+   default when a chosen typeface cannot load instead of blank or
+   silently substituted text still labelled as the choice, and make a
+   cancelled settings sheet follow one stated rule — keep the
+   adjustments or restore the previous state — with the close button
+   and gesture dismissal agreeing. Announce a useful final value
+   rather than every redraw, keep the selected value distinguishable
+   without colour alone, and keep the settings themselves readable at
+   large system text sizes — distinct from the reading progress
+   indicator row, which shows progress rather than the reading
+   surface, and from the long-document navigation row, which outlines
+   sections rather than setting type. Sources so far are a reading
+   settings guide, with the controls-beside-the-passage rule, the one-
+   label-per-variable rule, the stated-scope rule, the stable-anchor
+   rule, the reset-scope rule, and the missing-typeface rule, recorded
+   as a new source record. Done when the extended row passes all
+   quality gates. (Implemented this run.)
+
+732. Extend the Subscription billing-date change row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: show the allowed window as a stated range with the dates
+   outside it unavailable and the reason given, rather than accepting
+   any date and failing later, and state the limit in the same view —
+   how far the date may move, and from which point the window is
+   counted. Preview the change before it is saved as a worked
+   statement: the old date, the new date, the number of days the
+   current period gains or loses, the prorated amount for those days,
+   and whether that amount is taken at once or added to or deducted
+   from the next invoice, with the next full charge and its date
+   stated separately so the adjustment is never mistaken for the
+   renewal itself. Treat extending and shortening as different cases
+   and say which applies: extending charges for the extra days,
+   shortening credits the unused days, and where shortening is only
+   possible in some states, such as during a trial, say so before the
+   person starts. Reset the proration choice whenever a different date
+   is picked, so a preview computed for one date can never be
+   confirmed against another, and recompute the amount and day count
+   in view each time. Name the side effects before confirming: a
+   scheduled cancellation or fixed end date moves by the same number
+   of days, an unpaid invoice from a failed renewal is voided or
+   settled rather than charged twice, and any trial end, discount end,
+   or price change tied to the cycle is restated with its new date.
+   Handle month lengths plainly: a date on the 29th, 30th, or 31st
+   states what happens in shorter months and whether the anchor day
+   returns afterwards, rather than drifting earlier each cycle.
+   Confirm in writing with the new date, the adjustment, and when it
+   is taken, and keep the change reversible until it takes effect
+   where the service allows — distinct from the subscription plan
+   change row, which changes what is paid for, and from the
+   subscription pause row, which suspends billing for a set period.
+   Sources so far are a billing-date change guide, with the stated-
+   window rule, the preview-before-saving rule, the extend-versus-
+   shorten rule, the reset-on-new-date rule, the side-effects-named
+   rule, and the unpaid-invoice rule, recorded as a new source record.
+   Done when the extended row passes all quality gates.
+
+733. Extend the Subscribe-and-save purchase option row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: present the one-time and recurring choices with equal weight
+   and a price on each, never as a small checkbox under a one-time
+   price, and make any default visible rather than pre-selecting the
+   recurring choice where it can be missed. State the saving against
+   the real one-time price, in an amount or a percentage, never
+   against an inflated comparison price, and show the amount actually
+   paid per delivery including delivery charges, so a cheaper product
+   price is not undone by a per-delivery fee stated only at checkout.
+   Where the first order is discounted, show the first price and the
+   repeat price together with the order from which the repeat price
+   applies, and restate both at checkout and in the confirmation.
+   Offer a few frequencies based on how long the product lasts,
+   explain the suggested one in plain terms tied to use, and update
+   the per-delivery price in view when quantity or variant changes,
+   announcing the new price once to assistive technology. Put the
+   control promise beside the choice — skip, pause, or cancel from the
+   account, when the charge is taken, and whether a reminder arrives
+   before each repeat order — with a link to the full terms, and never
+   promise flexibility the account area does not deliver. Label the
+   action for the choice made, so the button says it subscribes and at
+   what interval, and restate the summary beside it: interval, price
+   per delivery, and first charge date, kept visible in the sticky
+   purchase area on a phone where the choice competes for space. Carry
+   the same statement through every surface — product page, cart line,
+   checkout consent before payment, confirmation with the next charge
+   date and a route to manage it — so no later step contradicts the
+   first, and use a real radio group whose labels include price and
+   recurring nature so the full choice is heard, not only seen —
+   distinct from the subscription plan change row, which changes a
+   service tier, and from the reorder past order row, which repeats a
+   past order on demand. Sources so far are a subscription product
+   page guide, with the equal-choice rule, the honest-saving rule, the
+   first-versus-repeat-price rule, the explained-frequency rule, the
+   control-promise-beside-the-choice rule, and the labelled-action
+   rule, recorded as a new source record. Done when the extended row
+   passes all quality gates.
+
 ## Review notes
 
 - Completed this review (deep editorial 2026-11-18): three new
@@ -15224,6 +15342,45 @@ Done when the row passes all quality gates. (Implemented this run.)
   536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
   630, 631, 645, 646, 660, 661, 720, 721, 722, 723, 724, 725, 726,
   727, 728, 729, 730.
+
+- Completed this review (daily planning 2026-12-15): since the last
+  daily run the deep cycles completed row extensions for roadmap
+  actions 707, 708, 709, 710, 711, 712, 713, 714, 715, 717, 718, and
+  719 and added actions 719, 720, 721, 722, 723, 724, 725, 726, 727,
+  728, 729, and 730; their outcomes are recorded in the changelog
+  entries below this one. Three new improvement actions then added
+  (731 E-reader and reading app extension, 732 Subscription billing-
+  date change extension, 733 Subscribe-and-save purchase option
+  extension), the three thinnest pattern rows without an open action,
+  at 1290, 1296, and 1297 characters against a median of 1760;
+  whitespace-tolerant dedup confirmed no existing action for any of
+  the three. Action 731 implemented in the same run — the E-reader and
+  reading app row extension is one file section — with the full depth
+  from the reading settings guide. 3 new source records (1958 total);
+  the three guides behind the new actions — a reading settings guide,
+  a billing-date change guide, and a subscription product page guide —
+  were opened and verified live this cycle. Coverage matrix unchanged
+  by this review (569 pattern rows, Full 580, Gap 65; row extensions
+  add depth, not rows). Research: no new substantive finding from the
+  platform scan — December items (anchor positioning and cross-
+  document view transitions newly available across browsers on 8
+  December, background-clip border-area, blocking render, multiple
+  import maps, focusgroup, customisable select) are already recorded
+  or held. Held items: the browser release in early stable since 9
+  December, full stable 5 January 2027; the next browser release
+  scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 720, 721, 722, 723, 724, 725, 726,
+  727, 728, 729, 730, 732, 733.
 
 ## Pre-publish checklist
 
