@@ -10374,7 +10374,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    triage-filters rule, the retention-not-evidence rule, the noisy-
    source-control rule, and the polite-announcement rule, recorded as
    a new source record. Done when the extended row passes all quality
-   gates.
+   gates. (Implemented this run.)
 
 724. Extend the Return and exchange request row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -10418,7 +10418,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    flow rule, the outcomes-side-by-side rule, the no-printer-needed
    rule, the every-stage-reported rule, and the faulty-items-kinder-
    path rule, recorded as a new source record. Done when the extended
-   row passes all quality gates.
+   row passes all quality gates. (Implemented this run.)
 
 725. Extend the Shared resource booking row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: begin with the
@@ -10456,13 +10456,13 @@ Done when the row passes all quality gates. (Implemented this run.)
    no longer needed, state the deadline, and release freed time at
    once — distinct from the appointment management row, which manages
    a person's own booked time, and from the calendar and scheduling
-   row, which shows objects in time. Sources so far are a
-   shared-resource reservation guide, with the resource-before-slot
-   rule, the full-occupation-period rule, the capacity-is-a-limit
-   rule, the practical-setup rule, the operational-accessibility rule,
-   the chain-of-custody rule, the linked-booking rule, and the
-   pending-not-confirmed rule, recorded as a new source record. Done
-   when the extended row passes all quality gates.
+   row, which shows objects in time. Sources so far are a shared-
+   resource reservation guide, with the resource-before-slot rule, the
+   full-occupation-period rule, the capacity-is-a-limit rule, the
+   practical-setup rule, the operational-accessibility rule, the
+   chain-of-custody rule, the linked-booking rule, and the pending-
+   not-confirmed rule, recorded as a new source record. Done when the
+   extended row passes all quality gates. (Implemented this run.)
 
 726. Extend the Trigger-character suggestion menu row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -10884,6 +10884,115 @@ Done when the row passes all quality gates. (Implemented this run.)
    return rule, the focus-and-captions rule, and the detect-and-fall-
    back rule, recorded as a new source record. Done when the extended
    row passes all quality gates.
+
+737. Extend the Delivery reschedule row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: keep the move on the
+   surface where the order already lives, naming the order and its
+   current day at the top, so the person changes one commitment rather
+   than starting a new booking and wondering which order it belongs
+   to. Show the whole choice at once — the days on offer with the
+   current day marked, free days, any day carrying a fee with the fee
+   on the day itself, and days with no service shown disabled with the
+   reason rather than silently skipped, since a week with a missing
+   day reads as an error. Put the arrival windows below the days as a
+   single-choice list, and let the fee note follow the chosen day,
+   swapping between the free line and the fee line as the selection
+   moves, so the price consequence is read beside the choice that
+   causes it. Make the confirm control name the chosen day and window
+   back before anything commits, and state the honest limit in the
+   same view — how many moves an order allows and what happens after
+   the last one, such as holding for pickup — before the person spends
+   a move they cannot undo. Keep the fees, cut-offs, and no-service
+   days tied to the real carrier rules, since a confirm control that
+   promises a slot the operation cannot serve is worse than no
+   control. Offer the neighbouring shapes as named alternatives where
+   they exist — switching to a collection point, a two-person window
+   booked as one, or holding with no day chosen — rather than forcing
+   a new day where a pause is what the person needs — distinct from
+   the delivery slot picker row, which chooses the first window at
+   checkout, and from the order tracking row, which reports where the
+   order is. Sources so far are a delivery-reschedule card guide, with
+   the move-on-the-order-surface rule, the whole-week-with-reasons
+   rule, the fee-follows-the-day rule, the confirm-names-the-slot
+   rule, the honest-move-limit rule, and the named-alternatives rule,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates.
+
+738. Extend the Recipe serving scaling row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: keep the original
+   yield and the selected yield visible together, with the multiplier
+   stated beside them, since a serving count, a multiplier, and a unit
+   preference answer three different questions and nobody should have
+   to reverse the arithmetic to check a quantity. Keep the yield unit
+   honest — where the source makes pieces, jars, or a batch rather
+   than servings, keep that unit instead of relabelling it — and say
+   whether changing the count alters the stored recipe or only the
+   current cooking view, with a visible reset to the original so
+   experimenting for one evening never overwrites the baseline. Keep
+   the count control beside the ingredient list it changes, the
+   current count readable between its buttons, the supported range
+   stated, and a disabled end explained rather than dead; preserve
+   scroll position as quantities change so the item being checked
+   stays in view. Keep scaling and unit conversion independent:
+   switching measurement systems never resets the yield, and raising
+   servings never changes the unit preference, with the original
+   ingredient text retained so a doubtful conversion can be inspected.
+   State what a fraction or size label means — half a serving or half
+   the recipe, more portions or a larger portion — and keep selection
+   and commitment consistent, so cancelling a picker restores the
+   accepted yield and its quantities together. Say what the
+   calculation cannot promise: qualitative amounts stay qualitative,
+   cooking times are not multiplied with the ingredients, and digits
+   that are temperatures, package sizes, or step numbers are never
+   scaled. Recalculate from the baseline each time rather than
+   multiplying already rounded display values, and state whether a
+   shopping list receives a snapshot or stays linked, never silently
+   rewriting a shared list someone is already shopping from — distinct
+   from the meal kit delivery subscription row, which schedules
+   prepared ingredients, and from the unit conversion rules elsewhere
+   in the catalogue. Sources so far are a recipe-scaling design guide,
+   with the original-and-selected-yield rule, the honest-yield-unit
+   rule, the reset-to-baseline rule, the control-beside-consequences
+   rule, the scaling-is-not-conversion rule, the fractions-explained
+   rule, and the recalculate-from-baseline rule, recorded as a new
+   source record. Done when the extended row passes all quality gates.
+
+739. Extend the Search results row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: treat the page as an answer
+   that must explain itself — which query was submitted, what matched,
+   what was changed, and what can be done next — since a grid alone
+   cannot say whether items matched exactly, arrived after a spelling
+   correction, survived relaxed matching, or came from a fallback. Put
+   that response state in the header and preserve the original query
+   through every refinement, recovery, and destination, keeping the
+   query editable in place. Keep the states distinct and honest: a
+   failed request is never labelled zero results, relaxed or corrected
+   results are never presented as exact matches, and each state offers
+   the next action it actually calls for — compare, verify the
+   interpretation, revise a constraint, or retry. Label the count for
+   what it is — exact total, estimate, loaded count, or page count —
+   rather than lending false precision. Give every result the evidence
+   needed to judge it without opening it: a title that keeps its
+   differentiating words, the matched attribute or identifier where
+   the title does not explain the match, price and availability for
+   the exact variant shown, and that variant preserved through the
+   destination so the click does not become a second search. Keep
+   filters refining the query rather than replacing it, with applied
+   values visible outside the closed control, one stated count
+   definition, and impossible values disabled, removed, or explained
+   deliberately. Give every sort label a definition — what relevance
+   ranks by, which price, which date, which popularity measure — with
+   missing values and ties handled by a stated rule, and preserve
+   query and filters when the sort changes. Choose continuation for
+   the comparison being done, keeping position restorable on return —
+   distinct from the search row, which takes the query, and from the
+   filtering and sorting row, which narrows a known set. Sources so
+   far are a search-results design guide, with the answer-explains-
+   itself rule, the distinct-response-states rule, the labelled-count
+   rule, the evidence-on-every-result rule, the variant-preserved
+   rule, the filters-refine rule, and the defined-sort rule, recorded
+   as a new source record. Done when the extended row passes all
+   quality gates.
 
 ## Review notes
 
@@ -15528,6 +15637,42 @@ Done when the row passes all quality gates. (Implemented this run.)
   536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
   630, 631, 645, 646, 660, 661, 723, 724, 725, 726, 727, 728, 729,
   730, 732, 733, 734, 735, 736.
+
+- Completed this review (deep editorial 2026-12-15, third cycle of the
+  day): three row extensions in `catalog/patterns.md` — Activity feed,
+  Return and exchange request, and Shared resource booking —
+  completing roadmap actions 723, 724, and 725. Each extension follows
+  the guide recorded with its action when it was written. Three new
+  improvement actions added (737 Delivery reschedule extension, 738
+  Recipe serving scaling extension, and 739 Search results extension),
+  the three thinnest pattern rows without an open action, at 1307,
+  1307, and 1308 characters against a median of 1773; whitespace-
+  tolerant dedup confirmed no existing action for any of the three. 3
+  new source records (1967 total); the three guides behind the new
+  actions — a delivery-reschedule card guide, a recipe-scaling design
+  guide, and a search-results design guide — were opened and verified
+  live this cycle. Coverage matrix unchanged by this review (569
+  pattern rows, Full 580, Gap 65; row extensions add depth, not rows).
+  Research: no new substantive finding from the platform scan —
+  December items (anchor positioning and cross-document view
+  transitions newly available across browsers on 8 December,
+  background-clip border-area, blocking render, multiple import maps,
+  focusgroup, customisable select) are already recorded or held. Held
+  items: the browser release in early stable since 9 December, full
+  stable 5 January 2027; the next browser release scheduled 12 January
+  2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 726, 727, 728, 729, 730, 732, 733,
+  734, 735, 736, 737, 738, 739.
 
 ## Pre-publish checklist
 

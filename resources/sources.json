@@ -15697,6 +15697,46 @@
    "type": "release-notes",
    "accessed": "2026-12-15",
    "notes": "Safari 27.3 release notes, opened and verified live: support added for the closedby attribute on dialog elements, completing the cross-engine set after Chrome 134 and Firefox 141, so dismissal by outside click, Escape key, or explicit controls can be declared in markup; the release also adds popover hint support and the interactive-widget viewport value."
+  },
+  {
+   "title": "Making collapsed content accessible with hidden=until-found",
+   "url": "https://developer.chrome.com/docs/css-ui/hidden-until-found",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-15",
+   "notes": "A collapsed-content guide, opened and verified live: content hidden in collapsed sections cannot be reached by in-page search or by links to text fragments inside the region; marking the container hidden=until-found keeps its text searchable and reveals the section on a match; a beforematch listener fires just before reveal so related state such as an accordion header can be kept in sync; the content must stay revealable without in-page search, and where support is absent the fallback is to expand the hidden content; the closed container still has a box, so borders and sizing belong on a nested element."
+  },
+  {
+   "title": "Reliability Design System release notes",
+   "url": "https://www-ecru-eight.vercel.app/docs/release-notes",
+   "category": "patterns",
+   "type": "release-notes",
+   "accessed": "2026-12-15",
+   "notes": "Component release notes for version 1.6.1 (14 December 2026), opened and verified live: the accordion gains a heading property in place of a tooltip-prone title, and in-page search now finds and opens closed sections; the same release makes form error states show an icon as well as colour and gives required fields consistent marking and semantics."
+  },
+  {
+   "title": "Ecommerce Order Tracking: Reschedule Delivery Card",
+   "url": "https://www.shadcn-ui-blocks.com/blocks/ecommerce-pro/order-tracking/reschedule-delivery-card",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-15",
+   "notes": "A delivery-reschedule card guide, opened and verified live: the move-on-the-order-surface rule keeping the change in one card on the tracking page with the order and its current day named; the whole-week-with-reasons rule showing free days, a paid day with its fee on the day, and a no-service day disabled with its reason rather than hidden; the fee-follows-the-day rule swapping the footer note between the free line and the fee line as the selection moves; the confirm-names-the-slot rule naming the chosen day and window back on the confirm control; the honest-move-limit rule stating how many moves an order allows before it is held for pickup; and the named-alternatives rule offering collection-point switch, two-person window, and hold with no day chosen."
+  },
+  {
+   "title": "Recipe scaling: keep portions and quantities clear",
+   "url": "https://screensdesign.com/articles/recipe-app-serving-size-scaling-ux/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-15",
+   "notes": "A recipe-scaling design guide, opened and verified live: the original-and-selected-yield rule showing what the recipe makes, what is selected, and the multiplier beside them; the honest-yield-unit rule keeping pieces, jars, or a batch rather than relabelling them as servings; the reset-to-baseline rule stating whether a change alters the stored recipe or only the cooking view, with a visible original choice; the control-beside-consequences rule keeping the count control above the quantities with a stated range and preserved scroll position; the scaling-is-not-conversion rule keeping yield and measurement system independent with original ingredient text retained; the fractions-explained rule stating whether a fraction means half a serving or half the recipe; and the recalculate-from-baseline rule avoiding accumulated rounding and stating whether a shopping list is a snapshot or stays linked."
+  },
+  {
+   "title": "Ecommerce Search Results Page Design: States, Cards, Filters, and Measurement",
+   "url": "https://particlesearch.com/blog/ecommerce-search-results-page-design-guide",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-15",
+   "notes": "A search-results design guide, opened and verified live: the answer-explains-itself rule stating which query was submitted, what matched, what changed, and what can be done next, with the response state in the header and the original query preserved; the distinct-response-states rule never labelling a failed request as zero results and never presenting relaxed or corrected results as exact matches; the labelled-count rule naming an exact total, estimate, loaded count, or page count; the evidence-on-every-result rule showing matched attributes, price, and availability for the exact variant; the variant-preserved rule carrying that variant through the destination; the filters-refine rule keeping applied values visible with one count definition; and the defined-sort rule giving every sort label a data definition with missing-value and tie handling."
   }
  ]
 }

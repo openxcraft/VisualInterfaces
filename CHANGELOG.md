@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Activity feed, Return and exchange request, and
+  Shared resource booking — completing roadmap actions 723, 724, and
+  725. Three new improvement actions added — 737 Delivery reschedule
+  extension, 738 Recipe serving scaling extension, and 739 Search
+  results extension — the three thinnest pattern rows without an open
+  action. 3 new source records (1967 total); the three guides behind
+  the new actions were opened and verified live. Research: no new
+  substantive finding from the platform scan; held items (browser
+  release in early stable since 9 December, full stable 5 January
+  2027; next browser release scheduled 12 January 2027).
+
+- Patterns catalogue: accordion disclosure now covers keeping
+  collapsed panel text findable — native disclosure or
+  `hidden="until-found"` so in-page search and fragment links
+  reveal the section, expanded-state synchronisation on reveal,
+  and an expand fallback where support is absent. 2 new source
+  records (1964 total), opened and verified live.
+
 - Standards outlook: dialog dismissal with `closedby` now complete
   across the major engines (Safari 27.3, 14 December 2026, after
   Chrome 134 and Firefox 141), with guidance on choosing `any`,
