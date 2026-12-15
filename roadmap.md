@@ -10130,7 +10130,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    the damped-overshoot rule, the marked-commit-point rule, the one-
    row-open rule, the keyboard-mirror rule, and the two-beat removal
    rule, recorded as a new source record. Done when the extended row
-   passes all quality gates.
+   passes all quality gates. (Implemented this run.)
 
 718. Extend the Offline-first sync row in `catalog/patterns.md` with
    the full pattern depth the row now lacks: decide offline behaviour
@@ -10164,7 +10164,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    the per-record order rule, the pause-on-sign-in-expiry rule, the
    conflict-rule-per-data rule, the tombstone rule, and the cursor
    rule, recorded as a new source record. Done when the extended row
-   passes all quality gates.
+   passes all quality gates. (Implemented this run.)
 
 719. Extend the Travel document checklist row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: start the checklist
@@ -10205,7 +10205,8 @@ Done when the row passes all quality gates. (Implemented this run.)
    state rule, the whole-party-one-view rule, the start-renewal-date
    rule, the every-country-official-source rule, the child-consent
    rule, and the layered-copies rule, recorded as a new source record.
-   Done when the extended row passes all quality gates.
+   Done when the extended row passes all quality gates. (Implemented
+   this run.)
 
 720. Extend the Described media row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: decide what the description
@@ -10544,6 +10545,116 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the obvious-stop rule, the honest-limits rule, and the
    no-movement-archive rule, recorded as a new source record. Done
    when the extended row passes all quality gates.
+
+728. Extend the Transit card top-up row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: treat the balance as the
+   headline and the top-up as the remedy — show the current balance,
+   the fare for the next journey, and any minimum balance needed to
+   enter, together, so the person can tell whether a top-up is needed
+   at all before any amount is chosen. Name the card being topped up
+   with enough detail to tell two cards apart, and confirm that
+   identity again before payment, since value sent to the wrong card
+   in a household is the commonest costly error. State when the value
+   actually becomes usable — at once, after a stated wait, or only
+   when the card next touches a reader — in the same view as the
+   amount, and keep a pending top-up visible as pending until it
+   lands, never showing a balance that includes value the gate will
+   not yet accept. Offer auto top-up as a threshold and an amount
+   chosen together, with the payment method, the trigger moment, any
+   minimum interval between automatic top-ups, and the way to pause or
+   stop it all stated before it is switched on; notify when the
+   threshold is reached and, where the service allows, give a short
+   window to cancel before the charge is taken. Handle the failures
+   plainly: a declined payment method pauses auto top-up with a stated
+   route to fix it rather than retrying silently, a balance that would
+   pass the card limit refuses the excess before payment, and a
+   negative balance states what must be cleared before travel resumes.
+   Keep a history that separates top-ups, fares, and refunds with
+   dates and resulting balances, so a disputed charge can be traced
+   without contacting support, and let a lost registered card freeze
+   its balance for transfer where the service supports it — distinct
+   from the fare-capped transit payment row, which charges each ride
+   as it happens, and from the gift card and stored-credit redemption
+   row, which covers merchant credit rather than fare value. Sources
+   so far are a transit auto-reload guide, with the threshold-and-
+   amount-together rule, the all-fare-products rule covering stored
+   value, rides, and period passes, the notify-with-cancel-window
+   rule, the enable-and-disable-any-time rule, and the linked-card-
+   and-payment-method rule, recorded as a new source record. Done when
+   the extended row passes all quality gates.
+
+729. Extend the Password strength meter row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: separate the two
+   kinds of feedback the meter usually conflates — requirements, which
+   are pass-or-fail rules the password must meet to be accepted, and
+   strength, which is an estimate of guessability offered as advice —
+   and never style advice like an error or block submission on
+   strength that was never stated as a requirement. Show the
+   requirements before the person starts typing, beside the field and
+   described to assistive technology when the field is reached, not
+   revealed only after a failed submission. Write each requirement's
+   state in text — met, not met, not checked — with colour and icons
+   only reinforcing the words, and mark a check that runs later, such
+   as a commonly-used-password lookup, as not checked while typing
+   rather than implying it passed. Update the list silently as the
+   person types and announce only threshold crossings — a requirement
+   flipping to met, strength reaching a stated band — never a running
+   commentary per keystroke, which makes the field unusable with a
+   screen reader. Present strength as a short text label beside any
+   bar, keep the number of bands small enough not to imply precision
+   the estimate does not have, and make the one feedback line name the
+   biggest improvement in plain words — make it longer, avoid a
+   predictable pattern — rather than a percentage. Favour length and a
+   check against commonly used or compromised values over fixed
+   composition rules, allow all printable characters including spaces,
+   and never block paste or saved-credential filling, which pushes
+   people toward shorter passwords they can type. Provide a show-or-
+   hide toggle as a real button with its pressed state exposed,
+   returning focus to the field, which also removes the need for a
+   separate confirmation field in most cases. Count characters the way
+   the person sees them and make the server count the same way, and
+   never send the password itself anywhere for checking — distinct
+   from the account recovery row, which restores access after it is
+   lost, and from the verification-code entry row, which checks a code
+   already sent. Sources so far are an accessible password strength
+   meter guide, with the requirements-versus-strength rule, the
+   requirements-before-typing rule, the state-in-text rule, the
+   announce-thresholds-only rule, the strength-as-advice rule, the
+   show-toggle rule, and the never-block-paste rule, recorded as a new
+   source record. Done when the extended row passes all quality gates.
+
+730. Extend the Return label and drop-off row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: name the exact
+   artefact the person will use — a printable label, a code staff scan
+   to print the label at the counter, a locker code, or no label at
+   all — in the words of what they must do, since label-free,
+   paperless, and boxless describe different handovers and mixing the
+   terms sends people to the counter with the wrong thing. Tie each
+   code to one return, make it single-use, state its expiry as a date,
+   and remind before it lapses with a plain route to a fresh code,
+   because an approved return that is never dropped off stalls
+   silently. Show only drop-off points that actually support the
+   chosen artefact, with address, hours, and the packaging rule for
+   that point — packed and sealed, or loose items accepted — and say
+   what to bring and what to show, including a fallback reference
+   staff can type if the scan fails. Make the code itself easy to
+   scan: large, high contrast, reachable without signing in again, and
+   accompanied by the same reference in readable text for a damaged
+   screen or a flat battery. Treat the first scan as the moment that
+   matters: confirm the handover at once with proof kept in the order
+   record, start tracking from that scan, and state whether the refund
+   clock starts there, at arrival, or after inspection, naming which
+   stage applies to this return. Where the item crosses a border, keep
+   the customs paperwork digital and stated rather than assuming a
+   code removes it, and where no drop-off is needed at all, say so in
+   place instead of showing an empty label control — distinct from the
+   return and exchange request row, which starts the return, and from
+   the order tracking row, which follows a delivery forward. Sources
+   so far are a label-free returns guide, with the name-the-artefact
+   rule, the code-tied-to-one-return rule, the expiry-with-reminder
+   rule, the only-supporting-points rule, the first-scan-confirmation
+   rule, and the refund-clock-stated rule, recorded as a new source
+   record. Done when the extended row passes all quality gates.
 
 ## Review notes
 
@@ -15080,6 +15191,39 @@ Done when the row passes all quality gates. (Implemented this run.)
   527, 528, 529, 530, 531, 532, 536, 537, 538, 583, 585, 586, 600,
   601, 605, 606, 607, 615, 616, 630, 631, 645, 646, 660, 661, 717,
   718, 719, 720, 721, 722, 723, 724, 725, 726, 727.
+
+- Completed this review (deep editorial 2026-12-15, first cycle of the
+  day): three row extensions in `catalog/patterns.md` — Swipe-to-
+  reveal actions, Offline-first sync, and Travel document checklist —
+  completing roadmap actions 717, 718, and 719. Each extension follows
+  the guide recorded with its action when it was written. Three new
+  improvement actions added (728 Transit card top-up extension, 729
+  Password strength meter extension, and 730 Return label and drop-off
+  extension), the three thinnest pattern rows without an open action,
+  at 1282, 1284, and 1290 characters against a median of 1751;
+  whitespace-tolerant dedup confirmed no existing action for any of
+  the three. 3 new source records (1955 total); the three guides
+  behind the new actions — a transit auto-reload guide, an accessible
+  password strength meter guide, and a label-free returns guide — were
+  opened and verified live this cycle. Coverage matrix unchanged by
+  this review (569 pattern rows, Full 580, Gap 65; row extensions add
+  depth, not rows). Research: no new substantive finding from the
+  design-system scan — the December releases surfaced were single-
+  vendor or niche kits below the bar or already recorded. Held items:
+  the browser release in early stable since 9 December, full stable 5
+  January 2027; the next browser release scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 720, 721, 722, 723, 724, 725, 726,
+  727, 728, 729, 730.
 
 ## Pre-publish checklist
 

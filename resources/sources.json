@@ -1,6 +1,6 @@
 {
  "version": "0.1.0",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "sources": [
   {
    "title": "Design trends overview for 2026",
@@ -15617,6 +15617,30 @@
    "type": "guide",
    "accessed": "2026-12-14",
    "notes": "A location sharing privacy guide, opened and verified live: the separate-live-action rule distinguishing live movement from a one-time pin; the smallest-location rule defaulting to the least precise option that solves the task; the ask-late rule requesting permission only when a location feature is chosen; the visible-duration rule showing expiry before and during sharing; the unmissable-recipient-scope rule stating exactly who receives the position; the obvious-stop rule keeping revocation prominent; the honest-limits rule stating what screenshots, previews, and backups sit outside transport protection; and the no-movement-archive rule keeping stored history minimal."
+  },
+  {
+   "title": "Set Up Auto Reloads for a Transit Smart Card",
+   "url": "https://www.sarnia.ca/set-up-auto-reloads/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-15",
+   "notes": "A transit auto-reload guide, opened and verified live: the threshold-and-amount-together rule reloading a pre-selected fare product when the balance or pass expiry crosses a threshold the person defines, with examples for stored value, ride counts, and period passes; the all-fare-products rule covering stored value, rides, and period passes, with separate settings where both kinds are enabled; the notify-with-cancel-window rule sending a notification when the threshold is reached and allowing a stated window to cancel before the purchase is processed; the enable-and-disable-any-time rule; and the linked-card-and-payment-method rule requiring the card and a payment method linked to the account before setup."
+  },
+  {
+   "title": "Accessible Password Strength Meters",
+   "url": "https://www.client-side-form.com/accessibility-and-error-ux/aria-live-regions-for-form-errors/accessible-password-strength-meters/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-15",
+   "notes": "An accessible password strength meter guide, opened and verified live: the requirements-versus-strength rule separating pass-or-fail requirements from a guessability estimate offered as advice; the requirements-before-typing rule showing the rules beside the field and describing them to assistive technology on arrival; the state-in-text rule writing met, not met, and not checked in words with colour only reinforcing; the announce-thresholds-only rule updating silently while typing and announcing only status crossings, never per keystroke; the strength-as-advice rule presenting a short text label beside any bar and never blocking on unstated strength; the show-toggle rule using a real button with pressed state that returns focus; and the never-block-paste rule allowing paste, saved credentials, length-first guidance, and a commonly-used-password check."
+  },
+  {
+   "title": "Label-Free Returns: How Code Drop-Off Returns Work",
+   "url": "https://pango.ai/resources/label-free-returns",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-15",
+   "notes": "A label-free returns guide, opened and verified live: the name-the-artefact rule distinguishing label-free, paperless, boxless, and returnless handovers and what the person brings for each; the code-tied-to-one-return rule issuing a code bound to that return by message or account; the expiry-with-reminder rule noting codes usually expire and an approved return with no drop-off needs chasing and reissue where policy allows; the only-supporting-points rule routing to counters, kiosks, or lockers that support the chosen artefact in that country; the first-scan-confirmation rule starting tracking and proof at the handover scan; and the refund-clock-stated rule naming whether the refund starts at first scan, warehouse receipt, or inspection."
   }
  ]
 }

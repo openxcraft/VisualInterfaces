@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Swipe-to-reveal actions, Offline-first sync, and
+  Travel document checklist — completing roadmap actions 717, 718, and
+  719. Three new improvement actions added — 728 Transit card top-up
+  extension, 729 Password strength meter extension, and 730 Return
+  label and drop-off extension — the three thinnest pattern rows
+  without an open action. 3 new source records (1955 total); the three
+  guides behind the new actions were opened and verified live.
+  Research: no new substantive finding from the design-system scan;
+  held items (browser release in early stable since 9 December, full
+  stable 5 January 2027; next browser release scheduled 12 January
+  2027).
+
 - Row extensions: In-store availability check, Workspace switcher, and
   Cross-border transfer cost disclosure — completing roadmap actions 713,
   714, and 715. Three new improvement actions added — 725 Shared resource
