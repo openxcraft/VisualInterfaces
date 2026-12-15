@@ -15689,6 +15689,14 @@
    "type": "guide",
    "accessed": "2026-12-15",
    "notes": "A floating-media guide, opened and verified live: the one-window-from-an-action rule limiting a document to one floating window opened from a user gesture; the check-availability-first rule testing whether the capability is enabled and permitted before offering it; the surface-by-need rule choosing a plain floating video or a floating document carrying custom controls, captions, or a playlist; the one-shared-state rule keeping playback, captions, and mute in a single source reflected on both surfaces; the planned-return rule homing the player back when the window closes through its own control; the focus-and-captions rule keeping keyboard order, rendered captions, and focus restoration to the toggle; and the detect-and-fall-back rule using an in-page floating surface where support is uneven."
+  },
+  {
+   "title": "WebKit Features for Safari 27.3",
+   "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
+   "category": "trends",
+   "type": "release-notes",
+   "accessed": "2026-12-15",
+   "notes": "Safari 27.3 release notes, opened and verified live: support added for the closedby attribute on dialog elements, completing the cross-engine set after Chrome 134 and Firefox 141, so dismissal by outside click, Escape key, or explicit controls can be declared in markup; the release also adds popover hint support and the interactive-widget viewport value."
   }
  ]
 }

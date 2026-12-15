@@ -7,6 +7,12 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Standards outlook: dialog dismissal with `closedby` now complete
+  across the major engines (Safari 27.3, 14 December 2026, after
+  Chrome 134 and Firefox 141), with guidance on choosing `any`,
+  `closerequest`, or `none`. 1 new source record (1962 total),
+  opened and verified live.
+
 - Row extensions: Described media, Saved reply, and Contactless
   payment confirmation — completing roadmap actions 720, 721, and 722.
   Three new improvement actions added — 734 Shared expense splitting
