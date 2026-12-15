@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Trigger-character suggestion menu, Live location
+  sharing, and Transit card top-up — completing roadmap actions 726,
+  727, and 728. Three new improvement actions added — 740 Usage
+  allowance extension, 741 Household member management extension, and
+  742 Signed-in device management extension — the three thinnest
+  pattern rows without an open action. 3 new source records (1973
+  total); the three guides behind the new actions were opened and
+  verified live. Research: no new substantive finding from the
+  platform scan; held items (browser release in early stable since 9
+  December, full stable 5 January 2027; next browser release scheduled
+  12 January 2027).
+
+- Standards outlook: tooltip hints and keyboard viewport behaviour
+  (`popover="hint"` and the `interactive-widget` viewport key,
+  Safari 27.3, 14 December 2026) — a hint closes other hints only,
+  so a tooltip no longer dismisses the menu it explains, and
+  `resizes-content` keeps a bottom-pinned composer above the
+  on-screen keyboard. 1 new source record (1970 total), opened and
+  verified live.
+
 - Standards outlook: first-paint control with `blocking="render"`
   and `<link rel="expect">` now complete across the major engines
   (Firefox 162, 8 December 2026), with guidance on reserving

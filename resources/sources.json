@@ -15753,6 +15753,38 @@
    "type": "article",
    "accessed": "2026-12-15",
    "notes": "blocking=\"render\" and link rel=\"expect\" are Baseline newly available, completed by Firefox 162 (8 December 2026) after Chrome 105 / Safari 18.2 for blocking=\"render\" on link, script, and style elements, and Chrome 124 / Safari 18.2 for rel=\"expect\", which blocks rendering until the referenced element is connected and fully parsed. Opened and verified live."
+  },
+  {
+   "title": "Safari 27.3 puts logic in your CSS and light dismiss on your dialogs",
+   "url": "https://news.html.to/safari-27-3-function-if-closedby/",
+   "category": "trends",
+   "type": "article",
+   "accessed": "2026-12-15",
+   "notes": "December 2026 release summary, opened and verified live: Safari 27.3 (14 December 2026) adds popover hint support, where opening a hint closes other hints only and leaves an open auto popover such as a menu in place, and the hint must still be shown from hover or focus handlers; the same release adds the interactive-widget viewport key, with resizes-content shrinking viewport units so bottom-fixed content moves above the on-screen keyboard and resizes-visual remaining the default."
+  },
+  {
+   "title": "Usage & Limits UX Pattern",
+   "url": "https://statecraftux.com/patterns/usage-limits",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-15",
+   "notes": "A usage and limits pattern guide, opened and verified live: the used-of-limit-with-reset rule showing used, limit, unit, and reset date as text in billing and beside the consuming action, never a bare percentage; the warn-while-there-is-room rule warning at a stated threshold once per period and notifying whoever can resolve it; the finish-current-work rule letting in-progress work finish or save and blocking the next action with the reason inline; the options-beside-the-block rule offering raising the limit, waiting for reset, or freeing usage, with any overage price stated per extra unit; the ask-whoever-can-resolve-it rule giving a member without billing rights a request route instead of a checkout; the readable-after-downgrade rule keeping existing work readable above a lowered limit; and the explainable-count rule drilling down by day, person, or feature and stating when a batched figure was last updated."
+  },
+  {
+   "title": "Household and sharing",
+   "url": "https://docs.moneymatter.app/settings/household-and-sharing/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-15",
+   "notes": "A household and sharing guide, opened and verified live: the own-sign-in rule keeping each member on their own login and data, seeing only what is shared; the stated-scope rule saying whether membership covers current items, items added later, or one named item, and which grant wins where shares overlap; the role-plus-scope rule pairing each role with an edit scope of everything or only own records; the owner-only-controls rule reserving inviting, renaming, archiving, and deleting for the owner; the expiring-pending-invitation rule with stated expiry, resend stopping the older link, and cancellation stopping the link; the seats-count-on-acceptance rule counting only accepted members against a stated seat limit and keeping existing access if the limit shrinks; the announced-leaving-and-removal rule notifying the other side and the member whose role changes; and the records-stay-stated rule keeping shared records with the shared item after membership ends."
+  },
+  {
+   "title": "Where You're Signed In: Building a Sessions and Devices Page with Remote Sign-Out",
+   "url": "https://www.lochana.co/blog/active-sessions-remote-signout",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-15",
+   "notes": "A sessions and devices guide, opened and verified live: the one-session-per-sign-in rule keeping a server-side record per login on each device so revocation is real; the coarse-honest-description rule showing coarse device and browser, approximate location, and approximate last activity; the current-device-marked rule marking this device and not offering to revoke it from the list; the two-unmissable-scopes rule separating signing out one device from signing out all others; the sign-in-again rule requiring authentication again before signing out other sessions and offering it after password or second-factor changes; the honest-revocation-speed rule stating any window where already-issued access keeps working and closing live connections; the new-device-alert rule alerting only on new devices with a direct route to the list; and the lean-retention rule storing coarse location and deleting expired or revoked sessions after a stated period."
   }
  ]
 }

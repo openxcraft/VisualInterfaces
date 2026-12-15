@@ -10499,11 +10499,11 @@ Done when the row passes all quality gates. (Implemented this run.)
    text, and from the text-selection action menu row, which acts on
    selected text. Sources so far are a mention autocomplete pattern
    guide, with the mode-switch rule, the word-boundary rule, the
-   whitespace-dismissal rule, the atomic-token rule, the
-   stored-identity rule, the scoped-list rule, the
-   focus-stays-in-field rule, and the plain-async-states rule,
-   recorded as a new source record. Done when the extended row passes
-   all quality gates.
+   whitespace-dismissal rule, the atomic-token rule, the stored-
+   identity rule, the scoped-list rule, the focus-stays-in-field rule,
+   and the plain-async-states rule, recorded as a new source record.
+   Done when the extended row passes all quality gates. (Implemented
+   this run.)
 
 727. Extend the Live location sharing row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: treat live sharing
@@ -10544,9 +10544,9 @@ Done when the row passes all quality gates. (Implemented this run.)
    once. Sources so far are a location sharing privacy guide, with the
    separate-live-action rule, the smallest-location rule, the ask-late
    rule, the visible-duration rule, the unmissable-recipient-scope
-   rule, the obvious-stop rule, the honest-limits rule, and the
-   no-movement-archive rule, recorded as a new source record. Done
-   when the extended row passes all quality gates.
+   rule, the obvious-stop rule, the honest-limits rule, and the no-
+   movement-archive rule, recorded as a new source record. Done when
+   the extended row passes all quality gates. (Implemented this run.)
 
 728. Extend the Transit card top-up row in `catalog/patterns.md` with
    the full pattern depth the row now lacks: treat the balance as the
@@ -10583,7 +10583,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    value, rides, and period passes, the notify-with-cancel-window
    rule, the enable-and-disable-any-time rule, and the linked-card-
    and-payment-method rule, recorded as a new source record. Done when
-   the extended row passes all quality gates.
+   the extended row passes all quality gates. (Implemented this run.)
 
 729. Extend the Password strength meter row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: separate the two
@@ -10993,6 +10993,115 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the filters-refine rule, and the defined-sort rule, recorded
    as a new source record. Done when the extended row passes all
    quality gates.
+
+740. Extend the Usage allowance row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: state usage as used of limit
+   with the unit and the reset date wherever the limit matters — a
+   full breakdown where billing lives and a small meter beside the
+   action that consumes it — since a bare percentage answers neither
+   how much is left nor until when. Warn while there is still room to
+   choose, at a stated threshold such as four fifths used, once per
+   threshold per period rather than on every request above it, and
+   send the warning to whoever can actually resolve it, not only to
+   the person who happened to trip it. At the limit, let work already
+   in progress finish or be saved and block the next action instead,
+   with the reason inline beside the disabled control and the real
+   options next to it — raise the limit, wait for the reset date, or
+   free up usage — never a bare upgrade prompt and never discarded
+   partial work. Where extra use is allowed for a charge, state the
+   price per extra unit before it is incurred; where a plan change
+   leaves usage above the new limit, keep existing work readable,
+   block only new creation, and say which actions are limited rather
+   than deleting or hiding anything to enforce the limit. Give a
+   member who cannot pay a route that asks whoever can, instead of a
+   checkout they cannot complete. Make a count that looks wrong
+   explainable: the meter drills down by day, person, or feature, and
+   a figure processed in batches states when it was last updated. Keep
+   the meter honest for assistive technology with an accessible name
+   and value text, never colour alone for the warning level, and keep
+   the blocked reason reachable by keyboard — distinct from the
+   billing overview row, which reports charges, and from the paywall
+   and upgrade prompt row, which sells a tier. Sources so far are a
+   usage and limits pattern guide, with the used-of-limit-with-reset
+   rule, the warn-while-there-is-room rule, the finish-current-work
+   rule, the options-beside-the-block rule, the ask-whoever-can-
+   resolve-it rule, the readable-after-downgrade rule, and the
+   explainable-count rule, recorded as a new source record. Done when
+   the extended row passes all quality gates.
+
+741. Extend the Household member management row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: keep every member on their own sign-in with their own data,
+   seeing only what is shared with them, and state the scope of
+   membership before anyone is invited — whether joining covers
+   everything the owner has now, everything added later as well, or
+   one named item only — since a household grant that silently grows
+   is a different promise from a single-item share. Give each member
+   one role stated by what it allows, and where editing is allowed, a
+   scope beside it: everything, or only what that member created;
+   reserve inviting, renaming, archiving, and deleting for the owner,
+   and say so where a lesser role meets those controls. Keep
+   invitations as first-class pending state: addressed to a named
+   person, expiring after a stated period, resendable with the older
+   link stopped, cancellable so the link stops working, and never
+   counting against a seat limit until accepted; state the seat limit
+   and what happens when it is reached before the invitation is sent,
+   and let people who already have access keep it if the limit later
+   shrinks. Show the person invited who is sharing what, at what
+   access level, and when the invitation expires, with accept and
+   decline both reported back, and never bundle sharing back in return
+   into the acceptance. State which grant wins where a single-item
+   share and household membership overlap, rather than leaving two
+   answers. Make leaving and removal symmetric and announced: the
+   other side is always told, role changes are notified to the member
+   affected, and what happens to shared records is stated before
+   removal — records stay with the shared item, split records keep
+   both balances unchanged — distinct from the shared item access row,
+   which grants one item, and from the invitation response row, which
+   answers a single invitation. Sources so far are a household and
+   sharing guide, with the own-sign-in rule, the stated-scope rule,
+   the role-plus-scope rule, the owner-only-controls rule, the
+   expiring-pending-invitation rule, the seats-count-on-acceptance
+   rule, the announced-leaving-and-removal rule, and the records-stay-
+   stated rule, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
+742. Extend the Signed-in device management row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: treat each sign-in on each device as one session with its
+   own server-side record, since a list the server cannot revoke from
+   is decoration, and show a short honest description of each — coarse
+   device and browser, approximate location at city or country level
+   if shown at all, and last activity phrased as approximate, because
+   background communication can make a device look active and several
+   devices can share a name. Mark the current device clearly and do
+   not offer to revoke it from the list; signing out of it is the
+   ordinary sign-out. Offer the two scopes as distinct, unmissable
+   choices — sign out one named device, or sign out all other devices
+   keeping this one — and ask for sign-in again before the wider one,
+   so someone who picked up an unlocked device cannot sign the owner
+   out everywhere. Offer the same wider sign-out after a password or
+   second-factor change, at the moment it matters, rather than leaving
+   it to be found later. State honestly how quickly a revoked device
+   actually stops: where already-issued access may keep working for
+   some minutes, say so and keep that window short, and close live
+   connections so a revoked device must authenticate again instead of
+   riding an open connection. Alert on a new device signing in —
+   device, approximate location, time, and a direct route to this list
+   — but only on new devices, never on every sign-in, or the alerts
+   will be ignored. Explain an unexpected sign-out with its reason
+   where one is recorded, such as suspicious reuse of a rotated
+   credential, rather than silence. Keep the stored record lean:
+   coarse location instead of a raw network address where possible,
+   and expired or revoked sessions deleted after a stated period —
+   distinct from the account recovery row, which restores access, and
+   from the session-expiry warning row, which warns before a session
+   ends. Sources so far are a sessions and devices guide, with the
+   one-session-per-sign-in rule, the coarse-honest-description rule,
+   the current-device-marked rule, the two-unmissable-scopes rule, the
+   sign-in-again rule, the honest-revocation-speed rule, the new-
+   device-alert rule, and the lean-retention rule, recorded as a new
+   source record. Done when the extended row passes all quality gates.
 
 ## Review notes
 
@@ -15673,6 +15782,39 @@ Done when the row passes all quality gates. (Implemented this run.)
   536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
   630, 631, 645, 646, 660, 661, 726, 727, 728, 729, 730, 732, 733,
   734, 735, 736, 737, 738, 739.
+
+- Completed this review (deep editorial 2026-12-15, fourth cycle of
+  the day): three row extensions in `catalog/patterns.md` — Trigger-
+  character suggestion menu, Live location sharing, and Transit card
+  top-up — completing roadmap actions 726, 727, and 728. Each
+  extension follows the guide recorded with its action when it was
+  written. Three new improvement actions added (740 Usage allowance
+  extension, 741 Household member management extension, and 742
+  Signed-in device management extension), the three thinnest pattern
+  rows without an open action, at 1311, 1311, and 1313 characters
+  against a median of 1779; whitespace-tolerant dedup confirmed no
+  existing action for any of the three. 3 new source records (1973
+  total); the three guides behind the new actions — a usage and limits
+  pattern guide, a household and sharing guide, and a sessions and
+  devices guide — were opened and verified live this cycle. Coverage
+  matrix unchanged by this review (569 pattern rows, Full 580, Gap 65;
+  row extensions add depth, not rows). Research: no new substantive
+  finding from the platform scan beyond items already recorded or
+  held. Held items: the browser release in early stable since 9
+  December, full stable 5 January 2027; the next browser release
+  scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 729, 730, 732, 733, 734, 735, 736,
+  737, 738, 739, 740, 741, 742.
 
 ## Pre-publish checklist
 
