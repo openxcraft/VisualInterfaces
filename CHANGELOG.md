@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: In-store availability check, Workspace switcher, and
+  Cross-border transfer cost disclosure — completing roadmap actions 713,
+  714, and 715. Three new improvement actions added — 725 Shared resource
+  booking extension, 726 Trigger-character suggestion menu extension, and
+  727 Live location sharing extension — the three thinnest pattern rows
+  without an open action. 3 new source records (1952 total); the three
+  pattern guides behind the new actions were opened and verified live.
+  Research: no new substantive finding from the design-system scan; held
+  items (Chrome 160 early stable 9 December, full stable 5 January 2027;
+  Firefox 163 scheduled 12 January 2027).
+
 - Row extensions: Content reporting and blocking, World clock, and
   Language and locale selection — completing roadmap actions 710, 711,
   and 712. Three new improvement actions added — 722 Contactless

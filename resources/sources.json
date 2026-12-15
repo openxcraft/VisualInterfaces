@@ -15593,6 +15593,30 @@
    "type": "guide",
    "accessed": "2026-12-14",
    "notes": "A returns experience guide, opened and verified live: the policy-before-purchase rule summarising window, cost, and refund timing near the buy control and at checkout; the start-anywhere rule starting from the delivery message, order page, or account, with guest lookup by order number; the ineligible-explained-early rule saying why an item cannot be returned before any work; the reasons-route-the-flow rule sending damaged items to a faulty path and size reasons to an exchange suggestion; the outcomes-side-by-side rule presenting exchange with stock, store credit, and refund with timing and costs before confirmation; the no-printer-needed rule offering code-based label-free drop-off, nearby points, and collection for bulky items; the every-stage-reported rule notifying requested, in transit, received, refunded, and exchange shipped with amount, method, and timing; and the faulty-items-kinder-path rule never charging for returning faulty goods."
+  },
+  {
+   "title": "How to Reserve Rooms and Shared Resources: Planning, Templates & Policy",
+   "url": "https://abcreserve.com/articles/reserving-rooms-and-shared-resources-planning-guide",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-14",
+   "notes": "A shared-resource reservation guide, opened and verified live: the resource-before-slot rule treating the reservation as an operational brief; the full-occupation-period rule booking access, setup, activity, pack-down, and reset; the capacity-is-a-limit rule distinguishing occupancy from seats; the practical-setup rule describing arrangement in concrete terms; the operational-accessibility rule stating needs without unnecessary personal detail; the chain-of-custody rule covering accessories, compatibility, collection, return, and a named custodian; the linked-booking rule aligning room and equipment times; and the pending-not-confirmed rule keeping submitted requests distinct from approval."
+  },
+  {
+   "title": "Mention autocomplete (at-mention)",
+   "url": "https://vocab.design/mention-autocomplete",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-14",
+   "notes": "A mention autocomplete pattern guide, opened and verified live: the mode-switch rule treating the trigger as declaring a query inside prose; the word-boundary rule so an address never opens a picker; the whitespace-dismissal rule ending the query at a space; the atomic-token rule removing the whole token in one backspace; the stored-identity rule keeping the identity rather than the display name; the scoped-list rule limiting suggestions to people who can see the thread; the focus-stays-in-field rule keeping keyboard focus in the text; and the plain-async-states rule showing loading and no-matches states honestly."
+  },
+  {
+   "title": "Location sharing privacy for messengers",
+   "url": "https://www.umb.llc/blog/location-sharing-privacy/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-14",
+   "notes": "A location sharing privacy guide, opened and verified live: the separate-live-action rule distinguishing live movement from a one-time pin; the smallest-location rule defaulting to the least precise option that solves the task; the ask-late rule requesting permission only when a location feature is chosen; the visible-duration rule showing expiry before and during sharing; the unmissable-recipient-scope rule stating exactly who receives the position; the obvious-stop rule keeping revocation prominent; the honest-limits rule stating what screenshots, previews, and backups sit outside transport protection; and the no-movement-archive rule keeping stored history minimal."
   }
  ]
 }

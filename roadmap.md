@@ -10417,6 +10417,134 @@ Done when the row passes all quality gates. (Implemented this run.)
    path rule, recorded as a new source record. Done when the extended
    row passes all quality gates.
 
+725. Extend the Shared resource booking row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: begin with the
+   resource, not the time slot — treat the reservation as a small
+   operational brief answering what is being used, where it is, when
+   it must be available, and who is responsible for leaving it ready
+   for the next user, since a room for six may need step-free access
+   and a projector may need a particular cable, and a calendar entry
+   alone conceals both. Book the full occupation period, not just the
+   activity: access or collection, setup and testing, the activity
+   itself, pack-down and return, and any reset or inspection gap,
+   stating whether those periods sit inside the booked slot or are
+   added by the system, and never treating a visible calendar gap as
+   usable unless the policy says so. State capacity as a limit, not a
+   suggestion, distinguishing maximum occupancy from seats available
+   once equipment and accessible circulation are counted, and describe
+   the setup in practical terms — six chairs around two tables with a
+   clear aisle — rather than a layout label different people read
+   differently. State accessibility as operational needs in the
+   request — step-free route, space for a mobility device, hearing
+   support, room for an interpreter — sharing only what arranging the
+   space requires, and confirming essential features rather than
+   treating an unchecked box as a guarantee. Give equipment a chain of
+   custody: the complete working set with accessories and
+   compatibility checked before approval, collection point and hours,
+   identification needed, latest return time, condition and damage
+   reporting at return, and one named custodian who knows where the
+   item is and when it is due back. Reserve combined needs as linked
+   bookings with aligned times, so a room and its equipment never
+   drift apart. Keep pending and confirmed unmistakably distinct: a
+   submitted request is not approval, changes are not approved until
+   confirmed, and the confirmation repeats resource, place, times,
+   status, and conditions as the single shared reference. Make
+   cancellation and release plain — cancel as soon as the resource is
+   no longer needed, state the deadline, and release freed time at
+   once — distinct from the appointment management row, which manages
+   a person's own booked time, and from the calendar and scheduling
+   row, which shows objects in time. Sources so far are a
+   shared-resource reservation guide, with the resource-before-slot
+   rule, the full-occupation-period rule, the capacity-is-a-limit
+   rule, the practical-setup rule, the operational-accessibility rule,
+   the chain-of-custody rule, the linked-booking rule, and the
+   pending-not-confirmed rule, recorded as a new source record. Done
+   when the extended row passes all quality gates.
+
+726. Extend the Trigger-character suggestion menu row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: treat the trigger as a mode switch inside prose — typing the
+   character declares the next few characters a query rather than
+   text, choosing a result ends the mode and leaves a token carrying
+   an identity, not the letters typed — since a field whose real
+   purpose is writing must decide on every keystroke whether a query
+   is even in progress. Count the trigger only at a word boundary, so
+   an address containing the character never opens a picker halfway
+   through, and end the query at whitespace, since a space after the
+   trigger means the character was meant literally; backspacing
+   through the trigger closes the menu. Keep one character per
+   catalogue where the types are distinct — people, channels or
+   issues, commands, symbols — and where one character serves several
+   types, differentiate rows with clear visual cues rather than making
+   people learn more characters. Make the inserted token atomic: one
+   backspace removes the whole token rather than its last letter,
+   editing around it never leaves half a handle in the text, and a
+   trailing space after insertion lets typing continue without another
+   keystroke. Store the identity, not the display name, so a later
+   name change never orphans existing mentions, and render the token
+   so assistive technology announces what it is and readers can tell
+   tagging from merely typing a name. Scope the list to people and
+   objects the audience can actually see, since a mention is a
+   notification as much as text and an accidental one is worse than a
+   typo. Keep keyboard focus in the field throughout: arrows move the
+   highlight without moving focus, Enter inserts, Escape closes
+   without clearing the text, and the highlighted option is referenced
+   rather than focused. Handle the asynchronous states plainly —
+   debounce the search, cancel stale requests, show loading, and say
+   no matches rather than inserting the nearest result — distinct from
+   the search row, which finds content rather than inserting into
+   text, and from the text-selection action menu row, which acts on
+   selected text. Sources so far are a mention autocomplete pattern
+   guide, with the mode-switch rule, the word-boundary rule, the
+   whitespace-dismissal rule, the atomic-token rule, the
+   stored-identity rule, the scoped-list rule, the
+   focus-stays-in-field rule, and the plain-async-states rule,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates.
+
+727. Extend the Live location sharing row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: treat live sharing
+   as a separate, explicit action from a one-time pin, never the same
+   tap, since a pin points at a place while live sharing lets someone
+   watch movement over time — route, speed, pauses, destination, and
+   changed plans — which is a different privacy class deserving one
+   extra moment of friction. Default to off and to the smallest
+   location that solves the task: no location where unnecessary, a
+   described or manually chosen place where that suffices, one point
+   where a moment is enough, and live updates only where following
+   movement serves the purpose, with approximate precision offered as
+   a first-class choice rather than a hidden fallback. Ask for device
+   permission late, only when the person chooses a location feature,
+   explain briefly why, allow denial, and keep the non-location path
+   usable, since permission to access location never answers why now,
+   for which conversation, at what precision, for how long, visible to
+   whom, and revocable how. Make duration visible before sharing
+   begins and while it continues, with expiry by design: a live
+   session ends, it never becomes a background relationship between
+   devices, and the safer failure is stopping too early rather than
+   tracking after the moment has passed. Make recipient scope
+   impossible to miss before sending — one conversation, every current
+   group member, or selected contacts — with group sharing stricter
+   than one-to-one, and a conservative stated answer for what happens
+   to active sharing when someone leaves a group, is blocked, changes
+   device, or recovers an account. Keep the stop control obvious and
+   the sharing state visible wherever the position appears, and never
+   imply that protected transport alone makes a place safe to share,
+   since screenshots, previews, backups, and operator records sit
+   outside that protection. State honestly what stopping does not undo
+   — recipients keep what they already saw — and keep stored movement
+   history minimal or absent rather than building an archive. Announce
+   start, stop, expiry, and precision in words for assistive
+   technology, and never present a stale or expired position as
+   current — distinct from the location selection row, which picks a
+   place, and from the system share sheet row, which sends content
+   once. Sources so far are a location sharing privacy guide, with the
+   separate-live-action rule, the smallest-location rule, the ask-late
+   rule, the visible-duration rule, the unmissable-recipient-scope
+   rule, the obvious-stop rule, the honest-limits rule, and the
+   no-movement-archive rule, recorded as a new source record. Done
+   when the extended row passes all quality gates.
+
 ## Review notes
 
 - Completed this review (deep editorial 2026-11-18): three new
@@ -14919,6 +15047,39 @@ Done when the row passes all quality gates. (Implemented this run.)
   537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630,
   631, 645, 646, 660, 661, 713, 714, 715, 717, 718, 719, 720, 721,
   722, 723, 724.
+
+- Completed this review (deep editorial 2026-12-14, fourth cycle of
+  the day): three row extensions in `catalog/patterns.md` — In-store
+  availability check, Workspace switcher, and Cross-border transfer
+  cost disclosure — completing roadmap actions 713, 714, and 715. Each
+  extension follows the guide recorded with its action when it was
+  written. Three new improvement actions added (725 Shared resource
+  booking extension, 726 Trigger-character suggestion menu extension,
+  and 727 Live location sharing extension), the three thinnest pattern
+  rows without an open action, at 1281, 1281, and 1282 characters
+  against a median of 1741; whitespace-tolerant dedup confirmed no
+  existing action for any of the three. 3 new source records (1952
+  total); the three pattern guides behind the new actions — a
+  shared-resource reservation guide, a mention autocomplete pattern
+  guide, and a location sharing privacy guide — were opened and
+  verified live this cycle. Coverage matrix unchanged by this review
+  (569 pattern rows, Full 580, Gap 65; row extensions add depth, not
+  rows). Research: no new substantive finding from the design-system
+  scan — the December releases surfaced were single-vendor or niche
+  kits below the bar or already recorded. Held items: Chrome 160 in
+  early stable since 9 December, full stable 5 January 2027; Firefox
+  163 scheduled 12 January 2027. Open actions after this review: 288,
+  290, 299, 301, 302, 303, 304, 305, 307, 308, 309, 310, 313, 314,
+  315, 318, 329, 331, 332, 336, 343, 344, 349, 350, 352, 355, 356,
+  357, 358, 361, 362, 363, 364, 365, 366, 367, 368, 372, 373, 374,
+  378, 381, 382, 384, 385, 386, 387, 389, 390, 391, 392, 393, 404,
+  415, 416, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431,
+  432, 433, 434, 436, 437, 438, 439, 440, 441, 442, 443, 445, 446,
+  447, 448, 449, 450, 451, 452, 462, 467, 468, 469, 470, 476, 477,
+  479, 484, 486, 487, 488, 495, 496, 497, 499, 504, 505, 523, 524,
+  527, 528, 529, 530, 531, 532, 536, 537, 538, 583, 585, 586, 600,
+  601, 605, 606, 607, 615, 616, 630, 631, 645, 646, 660, 661, 717,
+  718, 719, 720, 721, 722, 723, 724, 725, 726, 727.
 
 ## Pre-publish checklist
 
