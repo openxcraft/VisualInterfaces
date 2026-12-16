@@ -15351,8 +15351,8 @@
    "url": "https://web-platform-dx.github.io/web-features-explorer/release-notes/december-2026/",
    "category": "trends",
    "type": "article",
-   "accessed": "2026-12-12",
-   "notes": "December 2026 newly available across engines: anchor positioning (Firefox 162, 8 December 2026, completing the set after Chrome 157 and Safari 27), background-clip: border-area (Firefox 162, after Chrome 150 and Safari 18.2), cross-document view transitions, blocking=render, multiple import maps, and link rel=expect. Opened and verified live against the newly-available listing. December 2026 single-engine additions in one engine: heading offset (headingoffset shifts descendant heading levels to fit the outline, headingreset stops the shift at a boundary) and heading pseudo-classes (:heading matches any heading level, :heading() matches given levels), so reused components need no heading-level property per placement; opened and verified live."
+   "accessed": "2026-12-16",
+   "notes": "December 2026 newly available across engines: anchor positioning (Firefox 162, 8 December 2026, completing the set after Chrome 157 and Safari 27), background-clip: border-area (Firefox 162, after Chrome 150 and Safari 18.2), cross-document view transitions, blocking=render, multiple import maps, and link rel=expect. Opened and verified live against the newly-available listing. December 2026 single-engine additions in one engine: heading offset (headingoffset shifts descendant heading levels to fit the outline, headingreset stops the shift at a boundary) and heading pseudo-classes (:heading matches any heading level, :heading() matches given levels), so reused components need no heading-level property per placement; opened and verified live. December 2026 single-engine addition in one engine family: the Sec-GPC request header indicates the person does not consent to a site selling or sharing their personal information with third parties; opened and verified live."
   },
   {
    "title": "Asking to record a meeting: consent UX patterns that work",

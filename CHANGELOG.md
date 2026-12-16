@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Standards outlook: a browser-sent privacy signal, shipped in
+  one engine family in December 2026 — the `Sec-GPC` header states
+  that the person does not consent to their personal information
+  being sold or shared; honour it before any consent banner, do not
+  re-ask the same question, show the honoured state where privacy
+  choices are reviewed, and never treat the signal's absence as
+  consent. Source record updated in resources/sources.json
+  (1994 total), opened and verified live.
+
 - Row extensions: Search results, Usage allowance, and Household
   member management — completing roadmap actions 739, 740, and 741.
   Three new improvement actions added — 755 Quote reply extension, 756
