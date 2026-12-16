@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Standards outlook: sanitising insertion methods, shipped in one
+  engine in November 2026 — markup inserted from elsewhere is parsed
+  and stripped of unsafe elements and attributes by default, so
+  comments, imported fragments, and pasted rich text no longer need
+  unsanitised insertion; feature-detect, keep the existing sanitiser
+  as the fallback, and test that allowed formatting survives while
+  scripts and event handlers are removed. 1 new source record (1985
+  total), opened and verified live.
+
 - Row extensions: Subscribe-and-save purchase option, Shared expense
   splitting, and Scheduled action — completing roadmap actions 733,
   734, and 735. Three new improvement actions added — 749 Archive
