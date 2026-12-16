@@ -15921,6 +15921,14 @@
    "type": "guide",
    "accessed": "2026-12-16",
    "notes": "A warranty claim step-by-step guide, opened and verified live: the coverage-window-first rule confirming purchase date plus cover length and that the fault is not excluded before filing; the named-cover-and-party rule distinguishing store, maker, and extended-plan cover, each with its own clock and party, choosing whoever covers the fault longest with least friction; the gather-before-the-form rule assembling proof of purchase, product and serial numbers, defect photos, and a timeline before opening a form that may time out; the lost-receipt-substitutes rule accepting a card statement, order confirmation, or purchase lookup where the receipt is gone; the claim-number-and-promised-time rule saving the claim number, date, and contacts, chasing when the promised response time passes, and never shipping the item before a claim or return authorisation number exists; the report-in-window-counts rule keeping a fault reported inside the window covered even if the repair finishes after it closes; and the written-decline-with-clause rule getting the denial reason in writing, re-reading the terms, and escalating in order with the full paper trail."
+  },
+  {
+   "title": "December 2026 browser release: stylesheet logic and corner shapes",
+   "url": "https://dev.to/leobaniak/safari-273-puts-logic-in-your-css-and-light-dismiss-on-your-dialogs-5801",
+   "category": "trends",
+   "type": "article",
+   "accessed": "2026-12-16",
+   "notes": "A December 2026 browser release summary, opened and verified live: custom stylesheet functions naming a repeated colour formula once with a default amount; a conditional value testing media, support, or the element's own custom properties inside the declaration; typed attribute values usable in any property with a fallback for a missing or invalid attribute; a list pick that synchronises only when related uses share a name; corner shapes beyond round with borders, outlines, shadows, and backgrounds following the shape; and feature queries able to test at-rules before depending on a custom function."
   }
  ]
 }

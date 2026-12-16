@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Standards outlook: stylesheet logic and corner shapes, shipped
+  in one engine in December 2026 — custom functions name a repeated
+  value formula once, a conditional value tests the element's own
+  variant property inside the declaration, typed attribute values
+  carry per-item colours and lengths in markup with a stated
+  fallback, a list pick can be shared by name, and corners gain
+  shapes beyond round; declare a plain fallback first and guard
+  the enhancement with a feature query. 1 new source record (1991
+  total), opened and verified live.
+
 - Row extensions: Picture-in-picture, Delivery reschedule, and Recipe
   serving scaling — completing roadmap actions 736, 737, and 738.
   Three new improvement actions added — 752 Pinned message extension,
