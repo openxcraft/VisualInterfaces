@@ -7,6 +7,29 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Picture-in-picture, Delivery reschedule, and Recipe
+  serving scaling — completing roadmap actions 736, 737, and 738.
+  Three new improvement actions added — 752 Pinned message extension,
+  753 Backup payment method extension, and 754 Warranty claim
+  extension — the three thinnest pattern rows without an open action.
+  3 new source records (1990 total); the three guides behind the new
+  actions were opened and verified live. Research: December platform
+  items already recorded; a global privacy control header newly
+  shipped in one engine family noted for a focused standards entry;
+  held items (browser release in early stable since 9 December, full
+  stable 5 January 2027; next browser release scheduled 12 January
+  2027).
+
+- Standards outlook: the `:navigation-source` pseudo-class, shipped
+  in one engine family in December 2026 — the element that started a
+  cross-document navigation, such as the clicked card in a catalogue
+  grid, can carry the shared transition name pairing it with its
+  counterpart on the destination page without a script recording the
+  choice; treat it as an enhancement only, since unsupported engines
+  fall back to a standard crossfade and the return trip needs its own
+  logic to pick the right card. 1 new source record (1987 total),
+  opened and verified live.
+
 - Standards outlook: scroll-state container queries, complete in one
   engine family since January 2026 — descendants restyle from stuck,
   snapped, scrollable, and last-scrolled state the browser already

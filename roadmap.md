@@ -10887,7 +10887,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    the surface-by-need rule, the one-shared-state rule, the planned-
    return rule, the focus-and-captions rule, and the detect-and-fall-
    back rule, recorded as a new source record. Done when the extended
-   row passes all quality gates.
+   row passes all quality gates. (Implemented this run.)
 
 737. Extend the Delivery reschedule row in `catalog/patterns.md` with
    the full pattern depth the row now lacks: keep the move on the
@@ -10920,7 +10920,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the fee-follows-the-day rule, the confirm-names-the-slot
    rule, the honest-move-limit rule, and the named-alternatives rule,
    recorded as a new source record. Done when the extended row passes
-   all quality gates.
+   all quality gates. (Implemented this run.)
 
 738. Extend the Recipe serving scaling row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: keep the original
@@ -10960,6 +10960,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the scaling-is-not-conversion rule, the fractions-explained
    rule, and the recalculate-from-baseline rule, recorded as a new
    source record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 739. Extend the Search results row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: treat the page as an answer
@@ -11440,6 +11441,112 @@ Done when the row passes all quality gates. (Implemented this run.)
    deliberate-versus-observed rule, the acknowledge-and-state-timing
    rule, and the review-and-reset rule, recorded as a new source
    record. Done when the extended row passes all quality gates.
+
+752. Extend the Pinned message row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: make notifying everyone a
+   separate choice at pin time, off by default, since a pin that
+   interrupts every member is a different act from a pin that quietly
+   orients them — reserve the notification for a rule change, a near
+   event, or a safety warning, and let the rest pin silently. State
+   who may pin before anyone tries: where pinning is a moderated
+   right, the control is absent or explained for everyone else, and
+   where any member may pin, replacing the shared pin still asks
+   first, so one person cannot quietly swap the group's orientation
+   point. Keep the count small enough to read: a handful of pins at
+   most in practice, split between standing pins — rules, where to
+   start, a curated link list — and dated temporary pins that carry
+   their date in the first line and come down when they expire,
+   because a stale event pin tells newcomers nobody is tending the
+   place. Front-load the first line with a clear label, since the
+   banner shows only a preview of it, and edit the pinned message when
+   its content changes instead of pinning a replacement, so members
+   see the update without another notification or a second banner. Let
+   the banner step through several pins with a count indicator, keep a
+   full list one step away with unpin-all at its end, and scope pins
+   to the sub-conversation they belong to where a conversation is
+   divided into topics, so one topic's rules never compete with
+   another's. Leave a short in-conversation record of who pinned what
+   where the pin is shared, removable where it clutters, and state
+   that unpinning deletes nothing — the message stays in history where
+   it was posted — distinct from the pinned conversation row, which
+   holds a whole conversation at the top of a list, and from the
+   saved-item collection row, which keeps one person's items for
+   later. Sources so far are a pinned messages in groups and channels
+   guide, with the notify-as-a-separate-choice rule, the who-may-pin
+   rule, the few-standing-and-dated-temporary rule, the front-loaded-
+   first-line rule, the edit-instead-of-re-pinning rule, and the
+   unpinning-deletes-nothing rule, recorded as a new source record.
+   Done when the extended row passes all quality gates.
+
+753. Extend the Backup payment method row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: treat the fallback
+   as consent, not a default nobody chose — the person turns it on or
+   off where stored methods are managed, the on state carries a plain
+   confirmation that other eligible methods may be charged to prevent
+   a delayed order, and the off state warns just as plainly that a
+   failed primary method may delay or lose the order, so both
+   directions state their consequence before the choice. State the
+   order attempts will follow where more than one backup exists — a
+   chosen order, or most recently added first — since which card is
+   charged is part of what was consented to, and never attempt a
+   method that is not eligible for that kind of payment. Record every
+   attempt, not only the successful one: the charge history shows the
+   failed primary attempt, each backup attempt, and which method
+   finally paid, because a history that hides failures makes a
+   surprise charge impossible to reconstruct. Decide in advance, and
+   say, what a successful backup changes afterwards: whether it
+   becomes the primary method for future orders or serves once only,
+   with a notice naming the change either way, since silently
+   promoting a backup rewrites future charges the person never
+   reviewed. Keep the switch reachable after the fact as well as
+   before it — turning the fallback off stops future fallback attempts
+   without touching orders already paid — and where the person manages
+   methods in a custom surface, that surface carries the same opt-in,
+   confirmation, and warning wording as the standard one, never a bare
+   toggle — distinct from the stored payment method expiry warning
+   row, which warns before a method expires, and from the payment
+   failure recovery row, which recovers after a failure with no backup
+   agreed. Sources so far are a backup payment methods guide, with the
+   consent-not-default rule, the both-directions-state-consequences
+   rule, the stated-attempt-order rule, the record-every-attempt rule,
+   and the promotion-stated-in-advance rule, recorded as a new source
+   record. Done when the extended row passes all quality gates.
+
+754. Extend the Warranty claim row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: check the coverage window
+   before the form, not after it — purchase date plus cover length,
+   and whether this fault is excluded — and name which cover is being
+   claimed where several run at once, since a store cover, a maker
+   cover, and an extended plan each have their own clock, their own
+   party, and their own channel, and the right party is whoever covers
+   this fault for longest with least friction. Show the gathering list
+   before the form opens — proof of purchase, product and serial
+   numbers, photos or a short recording of the fault, and a brief
+   timeline of when it started and what was tried — because forms time
+   out and a claim assembled in advance survives that, and name the
+   substitutes where the receipt is gone: a card statement, an order
+   confirmation, or a purchase lookup can stand in, so a lost receipt
+   is a detour rather than a dead end. Issue a claim number at
+   submission and keep it with the date and every later contact in one
+   place the person can return to, state the promised response time
+   beside it, and never ask for the item to be sent anywhere before a
+   claim or return authorisation number exists. State that reporting
+   the fault inside the cover window is what counts: a fault reported
+   in time stays covered even where the repair finishes after the
+   window closes, so nobody is rushed into accepting a poor remedy by
+   a closing date. On a decline, give the reason in writing with the
+   clause it rests on, not a bare not-covered, and lay out the
+   escalation order — re-read the terms, ask for a supervisor, then
+   the dispute route the terms name — with the full paper trail kept
+   on the claim throughout — distinct from the return and exchange
+   request row, which returns an item by choice, and from the order
+   cancellation row, which cancels before fulfilment. Sources so far
+   are a warranty claim step-by-step guide, with the coverage-window-
+   first rule, the named-cover-and-party rule, the gather-before-the-
+   form rule, the lost-receipt-substitutes rule, the claim-number-and-
+   promised-time rule, the report-in-window-counts rule, and the
+   written-decline-with-clause rule, recorded as a new source record.
+   Done when the extended row passes all quality gates.
 
 ## Review notes
 
@@ -16265,6 +16372,45 @@ Done when the row passes all quality gates. (Implemented this run.)
   536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
   630, 631, 645, 646, 660, 661, 736, 737, 738, 739, 740, 741, 742,
   743, 744, 745, 747, 748, 749, 750, 751.
+
+- Completed this review (deep editorial 2026-12-16, third cycle of the
+  day): three row extensions in `catalog/patterns.md` — Picture-in-
+  picture, Delivery reschedule, and Recipe serving scaling —
+  completing roadmap actions 736, 737, and 738. Each extension follows
+  the guide recorded with its action when it was written. Three new
+  improvement actions added (752 Pinned message extension, 753 Backup
+  payment method extension, and 754 Warranty claim extension), the
+  three thinnest pattern rows without an open action, at 1330, 1331,
+  and 1332 characters against a median of 1801; whitespace-tolerant
+  dedup confirmed no existing action for any of the three. 3 new
+  source records (1990 total); the three guides behind the new actions
+  — a pinned messages in groups and channels guide, a backup payment
+  methods guide, and a warranty claim step-by-step guide — were opened
+  and verified live this cycle. Coverage matrix unchanged by this
+  review (569 pattern rows, Full 580, Gap 65; row extensions add
+  depth, not rows). Research: December platform items from the scan
+  (anchor positioning and cross-document view transitions newly
+  available across browsers, background-clip border-area, blocking
+  render, multiple import maps, dialog dismissal, hint popovers,
+  heading offset and heading pseudo-classes, scroll-state queries,
+  sanitising insertion, the navigation-source pseudo-class) are
+  already recorded; a global privacy control header newly shipped in
+  one engine family is noted for a focused standards entry rather than
+  folded into this review. Held items: the browser release in early
+  stable since 9 December, full stable 5 January 2027; the next
+  browser release scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 739, 740, 741, 742, 743, 744, 745,
+  747, 748, 749, 750, 751, 752, 753, 754.
 
 ## Pre-publish checklist
 
