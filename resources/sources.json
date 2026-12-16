@@ -15809,6 +15809,38 @@
    "type": "guide",
    "accessed": "2026-12-16",
    "notes": "A back-in-stock alerts guide, opened and verified live: the variant-before-contact rule connecting signup to the selected colour and size combination and asking for the variant before an address; the stated-commitment rule asking only for what delivery needs, stating one alert and no reservation beside the form, and keeping newsletter signup separate; the same-area-confirmation rule confirming in place with the variant and destination named, part of the address masked on a shared screen, readable by assistive technology; the report-not-urgency rule reporting availability without countdowns or claim wording where nothing is held, showing a real reservation expiry where one exists, and showing stock counts only where accurate with a stated scope; the purchasable-before-sending rule checking the variant is truly purchasable, not a returned, damaged, or reserved unit, in the same delivery scope seen at signup; the exact-variant-arrival rule linking to the selected variant, re-checking status on arrival, stating a renewed sellout directly with a fresh alert offered, and never silently substituting another variant; and the discontinued-stated rule removing the alert option and saying the item will not be restocked."
+  },
+  {
+   "title": "Web features explorer - Newly available",
+   "url": "https://web-platform-dx.github.io/web-features-explorer/newly-available/",
+   "category": "trends",
+   "type": "article",
+   "accessed": "2026-12-16",
+   "notes": "autocorrect is Baseline newly available: the global HTML attribute controls whether spelling or punctuation errors in user input are corrected automatically; Chrome 153 (8 September 2026) completed the cross-browser set after Firefox 136 (4 March 2025) and Safari 14.1 (26 April 2021). Opened and verified live."
+  },
+  {
+   "title": "How to Appeal a Parking Ticket",
+   "url": "https://www.justpark.com/resource-centre/how-to-appeal-a-parking-ticket",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-16",
+   "notes": "A parking ticket appeal guide, opened and verified live: the grounds-check rule separating official grounds such as wrong signage, an issuer error, a charge already paid, a late notice, or a vehicle sold or stolen, from mitigating circumstances such as a breakdown or emergency, and from reasons that are not grounds such as overstaying or forgetting to pay; the evidence-early rule gathering photographs of the bay, signs, and markings, tickets, letters, and proof of mitigation as soon as possible; the kept-bundle rule keeping copies of everything sent and received because each later stage is reviewed afresh and asks for the evidence again; the named-stage rule running from an informal challenge on a paper notice to a formal challenge and then independent adjudication, with no court visit; the reduction-at-risk rule keeping the reduced amount after a rejected informal challenge inside the window while a postal notice going straight to a formal stage can outlast it; and the deadline-counted-from-issue rule counting windows from issue, with the amount rising in steps when the notice is ignored and payment admitting liability and closing the case."
+  },
+  {
+   "title": "Build a Keyboard Accessible Seat Picker",
+   "url": "https://uicookies.com/keyboard-accessible-seat-picker/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-16",
+   "notes": "A keyboard accessible seat picker guide, opened and verified live: the one-entry-point rule giving the map a single tab stop with arrow keys moving focus, Home and End reaching the row ends, Enter or Space toggling, and Tab leaving the map; the named-seat rule making each seat a real button whose accessible name carries position and state, with row labels and a visual aisle never replacing an individual name; the three-separate-states rule keeping focused, selected, and unavailable distinct and independently checkable, with selection staying apparent when focus moves away; the party-size-check rule checking the selection against the party size and explaining what remains without erasing choices; the recheck-at-confirmation rule rechecking availability at the confirmation boundary against authoritative inventory that reserves seats atomically and expires holds, with error recovery when a hold expires; and the cancellation-releases-seats rule returning cancelled seats to availability while history retains the cancelled outcome."
+  },
+  {
+   "title": "Turn-by-turn navigation",
+   "url": "https://www.navzeno.com/docs/turn-by-turn/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-16",
+   "notes": "A turn-by-turn navigation guide, opened and verified live: the distance-first rule putting the distance to the next manoeuvre first and largest, counting down, with the manoeuvre in words and the next one previewed, plus a steps list and an end control; the counted-exit rule phrasing instructions with the road name where the data has one and giving a roundabout as one instruction with a counted exit; the speed-timed-prompt rule timing spoken prompts by speed through long, medium, and short warnings to the turn itself, each spoken once with no replay of missed warnings; the silence-off-route rule saying nothing while off the route and muting immediately, mid-sentence if need be; the pan-stops-following rule stopping the follow camera when the person pans or zooms, with a re-centre control to resume; and the several-fixes-off-route rule deciding the route has been left only after several consecutive fixes are clearly off it, widening the threshold when accuracy is poor, then recalculating from the actual position while keeping avoidance choices and showing a plain rerouting state."
   }
  ]
 }

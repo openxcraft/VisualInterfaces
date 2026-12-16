@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extension: Parking fine payment and appeal — completing roadmap
+  action 746, added and implemented in this run. Two further
+  improvement actions added — 747 Seat selection extension and 748
+  Guided route navigation extension; the three are the thinnest
+  pattern rows without an open action. 3 new source records (1980
+  total); the three guides behind the new actions were opened and
+  verified live. Research: no new substantive finding from the
+  platform scan; held items (browser release in early stable since 9
+  December, full stable 5 January 2027; next browser release scheduled
+  12 January 2027).
+
+- Standards outlook: the `autocorrect` attribute, complete across
+  the major engines since September 2026 — leave correction on for
+  prose fields, set it off where the exact characters are the value
+  (reference codes, usernames, email addresses, identifiers), pair
+  it with the matching keyboard hints, and show the entered value
+  exactly before anything consequential is submitted. 1 new source
+  record (1977 total), opened and verified live.
+
 - Standards outlook: heading offset and heading pseudo-classes —
   `headingoffset` and `headingreset` let a reused component fit the
   document outline without a heading-level property at every call

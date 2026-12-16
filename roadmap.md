@@ -11214,6 +11214,127 @@ Done when the row passes all quality gates. (Implemented this run.)
    discontinued-stated rule, recorded as a new source record. Done
    when the extended row passes all quality gates.
 
+746. Extend the Parking fine payment and appeal row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: check the grounds before opening the form, and keep three
+   kinds apart — official grounds such as wrong or invisible signage,
+   an issuer error on the notice, a charge already paid, a notice
+   served late, a vehicle sold or stolen before the event, or an
+   overcharge; mitigating circumstances such as a breakdown, an
+   emergency, or a bereavement; and reasons that are not grounds at
+   all, such as overstaying, forgetting to pay, or disagreeing with
+   the restriction, which the flow names plainly instead of letting a
+   person build a challenge on them. Prompt for evidence at the start,
+   while it is still gatherable — photographs of the bay, signs, and
+   markings, a valid ticket or permit, payment records, letters
+   received, witness statements, and proof of the mitigating
+   circumstance — and keep a copy of everything sent and received in
+   one bundle the person can reopen, since each later stage is
+   reviewed afresh and asks for the evidence again; carrying the
+   bundle forward should be one action, not a second upload from
+   scratch. Name the current stage and what follows it: an informal
+   challenge on a paper notice, a formal challenge, then independent
+   adjudication, with the deadline and the expected wait at each stage
+   stated before the person commits. State what each route does to the
+   reduced amount before the choice is made — where an informal
+   challenge rejected inside the window keeps the reduced amount
+   available, say so, and where a postal notice goes straight to a
+   formal stage that can outlast the window, say that the reduction is
+   at risk if the challenge fails. Count every deadline from the date
+   the notice was issued or served, not the date it arrived, show the
+   computed dates rather than day counts alone, and state what
+   ignoring the notice does: the amount rises in steps, and each step
+   has its own date. While a challenge is open, state its effect in
+   the same view — enforcement paused, no court action, no credit
+   effect where that holds — and repeat the warning at the payment
+   button itself, not only in guidance text, that paying admits
+   liability and closes the case — distinct from the parking session
+   payment row, which pays for a timed stay, and from the transaction
+   dispute row, which disputes a charge already paid. Sources so far
+   are a parking ticket appeal guide, with the grounds-check rule, the
+   evidence-early rule, the kept-bundle rule, the named-stage rule,
+   the reduction-at-risk rule, and the deadline-counted-from-issue
+   rule, recorded as a new source record. Done when the extended row
+   passes all quality gates. (Implemented this run.)
+
+747. Extend the Seat selection row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: give the map one keyboard
+   entry point rather than a tab stop per seat, with arrow keys moving
+   focus through the map, Home and End reaching the first and last
+   available seat of the current row, Enter or Space toggling the
+   focused seat, and Tab leaving the map for the next control, so
+   reaching the booking form never means tabbing through every seat.
+   Make each seat a real button whose accessible name carries its
+   position, state, and price, since row labels and a visual aisle
+   help sighted visitors but never replace an individual seat's name,
+   and keep the focus indicator visible whatever colours the map uses.
+   Keep focused, selected, and unavailable as three separate states
+   that can be checked independently: focus is where the next key
+   press lands, selection is the set intended for booking and stays
+   apparent when focus moves away, and a reserved or blocked seat
+   cannot be selected, is skipped by arrow movement, and still appears
+   in the list alternative with its reason in words. Check the
+   selection against the party size before confirming, and handle
+   selecting too few, selecting too many, changing the party size
+   after selecting, and deselecting, with the summary explaining what
+   remains to be done without erasing choices unnecessarily. Recheck
+   availability at the confirmation boundary against the authoritative
+   inventory, reserving seats atomically so two buyers cannot own the
+   same seat, and give the conflict and hold-expiry cases a stated
+   recovery — the nearest open seats offered, the rest of the
+   selection kept — rather than a bare failure. Make cancellation part
+   of the pattern: cancelling a booking releases its seats back to the
+   map and the list while the booking history retains the cancelled
+   outcome, and test the whole flow with keyboard alone and with a
+   screen reader before release — distinct from the calendar and
+   scheduling row, which picks a time, and from the product variant
+   selection row, which picks a buyable combination. Sources so far
+   are a keyboard accessible seat picker guide, with the one-entry-
+   point rule, the named-seat rule, the three-separate-states rule,
+   the party-size-check rule, the recheck-at-confirmation rule, and
+   the cancellation-releases-seats rule, recorded as a new source
+   record. Done when the extended row passes all quality gates.
+
+748. Extend the Guided route navigation row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: put the distance to
+   the next manoeuvre first and largest, counting down, with the
+   manoeuvre in words beside it and the manoeuvre after that previewed
+   in smaller type, so two turns in quick succession are known before
+   the first is taken, and keep a steps control that opens the whole
+   list and an end control that stops guidance. Phrase each
+   instruction with the road name where the data has one and the
+   manoeuvre alone where it does not, never inventing a name, and give
+   a roundabout as one instruction with a counted exit, counted the
+   way the driver counts the roads leaving the circle. Time spoken
+   prompts by speed rather than by fixed distance — a long warning, a
+   medium one, a short one, and the turn itself with the distance
+   dropped — speak each prompt once, never replay warnings missed by
+   joining part way, say nothing while off the route because the next
+   instruction is for a road the person is not on, and make muting
+   take effect immediately, mid-sentence if need be, without stopping
+   guidance. Keep the map following with the direction of travel up,
+   stop following when the person pans or zooms to look ahead, offer a
+   re-centre control to resume, and keep the position pin and route
+   line drawn either way. Decide the route has been left only after
+   several consecutive position fixes are clearly off it, widening the
+   threshold when fix accuracy is poor so one bad fix in a covered car
+   park never triggers a reroute, while a growing offset that shows a
+   missed turn counts sooner than mere noise; then recalculate from
+   where the person actually is, keep their avoidance choices, rate-
+   limit recalculation on parallel roads, and show a plain waiting-
+   for-a-fix or rerouting state instead of a stale instruction. State
+   the safety limit once at first start and in the arrival and failure
+   states — follow signage and conditions in front of you, map data
+   can be incomplete or out of date — and describe poor-fix symptoms
+   plainly rather than presenting a lagging position as exact —
+   distinct from the route planning row, which orders stops before
+   travel, and from the location selection row, which picks one place.
+   Sources so far are a turn-by-turn navigation guide, with the
+   distance-first rule, the counted-exit rule, the speed-timed-prompt
+   rule, the silence-off-route rule, the pan-stops-following rule, and
+   the several-fixes-off-route rule, recorded as a new source record.
+   Done when the extended row passes all quality gates.
+
 ## Review notes
 
 - Completed this review (deep editorial 2026-11-18): three new
@@ -15963,6 +16084,45 @@ Done when the row passes all quality gates. (Implemented this run.)
   536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
   630, 631, 645, 646, 660, 661, 733, 734, 735, 736, 737, 738, 739,
   740, 741, 742, 743, 744, 745.
+
+- Completed this review (daily planning 2026-12-16): since the last
+  daily run the deep cycles completed row extensions for roadmap
+  actions 720, 721, 722, 723, 724, 725, 726, 727, 728, 729, 730, and
+  732 and added actions 734, 735, 736, 737, 738, 739, 740, 741, 742,
+  743, 744, and 745; their outcomes are recorded in the changelog
+  entries below this one. Three new improvement actions then added
+  (746 Parking fine payment and appeal extension, 747 Seat selection
+  extension, 748 Guided route navigation extension), the three
+  thinnest pattern rows without an open action, at 1320, 1322, and
+  1322 characters against a median of 1790; whitespace-tolerant dedup
+  confirmed no existing action for any of the three. Action 746
+  implemented in the same run — the Parking fine payment and appeal
+  row extension is one file section — with the full depth from the
+  parking ticket appeal guide. 3 new source records (1980 total); the
+  three guides behind the new actions — a parking ticket appeal guide,
+  a keyboard accessible seat picker guide, and a turn-by-turn
+  navigation guide — were opened and verified live this cycle.
+  Coverage matrix unchanged by this review (569 pattern rows, Full
+  580, Gap 65; row extensions add depth, not rows). Research: no new
+  substantive finding from the platform scan — December items (anchor
+  positioning and cross-document view transitions newly available
+  across browsers on 8 December, background-clip border-area, blocking
+  render, multiple import maps, media pseudo-classes) are already
+  recorded or held. Held items: the browser release in early stable
+  since 9 December, full stable 5 January 2027; the next browser
+  release scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 733, 734, 735, 736, 737, 738, 739,
+  740, 741, 742, 743, 744, 745, 747, 748.
 
 ## Pre-publish checklist
 
