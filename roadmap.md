@@ -10624,6 +10624,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    announce-thresholds-only rule, the strength-as-advice rule, the
    show-toggle rule, and the never-block-paste rule, recorded as a new
    source record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 730. Extend the Return label and drop-off row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: name the exact
@@ -10657,6 +10658,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the only-supporting-points rule, the first-scan-confirmation
    rule, and the refund-clock-stated rule, recorded as a new source
    record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 731. Extend the E-reader and reading app row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: put the reading
@@ -10735,7 +10737,8 @@ Done when the row passes all quality gates. (Implemented this run.)
    window rule, the preview-before-saving rule, the extend-versus-
    shorten rule, the reset-on-new-date rule, the side-effects-named
    rule, and the unpaid-invoice rule, recorded as a new source record.
-   Done when the extended row passes all quality gates.
+   Done when the extended row passes all quality gates. (Implemented
+   this run.)
 
 733. Extend the Subscribe-and-save purchase option row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -11102,6 +11105,114 @@ Done when the row passes all quality gates. (Implemented this run.)
    sign-in-again rule, the honest-revocation-speed rule, the new-
    device-alert rule, and the lean-retention rule, recorded as a new
    source record. Done when the extended row passes all quality gates.
+
+743. Extend the Missed call row in `catalog/patterns.md` with the full
+   pattern depth the row now lacks: define what counts as missed
+   before anything is built on it — a call that rang unanswered is a
+   different event from one declined, one that met a busy line, one
+   abandoned before it rang, one that reached a message service, and
+   an outbound attempt — and record each event once, with the caller,
+   the number or account called, and the actual event time, so a
+   repeat call updates the one open entry with a count and the latest
+   time instead of stacking duplicates. Keep an entry even where the
+   number is withheld or unknown, stating that no call back or message
+   can be sent to it, rather than dropping the record. Treat any
+   acknowledgement message as one optional step, never as completion:
+   the entry is complete only when a conversation or another agreed
+   outcome is recorded, and a failed message leaves the call-back task
+   standing. State what stops further messages — a reply, successful
+   contact, or a withdrawal — and never let one inbound call read as
+   permission for later marketing. Promise only a call-back window
+   that can be kept: outside monitored hours state the next monitored
+   period instead of a vague shortly, keep the stated availability the
+   same in the entry, the acknowledgement, and any greeting, and
+   escalate an overdue entry to a named backup rather than leaving it
+   hidden on one list. Never ask for payment details, identity
+   documents, or other sensitive information in an acknowledgement,
+   and never imply an emergency response where the entry only creates
+   a task — distinct from the incoming call row, which handles a call
+   while it is ringing, and from the notification list row, which
+   gathers alerts rather than calls. Sources so far are a missed-call
+   follow-up guide, with the define-the-event rule, the record-once-
+   and-combine-repeats rule, the withheld-number-entry rule, the
+   acknowledgement-is-not-completion rule, the stated-stop-conditions
+   rule, the honest-window-and-backup rule, and the no-sensitive-
+   request rule, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
+744. Extend the QR sign-in row in `catalog/patterns.md` with the full
+   pattern depth the row now lacks: treat the code as a one-time
+   request — may this screen sign in — never as the identity itself,
+   carrying no account name or long-lived credential, bound to the one
+   waiting session that asked for it, and invalid the moment it is
+   approved, rejected, expired, or consumed, with no transition back
+   to usable. Name the weakness beside the convenience: no password is
+   typed on the screen, so typed-password theft fails, but a person
+   makes the approval, so a code relayed from elsewhere signs in the
+   screen that showed it — say plainly beside the code to approve only
+   a code brought up on a screen in front of the approver, and never
+   one received in a message. On the approving phone show which device
+   and place the request came from and when, make reject as easy as
+   approve, and on a first sign-in require matching or entering a code
+   shown on the waiting screen rather than a bare tap to approve,
+   since comparing two codes and tapping is approved without
+   comparing. Limit how often and how many approval requests can
+   arrive, and give a plain route to report requests that keep coming,
+   so a flood cannot wear the approver into accepting one. State that
+   an approved screen stays signed in afterwards and link straight to
+   the list of signed-in devices where it can be signed out again, and
+   where a device-held credential sign-in is available, offer it as
+   the stronger route rather than presenting code approval as its
+   equal — distinct from the passkey sign-in row, which signs in with
+   a device-held credential, and from the code scanner row, which
+   reads codes for content rather than for sign-in. Sources so far are
+   a code sign-in and phishing-resistance guide, with the one-time-
+   request rule, the approve-only-your-own-code rule, the named-
+   device-and-place rule, the match-on-first-sign-in rule, the limit-
+   and-report-floods rule, and the stays-signed-in rule, recorded as a
+   new source record. Done when the extended row passes all quality
+   gates.
+
+745. Extend the Back-in-stock alert request row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: make the signup specific before asking for contact details —
+   where an item has colours or sizes, ask for the variant first and
+   name the exact combination in the control and the confirmation,
+   never quietly subscribing the person to every version, and label
+   the control for what it does, notify when available, rather than a
+   join-the-list label that could mean a mailing list, a queue, or
+   early access. Ask only for what delivering the alert needs, state
+   the commitment beside the form — one alert, and no item reserved
+   unless a reservation is really offered — and keep any newsletter
+   invitation separate so a stock request never becomes a promotions
+   signup. Confirm in the same area, naming the item, the variant, and
+   the destination with part of the address masked on a shared screen
+   but still correctable, readable by assistive technology, with the
+   variant preserved if the form needs correction. Report availability
+   instead of implying urgency: no countdown and no claim-yours
+   wording where nothing is held, a real reservation shows its actual
+   expiry and what happens when it passes, and a stock count appears
+   only where it is accurate and its scope — which warehouse, which
+   finish, which area — can be stated. Check the variant is truly
+   purchasable before sending, not merely present as a returned,
+   damaged, or reserved unit, using the same delivery or pickup scope
+   the person saw at signup, and link to the exact variant with its
+   status re-checked on arrival: sold out again is said directly with
+   a fresh alert offered, other variants appear as labelled
+   alternatives and never as a silent substitution, batched sending is
+   never described as a first-come queue unless dispatch follows that
+   order, and a discontinued item loses the alert option with a plain
+   statement that it will not be restocked instead of accepting
+   requests that cannot be fulfilled. A repeated request creates no
+   duplicate alerts — distinct from the notification digest row, which
+   groups low-urgency updates, and from the in-app update prompt row,
+   which requires an update rather than reporting availability.
+   Sources so far are a back-in-stock alerts guide, with the variant-
+   before-contact rule, the stated-commitment rule, the same-area-
+   confirmation rule, the report-not-urgency rule, the purchasable-
+   before-sending rule, the exact-variant-arrival rule, and the
+   discontinued-stated rule, recorded as a new source record. Done
+   when the extended row passes all quality gates.
 
 ## Review notes
 
@@ -15815,6 +15926,43 @@ Done when the row passes all quality gates. (Implemented this run.)
   536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
   630, 631, 645, 646, 660, 661, 729, 730, 732, 733, 734, 735, 736,
   737, 738, 739, 740, 741, 742.
+
+- Completed this review (deep editorial 2026-12-16, first cycle of the
+  day): three row extensions in `catalog/patterns.md` — Password
+  strength meter, Return label and drop-off, and Subscription billing-
+  date change — completing roadmap actions 729, 730, and 732; action
+  731 was implemented in the daily planning run that added it. Each
+  extension follows the guide recorded with its action when it was
+  written. Three new improvement actions added (743 Missed call
+  extension, 744 QR sign-in extension, and 745 Back-in-stock alert
+  request extension), the three thinnest pattern rows without an open
+  action, at 1314, 1315, and 1319 characters against a median of 1788;
+  whitespace-tolerant dedup confirmed no existing action for any of
+  the three. 3 new source records (1976 total); the three guides
+  behind the new actions — a missed-call follow-up guide, a code sign-
+  in and phishing-resistance guide, and a back-in-stock alerts guide —
+  were opened and verified live this cycle. Coverage matrix unchanged
+  by this review (569 pattern rows, Full 580, Gap 65; row extensions
+  add depth, not rows). Research: no new substantive finding from the
+  platform scan — December items (anchor positioning and cross-
+  document view transitions newly available across browsers on 8
+  December, background-clip border-area, blocking render, multiple
+  import maps, media pseudo-classes) are already recorded or held.
+  Held items: the browser release in early stable since 9 December,
+  full stable 5 January 2027; the next browser release scheduled 12
+  January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 733, 734, 735, 736, 737, 738, 739,
+  740, 741, 742, 743, 744, 745.
 
 ## Pre-publish checklist
 

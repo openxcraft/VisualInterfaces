@@ -1,6 +1,6 @@
 {
  "version": "0.1.0",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "sources": [
   {
    "title": "Design trends overview for 2026",
@@ -15352,7 +15352,7 @@
    "category": "trends",
    "type": "article",
    "accessed": "2026-12-12",
-   "notes": "December 2026 newly available across engines: anchor positioning (Firefox 162, 8 December 2026, completing the set after Chrome 157 and Safari 27), background-clip: border-area (Firefox 162, after Chrome 150 and Safari 18.2), cross-document view transitions, blocking=render, multiple import maps, and link rel=expect. Opened and verified live against the newly-available listing."
+   "notes": "December 2026 newly available across engines: anchor positioning (Firefox 162, 8 December 2026, completing the set after Chrome 157 and Safari 27), background-clip: border-area (Firefox 162, after Chrome 150 and Safari 18.2), cross-document view transitions, blocking=render, multiple import maps, and link rel=expect. Opened and verified live against the newly-available listing. December 2026 single-engine additions in one engine: heading offset (headingoffset shifts descendant heading levels to fit the outline, headingreset stops the shift at a boundary) and heading pseudo-classes (:heading matches any heading level, :heading() matches given levels), so reused components need no heading-level property per placement; opened and verified live."
   },
   {
    "title": "Asking to record a meeting: consent UX patterns that work",
@@ -15785,6 +15785,30 @@
    "type": "guide",
    "accessed": "2026-12-15",
    "notes": "A sessions and devices guide, opened and verified live: the one-session-per-sign-in rule keeping a server-side record per login on each device so revocation is real; the coarse-honest-description rule showing coarse device and browser, approximate location, and approximate last activity; the current-device-marked rule marking this device and not offering to revoke it from the list; the two-unmissable-scopes rule separating signing out one device from signing out all others; the sign-in-again rule requiring authentication again before signing out other sessions and offering it after password or second-factor changes; the honest-revocation-speed rule stating any window where already-issued access keeps working and closing live connections; the new-device-alert rule alerting only on new devices with a direct route to the list; and the lean-retention rule storing coarse location and deleting expired or revoked sessions after a stated period."
+  },
+  {
+   "title": "Missed-Call Follow-Up for Service Businesses",
+   "url": "https://funnelphilia.com/blog/missed-call-follow-up-workflow/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-16",
+   "notes": "A missed-call follow-up guide, opened and verified live: the define-the-event rule separating unanswered inbound calls from answered calls, voicemail, abandoned calls, and outbound attempts; the record-once-and-combine-repeats rule recording caller, called number, event time, and an event identifier so repeats update one open task without duplicate acknowledgements; the withheld-number-entry rule keeping a logged task even where no message can be sent; the acknowledgement-is-not-completion rule keeping the callback task when messaging fails and counting only a conversation or agreed outcome as complete; the stated-stop-conditions rule stopping messages on reply, successful contact, or withdrawal, with one inbound call never reading as permission for later marketing; the honest-window-and-backup rule stating actual availability and the next monitored period, promising only a supportable window, and escalating a missed window to a backup owner; and the no-sensitive-request rule never asking for payment details or identity documents in an acknowledgement."
+  },
+  {
+   "title": "QR code sign-in and how well it resists phishing",
+   "url": "https://www.junify.com/guides/access-basics/qr-code-login-and-phishing-resistance",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-16",
+   "notes": "A code sign-in and phishing-resistance guide, opened and verified live: the one-time-request rule treating the code as a one-time request asking whether this screen may sign in, with no password typed on the screen; the approve-only-your-own-code rule warning that approving a relayed code signs in the screen that showed it, so only a code brought up by the approver is approved; the named-device-and-place rule showing which device or place the request came from on the approval screen; the match-on-first-sign-in rule asking the approver to match or enter a code on first sign-in rather than only tapping approve, since compare-and-tap is approved without comparing; the limit-and-report-floods rule limiting how often approval requests are sent and giving a route to report repeated requests; and the stays-signed-in rule stating that an approved screen stays signed in and can be seen and signed out from the signed-in device list."
+  },
+  {
+   "title": "Back in stock alerts without fake scarcity",
+   "url": "https://kenmooredesign.com/posts/back-in-stock-alerts-without-fake-scarcity-improve-customer-trust/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-16",
+   "notes": "A back-in-stock alerts guide, opened and verified live: the variant-before-contact rule connecting signup to the selected colour and size combination and asking for the variant before an address; the stated-commitment rule asking only for what delivery needs, stating one alert and no reservation beside the form, and keeping newsletter signup separate; the same-area-confirmation rule confirming in place with the variant and destination named, part of the address masked on a shared screen, readable by assistive technology; the report-not-urgency rule reporting availability without countdowns or claim wording where nothing is held, showing a real reservation expiry where one exists, and showing stock counts only where accurate with a stated scope; the purchasable-before-sending rule checking the variant is truly purchasable, not a returned, damaged, or reserved unit, in the same delivery scope seen at signup; the exact-variant-arrival rule linking to the selected variant, re-checking status on arrival, stating a renewed sellout directly with a fresh alert offered, and never silently substituting another variant; and the discontinued-stated rule removing the alert option and saying the item will not be restocked."
   }
  ]
 }

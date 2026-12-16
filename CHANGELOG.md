@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Standards outlook: heading offset and heading pseudo-classes —
+  `headingoffset` and `headingreset` let a reused component fit the
+  document outline without a heading-level property at every call
+  site, and `:heading` / `:heading()` match headings by level;
+  single-engine so far, so correct levels stay authored per placement
+  and the offset is an enhancement only. December 2026 source record
+  extended; no new source records.
+
+- Row extensions: Password strength meter, Return label and drop-off,
+  and Subscription billing-date change — completing roadmap actions
+  729, 730, and 732. Three new improvement actions added — 743 Missed
+  call extension, 744 QR sign-in extension, and 745 Back-in-stock
+  alert request extension — the three thinnest pattern rows without an
+  open action. 3 new source records (1976 total); the three guides
+  behind the new actions were opened and verified live. Research: no
+  new substantive finding from the platform scan; held items (browser
+  release in early stable since 9 December, full stable 5 January
+  2027; next browser release scheduled 12 January 2027).
+
 - Row extensions: Trigger-character suggestion menu, Live location
   sharing, and Transit card top-up — completing roadmap actions 726,
   727, and 728. Three new improvement actions added — 740 Usage
