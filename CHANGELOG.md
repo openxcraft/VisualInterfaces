@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Search results, Usage allowance, and Household
+  member management — completing roadmap actions 739, 740, and 741.
+  Three new improvement actions added — 755 Quote reply extension, 756
+  Restore purchases extension, and 757 Real-time departure board
+  extension — the three thinnest pattern rows without an open action.
+  3 new source records (1994 total); the three guides behind the new
+  actions were opened and verified live. Research: December platform
+  items already recorded; held items (browser release in early stable
+  since 9 December, full stable 5 January 2027; next browser release
+  scheduled 12 January 2027).
+
 - Standards outlook: stylesheet logic and corner shapes, shipped
   in one engine in December 2026 — custom functions name a repeated
   value formula once, a conditional value tests the element's own

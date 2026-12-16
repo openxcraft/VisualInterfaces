@@ -10997,7 +10997,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the evidence-on-every-result rule, the variant-preserved
    rule, the filters-refine rule, and the defined-sort rule, recorded
    as a new source record. Done when the extended row passes all
-   quality gates.
+   quality gates. (Implemented this run.)
 
 740. Extend the Usage allowance row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: state usage as used of limit
@@ -11032,7 +11032,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the options-beside-the-block rule, the ask-whoever-can-
    resolve-it rule, the readable-after-downgrade rule, and the
    explainable-count rule, recorded as a new source record. Done when
-   the extended row passes all quality gates.
+   the extended row passes all quality gates. (Implemented this run.)
 
 741. Extend the Household member management row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -11069,7 +11069,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    expiring-pending-invitation rule, the seats-count-on-acceptance
    rule, the announced-leaving-and-removal rule, and the records-stay-
    stated rule, recorded as a new source record. Done when the
-   extended row passes all quality gates.
+   extended row passes all quality gates. (Implemented this run.)
 
 742. Extend the Signed-in device management row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -11547,6 +11547,111 @@ Done when the row passes all quality gates. (Implemented this run.)
    promised-time rule, the report-in-window-counts rule, and the
    written-decline-with-clause rule, recorded as a new source record.
    Done when the extended row passes all quality gates.
+
+755. Extend the Quote reply row in `catalog/patterns.md` with the full
+   pattern depth the row now lacks: show the quote in the composer
+   before anything is sent — the message above the input, titled with
+   who it answers, with a close control that removes the quote without
+   touching the draft text — and move focus to the input when the
+   reply action is chosen with assistive technology, so choosing the
+   message and writing the answer are one step. Keep the quote with
+   the draft: leaving and returning restores both together, and
+   starting an edit replaces the quote preview with the edit preview
+   rather than stacking two previews the person must untangle. Keep
+   the composing quote current while it is still a draft — an edit to
+   the original updates the preview, and a deletion removes the quote
+   before sending — while the sent reply keeps the quote as it stood
+   at sending, so the two moments are never confused. Carry the
+   author, the text, and a thumbnail or icon for attachments at the
+   top of the sent reply, and show the quote while the reply is still
+   sending rather than only after it lands. Make the jump load older
+   messages where the original is not yet loaded, highlight it on
+   arrival, and return to the newest messages when the conversation is
+   reopened afterwards; where the quoted message lives only in another
+   thread, the jump opens that thread at the reply instead of
+   searching the wrong list. Gate every entry point by the same
+   permission: where quoting is not allowed, the menu action and the
+   swipe are both absent, never one hidden and the other still
+   working, and a deleted message offers no quote action at all —
+   distinct from the threaded message reply row, which opens a
+   separate thread, and from the message forwarding row, which carries
+   a message to a different conversation. Sources so far are a quoted
+   replies guide, with the preview-above-the-input rule, the close-
+   removes-only-the-quote rule, the draft-keeps-its-quote rule, the
+   current-while-composing rule, the jump-loads-and-highlights rule,
+   the cross-thread-jump rule, and the same-permission-every-entry
+   rule, recorded as a new source record. Done when the extended row
+   passes all quality gates.
+
+756. Extend the Restore purchases row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: state what restoring is
+   and is not beside the control — it reconnects an entitlement
+   already bought and never charges again, and it does not restart an
+   expired plan, refund a charge, move a purchase between store
+   accounts, or turn a cancellation back into an active plan — so the
+   button never promises an outcome it cannot deliver. Put the control
+   in both places a returning buyer looks: near the purchase controls
+   on the paywall, worded for someone who already paid, and in the
+   account area for someone who never reaches the paywall, findable in
+   either place without contacting support first. Start the check only
+   from a deliberate tap, since it can raise a sign-in prompt, and
+   keep any silent reconciliation on sign-in separate from the tapped
+   restore rather than prompting unasked. Show progress while the
+   store is checked so repeat taps are unnecessary, and on success
+   remove the paywall and unlock access at once with the result stated
+   — a restore that succeeds behind a paywall that stays up reads as a
+   failure. Treat nothing found as a normal answer, not an error: say
+   no active purchase was found for this store account, suggest the
+   account that made the original purchase, and offer support, without
+   dumping account details or implying purchases can be moved. Where
+   the store entitlement and the in-app account are separate, link
+   them behind the scenes so the person is never asked to diagnose why
+   a valid purchase did not unlock anything, and test the whole set
+   before release — reinstall, new device, signed-out account, expired
+   plan, refunded purchase, and wrong store account — distinct from
+   the payment failure recovery row, which saves a plan whose renewal
+   payment failed, and from the paywall and upgrade prompt row, which
+   sells a tier to someone who has not bought. Sources so far are a
+   restore purchase guide, with the reconnects-not-charges rule, the
+   stated-limits rule, the both-places-findable rule, the deliberate-
+   tap rule, the unlock-at-once rule, the nothing-found-is-normal
+   rule, and the linked-behind-the-scenes rule, recorded as a new
+   source record. Done when the extended row passes all quality gates.
+
+757. Extend the Real-time departure board row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: mark every time for
+   what it is — a live prediction or the scheduled time — so a reader
+   knows how much to trust each line, and when the live feed breaks,
+   fall back to scheduled times carrying a clear scheduled label
+   rather than a blank board or stale predictions still dressed as
+   current. Show the current time and date on the board itself, since
+   that is how a reader checks the screen is alive, and refresh on a
+   short stated cycle so a frozen board is recognisable as frozen.
+   Count minutes down to a plain due or now-boarding state at the end
+   rather than counting into negative or zero minutes, keep the bay,
+   gate, or platform with each departure where the place has them, and
+   carry service alerts — detours, cancellations, closed stops — in
+   plain language beside the departures they affect, not in a separate
+   zone nobody connects to their line. Keep the most-needed
+   information largest and nothing important moving too fast to read:
+   fewer departures in large type beat many in small type on a board
+   read while walking, with high contrast, no rapid scrolling, and an
+   audio route that reads the same predictions aloud where the
+   location supports it. Guard against the known failure shapes by
+   name — stale predictions after the feed stops, cancelled departures
+   that never leave the board, blank screens after an outage, and a
+   board that disagrees with the app or the announcement — with
+   monitoring and validation behind the board, since each one teaches
+   readers to stop trusting it — distinct from the route planning row,
+   which orders stops before travel, and from the service status
+   notice row, which reports the state of a service rather than the
+   next departures from one place. Sources so far are a real-time
+   passenger information displays guide, with the predicted-or-
+   scheduled rule, the labelled-fallback rule, the current-time-
+   liveness rule, the due-state rule, the alerts-beside-departures
+   rule, the largest-most-needed rule, and the named-failure-shapes
+   rule, recorded as a new source record. Done when the extended row
+   passes all quality gates.
 
 ## Review notes
 
@@ -16411,6 +16516,42 @@ Done when the row passes all quality gates. (Implemented this run.)
   536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
   630, 631, 645, 646, 660, 661, 739, 740, 741, 742, 743, 744, 745,
   747, 748, 749, 750, 751, 752, 753, 754.
+
+- Completed this review (deep editorial 2026-12-16, fourth cycle of
+  the day): three row extensions in `catalog/patterns.md` — Search
+  results, Usage allowance, and Household member management —
+  completing roadmap actions 739, 740, and 741. Each extension follows
+  the guide recorded with its action when it was written. Three new
+  improvement actions added (755 Quote reply extension, 756 Restore
+  purchases extension, and 757 Real-time departure board extension),
+  the three thinnest pattern rows without an open action, at 1335,
+  1336, and 1340 characters against a median of 1809; whitespace-
+  tolerant dedup confirmed no existing action for any of the three. 3
+  new source records (1994 total); the three guides behind the new
+  actions — a quoted replies guide, a restore purchase guide, and a
+  real-time passenger information displays guide — were opened and
+  verified live this cycle. Coverage matrix unchanged by this review
+  (569 pattern rows, Full 580, Gap 65; row extensions add depth, not
+  rows). Research: December platform items from the scan (anchor
+  positioning and cross-document view transitions newly available
+  across browsers, background-clip border-area, blocking render,
+  multiple import maps, media element state pseudo-classes, the typed
+  values interface, sanitising insertion) are already recorded. Held
+  items: the browser release in early stable since 9 December, full
+  stable 5 January 2027; the next browser release scheduled 12 January
+  2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 742, 743, 744, 745, 747, 748, 749,
+  750, 751, 752, 753, 754, 755, 756, 757.
 
 ## Pre-publish checklist
 

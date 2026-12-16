@@ -15929,6 +15929,30 @@
    "type": "article",
    "accessed": "2026-12-16",
    "notes": "A December 2026 browser release summary, opened and verified live: custom stylesheet functions naming a repeated colour formula once with a default amount; a conditional value testing media, support, or the element's own custom properties inside the declaration; typed attribute values usable in any property with a fallback for a missing or invalid attribute; a list pick that synchronises only when related uses share a name; corner shapes beyond round with borders, outlines, shadows, and backgrounds following the shape; and feature queries able to test at-rules before depending on a custom function."
+  },
+  {
+   "title": "Quoted replies guide",
+   "url": "https://getstream.io/chat/docs/sdk/react-native/features/messaging/quoted-replies/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-16",
+   "notes": "A quoted replies guide, opened and verified live: the preview-above-the-input rule showing the quoted message above the composer input titled with who it answers, a close control removing the quote, and focus moving to the input with a screen reader; the draft-keeps-its-quote rule keeping the quote with a saved draft and showing the edit preview instead while editing; the current-while-composing rule updating the preview when the original is edited during writing and removing the quote when it is deleted; the sent reply carrying the author, text, and a thumbnail or icon for attachments, shown while still sending; the jump-loads-and-highlights rule loading older messages where the original is not loaded and highlighting it on arrival, with the newest messages shown when the conversation is reopened; the cross-thread-jump rule opening the other thread at the quoted reply; and the same-permission-every-entry rule gating the menu action and the swipe separately, with no quoting of deleted messages."
+  },
+  {
+   "title": "What does restore purchase mean",
+   "url": "https://www.refix.ai/guides/what-does-restore-purchase-mean/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-16",
+   "notes": "A restore purchase guide, opened and verified live: the reconnects-not-charges rule refreshing past transactions to unlock what was already bought without creating a new subscription or charging again; the stated-limits rule naming what restore does not do — restart an expired plan, refund, move a purchase between store accounts, or undo a cancellation; the both-places-findable rule placing the control near the purchase controls on the paywall and in the account area, never hidden until support is contacted; the deliberate-tap rule starting the check from a tap because it can prompt for sign-in; the unlock-at-once rule showing progress, then removing the paywall and stating access immediately on success; the nothing-found-is-normal rule explaining a wrong store account without dumping account details and suggesting the account that made the purchase; the linked-behind-the-scenes rule associating the store entitlement with the in-app account so the person never diagnoses the gap; and testing reinstall, new device, signed-out account, expired plan, refunded purchase, and wrong store account."
+  },
+  {
+   "title": "Real-time passenger information displays: how they work",
+   "url": "https://digivuedigital.com/blog/real-time-passenger-information-displays/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-16",
+   "notes": "A real-time passenger information displays guide, opened and verified live: the predicted-or-scheduled rule marking each time so readers know how much to trust it; the labelled-fallback rule showing scheduled times with a clear scheduled label when any link in the feed breaks, never a blank screen or stale predictions presented as current; the current-time-liveness rule showing the current time and date so readers can check the screen is live, with refresh on a short cycle; the due-state rule counting minutes down to due or now boarding, with bay, gate, or platform beside each departure; the alerts-beside-departures rule carrying detours, cancellations, and stop closures in plain language; the largest-most-needed rule keeping the most-needed information largest, nothing important moving too fast to read, high contrast, large type, no rapid scrolling, and an audio option reading the same predictions aloud; and the named-failure-shapes rule guarding against stale predictions, cancelled departures never removed, blank screens, and disagreement between screen, app, and announcement, with monitoring and validation behind the board."
   }
  ]
 }
