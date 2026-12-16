@@ -15841,6 +15841,38 @@
    "type": "guide",
    "accessed": "2026-12-16",
    "notes": "A turn-by-turn navigation guide, opened and verified live: the distance-first rule putting the distance to the next manoeuvre first and largest, counting down, with the manoeuvre in words and the next one previewed, plus a steps list and an end control; the counted-exit rule phrasing instructions with the road name where the data has one and giving a roundabout as one instruction with a counted exit; the speed-timed-prompt rule timing spoken prompts by speed through long, medium, and short warnings to the turn itself, each spoken once with no replay of missed warnings; the silence-off-route rule saying nothing while off the route and muting immediately, mid-sentence if need be; the pan-stops-following rule stopping the follow camera when the person pans or zooms, with a re-centre control to resume; and the several-fixes-off-route rule deciding the route has been left only after several consecutive fixes are clearly off it, widening the threshold when accuracy is poor, then recalculating from the actual position while keeping avoidance choices and showing a plain rerouting state."
+  },
+  {
+   "title": "Web features explorer - Newly available",
+   "url": "https://web-platform-dx.github.io/web-features-explorer/newly-available/",
+   "category": "trends",
+   "type": "reference",
+   "accessed": "2026-12-16",
+   "notes": "Scoped custom element registries are Baseline newly available: the CustomElementRegistry() constructor creates a registry separate from the global window.customElements registry, so multiple custom elements with the same tag name can coexist; Firefox 159 (27 October 2026) completed the cross-browser set after Chrome 146 (10 March 2026) and Safari 26 (15 September 2025). Opened and verified live."
+  },
+  {
+   "title": "Archive a chat",
+   "url": "https://wiki.its-komori.com/kochat/kochat-arquivar-conversa?lang=en",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-16",
+   "notes": "An archive-a-chat guide, opened and verified live: the undo-after-archiving rule showing undo immediately after a swipe, long-press, or row-menu archive; the archived-entry-with-counts rule keeping one archived entry, shown only when archived conversations exist, with the archived count and a separate unread count while archived conversations stay out of the main list count; the search-finds-archived-tagged rule finding archived conversations below active ones with an archived tag, where opening one from search does not unarchive it; the archiving-is-not-muting-or-leaving rule stating that archiving deletes nothing, leaves no group, and silences nothing, with messages, mentions, and calls still notifying unless a separate mute is set; the stated-new-message-choice rule making whether a new message returns the conversation or leaves it archived a plainly worded setting applying on every signed-in device; and the named-exception rule stating any conversation that cannot leave the list where the control would appear."
+  },
+  {
+   "title": "Cart reservation timer",
+   "url": "https://countdownshare.com/countdown-timer-api/use-cases/cart-reservation-timer",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-16",
+   "notes": "A cart reservation timer guide, opened and verified live: the clock-starts-at-commitment rule starting the hold when the person commits at checkout rather than at a fixed time, creating the hold and countdown as one step; the freeze-during-authorisation rule pausing the clock while payment is authorised, resuming with the remaining time after a bank challenge, ending the hold on success, and restoring a fair window after a decline; the never-frozen-forever rule resuming the clock on every failure path so stock is never held indefinitely; the server-enforces-and-page-displays rule releasing the hold at zero whether or not the tab is open, with the displayed number the enforced number; the recheck-at-payment rule asking the server again at the moment of payment; and the harmless-retries rule returning the original hold on a repeated request, making a repeated release a no-op, and never cancelling a paid order."
+  },
+  {
+   "title": "How to add user controls and feedback to a recommendation system",
+   "url": "https://pcnmobile.com/how-to-add-user-controls-and-feedback-to-a-recommendation-system/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-16",
+   "notes": "A recommendation controls and feedback guide, opened and verified live: the distinct-outcomes rule offering hide this item, show less like this, not interested in this topic, and do not recommend this source again instead of one vague dislike; the label-matches-effect rule deciding scope, persistence, and timing before choosing a label, never implying a lasting change where only the current view is filtered; the beside-the-item rule placing a low-friction labelled control beside the item with an optional short reason list and no prompt after every item; the deliberate-versus-observed rule keeping intentional feedback separate from clicks, views, and dismissals that may mean curiosity or rejection; the acknowledge-and-state-timing rule confirming each action, showing immediate results with an undo, and stating when a saved preference takes effect; and the review-and-reset rule providing one place to review, correct, and remove earlier choices and reset personalisation, kept distinct from data-collection choices."
   }
  ]
 }

@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Subscribe-and-save purchase option, Shared expense
+  splitting, and Scheduled action — completing roadmap actions 733,
+  734, and 735. Three new improvement actions added — 749 Archive
+  conversation extension, 750 Timed cart-hold extension, and 751
+  Recommendation feedback extension — the three thinnest pattern rows
+  without an open action. 3 new source records (1984 total); the three
+  guides behind the new actions were opened and verified live.
+  Research: no new substantive finding from the platform scan; held
+  items (browser release in early stable since 9 December, full stable
+  5 January 2027; next browser release scheduled 12 January 2027).
+
+- Standards outlook: scoped custom element registries, complete
+  across the major engines since October 2026 — a separate registry
+  per embedded component set lets two sets that use the same tag name
+  coexist, so independently versioned sets and migrations no longer
+  force a rename or a single shared version; keep one registry per
+  set, document which set owns each subtree, and keep readable
+  fallback content for older engines. 1 new source record (1981
+  total), opened and verified live.
+
 - Row extension: Parking fine payment and appeal — completing roadmap
   action 746, added and implemented in this run. Two further
   improvement actions added — 747 Seat selection extension and 748

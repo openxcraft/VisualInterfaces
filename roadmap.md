@@ -10777,7 +10777,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    first-versus-repeat-price rule, the explained-frequency rule, the
    control-promise-beside-the-choice rule, and the labelled-action
    rule, recorded as a new source record. Done when the extended row
-   passes all quality gates.
+   passes all quality gates. (Implemented this run.)
 
 734. Extend the Shared expense splitting row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: keep money exact in
@@ -10813,6 +10813,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the validate-before-changing rule, the balances-sum-to-zero
    rule, and the honest-short-settle-list rule, recorded as a new
    source record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 735. Extend the Scheduled action row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: schedule from a review step
@@ -10850,7 +10851,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    each-recipient-local-time rule, the replace-not-duplicate rule, the
    re-check-at-run-time rule, and the spread-with-pause rule, recorded
    as a new source record. Done when the extended row passes all
-   quality gates.
+   quality gates. (Implemented this run.)
 
 736. Extend the Picture-in-picture row in `catalog/patterns.md` with
    the full pattern depth the row now lacks: allow exactly one
@@ -11334,6 +11335,111 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the silence-off-route rule, the pan-stops-following rule, and
    the several-fixes-off-route rule, recorded as a new source record.
    Done when the extended row passes all quality gates.
+
+749. Extend the Archive conversation row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: offer archiving where the
+   conversation already is — a swipe, a long press, or a row menu in
+   the list, with the same control inside the conversation — and show
+   an undo immediately afterwards, since the gesture that archives is
+   easy to make by accident. Keep the way back visible without
+   cluttering the list: one archived entry, shown only when archived
+   conversations exist, carrying how many are archived and,
+   separately, how many of those hold unread messages, while archived
+   conversations stay out of the main list count. Let search find
+   archived conversations below the active ones, tagged as archived,
+   and make opening one from search leave it archived, so looking
+   something up never quietly refiles it. State what archiving does
+   not do beside the control: it deletes nothing, leaves no group, and
+   silences nothing — messages, mentions, and calls still notify
+   unless a separate mute is set — and keep those three controls named
+   apart so nobody archives expecting quiet. Make the new-message rule
+   a stated choice rather than a surprise: either a new message
+   returns the conversation to the main list or it stays archived, the
+   setting says which in plain words, the choice and the archived set
+   apply on every signed-in device, and a conversation kept archived
+   still shows its unread count in the archived entry. Support
+   selecting several conversations to archive together with the count
+   stated, and name any exception that cannot leave the list — a
+   pinned notes conversation, for example — where the control would
+   otherwise appear, instead of letting the action silently do nothing
+   — distinct from the mute conversation row, which silences
+   notifications, and from the leave group row, which ends membership.
+   Sources so far are an archive-a-chat guide, with the undo-after-
+   archiving rule, the archived-entry-with-counts rule, the search-
+   finds-archived-tagged rule, the archiving-is-not-muting-or-leaving
+   rule, the stated-new-message-choice rule, and the named-exception
+   rule, recorded as a new source record. Done when the extended row
+   passes all quality gates.
+
+750. Extend the Timed cart-hold row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: start the clock when the
+   person commits — at checkout, not at a fixed time of day and not
+   while they are still browsing — and create the hold and its
+   countdown as one step, so stock is never held without a visible
+   deadline and a deadline never shows without stock behind it. Freeze
+   the clock while payment is being authorised, since the provider's
+   time and any bank challenge must not eat the person's window:
+   resume with exactly the time that remained if a further step is
+   needed, end the hold at once on success, and where payment is
+   declined, restore a fair window for another attempt rather than
+   leaving seconds on the clock; whatever fails, never leave a hold
+   frozen indefinitely, because frozen stock is stock nobody can buy.
+   Enforce the deadline on the server, not in the page: the hold
+   releases at zero whether or not the tab is open, the number shown
+   is the number enforced with no second clock to drift from it, and
+   the server is asked again at the moment of payment, since a wrong
+   device clock or a tab left open for an hour can show a valid-
+   looking form for an expired hold. Make retries harmless in both
+   directions: a repeated request for the same checkout returns the
+   original hold instead of granting a second window, a repeated
+   release changes nothing, and a hold that expires while a payment is
+   completing never cancels an order that was paid — the paid order
+   wins the race. State the expiry outcome beside the countdown before
+   it happens, in words, and keep the countdown clear of totals,
+   errors, and payment controls on a small screen — distinct from the
+   payment failure recovery row, which handles a declined payment
+   itself, and from the stock availability row, which reports what can
+   be bought now. Sources so far are a cart reservation timer guide,
+   with the clock-starts-at-commitment rule, the freeze-during-
+   authorisation rule, the never-frozen-forever rule, the server-
+   enforces-and-page-displays rule, the recheck-at-payment rule, and
+   the harmless-retries rule, recorded as a new source record. Done
+   when the extended row passes all quality gates.
+
+751. Extend the Recommendation feedback row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: offer controls that
+   name distinct outcomes instead of one vague dislike — hide this
+   item, show less like this, not interested in this topic, do not
+   recommend this source again — and decide what each one actually
+   does, at what scope and for how long, before choosing its label, so
+   the wording never promises a lasting change where only the current
+   view is filtered. Place a low-friction control beside the item it
+   concerns, with a text label or a clearly understandable menu rather
+   than an unexplained icon, and let a first tap open an optional
+   short list of reasons — not relevant, already seen, not this topic
+   — without interrupting after every item or requiring a hunt through
+   settings to respond. Keep deliberate feedback separate from
+   behaviour merely observed: a click, a view, or a dismissal may mean
+   curiosity or rejection, so an ambiguous signal carries little
+   weight on its own and is never presented back as a stated
+   preference. Acknowledge every action and show its result: where an
+   item disappears at once, make that visible with an undo; where a
+   saved preference affects later sessions or takes time to apply, say
+   when the change should take effect. Give one discoverable place to
+   review, correct, and remove earlier choices and to reset
+   personalisation to a non-personalised default, since interests
+   change and a choice may have been made while browsing for someone
+   else, and keep feedback controls distinct from data-collection
+   choices, so hiding an item never reads as consent to broader
+   tracking — distinct from the content reporting and blocking row,
+   which sends an item for review rather than shaping suggestions, and
+   from the rating and review submission row, which records a
+   judgement for other people. Sources so far are a recommendation
+   controls and feedback guide, with the distinct-outcomes rule, the
+   label-matches-effect rule, the beside-the-item rule, the
+   deliberate-versus-observed rule, the acknowledge-and-state-timing
+   rule, and the review-and-reset rule, recorded as a new source
+   record. Done when the extended row passes all quality gates.
 
 ## Review notes
 
@@ -16123,6 +16229,42 @@ Done when the row passes all quality gates. (Implemented this run.)
   536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
   630, 631, 645, 646, 660, 661, 733, 734, 735, 736, 737, 738, 739,
   740, 741, 742, 743, 744, 745, 747, 748.
+
+- Completed this review (deep editorial 2026-12-16, second cycle of
+  the day): three row extensions in `catalog/patterns.md` — Subscribe-
+  and-save purchase option, Shared expense splitting, and Scheduled
+  action — completing roadmap actions 733, 734, and 735. Each
+  extension follows the guide recorded with its action when it was
+  written. Three new improvement actions added (749 Archive
+  conversation extension, 750 Timed cart-hold extension, and 751
+  Recommendation feedback extension), the three thinnest pattern rows
+  without an open action, at 1323, 1325, and 1329 characters against a
+  median of 1791; whitespace-tolerant dedup confirmed no existing
+  action for any of the three. 3 new source records (1984 total); the
+  three guides behind the new actions — an archive-a-chat guide, a
+  cart reservation timer guide, and a recommendation controls and
+  feedback guide — were opened and verified live this cycle. Coverage
+  matrix unchanged by this review (569 pattern rows, Full 580, Gap 65;
+  row extensions add depth, not rows). Research: no new substantive
+  finding from the platform scan — December items (anchor positioning
+  and cross-document view transitions newly available across browsers
+  on 8 December, background-clip border-area, blocking render,
+  multiple import maps, media pseudo-classes) are already recorded or
+  held. Held items: the browser release in early stable since 9
+  December, full stable 5 January 2027; the next browser release
+  scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 736, 737, 738, 739, 740, 741, 742,
+  743, 744, 745, 747, 748, 749, 750, 751.
 
 ## Pre-publish checklist
 
