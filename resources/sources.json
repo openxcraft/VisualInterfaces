@@ -15881,6 +15881,14 @@
       "type": "article",
       "accessed": "2026-12-16",
       "notes": "A November 2026 platform roundup, opened and verified live: sanitising insertion methods beforeHTML(), afterHTML(), appendHTML(), prependHTML(), and replaceWithHTML() parse and sanitise a markup string by default before inserting it, replacing unsanitised insertion for untrusted strings; streaming variants return a writable stream; the methods are experimental and single-engine so far, so feature detection and the existing sanitiser fallback stay in place, with sanitising treated as one layer alongside a content security policy and trusted types rather than a replacement for them."
+    },
+    {
+      "title": "Sticky Headers with CSS scroll-state Queries",
+      "url": "https://systra.tools/guides/sticky-header-with-scroll-state-queries",
+      "category": "trends",
+      "type": "guide",
+      "accessed": "2026-12-16",
+      "notes": "A scroll-state container query guide, opened and verified live: container-type: scroll-state with @container scroll-state(...) lets descendants restyle from stuck, snapped, scrollable, and scrolled state; the first three queries shipped in version 133 and scroll direction in version 144, with other engines not yet supporting them; the query styles descendants only, never the container itself, so the reacting surface is an inner element; the base version stays readable without the query, with background and edge from the start and the enhancement guarded by @supports (container-type: scroll-state); a header hidden on scroll direction stays visible while it contains keyboard focus and respects reduced-motion preference."
     }
   ]
 }

@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Standards outlook: scroll-state container queries, complete in one
+  engine family since January 2026 — descendants restyle from stuck,
+  snapped, scrollable, and last-scrolled state the browser already
+  tracks, so a sticky header gains its edge once pinned and a snapped
+  card reads at full strength without a scroll listener; keep the base
+  version readable without the query, guard it with a feature query,
+  and never hide a header that contains keyboard focus. 1 new source
+  record (1986 total), opened and verified live.
+
 - Standards outlook: sanitising insertion methods, shipped in one
   engine in November 2026 — markup inserted from elsewhere is parsed
   and stripped of unsafe elements and attributes by default, so
