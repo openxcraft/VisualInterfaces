@@ -84,6 +84,24 @@ The current stable guidelines (2.x) as the build target; the draft 3.0 direction
   selectors tied to item position, and check contrast and forced-colour
   behaviour so a faint divider does not become the only cue.
 
+- Note the 2026 single-engine addition for scoped transitions:
+  element-scoped view transitions let `startViewTransition()` be
+  called on an element rather than only on the whole document, so
+  the animation covers that element's subtree — a card expanding
+  inside a list, a panel swapping its contents, a gallery frame
+  changing its picture — while the rest of the page stays still
+  and usable. Transitions in separate subtrees can run at the same
+  time, and one can nest inside another, instead of every change
+  queueing behind a single page-wide transition. Practical stance:
+  scope the transition to the smallest region that actually
+  changes, so unrelated controls never freeze or fade for a local
+  update; keep the state change itself instant and complete
+  without the animation, since engines without support apply it
+  with no motion; never let the transition delay focus moving to
+  the new content or hide a loading or error state behind it; and
+  drop the motion where reduced motion is preferred, keeping the
+  same end state.
+
 ## States
 
 Every element and page in this group defines all seven states. Missing states are treated as incomplete work.

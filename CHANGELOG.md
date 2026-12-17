@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Standards outlook: element-scoped view transitions, shipped in
+  one engine family in 2026 — a transition can cover one element's
+  subtree instead of the whole document, so a card, panel, or
+  gallery frame animates its own change while the rest of the page
+  stays usable, and separate subtrees can transition at the same
+  time; keep the state change complete without the motion.
+  1 new source record (2000 total), opened and verified live.
+
 - Row extensions: Signed-in device management, Missed call, and QR
   sign-in — completing roadmap actions 742, 743, and 744. Three new
   improvement actions added — 758 Hotel room controls extension, 759
