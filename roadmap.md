@@ -11215,7 +11215,8 @@ Done when the row passes all quality gates. (Implemented this run.)
    confirmation rule, the report-not-urgency rule, the purchasable-
    before-sending rule, the exact-variant-arrival rule, and the
    discontinued-stated rule, recorded as a new source record. Done
-   when the extended row passes all quality gates.
+   when the extended row passes all quality gates. (Implemented this
+   run.)
 
 746. Extend the Parking fine payment and appeal row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -11297,6 +11298,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    the party-size-check rule, the recheck-at-confirmation rule, and
    the cancellation-releases-seats rule, recorded as a new source
    record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 748. Extend the Guided route navigation row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: put the distance to
@@ -11336,7 +11338,8 @@ Done when the row passes all quality gates. (Implemented this run.)
    distance-first rule, the counted-exit rule, the speed-timed-prompt
    rule, the silence-off-route rule, the pan-stops-following rule, and
    the several-fixes-off-route rule, recorded as a new source record.
-   Done when the extended row passes all quality gates.
+   Done when the extended row passes all quality gates. (Implemented
+   this run.)
 
 749. Extend the Archive conversation row in `catalog/patterns.md` with
    the full pattern depth the row now lacks: offer archiving where the
@@ -11876,6 +11879,137 @@ Done when the row passes all quality gates. (Implemented this run.)
    warn-never-delete rule, and the privacy-and-retention rule,
    recorded as a new source record. Done when the extended row passes
    all quality gates.
+
+764. Extend the Typing indicator row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: treat the indicator as a
+   short lease rather than a message — the composer sends a start on
+   first meaningful input and a few throttled renewals while typing
+   continues, the service checks permission and stamps each signal
+   with its own expiry, and the viewer shows the name only while fresh
+   evidence remains, so stopping, sending, clearing the draft, closing
+   the tab, or losing the connection all end the same way, with the
+   dots disappearing on their own and no stop event ever relied on.
+   Fail toward silence: a missing, late, duplicated, or reordered
+   signal shows nothing rather than a confident claim, a packet whose
+   own deadline has already passed never restarts the indicator
+   however new it looks, and anything older than a stop from the same
+   device session is ignored even where its deadline is still ahead,
+   since hiding a little early is acceptable and showing late is not.
+   Show each person once however many devices they are typing on, cap
+   the visible names in a busy room at a short list and then a count
+   or a plain summary, and send the signal only to sessions that have
+   the conversation open and are allowed to see the author, so traffic
+   follows the people watching rather than the membership. Enforce
+   privacy before anything is sent, not by hiding a received signal:
+   membership, blocks, and sharing settings decide who receives it,
+   the aggregated count is worked out from only the people that viewer
+   may see so a count cannot reveal a blocked typer, and an invisible
+   state looks exactly like being offline. Carry no draft text, key
+   codes, or anything drawn from what is being written, keep the
+   signal out of the conversation history, and announce a change in
+   who is typing concisely to assistive technology rather than
+   streaming every renewal. Keep presence and receipts apart in
+   wording as well as in data: a presence hint says a session checked
+   in recently, typing says someone was composing here, and neither
+   proves a message was delivered or read — distinct from the live
+   activity row, which follows one ongoing task from outside the
+   conversation, and from the collaborative editing presence row,
+   which shows who is editing a shared document. Sources so far are a
+   typing indicators and presence design guide, with the short-lease
+   rule, the fail-toward-silence rule, the late-packet-fenced rule,
+   the each-person-once rule, the privacy-before-sending rule, and the
+   not-a-receipt rule, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
+765. Extend the Promo-code entry row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: decide prominence from who
+   actually holds a code — keep the field behind a discreet have-a-
+   code link in most checkouts, easy to find for someone holding one
+   and easy to ignore for everyone else, since an empty open field
+   suggests a discount exists and paying full price is the uninformed
+   choice, and open the field only where most buyers arrive with a
+   code, such as a partner programme, an education discount, or a
+   negotiated deal. Place the entry next to the amount it changes, in
+   or directly below the order summary rather than at the bottom of a
+   long billing form, and where it also appears at sign-up because
+   codes arrive with invitations, keep it optional and quiet there and
+   carry an accepted code through to checkout. Show the result in the
+   price and not only in a message: the original amount, the discount,
+   and the new total together, with the discount described in words —
+   how much, on what, and for how long — spelling out first payment
+   only, a stated number of months, or every renewal, so the next
+   invoice is never where the duration is discovered. Show which code
+   is active, let it be removed or replaced, and where only one code
+   can apply say so instead of silently replacing the previous one or
+   naming which existing discount a new code would displace. Give each
+   failure its own message — unknown code, expired and when, wrong
+   plan or period with the switch named, already used on this account
+   or at its limit, not combinable — keep the entered code in the
+   field after an error, trim surrounding spaces, accept the case the
+   person typed where codes are case-insensitive, and validate on
+   apply or on leaving the field rather than on every keystroke,
+   keeping the payment action usable while the check runs. Label every
+   reduction on the screen separately — a billing-period saving, a
+   trial with nothing due today, and a code — and where a trial is
+   involved, state when the discounted price will first be charged and
+   change that future amount, not only today's zero. Make the reveal a
+   real button that moves focus into the field, give the field a
+   visible label, announce success and error to assistive technology
+   with the error tied to the field, and never rely on colour alone to
+   confirm acceptance; a link that pre-fills a code still shows the
+   applied code and its effect in the summary — distinct from the
+   guest checkout row, which collects payment details, and from the
+   payment failure recovery row, which preserves an order after a
+   failed payment. Sources so far are a coupon code field design
+   guide, with the discreet-link rule, the beside-the-total rule, the
+   result-in-the-price rule, the stated-duration rule, the each-
+   failure-its-own-message rule, and the separately-labelled-
+   reductions rule, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
+766. Extend the Recurring appointment series row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: hold the series as one record with a rule rather than a pile
+   of copies, however long it runs, so changing one week, skipping
+   one, or moving every future week is a single edit with nothing left
+   behind to tidy up. Set the repeat from the appointment itself — how
+   often, how many units apart, on which weekdays or which date, and
+   whether it ends never, after a stated number of times, or on a
+   stated date — and show that rule in plain words beside the upcoming
+   occurrences. Ask the scope before the fields whenever an occurrence
+   is opened: this occurrence only, or every occurrence in the series,
+   with a changed occurrence kept on its own so renaming it, moving
+   it, or putting it in another room leaves the rest carrying on as
+   before, and skipping one removes that single date and no other.
+   Start a changed occurrence from its own date and time rather than
+   the series' first one, mark it as changed wherever it appears so
+   nobody mistakes a one-off move for the new pattern, and let the
+   next person to edit the series see that the change was deliberate.
+   Protect exceptions from later series edits: a changed or skipped
+   occurrence is its own record, so editing the whole series never
+   overwrites it, and a repeat rule more complex than the editor's own
+   patterns is kept exactly as written and shown as a custom rule,
+   replaceable only when someone asks rather than rewritten silently.
+   Work repeats out in the appointment's own time zone in local time
+   and only then turn them into exact moments, so a weekly nine
+   o'clock appointment stays at nine before and after the clocks
+   change instead of drifting by an hour, with each calendar keeping
+   its own local times. End rather than delete: a series that runs to
+   a stated date or count stops by itself, ending from a chosen date
+   keeps the occurrences before it as they were, and past occurrences
+   stay as a record of what happened. Where double bookings are
+   refused, check a repeating appointment against every other booking
+   for its whole length, or across the coming year where it never
+   ends, so a clash in its twelfth week is refused when the series is
+   created rather than discovered then — distinct from the Appointment
+   management row, which changes a single booking, and from the
+   Appointment reminder row, which reminds before one appointment.
+   Sources so far are a recurring events with exceptions guide, with
+   the one-record-with-a-rule rule, the scope-before-fields rule, the
+   changed-occurrence-kept rule, the exceptions-survive-series-edits
+   rule, the local-time-through-clock-changes rule, and the ended-not-
+   deleted rule, recorded as a new source record. Done when the
+   extended row passes all quality gates.
 
 ## Review notes
 
@@ -16851,6 +16985,42 @@ Done when the row passes all quality gates. (Implemented this run.)
   536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
   630, 631, 645, 646, 660, 661, 745, 747, 748, 749, 750, 751, 752,
   753, 754, 755, 756, 757, 758, 759, 760, 762, 763.
+
+- Completed this review (deep editorial 2026-12-17, second cycle of
+  the day): three row extensions in `catalog/patterns.md` — Back-in-
+  stock alert request, Seat selection, and Guided route navigation —
+  completing roadmap actions 745, 747, and 748. Each extension follows
+  the guide recorded with its action when it was written. Three new
+  improvement actions added (764 Typing indicator extension, 765
+  Promo-code entry extension, and 766 Recurring appointment series
+  extension), the three thinnest pattern rows without an open action,
+  at 1346, 1347, and 1352 characters against a median of 1820;
+  whitespace-tolerant dedup confirmed no existing action for any of
+  the three. 3 new source records (2006 total); the three guides
+  behind the new actions — a typing indicators and presence design
+  guide, a coupon code field design guide, and a recurring events with
+  exceptions guide — were opened and verified live this cycle.
+  Coverage matrix unchanged by this review (569 pattern rows, Full
+  580, Gap 65; row extensions add depth, not rows). Research: December
+  platform items from the scan (anchor positioning and cross-document
+  view transitions newly available across browsers on 8 December,
+  background-clip border-area, blocking render, multiple import maps,
+  media pseudo-classes, the typed values interface, light-dark widely
+  available) are already recorded or held. Held items: the browser
+  release in early stable since 9 December, full stable 5 January
+  2027; the next browser release scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 749, 750, 751, 752, 753, 754, 755,
+  756, 757, 758, 759, 760, 762, 763, 764, 765, 766.
 
 ## Pre-publish checklist
 

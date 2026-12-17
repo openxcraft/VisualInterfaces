@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Back-in-stock alert request, Seat selection, and
+  Guided route navigation — completing roadmap actions 745, 747, and
+  748. Three new improvement actions added — 764 Typing indicator
+  extension, 765 Promo-code entry extension, and 766 Recurring
+  appointment series extension — the three thinnest pattern rows
+  without an open action. 3 new source records (2006 total); the three
+  guides behind the new actions were opened and verified live.
+  Research: December platform items already recorded or held; held
+  items (browser release in early stable since 9 December, full stable
+  5 January 2027; next browser release scheduled 12 January 2027).
+
 - Row extension: Message edit and delete — completing roadmap action
   761, added and implemented in this run. Two further improvement
   actions added — 762 Back to top extension and 763 Receipt capture

@@ -16025,6 +16025,30 @@
    "type": "guide",
    "accessed": "2026-12-17",
    "notes": "A receipt scanning expense guide, opened and verified live: the suggestion-until-confirmed rule treating extracted merchant, date, total, currency, and category as suggestions the person confirms or corrects, with the receipt image and corrected record kept connected; the observable-stages rule separating reading text from interpreting it, asking for a retake or manual entry where the image is unreadable and showing candidate values where the total looks wrong; the check-this-field rule showing uncertainty as a request to check a named field beside the photo, never as an invented percentage; the final-paid-total rule preferring the final paid total over subtotal, tax, and tip lines and keeping the original currency; the duplicate-warn-never-delete rule warning where merchant, date, and amount match an existing record and letting the person decide; and the privacy-and-retention rule restricting who can read receipt images, keeping full receipt text out of error logs, and defining deletion and export from the start, with manual entry as a first-class path."
+  },
+  {
+   "title": "Typing indicators and presence design guide",
+   "url": "https://uiready.dev/system-design/typing-indicators-presence",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-17",
+   "notes": "A typing indicators and presence design guide, opened and verified live: the short-lease rule sending a start on first meaningful input and throttled renewals a few seconds apart, with the service checking permission and stamping an expiry so the name shows only while fresh evidence remains and stopping, sending, clearing, closing, or losing the connection all end by the lease running out; the fail-toward-silence rule showing nothing on a missing, late, duplicated, or reordered signal, dropping a packet whose own deadline has passed however new it looks, and ignoring anything older than a stop from the same device session; the each-person-once rule showing a person once across devices, capping visible names in a busy room at a short list then a count, and sending only to sessions with the conversation open; the privacy-before-sending rule deciding recipients from membership, blocks, and sharing settings before sending, computing counts from only the people a viewer may see, and making an invisible state look exactly like being offline; carrying no draft text or anything drawn from the writing, keeping the signal out of history, and announcing changes concisely to assistive technology; and the not-a-receipt rule keeping presence, typing, delivery, and reading apart in data and wording."
+  },
+  {
+   "title": "Coupon code field design guide",
+   "url": "https://www.saasframe.io/patterns/coupon-code",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-17",
+   "notes": "A coupon code field design guide, opened and verified live: the discreet-link rule keeping the field behind a have-a-code link in most checkouts so people without a code are not sent searching, and opening it only where most buyers arrive with one; the beside-the-total rule placing the entry in or below the order summary next to the amount it changes, optional and quiet at sign-up and carried through to checkout; the result-in-the-price rule showing the original amount, the discount, and the new total together with how much, on what, and for how long, spelling out first payment only, a stated number of months, or every renewal; showing which code is active, allowing removal, and stating where only one code can apply instead of silently replacing; the each-failure-its-own-message rule separating unknown, expired, wrong plan or period, already used, and not combinable, keeping the entered code after an error, trimming spaces, and validating on apply rather than on every keystroke; the separately-labelled-reductions rule labelling a billing-period saving, a trial, and a code apart, with the first discounted charge date stated; and the reveal button moving focus into a visibly labelled field with results announced and never colour alone."
+  },
+  {
+   "title": "Recurring events with exceptions guide",
+   "url": "https://www.managecal.com/features/recurring-events",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-17",
+   "notes": "A recurring events with exceptions guide, opened and verified live: the one-record-with-a-rule rule holding a repeating appointment as one record with a rule however long it runs, set from the appointment itself by interval, weekdays or date, and an end of never, after a stated count, or on a stated date; the scope-before-fields rule choosing this occurrence or every occurrence in the series when one is opened, with a changed occurrence renamed, moved, or put in another room on its own and skipping removing one date only; a changed occurrence starting from its own date and time and marked as changed so a one-off move is not mistaken for the new pattern; the exceptions-survive-series-edits rule keeping changed and skipped occurrences as their own records that a series edit does not overwrite, and keeping a rule more complex than the editor patterns exactly as written, shown as a custom rule; the local-time-through-clock-changes rule working repeats out in the appointment time zone in local time so a weekly nine o'clock stays at nine; the ended-not-deleted rule stopping by itself at the end date or count with past occurrences kept; and clash checking across the whole length, or the coming year where it never ends."
   }
  ]
 }
