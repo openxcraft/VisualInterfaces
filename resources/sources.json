@@ -1,6 +1,6 @@
 {
  "version": "0.1.0",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "sources": [
   {
    "title": "Design trends overview for 2026",
@@ -15953,6 +15953,14 @@
    "type": "guide",
    "accessed": "2026-12-16",
    "notes": "A real-time passenger information displays guide, opened and verified live: the predicted-or-scheduled rule marking each time so readers know how much to trust it; the labelled-fallback rule showing scheduled times with a clear scheduled label when any link in the feed breaks, never a blank screen or stale predictions presented as current; the current-time-liveness rule showing the current time and date so readers can check the screen is live, with refresh on a short cycle; the due-state rule counting minutes down to due or now boarding, with bay, gate, or platform beside each departure; the alerts-beside-departures rule carrying detours, cancellations, and stop closures in plain language; the largest-most-needed rule keeping the most-needed information largest, nothing important moving too fast to read, high contrast, large type, no rapid scrolling, and an audio option reading the same predictions aloud; and the named-failure-shapes rule guarding against stale predictions, cancelled departures never removed, blank screens, and disagreement between screen, app, and announcement, with monitoring and validation behind the board."
-  }
+  },
+ {
+  "title": "December 2026 browser release: cross-browser date and time handling",
+  "url": "https://neurobober.com/en/digests/it_development/daily/20261216/01-safari-27-3-webkit-temporal-css-html/",
+  "category": "trends",
+  "type": "article",
+  "accessed": "2026-12-17",
+  "notes": "A December 2026 browser release summary, opened and verified live: the 14 December 2026 release completes cross-browser support for Temporal, separating a calendar date with no time or time zone (PlainDate, so a picked day stays that day everywhere), an exact moment (Instant), and a wall-clock date and time tied to a place with daylight-saving handling (ZonedDateTime), plus PlainTime and Duration; values are immutable, months run from 1 to 12, month addition clamps to the end of a shorter month instead of spilling over, formatting works with locale-aware formatting, and rescheduling can distinguish tomorrow at the same wall-clock time from exactly 24 hours later across a clock change."
+ }
  ]
 }

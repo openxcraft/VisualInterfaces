@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Standards outlook: cross-browser date and time handling,
+  completed in December 2026 — a calendar day, an exact moment, and
+  a wall-clock time in a place are now separate immutable types in
+  every major engine, so a picked day no longer shifts with the
+  reader's time zone and rescheduling across a clock change can
+  state same wall-clock time versus exactly 24 hours later. 1 new
+  source record (1995 total), opened and verified live.
+
 - Standards outlook: a browser-sent privacy signal, shipped in
   one engine family in December 2026 — the `Sec-GPC` header states
   that the person does not consent to their personal information
