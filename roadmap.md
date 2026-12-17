@@ -11107,6 +11107,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    sign-in-again rule, the honest-revocation-speed rule, the new-
    device-alert rule, and the lean-retention rule, recorded as a new
    source record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 743. Extend the Missed call row in `catalog/patterns.md` with the full
    pattern depth the row now lacks: define what counts as missed
@@ -11140,7 +11141,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    acknowledgement-is-not-completion rule, the stated-stop-conditions
    rule, the honest-window-and-backup rule, and the no-sensitive-
    request rule, recorded as a new source record. Done when the
-   extended row passes all quality gates.
+   extended row passes all quality gates. (Implemented this run.)
 
 744. Extend the QR sign-in row in `catalog/patterns.md` with the full
    pattern depth the row now lacks: treat the code as a one-time
@@ -11173,7 +11174,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    device-and-place rule, the match-on-first-sign-in rule, the limit-
    and-report-floods rule, and the stays-signed-in rule, recorded as a
    new source record. Done when the extended row passes all quality
-   gates.
+   gates. (Implemented this run.)
 
 745. Extend the Back-in-stock alert request row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -11652,6 +11653,122 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the largest-most-needed rule, and the named-failure-shapes
    rule, recorded as a new source record. Done when the extended row
    passes all quality gates.
+
+758. Extend the Hotel room controls row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: offer one-touch scenes
+   named for the moment — welcome, read, watch, sleep, wake, go out —
+   that set lights, curtains, temperature, and privacy together, so a
+   guest arriving tired chooses an outcome instead of operating each
+   device in turn, while every individual control stays reachable for
+   the guest who wants one thing changed and nothing else. Give the
+   same room three routes that agree with each other — a physical
+   panel by the bed and the door, a bedside screen, and the guest's
+   own phone opened from a code in the room with no download and a
+   short pass code — and show the room's real state on each, since a
+   screen that disagrees with the panel teaches the guest to trust
+   neither; screens never fully replace the physical controls. Put
+   privacy and service in the same place as comfort: do-not-disturb,
+   make-up-room, and an all-off control beside the scenes, with the
+   state visible outside the door where staff act on it, and let a
+   sleep scene set privacy with the lights rather than leaving it as a
+   separate step to forget. Tie every request to the room and the stay
+   and show its progress — received, accepted, on its way, done —
+   routed to the department that handles it, so a request for towels
+   or a repair is never a button that vanishes into silence. Bind
+   access to the stay itself: controls wake at check-in, end at check-
+   out, and a remembered preference such as a usual temperature is
+   only a suggestion for preparing the room, kept with permission and
+   never applied over a guest who has set something else. State the
+   failure shape plainly: where the network drops, the phone and
+   bedside routes may pause, but door, power, and the physical panel
+   keep working and keep their last state rather than resetting the
+   room around the guest — distinct from the smart home dashboard row,
+   which organises a whole home for its owner, and from the hotel self
+   check-in row, which covers arrival rather than the stay. Sources so
+   far are a smart room guide, with the one-touch-scene rule, the
+   three-routes-one-state rule, the privacy-beside-comfort rule, the
+   request-progress rule, the access-tied-to-the-stay rule, and the
+   network-down-keeps-the-room rule, recorded as a new source record.
+   Done when the extended row passes all quality gates.
+
+759. Extend the Live broadcast chat overlay row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: staff the chat before it needs staff — at least one
+   moderator who is not on camera, named in advance with the same one-
+   action tools wherever a message or a person is shown, since a
+   message is on screen for seconds and the host cannot read every
+   line and keep talking. Set the rules before going live rather than
+   during trouble: who may write, whether links are allowed and for
+   whom, whether chat stays open before the start and after the end,
+   whether it starts empty so an old argument does not greet new
+   viewers, and who sees the list of people present, with each limit
+   stated where a viewer meets it instead of failing silently. Match
+   the tool to the trouble in a plain ladder: slow mode for a crowd
+   where nobody is at fault, with the wait counting down on the send
+   control and moderators never slowed; a pin for the one message
+   everyone should read, taken down when its moment passes and
+   unpinned when it is deleted; delete for one bad message from
+   someone otherwise fine; a timed mute that tells the person when
+   they can write again while they keep watching; removal as a firm
+   warning that ends a scene without a lasting decision; and a ban
+   only for someone who has to go, listed where a moderator can let
+   them back after a decision made in a hurry. State the limits of
+   each tool honestly: a ban tied to an account holds, while a visitor
+   with no account returns with a fresh identity, so where visitors
+   cause trouble the answer is to require an account to write rather
+   than to ban harder; clearing the whole chat cannot be undone and is
+   kept for a chat that has become unfit for new viewers. Say how long
+   messages are kept and where moderation stops — no saved history, no
+   report route, no automatic filter, a ban that holds for one
+   broadcast rather than everywhere — so nobody relies on a protection
+   that is not there — distinct from the chat and messaging row, which
+   covers a conversation in its own view, and from the pinned message
+   row, which holds one message in a conversation rather than over a
+   live picture. Sources so far are a live stream chat moderation
+   guide, with the moderator-not-on-camera rule, the rules-before-
+   going-live rule, the tool-matched-to-the-trouble rule, the honest-
+   ban-limits rule, and the stated-retention rule, recorded as a new
+   source record. Done when the extended row passes all quality gates.
+
+760. Extend the In-product help row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: rename before explaining —
+   audit where people stall, what they ask support, and which product
+   terms they repeat back as questions, then fix the label first,
+   since a field named in the person's own words often needs no help
+   at all and help added over jargon only documents the jargon. Let
+   the question choose the lightest pattern that fully answers it: a
+   visible caption hint for format rules and anything essential to
+   finishing the task, a click-to-open info control for optional why-
+   we-ask detail, an expandable panel for a longer explanation, a
+   glossary for terms used across many screens, and a tour only for a
+   workflow new enough to need one, never as the default greeting.
+   Anchor every item to the element it explains and trigger it from
+   intent — reaching the control, starting the flow, first encounter
+   with a feature — rather than from page load, with returning people
+   getting click-to-reveal help and prompts only for what changed.
+   Write one idea in one or two sentences, starting with a verb and
+   using the person's words, and end with a route to depth instead of
+   expanding the hint into an article. Guard against prompt fatigue as
+   a stated budget: one proactive prompt at a time, surveys and
+   announcements counting toward the same limit, every dismissal
+   remembered so a closed hint does not return on the next screen, and
+   a ranking for the moment two prompts qualify at once. Make every
+   pattern work by keyboard, touch, and screen reader — trigger in the
+   tab order, opened and closed from the keyboard with focus returned,
+   hover content dismissible and persistent, targets large enough to
+   tap, and nothing essential behind hover where touch has none. Keep
+   help current as the product changes: each item carries a stable
+   identifier with an owner, reviewed whenever its screen changes, and
+   judge it by whether the task gets finished and support questions
+   fall, not by how often the hint was opened — distinct from the
+   guided tour row, which walks a whole workflow in sequence, and from
+   the what's-new announcement row, which reports changes rather than
+   answering the question in front of the person. Sources so far are a
+   contextual help design guide, with the rename-before-explaining
+   rule, the question-chooses-the-pattern rule, the anchored-intent-
+   trigger rule, the prompt-fatigue-budget rule, the every-input-route
+   rule, and the owned-and-measured rule, recorded as a new source
+   record. Done when the extended row passes all quality gates.
 
 ## Review notes
 
@@ -16552,6 +16669,42 @@ Done when the row passes all quality gates. (Implemented this run.)
   536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
   630, 631, 645, 646, 660, 661, 742, 743, 744, 745, 747, 748, 749,
   750, 751, 752, 753, 754, 755, 756, 757.
+
+- Completed this review (deep editorial 2026-12-17, first cycle of the
+  day): three row extensions in `catalog/patterns.md` — Signed-in
+  device management, Missed call, and QR sign-in — completing roadmap
+  actions 742, 743, and 744. Each extension follows the guide recorded
+  with its action when it was written. Three new improvement actions
+  added (758 Hotel room controls extension, 759 Live broadcast chat
+  overlay extension, and 760 In-product help extension), the three
+  thinnest pattern rows without an open action, at 1341, 1342, and
+  1344 characters against a median of 1811; whitespace-tolerant dedup
+  confirmed no existing action for any of the three. 3 new source
+  records (1999 total); the three guides behind the new actions — a
+  smart room guide, a live stream chat moderation guide, and a
+  contextual help design guide — were opened and verified live this
+  cycle. Coverage matrix unchanged by this review (569 pattern rows,
+  Full 580, Gap 65; row extensions add depth, not rows). Research:
+  December platform items from the scan (anchor positioning and cross-
+  document view transitions newly available across browsers,
+  background-clip border-area, blocking render, multiple import maps,
+  heading offset attributes and heading pseudo-classes, the typed
+  values interface, sanitising insertion, gap decorations) are already
+  recorded. Held items: the browser release in early stable since 9
+  December, full stable 5 January 2027; the next browser release
+  scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 745, 747, 748, 749, 750, 751, 752,
+  753, 754, 755, 756, 757, 758, 759, 760.
 
 ## Pre-publish checklist
 

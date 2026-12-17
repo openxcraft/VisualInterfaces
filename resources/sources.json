@@ -15954,13 +15954,45 @@
    "accessed": "2026-12-16",
    "notes": "A real-time passenger information displays guide, opened and verified live: the predicted-or-scheduled rule marking each time so readers know how much to trust it; the labelled-fallback rule showing scheduled times with a clear scheduled label when any link in the feed breaks, never a blank screen or stale predictions presented as current; the current-time-liveness rule showing the current time and date so readers can check the screen is live, with refresh on a short cycle; the due-state rule counting minutes down to due or now boarding, with bay, gate, or platform beside each departure; the alerts-beside-departures rule carrying detours, cancellations, and stop closures in plain language; the largest-most-needed rule keeping the most-needed information largest, nothing important moving too fast to read, high contrast, large type, no rapid scrolling, and an audio option reading the same predictions aloud; and the named-failure-shapes rule guarding against stale predictions, cancelled departures never removed, blank screens, and disagreement between screen, app, and announcement, with monitoring and validation behind the board."
   },
- {
-  "title": "December 2026 browser release: cross-browser date and time handling",
-  "url": "https://neurobober.com/en/digests/it_development/daily/20261216/01-safari-27-3-webkit-temporal-css-html/",
-  "category": "trends",
-  "type": "article",
-  "accessed": "2026-12-17",
-  "notes": "A December 2026 browser release summary, opened and verified live: the 14 December 2026 release completes cross-browser support for Temporal, separating a calendar date with no time or time zone (PlainDate, so a picked day stays that day everywhere), an exact moment (Instant), and a wall-clock date and time tied to a place with daylight-saving handling (ZonedDateTime), plus PlainTime and Duration; values are immutable, months run from 1 to 12, month addition clamps to the end of a shorter month instead of spilling over, formatting works with locale-aware formatting, and rescheduling can distinguish tomorrow at the same wall-clock time from exactly 24 hours later across a clock change."
- }
+  {
+   "title": "December 2026 browser release: cross-browser date and time handling",
+   "url": "https://neurobober.com/en/digests/it_development/daily/20261216/01-safari-27-3-webkit-temporal-css-html/",
+   "category": "trends",
+   "type": "article",
+   "accessed": "2026-12-17",
+   "notes": "A December 2026 browser release summary, opened and verified live: the 14 December 2026 release completes cross-browser support for Temporal, separating a calendar date with no time or time zone (PlainDate, so a picked day stays that day everywhere), an exact moment (Instant), and a wall-clock date and time tied to a place with daylight-saving handling (ZonedDateTime), plus PlainTime and Duration; values are immutable, months run from 1 to 12, month addition clamps to the end of a shorter month instead of spilling over, formatting works with locale-aware formatting, and rescheduling can distinguish tomorrow at the same wall-clock time from exactly 24 hours later across a clock change."
+  },
+  {
+   "title": "Gap decorations: now available in one engine family",
+   "url": "https://developer.chrome.com/blog/gap-decorations-stable",
+   "category": "trends",
+   "type": "article",
+   "accessed": "2026-12-17",
+   "notes": "A 2026 layout feature note, opened and verified live: gap decorations style the gaps between grid, flex, and multi-column items without borders on items or extra separator elements; column-rule extends beyond multi-column layout, row-rule covers horizontal gaps, and the rule shorthand sets both axes; width, style, and colour can vary across gaps including repeating patterns; break and inset controls govern intersections and extent; visibility controls can limit rules to gaps between adjacent items; decorations are purely visual, do not affect layout, and unsupported engines render the gaps with no decoration, so grouping must remain readable without the line."
+  },
+  {
+   "title": "Smart room for hotels guide",
+   "url": "https://ezibee.io/en/smart-hotel-room/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-17",
+   "notes": "A smart room guide, opened and verified live: the one-touch-scene rule setting lights, curtains, air-conditioning, and room status together for welcome, read, watch, sleep, wake, and go out, chosen by the guest without operating each device; the three-routes-one-state rule offering a physical bedside and entrance panel, a bedside tablet, and the guest's phone opened from a room code with a short pass code and no download, with screens never fully replacing physical controls; the privacy-beside-comfort rule placing do-not-disturb, make-up-room, and an all-off control with the room controls, and a sleep scene turning on do-not-disturb; the request-progress rule tying every request to the room and stay, routed to front desk, housekeeping, engineering, or the restaurant, with handling status visible; the access-tied-to-the-stay rule granting access at check-in, revoking it at check-out, and treating a remembered preferred temperature as a preparation suggestion used only for its intended purpose with permission; and the network-down-keeps-the-room rule pausing the bedside and code routes when the internet drops while door locks and power keep working and power states stay as they are."
+  },
+  {
+   "title": "Moderating a live stream chat: pin, mute, ban and slow mode",
+   "url": "https://stream.wordplus.cloud/blog/moderating-live-stream-chat/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-17",
+   "notes": "A live stream chat moderation guide, opened and verified live: the moderator-not-on-camera rule naming one or two moderators who are not presenting, with one-click tools on each message and each person because messages are visible for seconds and the host is busy; the rules-before-going-live rule setting who may write, whether links are allowed, whether chat stays open while not live, whether it starts empty, and who sees the people list; the tool-matched-to-the-trouble rule using slow mode at a stated interval with the wait counting down on the send control and moderators never slowed, a pin for the question or rules everyone should read, delete for one bad message, a timed mute that says when writing resumes, removal as a firm warning, and a ban listed where a moderator can let the person back; the honest-ban-limits rule stating a ban holds on an account while an accountless visitor returns with a new identity, so requiring an account to write is the answer, and clearing the chat cannot be undone; and the stated-retention rule naming where the light chat stops — messages gone a day after the last one, no banned-word list, no report route, no automatic filter, and a ban holding for one stream only."
+  },
+  {
+   "title": "Contextual help design guide",
+   "url": "https://www.userflow.com/blog/design-contextual-help-users-use",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-17",
+   "notes": "A contextual help design guide, opened and verified live: the rename-before-explaining rule auditing friction points and confusing terms from exits, support tickets, and observed hesitation, then fixing the label first so the explanation may no longer be needed; the question-chooses-the-pattern rule picking the lightest pattern that fully answers the question — visible caption hint for format and essential information, click-to-open info control for optional detail, expandable panel for depth, glossary for terms across screens, tour only for a new workflow; the anchored-intent-trigger rule attaching help to the element it explains and firing on reaching the control or first encounter rather than page load, with returning people getting click-to-reveal help; writing one idea in one or two sentences starting with a verb in the person's words, with a route to depth; the prompt-fatigue-budget rule capping proactive prompts, counting surveys and announcements toward the limit, remembering dismissals, and ranking competing prompts; the every-input-route rule requiring keyboard, screen reader, and touch operation, hover content dismissible, hoverable, and persistent, targets at least 24 by 24 pixels, and tap or visible text where hover does not exist; and the owned-and-measured rule giving each item a stable identifier and owner reviewed as screens change, judged by task completion and support reduction rather than hint views."
+  }
  ]
 }

@@ -67,6 +67,23 @@ The current stable guidelines (2.x) as the build target; the draft 3.0 direction
 
 - Note the December 2026 cross-browser completion for date and time handling: `Temporal` now runs in every major engine — the final engine shipped it on 14 December 2026, after earlier releases in the other engines — so calendar dates, exact moments, and wall-clock times no longer share one mutable type. `Temporal.PlainDate` holds a calendar day with no time or time zone, so a picked day, a due date, or a birthday stays that day everywhere instead of shifting when it is read west or east of UTC; `Temporal.Instant` holds an exact moment; `Temporal.ZonedDateTime` ties a date and clock time to a place and follows daylight-saving changes there; `PlainTime` and `Duration` cover a time of day and an interval. Values are immutable, months run from 1 to 12, and adding a month clamps to the end of a shorter month instead of spilling into the next. Practical stance: choose the type by what the interface means — a plain date for anything the person picks from a calendar, a zoned value for an appointment shown in its own place, an instant only where the exact moment matters — and state the difference where rescheduling crosses a clock change, since tomorrow at the same wall-clock time and exactly 24 hours later are different offers. Format for display with the locale-aware formatter, keep the stored value in its typed string form so the distinction survives a round trip, and feature-detect with the existing date handling as the fallback for older engines.
 
+- Note the 2026 single-engine addition for layout dividers: gap
+  decorations style the space between grid, flex, and multi-column items
+  directly — `column-rule` now applies beyond multi-column layout,
+  `row-rule` covers horizontal gaps, and the `rule` shorthand sets both
+  axes. Width, style, and colour can vary by gap, including repeating
+  patterns for calendar-style hour and half-hour boundaries; break and
+  inset controls decide how lines meet at intersections and how far
+  they extend, and visibility controls can show a line only between
+  adjacent items, so an incomplete final row gains no stray divider.
+  Practical stance: treat the decoration as purely visual and never the
+  sole carrier of grouping or meaning, since engines without support
+  render the same gaps with no line and the layout must stay readable;
+  prefer it over per-item borders or extra separator elements where
+  support exists, because it follows wrapping and reordering without
+  selectors tied to item position, and check contrast and forced-colour
+  behaviour so a faint divider does not become the only cue.
+
 ## States
 
 Every element and page in this group defines all seven states. Missing states are treated as incomplete work.

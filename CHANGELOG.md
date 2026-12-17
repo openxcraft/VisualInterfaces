@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Signed-in device management, Missed call, and QR
+  sign-in — completing roadmap actions 742, 743, and 744. Three new
+  improvement actions added — 758 Hotel room controls extension, 759
+  Live broadcast chat overlay extension, and 760 In-product help
+  extension — the three thinnest pattern rows without an open action.
+  3 new source records (1999 total); the three guides behind the new
+  actions were opened and verified live. Research: December platform
+  items already recorded; held items (browser release in early stable
+  since 9 December, full stable 5 January 2027; next browser release
+  scheduled 12 January 2027).
+
+- Standards outlook: gap decorations, shipped in one engine family
+  in 2026 — dividers can be painted into grid, flex, and multi-column
+  gaps with `column-rule`, `row-rule`, and the `rule` shorthand,
+  varying by gap and showing only between adjacent items where an
+  incomplete row should gain no stray line; treat the line as purely
+  visual, since engines without support render the same layout with
+  no divider. 1 new source record (1996 total), opened and verified
+  live.
+
 - Standards outlook: cross-browser date and time handling,
   completed in December 2026 — a calendar day, an exact moment, and
   a wall-clock time in a place are now separate immutable types in
