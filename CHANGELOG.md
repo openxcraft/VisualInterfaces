@@ -7,6 +7,27 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Archive conversation, Timed cart-hold, and
+  Recommendation feedback — completing roadmap actions 749, 750, and
+  751. Three new improvement actions added — 767 Smartwatch fall
+  detection and emergency SOS extension, 768 Product configurator
+  extension, and 769 Indoor wayfinding extension — the three thinnest
+  pattern rows without an open action. 3 new source records (2010
+  total); the three guides behind the new actions were opened and
+  verified live. Research: December platform items already recorded or
+  held; held items (browser release in early stable since 9 December,
+  full stable 5 January 2027; next browser release scheduled 12
+  January 2027).
+
+- Standards outlook: Declarative Web Push corrected to a two-engine
+  feature — first shipped in Safari 18.4/18.5, with Firefox 162
+  (8 December 2026) as the second engine and Chromium-based
+  browsers not yet shipping it; the message itself carries the
+  title, text, icon, and destination so the browser displays it
+  without site script, while the service-worker route stays for
+  Chromium-based browsers and richer notifications. 1 new source
+  record (2007 total), opened and verified live.
+
 - Row extensions: Back-in-stock alert request, Seat selection, and
   Guided route navigation — completing roadmap actions 745, 747, and
   748. Three new improvement actions added — 764 Typing indicator

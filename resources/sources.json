@@ -16049,6 +16049,38 @@
    "type": "guide",
    "accessed": "2026-12-17",
    "notes": "A recurring events with exceptions guide, opened and verified live: the one-record-with-a-rule rule holding a repeating appointment as one record with a rule however long it runs, set from the appointment itself by interval, weekdays or date, and an end of never, after a stated count, or on a stated date; the scope-before-fields rule choosing this occurrence or every occurrence in the series when one is opened, with a changed occurrence renamed, moved, or put in another room on its own and skipping removing one date only; a changed occurrence starting from its own date and time and marked as changed so a one-off move is not mistaken for the new pattern; the exceptions-survive-series-edits rule keeping changed and skipped occurrences as their own records that a series edit does not overwrite, and keeping a rule more complex than the editor patterns exactly as written, shown as a custom rule; the local-time-through-clock-changes rule working repeats out in the appointment time zone in local time so a weekly nine o'clock stays at nine; the ended-not-deleted rule stopping by itself at the end date or count with past occurrences kept; and clash checking across the whole length, or the coming year where it never ends."
+  },
+  {
+   "title": "Declarative Web Push support in two browser engines",
+   "url": "http://aimtell.com/blog/declarative-web-push",
+   "category": "trends",
+   "type": "article",
+   "accessed": "2026-12-17",
+   "notes": "Declarative Web Push now ships in two engines: Safari 18.5 on desktop and home-screen web apps on iOS and iPadOS 18.4 first, Firefox 162 (8 December 2026) second; Chromium-based browsers do not support it yet. The title, text, icon, and link travel inside the message so the browser displays it without running site script; the service worker remains recommended for Chromium-based browsers and for richer notifications (large images, extra buttons, persistent or auto-hiding display). Opened and verified live."
+  },
+  {
+   "title": "Fall detection and false alarms guide",
+   "url": "https://emoha.com/library/fall-detection-false-alarms",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-17",
+   "notes": "A fall detection and false alarms guide, opened and verified live: the sensitivity-trade-off rule starting in the middle, changing one setting at a time, and reviewing over weeks, since higher sensitivity catches more falls and raises more false alarms while lower may miss gentle falls; the countdown-set-for-the-wearer rule giving time to cancel an accidental alert and shortening it where the wearer may be unable to respond, with the cancel method practised and cancelling treated as normal; the judgeable-alert rule carrying location, time, and kind of event to the people most likely to respond first, escalating where nobody answers; treating every alert as real until shown otherwise, calling back after a cancelled alert, and logging date, time, cause, and outcome for regular review; the fit rule wearing the device snugly with the sensor against the skin on the tuned wrist, charged at a fixed time; and the limits rule that slow slides, soft landings, and crawling may not register, so a manual button and check-ins remain."
+  },
+  {
+   "title": "Configurator options, rules, and pricing guide",
+   "url": "https://paxl.co/blog/product-configurator-ux",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-17",
+   "notes": "A configurator options, rules, and pricing guide, opened and verified live: the buyer-decision-order rule ordering options by how buyers decide — shape and price range, primary material or colour, secondary finishes, add-ons, personalisation, review — rather than manufacturing order; the complete-default rule starting from a complete, attractive, in-stock configuration with curated presets; showing the current choice in words under each group, swatches matching the preview, buyer names with codes kept for order data, and filters where a group holds dozens; the incompatibility-by-kind rule hiding only what never makes sense, disabling with a reason what buyers may expect, auto-adjusting with notice only where the new choice clearly matters more, and asking where the change is significant, validating continuously and never silently changing a choice; the running-total rule updating with every change, price differences or included on each option, an expandable breakdown, a total matching checkout from the same data, and shipping or lead time stated where configuration changes them; and a keepable review with snapshot, options in plain words, breakdown, and lead time."
+  },
+  {
+   "title": "Indoor map and floor plan navigator guide",
+   "url": "https://uiready.dev/system-design/indoor-map-navigator",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-17",
+   "notes": "An indoor map and floor plan navigator guide, opened and verified live: the open-at-the-entry-point rule opening the right building and level from a sign, link, or search, placed at the sign facing in, and asking for a starting point where a sign has moved; drawing one level at a time with rooms, corridors, doors, lifts, stairs, toilets, and labels, switching levels and buildings without a wait, and never showing a level name without its building; searching places by visitor names in the visitor language; the profile-never-broken rule routing for shortest time or step free without breaking the chosen profile, complete as numbered text directions with the map as an additional view; applying live status such as a lift out of service and rerouting an active route with the reason stated; the no-invented-dot rule ignoring fixes with too-wide uncertainty, showing where the person can be, letting step confirmation narrow position, and never placing them past a lift or on a new level until they say so; keeping working offline after first load and location on the device unless explicitly shared."
   }
  ]
 }

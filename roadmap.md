@@ -11374,7 +11374,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    finds-archived-tagged rule, the archiving-is-not-muting-or-leaving
    rule, the stated-new-message-choice rule, and the named-exception
    rule, recorded as a new source record. Done when the extended row
-   passes all quality gates.
+   passes all quality gates. (Implemented this run.)
 
 750. Extend the Timed cart-hold row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: start the clock when the
@@ -11409,7 +11409,8 @@ Done when the row passes all quality gates. (Implemented this run.)
    authorisation rule, the never-frozen-forever rule, the server-
    enforces-and-page-displays rule, the recheck-at-payment rule, and
    the harmless-retries rule, recorded as a new source record. Done
-   when the extended row passes all quality gates.
+   when the extended row passes all quality gates. (Implemented this
+   run.)
 
 751. Extend the Recommendation feedback row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: offer controls that
@@ -11445,6 +11446,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    deliberate-versus-observed rule, the acknowledge-and-state-timing
    rule, and the review-and-reset rule, recorded as a new source
    record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 752. Extend the Pinned message row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: make notifying everyone a
@@ -12010,6 +12012,136 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the local-time-through-clock-changes rule, and the ended-not-
    deleted rule, recorded as a new source record. Done when the
    extended row passes all quality gates.
+
+767. Extend the Smartwatch fall detection and emergency SOS row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: present sensitivity as a stated trade-off rather than a
+   quality dial — a higher setting catches more falls and raises more
+   false alarms, a lower one quiets the device and may miss a gentle
+   fall — start in the middle, change one setting at a time, and
+   review the result over weeks before changing another, since a
+   detector nobody trusts is a detector left on the bedside table. Set
+   the confirmation countdown for the person wearing it: long enough
+   to cancel an accidental alert, short where the wearer is likely to
+   be unable to respond, with the cancel method — a button press, a
+   swipe, or a voice command — practised in advance and cancelling
+   treated as allowed and normal, never as a fault to be blamed for.
+   Make the alert itself judgeable: it carries the location, the time,
+   and the kind of event, goes first to the people most likely to
+   respond, and escalates to another contact or a monitoring service
+   where nobody answers, instead of alarming many people at once with
+   no clear roles. Treat every alert as real until shown otherwise,
+   call back at once after any cancelled alert in case the wearer
+   cancelled while hurt or confused, and keep a simple log of date,
+   time, cause, and outcome so patterns show whether fit, settings, or
+   the device itself needs changing, reviewed regularly rather than
+   muted out of annoyance. State the fit the detection depends on —
+   worn snugly with the sensor against the skin, on the wrist the
+   device is tuned for, charged at a fixed time, and worn on the short
+   night-time trip where falls often happen — and the limits beside
+   it: slow slides, soft landings, and crawling after a fall may not
+   register, so a manual button and regular check-ins stay part of the
+   pattern and detection is never relied on alone. Guard the manual
+   route against accident without making it unusable, such as a long
+   press the wearer can actually manage, and think carefully before
+   any quiet hours, since many falls happen at night and at least one
+   person must keep alerts on — distinct from the emergency assistance
+   request row, which covers a manual request from any screen, and
+   from the safety check-in row, which covers a planned check-in with
+   a response window. Sources so far are a fall detection and false
+   alarms guide, with the sensitivity-trade-off rule, the countdown-
+   set-for-the-wearer rule, the practised-cancel rule, the judgeable-
+   alert-with-escalation rule, the treat-every-alert-as-real rule, and
+   the fit-and-limits-stated rule, recorded as a new source record.
+   Done when the extended row passes all quality gates.
+
+768. Extend the Product configurator row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: order the options by the
+   order buyers naturally decide — the choice that sets the overall
+   shape and price range first, then the primary material or colour,
+   then secondary finishes, then functional add-ons, then
+   personalisation, then review — rather than the order parts are made
+   in, and check that order against the questions buyers actually ask
+   first. Start from a complete, attractive, in-stock configuration so
+   the preview never loads bare, with defaults that represent the
+   product well and are widely available even where a cheaper build
+   exists, and offer a few curated presets as starting points that can
+   then be adjusted. Show each current choice in words under its group
+   so nobody decodes a highlighted thumbnail, use swatches that match
+   the preview so chip and product agree, name options the way buyers
+   do with internal codes kept for order data, explain upgrades whose
+   benefit is invisible, and where a group holds dozens of choices add
+   filters and show the most popular first. Handle incompatible
+   choices by kind: hide only what would never make sense for this
+   product, disable with a short reason what buyers may expect and
+   need explained, auto-adjust a conflicting earlier choice only where
+   the new choice clearly matters more and say so, and ask where the
+   change is significant such as a large price difference; validate
+   continuously as choices are made, never let an invalid build reach
+   the cart before it is named, and never silently change something
+   the buyer chose. Price for trust: a running total that updates with
+   every change and stays visible or one tap away, the price
+   difference or included shown on each paid option before it is
+   chosen, an expandable breakdown of base price and each add-on, a
+   total that matches checkout exactly because both come from the same
+   data, and shipping, assembly, or lead time stated in the summary
+   where the configuration changes them, with slower finishes marked
+   before they are selected. End with a review that can be kept — a
+   snapshot of the build, every chosen option in plain words, the
+   price breakdown, and the lead time, with a shareable link or save
+   for later for a considered purchase, and the configuration passed
+   to the cart so nothing is lost; keep every option control keyboard
+   reachable, labelled for assistive technology, and never carried by
+   colour alone — distinct from the product variant selection row,
+   which picks one combination of a stocked product's options, and
+   from the wizard row, which steps through a generic task. Sources so
+   far are a configurator options, rules, and pricing guide, with the
+   buyer-decision-order rule, the complete-default rule, the current-
+   choice-in-words rule, the incompatibility-by-kind rule, the
+   validate-continuously rule, and the running-total-matches-checkout
+   rule, recorded as a new source record. Done when the extended row
+   passes all quality gates.
+
+769. Extend the Indoor wayfinding row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: open at the right
+   building and level from wherever the person starts — a sign by a
+   door, a shared link, or a search — placing them at that sign facing
+   into the building where the entry point says so, and ask them to
+   choose a starting point rather than placing them somewhere stale
+   where a sign has moved. Draw one level at a time with rooms,
+   corridors, doors, lifts, stairs, toilets, and labels, let people
+   switch levels and buildings without a wait, and never show a level
+   name without its building nearby, since the same level name in two
+   buildings joined by a bridge or a link corridor is a different
+   place at a different height. Let places be searched by the names
+   visitors use, in the visitor's language, and find a route for a
+   chosen profile — shortest time on foot, or step free — where the
+   route never breaks that profile as a matter of correctness rather
+   than preference, and is complete as numbered directions in text
+   with the map as an additional view, never the only one. Apply live
+   status to the route — a lift out of service, a bridge closed at
+   night — and reroute an active route when status changes, saying
+   why, instead of leaving directions that walk someone to a closed
+   lift. Show where the person probably is without inventing
+   precision: ignore fixes whose uncertainty is too wide to place
+   them, show the area they can be in rather than a confident dot, let
+   them confirm each step as they reach it so a confirmed landmark
+   narrows the position, and never place them past a lift or on a new
+   level until they say they have left it, nor guess the level from a
+   stale fix that arrives after they have moved. Keep working after
+   the first load in lift lobbies, basements, and other places with no
+   signal, keep location on the device unless the person explicitly
+   shares it, and where a new version of the venue data arrives mid-
+   route, keep the route they are following until it ends unless the
+   change removes something it uses — distinct from the map comparison
+   row, which compares outdoor routes, and from the guided route
+   navigation row, which guides a journey outdoors. Sources so far are
+   an indoor map and floor plan navigator guide, with the open-at-the-
+   entry-point rule, the level-name-with-its-building rule, the
+   profile-never-broken rule, the complete-as-text rule, the live-
+   status-reroute rule, and the no-invented-dot rule, recorded as a
+   new source record. Done when the extended row passes all quality
+   gates.
 
 ## Review notes
 
@@ -17021,6 +17153,43 @@ Done when the row passes all quality gates. (Implemented this run.)
   536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
   630, 631, 645, 646, 660, 661, 749, 750, 751, 752, 753, 754, 755,
   756, 757, 758, 759, 760, 762, 763, 764, 765, 766.
+
+- Completed this review (deep editorial 2026-12-17, third cycle of the
+  day): three row extensions in `catalog/patterns.md` — Archive
+  conversation, Timed cart-hold, and Recommendation feedback —
+  completing roadmap actions 749, 750, and 751. Each extension follows
+  the guide recorded with its action when it was written. Three new
+  improvement actions added (767 Smartwatch fall detection and
+  emergency SOS extension, 768 Product configurator extension, and 769
+  Indoor wayfinding extension), the three thinnest pattern rows
+  without an open action, at 1352, 1355, and 1356 characters against a
+  median of 1824; whitespace-tolerant dedup confirmed no existing
+  action for any of the three. 3 new source records (2010 total); the
+  three guides behind the new actions — a fall detection and false
+  alarms guide, a configurator options, rules, and pricing guide, and
+  an indoor map and floor plan navigator guide — were opened and
+  verified live this cycle. Coverage matrix unchanged by this review
+  (569 pattern rows, Full 580, Gap 65; row extensions add depth, not
+  rows). Research: December platform items from the scan (anchor
+  positioning and cross-document view transitions newly available
+  across browsers on 8 December, background-clip border-area, blocking
+  render, multiple import maps, media pseudo-classes, the typed values
+  interface, light-dark widely available) are already recorded or
+  held. Held items: the browser release in early stable since 9
+  December, full stable 5 January 2027; the next browser release
+  scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 752, 753, 754, 755, 756, 757, 758,
+  759, 760, 762, 763, 764, 765, 766, 767, 768, 769.
 
 ## Pre-publish checklist
 
