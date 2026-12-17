@@ -101,6 +101,24 @@ Stable information zones (speed, warnings, navigation each in a fixed place); gl
   by adding pages the driver must hunt through.
 - Gestures are one-handed; no driving-time gesture may require two hands,
   including map movement.
+- Note the December 2026 in-vehicle redesign now in staged beta
+  (touchscreen cars first, rotary-only and touchpad cars in a later
+  beta, stable release in 2027): light, dark, and automatic themes
+  replace a dark-only screen, though automatic does not yet follow
+  sunrise and sunset; a quick-settings panel opens from the status
+  bar with theme, do-not-disturb, and battery-saver toggles; the map
+  runs edge to edge and adapts to wide, tall, and irregular displays,
+  with the dashboard card swiped away for full-screen navigation; and
+  the status bar carries phone state such as battery percentage and
+  dual-SIM signal. Practical stance: treat the theme choice as a
+  readability control, not a styling one — bright surfaces for direct
+  sun, dark surfaces against night glare, and a manual override that
+  stays reachable while parked; keep quick settings to a few large
+  toggles that finish in one glance, never a settings tree; let the
+  map use the full display only while the next manoeuvre, speed, and
+  warnings keep their fixed zones above it; and stage new layouts by
+  input type, since a layout proven on touch is not proven on a
+  rotary dial, where focus order replaces reach.
 
 ## States
 

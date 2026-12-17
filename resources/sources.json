@@ -16081,6 +16081,38 @@
    "type": "guide",
    "accessed": "2026-12-17",
    "notes": "An indoor map and floor plan navigator guide, opened and verified live: the open-at-the-entry-point rule opening the right building and level from a sign, link, or search, placed at the sign facing in, and asking for a starting point where a sign has moved; drawing one level at a time with rooms, corridors, doors, lifts, stairs, toilets, and labels, switching levels and buildings without a wait, and never showing a level name without its building; searching places by visitor names in the visitor language; the profile-never-broken rule routing for shortest time or step free without breaking the chosen profile, complete as numbered text directions with the map as an additional view; applying live status such as a lift out of service and rerouting an active route with the reason stated; the no-invented-dot rule ignoring fixes with too-wide uncertainty, showing where the person can be, letting step confirmation narrow position, and never placing them past a lift or on a new level until they say so; keeping working offline after first load and location on the device unless explicitly shared."
+  },
+  {
+   "title": "In-vehicle interface redesign beta report",
+   "url": "https://memeburn.com/android-auto-redesign-beta/",
+   "category": "layouts",
+   "type": "guide",
+   "accessed": "2026-12-17",
+   "notes": "A report on the December 2026 in-vehicle interface redesign beta, opened and verified live: rollout began 11 December 2026 to touchscreen cars first, with rotary-only and touchpad cars in a later beta and stable release in 2027; light, dark, and automatic themes replace a dark-only screen, with automatic not yet following sunrise and sunset; a quick-settings panel opens from the status bar with theme, do-not-disturb, and battery-saver toggles; the map runs edge to edge across wide, tall, and irregular displays with the dashboard card swiped away for full-screen navigation; the status bar adds phone battery percentage and dual-SIM signal; home-screen widgets are not in this beta."
+  },
+  {
+   "title": "Ticket transfers guide",
+   "url": "https://tickets.mt/_docs/orders-and-attendees/ticket-transfers/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-17",
+   "notes": "A ticket transfers guide, opened and verified live: the eligibility-before-composing rule requiring a live event, completed order, active unused ticket, transfers allowed for event and ticket type, date still open, limit not reached, and no pending transfer or resale listing holding the item; the sender-verification rule using a six-digit code sent to the address on the order, valid ten minutes, with up to five transfers started per ticket in 24 hours; the recipient-answers-afresh rule entering their own name and per-attendee answers that replace the previous holder's, with decline on the same page; the whichever-expiry-comes-first rule expiring an unanswered invitation after 72 hours or at the stop-transfers deadline, relative to the ticket date where dates recur, with cancel and resend for a wrong address; the replacement-code rule issuing a new link and code on acceptance while the previous ones stop working and sender print and management actions are removed; and the history-before-reversing rule recording started, withdrawn, declined, and accepted before reversing an unexpected transfer."
+  },
+  {
+   "title": "Failed payment recovery guide",
+   "url": "https://worldwincoder.com/blog/reduce-churn-failed-payments/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-17",
+   "notes": "A failed payment recovery guide, opened and verified live: the sort-by-reason rule grouping failures as temporary, card replaced or expired, permanent, and needs the customer, since one treatment retries stolen cards and gives up on cards needing two more days; the never-retry-permanent rule stopping retries for lost, stolen, or incorrect cards and bringing the person back to confirm where their bank requires it; the automatic-repair-limits rule that card updates reach only saved cards, vary by issuing bank and country, and may need switching on, with an expiry reminder using expiry month and last digits; the window-closes-before-renewal rule spacing retries with widening gaps, capping the total, closing before the next renewal, and giving each attempt its own reference so a timeout never double-charges; the access-during-recovery rule keeping access while retries run with the end stated; and the charge-straight-away-on-update rule charging the open amount immediately when the method is updated and confirming, with messages stating amount, last digits, next attempt, and access end date."
+  },
+  {
+   "title": "Parking driver guide",
+   "url": "https://www.parkulo.com/guides/driver-guide",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-17",
+   "notes": "A parking driver guide, opened and verified live: the start-without-download rule scanning the sign code or texting the place code to open checkout, signing in with a phone verification code active fifteen minutes; the plate-is-the-key rule that patrollers and cameras check the plate, with saved vehicles for one-tap booking; the switch-without-paying-twice rule reassigning a session or monthly permit to the correct plate instantly; the itemised-before-payment rule showing first-hour minimum, thirty-minute increments, time-of-day rates, a 24-hour daily maximum, and fees in the total before confirming, with flat event passes shown as upcoming; the extend-from-anywhere rule charging the same card and updating the end time instantly, extra time free once the daily maximum is reached; and the warn-with-a-working-link rule sending a warning fifteen minutes before expiry with a link that adds time without signing in again, plus citation lookup by plate with time, place, photo, and a dispute route."
   }
  ]
 }

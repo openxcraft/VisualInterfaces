@@ -7,6 +7,29 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Pinned message, Backup payment method, and Warranty
+  claim — completing roadmap actions 752, 753, and 754. Three new
+  improvement actions added — 770 Pass or ticket transfer extension,
+  771 Payment failure recovery extension, and 772 Parking session
+  payment extension — the three thinnest pattern rows without an open
+  action. 3 new source records (2014 total); the three guides behind
+  the new actions were opened and verified live. Research: December
+  platform items already recorded or held; held items (browser release
+  in early stable since 9 December, full stable 5 January 2027; next
+  browser release scheduled 12 January 2027).
+
+- Automotive layout: December 2026 in-vehicle redesign beta noted —
+  light, dark, and automatic themes replacing a dark-only screen
+  (automatic not yet following sunrise and sunset), a quick-settings
+  panel opening from the status bar, an edge-to-edge map with a
+  swipe-away dashboard card, phone state in the status bar, and a
+  staged rollout by input type (touchscreen cars first, rotary-only
+  and touchpad cars later, stable release in 2027), with the stance
+  that theme is a readability control, quick settings finish in one
+  glance, fixed warning zones stay above the full-screen map, and a
+  layout proven on touch is not proven on a rotary dial. 1 new source
+  record (2011 total), opened and verified live.
+
 - Row extensions: Archive conversation, Timed cart-hold, and
   Recommendation feedback — completing roadmap actions 749, 750, and
   751. Three new improvement actions added — 767 Smartwatch fall

@@ -11482,7 +11482,8 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the few-standing-and-dated-temporary rule, the front-loaded-
    first-line rule, the edit-instead-of-re-pinning rule, and the
    unpinning-deletes-nothing rule, recorded as a new source record.
-   Done when the extended row passes all quality gates.
+   Done when the extended row passes all quality gates. (Implemented
+   this run.)
 
 753. Extend the Backup payment method row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: treat the fallback
@@ -11517,6 +11518,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the stated-attempt-order rule, the record-every-attempt rule,
    and the promotion-stated-in-advance rule, recorded as a new source
    record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 754. Extend the Warranty claim row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: check the coverage window
@@ -11552,7 +11554,8 @@ Done when the row passes all quality gates. (Implemented this run.)
    form rule, the lost-receipt-substitutes rule, the claim-number-and-
    promised-time rule, the report-in-window-counts rule, and the
    written-decline-with-clause rule, recorded as a new source record.
-   Done when the extended row passes all quality gates.
+   Done when the extended row passes all quality gates. (Implemented
+   this run.)
 
 755. Extend the Quote reply row in `catalog/patterns.md` with the full
    pattern depth the row now lacks: show the quote in the composer
@@ -12142,6 +12145,123 @@ Done when the row passes all quality gates. (Implemented this run.)
    status-reroute rule, and the no-invented-dot rule, recorded as a
    new source record. Done when the extended row passes all quality
    gates.
+
+770. Extend the Pass or ticket transfer row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: state eligibility
+   before the offer is composed, not after it fails — the item is
+   active and unused, the order is complete, transfers are allowed for
+   both the event and this ticket type, the date is still open for
+   transfers, the accepted-transfer limit has not been reached, and no
+   other pending transfer or resale listing is holding the same item,
+   which must be cleared first. Verify the sender where the stakes
+   warrant it, such as a short-lived code sent to the address on the
+   order, and cap how many transfers can be started for one item in a
+   day so a stolen account cannot scatter offers. Let the recipient
+   decide on a page that shows what is being offered: they enter their
+   own name, answer any per-attendee questions afresh — their answers
+   replace the previous holder's rather than travelling with the
+   ticket — and can decline from that same page, since a transfer that
+   can only be accepted is a trap for a wrong address. Expire an
+   unanswered invitation at whichever comes first, the invitation
+   window or the stop-transfers deadline, with that deadline set
+   relative to the start of the date on the ticket where dates recur,
+   and make a wrong address recoverable by cancelling and resending
+   while the item is still eligible rather than editing a sent offer.
+   On acceptance issue a replacement link and code and stop the
+   previous ones working, remove print and management actions from the
+   sender while keeping the item on the original order for accounting,
+   and let the new holder pass it on again only where it still
+   qualifies. Keep a history of when a transfer was started,
+   withdrawn, declined, or accepted, and check that history before
+   reversing a transfer someone reports as unexpected, so a dispute is
+   settled from the record rather than from whoever complains first —
+   distinct from the pass and ticket display row, which shows a held
+   pass, and from the gift option row, which marks an order as a gift
+   at purchase. Sources so far are a ticket transfers guide, with the
+   eligibility-before-composing rule, the sender-verification rule,
+   the recipient-answers-afresh rule, the whichever-expiry-comes-first
+   rule, the replacement-code rule, and the history-before-reversing
+   rule, recorded as a new source record. Done when the extended row
+   passes all quality gates.
+
+771. Extend the Payment failure recovery row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: sort every failure
+   by its reason before choosing a response, because one treatment for
+   all of them retries cards that will never work and gives up on
+   cards that only needed two more days — temporary reasons such as
+   insufficient funds are retried later and spaced out, a replaced or
+   expired card is first repaired by automatic card updates and only
+   then by asking the person, a lost, stolen, or incorrect card is
+   never retried and needs a new method, and a failure that needs the
+   person's own confirmation with their bank is fixed by bringing them
+   back to confirm, never by retrying. State the limits of automatic
+   repair beside it: it reaches only cards saved for recurring
+   payment, coverage varies by issuing bank and country, and it may
+   need switching on, so a reminder before expiry using the expiry
+   month and last digits stays part of the pattern. Space retries with
+   widening gaps and a capped total, close the retry window before the
+   next renewal date so two invoices never land in one week, and give
+   each attempt its own reference built from the invoice and attempt
+   number so a timeout never becomes a double charge. Keep access
+   during the retry window and say when it ends, checking what the
+   billing setup does by default rather than assuming, since cutting
+   access on the first decline punishes a paying person for their
+   bank's caution. Write the recovery messages a busy person can act
+   on — what happened in the subject, the amount, the last digits, the
+   next attempt date, and the date access ends, with one route to
+   update payment that needs no password hunt — and when the method is
+   updated, charge the open amount straight away and confirm, rather
+   than leaving the person unsure until the next scheduled retry.
+   Reconcile the two records regularly, comparing billing status with
+   account status so a person who paid is never locked out and a
+   cancelled plan never keeps access, and judge recovery split by
+   reason group so effort goes where losses actually are — distinct
+   from the backup payment method row, which charges a second agreed
+   method, and from the stored payment method expiry warning row,
+   which warns before a method expires. Sources so far are a failed
+   payment recovery guide, with the sort-by-reason rule, the never-
+   retry-permanent rule, the automatic-repair-limits rule, the window-
+   closes-before-renewal rule, the access-during-recovery rule, and
+   the charge-straight-away-on-update rule, recorded as a new source
+   record. Done when the extended row passes all quality gates.
+
+772. Extend the Parking session payment row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: let a session start
+   without a download where the place allows it — scanning the sign or
+   sending the place code by text opens the checkout for that place —
+   and sign the person in with a short-lived code to their phone
+   rather than a password, so the session, vehicles, and receipts stay
+   tied to a number they already carry. Treat the plate as the
+   enforcement key and say so: patrollers and cameras check the plate,
+   saved vehicles make repeat sessions one tap, and choosing the wrong
+   vehicle is fixable by switching the session to the correct plate
+   without paying twice, since a paid session on the wrong plate still
+   earns a citation. Show an itemised receipt before payment — the
+   first block, the increments after it, any rate that changes by time
+   of day, the daily maximum that caps a long stay, and every fee
+   included in the total — and where a flat event pass replaces hourly
+   pricing, show it as an upcoming pass before the day rather than as
+   a running session. Once paid, the session is live at once with a
+   countdown of remaining time, and extending from wherever the person
+   is charges the same card and updates the end time instantly, with
+   extra time free once the daily maximum is reached that day and that
+   stated rather than charged. Warn before expiry through a channel
+   that reaches someone away from the car, with a link that adds time
+   without signing in again, and state the reminder timing when the
+   session starts so a silent phone is understood as a setting, not a
+   failure. Where a monthly permit replaces sessions, let the permit
+   move between vehicles — a rental or second car — without reissuing
+   it, and keep citation lookup by plate with the time, place, and
+   photo shown and a dispute route beside the pay route, so a session
+   paid for the wrong plate or place can be shown and challenged from
+   the receipt — distinct from the digital parking permit application
+   row, which applies for a permit, and from the ride booking row,
+   which books a trip rather than a timed stay. Sources so far are a
+   parking driver guide, with the start-without-download rule, the
+   plate-is-the-key rule, the switch-without-paying-twice rule, the
+   itemised-before-payment rule, the extend-from-anywhere rule, and
+   the warn-with-a-working-link rule, recorded as a new source record.
+   Done when the extended row passes all quality gates.
 
 ## Review notes
 
@@ -17190,6 +17310,42 @@ Done when the row passes all quality gates. (Implemented this run.)
   536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
   630, 631, 645, 646, 660, 661, 752, 753, 754, 755, 756, 757, 758,
   759, 760, 762, 763, 764, 765, 766, 767, 768, 769.
+
+- Completed this review (deep editorial 2026-12-17, fourth cycle of
+  the day): three row extensions in `catalog/patterns.md` — Pinned
+  message, Backup payment method, and Warranty claim — completing
+  roadmap actions 752, 753, and 754. Each extension follows the guide
+  recorded with its action when it was written. Three new improvement
+  actions added (770 Pass or ticket transfer extension, 771 Payment
+  failure recovery extension, and 772 Parking session payment
+  extension), the three thinnest pattern rows without an open action,
+  at 1159, 1289, and 1309 characters against a median of 1829;
+  whitespace-tolerant dedup confirmed no existing action for any of
+  the three. 3 new source records (2014 total); the three guides
+  behind the new actions — a ticket transfers guide, a failed payment
+  recovery guide, and a parking driver guide — were opened and
+  verified live this cycle. Coverage matrix unchanged by this review
+  (569 pattern rows, Full 580, Gap 65; row extensions add depth, not
+  rows). Research: December platform items from the scan (anchor
+  positioning and cross-document view transitions newly available
+  across browsers on 8 December, background-clip border-area, blocking
+  render, multiple import maps, media pseudo-classes, the typed values
+  interface, light-dark widely available) are already recorded or
+  held. Held items: the browser release in early stable since 9
+  December, full stable 5 January 2027; the next browser release
+  scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 755, 756, 757, 758, 759, 760, 762,
+  763, 764, 765, 766, 767, 768, 769, 770, 771, 772.
 
 ## Pre-publish checklist
 
