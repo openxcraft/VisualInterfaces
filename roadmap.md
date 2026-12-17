@@ -11770,6 +11770,113 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, and the owned-and-measured rule, recorded as a new source
    record. Done when the extended row passes all quality gates.
 
+761. Extend the Message edit and delete row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: state who may do
+   what before the controls are needed — by default a person edits and
+   deletes their own messages, a moderator may delete other people's
+   messages in shared spaces, and a workspace may restrict either
+   permission, in which case the restriction is stated at the message
+   with who can lift it named, rather than the control being hidden or
+   the attempt failing afterwards. Keep a short unsend window apart
+   from editing and deleting: within seconds of sending, unsending
+   removes the message and returns its content, attachments included,
+   to the compose input for fixing and resending, available only while
+   the person has not left the conversation and the input is empty,
+   with the window stated plainly and the same route offered on every
+   device. A quick-edit shortcut such as double-tapping the message
+   may sit beside the menu route, never instead of it. Say plainly at
+   the confirmation that deleting is permanent, and where no bulk
+   deletion exists, say that too and point to the route that does
+   exist — a retention period set for the space, or removing the whole
+   conversation. Where a retention policy deletes messages after a
+   stated period, show that period where the conversation is managed,
+   so a message disappearing on schedule is never mistaken for someone
+   deleting it by hand — distinct from the undo send row, which holds
+   a message back before delivery rather than correcting one already
+   delivered. Sources so far are a message edit and delete help guide,
+   with the stated-permission rule, the unsend-returns-content rule,
+   the same-route-every-device rule, the permanent-delete rule, and
+   the stated-retention rule, recorded as a new source record. Done
+   when the extended row passes all quality gates. (Implemented this
+   run.)
+
+762. Extend the Back to top row in `catalog/patterns.md` with the full
+   pattern depth the row now lacks: decide whether the control is
+   needed at all before placing it — it earns its place on pages
+   longer than roughly three to four screen heights, on endless or
+   load-more lists where people travel far from the top, and where the
+   only navigation sits at the top without sticking; skip it on pages
+   of one or two screens, where a sticky header already keeps
+   navigation and search at hand, and where the corner is already
+   taken and cannot be freed. Show it only after the person has
+   scrolled past a full screen, and never make it the most eye-
+   catching element on the page. Treat the corner as shared space:
+   stack it above a chat launcher, a sticky purchase bar, or a footer
+   bar with a stated offset, hide it while a consent banner is up,
+   drop it where a sticky contents list already links to the top,
+   respect the safe-area inset on touch devices, consider hiding it
+   near the footer where navigation returns anyway, and keep it below
+   dialogs and banners so it never covers a decision. Build it as a
+   link to a real target at the top so it works without scripting,
+   place it last in the document order so keyboard focus reaches it
+   after the content rather than before it, and hide it with
+   visibility as well as opacity, since a merely transparent control
+   is still a focusable, clickable invisible tab stop. On activation
+   move focus to the top target as well as scrolling, label it for its
+   destination in words, honour reduced-motion settings in both the
+   stylesheet and the scripted scroll, keep the focus ring visible,
+   hold contrast and a comfortable target size without lowering
+   opacity until contrast fails, and leave the address and history
+   clean rather than adding a fragment on every use — distinct from
+   the reading progress indicator row, which shows position without
+   moving the person, and from the long-document navigation row, which
+   moves within a document. Sources so far are a back to top button
+   design guide, with the needed-at-all rule, the shared-corner rule,
+   the link-to-a-real-target rule, the last-in-document-order rule,
+   the visibility-not-opacity rule, and the focus-moves-too rule,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates.
+
+763. Extend the Receipt capture row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: treat every recognised value
+   as a suggestion until the person confirms it, and keep the receipt
+   image and the corrected record connected for as long as either
+   exists, so a later question is settled from the original. Keep the
+   stages observable and their failures apart: an unreadable image
+   asks for a retake or manual entry, while readable text with a
+   doubtful total shows the candidate values for correction, and
+   neither is dressed up as a confident success. Put the photo beside
+   the fields on the confirmation screen, highlight what needs
+   attention, let merchant, date, amount, currency, and category all
+   change without scanning again, and show uncertainty as a plain
+   request to check a named field, never as an invented percentage.
+   Validate the money on its own terms: prefer the final paid total
+   over a subtotal, tax, or tip line, ask where the candidates cannot
+   be told apart, keep the original currency rather than silently
+   converting, and reject an implausible or future date by asking, not
+   by guessing. Warn about a likely duplicate by showing the possible
+   existing record and letting the person decide, since two identical
+   purchases can happen on one day, and never delete a scan on a fuzzy
+   match alone. Keep categories in words people recognise, editable or
+   left blank, without presenting a suggested category as tax advice.
+   Plan privacy and retention from the start — the image may hold card
+   digits, addresses, and loyalty identifiers, so store only what the
+   workflow needs, restrict who can read it, keep full receipt text
+   out of error logs, state whether the photo is kept after
+   extraction, and make deletion and export part of the first version,
+   including whether exported links still work after sign-out or
+   deletion. Keep manual entry a first-class path for a lost,
+   unreadable, or missing receipt, preserve a draft when the network
+   fails, and never invent a missing value to complete the record —
+   distinct from the file upload row, which sends files without
+   reading them, and from the code scanner row, which captures a code.
+   Sources so far are a receipt scanning expense guide, with the
+   suggestion-until-confirmed rule, the observable-stages rule, the
+   check-this-field rule, the final-paid-total rule, the duplicate-
+   warn-never-delete rule, and the privacy-and-retention rule,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates.
+
 ## Review notes
 
 - Completed this review (deep editorial 2026-11-18): three new
@@ -16705,6 +16812,45 @@ Done when the row passes all quality gates. (Implemented this run.)
   536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
   630, 631, 645, 646, 660, 661, 745, 747, 748, 749, 750, 751, 752,
   753, 754, 755, 756, 757, 758, 759, 760.
+
+- Completed this review (daily planning 2026-12-17): since the last
+  daily run the deep cycles completed row extensions for roadmap
+  actions 733, 734, 735, 736, 737, 738, 739, 740, 741, 742, 743, and
+  744 and added actions 749, 750, 751, 752, 753, 754, 755, 756, 757,
+  758, 759, and 760, and the light cycles added the standards outlook
+  notes recorded since; their outcomes are recorded in the changelog
+  entries below this one. Three new improvement actions then added
+  (761 Message edit and delete extension, 762 Back to top extension,
+  763 Receipt capture extension), the three thinnest pattern rows
+  without an open action, at 1344, 1345, and 1345 characters against a
+  median of 1817; whitespace-tolerant dedup confirmed no existing
+  action for any of the three. Action 761 implemented in the same run
+  — the Message edit and delete row extension is one file section —
+  with the full depth from the message edit and delete help guide. 3
+  new source records (2003 total); the three guides behind the new
+  actions — a message edit and delete help guide, a back to top button
+  design guide, and a receipt scanning expense guide — were opened and
+  verified live this cycle. Coverage matrix unchanged by this review
+  (569 pattern rows, Full 580, Gap 65; row extensions add depth, not
+  rows). Research: no new substantive finding from the platform scan —
+  December items (anchor positioning and cross-document view
+  transitions newly available across browsers on 8 December,
+  background-clip border-area, blocking render, multiple import maps,
+  media pseudo-classes) are already recorded or held. Held items: the
+  browser release in early stable since 9 December, full stable 5
+  January 2027; the next browser release scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 745, 747, 748, 749, 750, 751, 752,
+  753, 754, 755, 756, 757, 758, 759, 760, 762, 763.
 
 ## Pre-publish checklist
 

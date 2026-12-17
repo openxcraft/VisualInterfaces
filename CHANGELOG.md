@@ -7,6 +7,27 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extension: Message edit and delete — completing roadmap action
+  761, added and implemented in this run. Two further improvement
+  actions added — 762 Back to top extension and 763 Receipt capture
+  extension; the three are the thinnest pattern rows without an open
+  action. 3 new source records (2003 total); the three guides behind
+  the new actions were opened and verified live. Research: no new
+  substantive finding from the platform scan; held items (browser
+  release in early stable since 9 December, full stable 5 January
+  2027; next browser release scheduled 12 January 2027).
+
+- Standards outlook: text-detail additions shipped in one engine
+  family in December 2026 — `wrap-inside: avoid` keeps a short
+  phrase together without the overflow risk of a no-wrap rule,
+  `white-space-trim` drops formatting whitespace beside inline
+  elements, `::marker` accepts `content` so checklist ticks keep
+  real list semantics, and `justify-self: center` centres an
+  ordinary block without consuming its inline margins; treat all
+  four as enhancements older engines may ignore. Source record
+  updated in resources/sources.json (2000 total), opened and
+  verified live.
+
 - Standards outlook: element-scoped view transitions, shipped in
   one engine family in 2026 — a transition can cover one element's
   subtree instead of the whole document, so a card, panel, or

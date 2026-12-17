@@ -102,6 +102,29 @@ The current stable guidelines (2.x) as the build target; the draft 3.0 direction
   drop the motion where reduced motion is preferred, keeping the
   same end state.
 
+- Note the December 2026 single-engine additions for text details,
+  shipped in one engine family only so far: `wrap-inside: avoid`
+  keeps a short phrase — a name, a date, a price with its unit —
+  together when another break point exists on the line, yet still
+  breaks cleanly on a narrow screen instead of overflowing the way
+  a no-wrap rule can; `white-space-trim` with `discard-before` or
+  `discard-after` removes formatting whitespace next to an inline
+  element, so a footnote marker stays attached to its word without
+  forcing the markup onto one line; `::marker` now accepts
+  `content`, so a checklist tick or a numbered step label replaces
+  the default bullet on the real marker, keeping list semantics
+  and alignment instead of removing the marker and faking one with
+  a pseudo-element; and `justify-self: center` centres an ordinary
+  block in normal flow, leaving its inline margins free for edge
+  spacing instead of consuming them for centring. Practical
+  stance: treat all four as enhancements — older engines ignore
+  them, so text must stay readable when the phrase does break, the
+  extra space does appear, the default marker shows, or the block
+  sits at the start edge; never use the soft no-break hint for a
+  long phrase, since forcing it together only moves the overflow
+  elsewhere, and keep marker content decorative or duplicated in
+  the item text, never the sole carrier of completion state.
+
 ## States
 
 Every element and page in this group defines all seven states. Missing states are treated as incomplete work.
