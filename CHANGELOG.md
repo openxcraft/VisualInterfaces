@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Standards outlook: the December 2026 single-engine change
+  for animation smoothness noted — accelerated animations
+  move onto a dedicated thread, covering motion paths,
+  changed playback rates, additive composition, and
+  out-of-range easing that previously could stutter, with
+  no code change needed. 1 new source record (2024 total);
+  the report was opened and verified live.
+
 - Row extension: Preorder purchase — completing roadmap action 776,
   added and implemented in this run. Two further improvement actions
   added — 777 In-product feedback and problem report extension and 778

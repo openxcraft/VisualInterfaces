@@ -16185,6 +16185,14 @@
    "type": "guide",
    "accessed": "2026-12-18",
    "notes": "A visa application process guide, opened and verified live: the needed-at-all rule settling first whether an application is required or an electronic authorisation or visa-free entry applies; the category-first rule choosing by purpose, since categories carry different requirements, waits, and permitted activity; the documents-before-form rule gathering passport, photographs to specification, travel and accommodation proof, funds evidence, purpose evidence, and insurance before the form opens; the match-the-documents rule entering names as in the passport with complete travel history and no blank fields; the appointment-is-the-timeline rule booking as soon as the system allows, bringing originals, and stating that the passport is retained during the decision; the check-three-things rule verifying entry type, validity window, and permitted stay separately on grant; and the refusal-decides-the-next-step rule letting the stated reason choose between appeal, a fresh application addressing the ground, or waiting for changed circumstances, with the refusal declared on later applications."
+  },
+  {
+   "title": "Threaded animations in the December 2026 browser release",
+   "url": "https://souravsharma.in/blog/safari-27-3-threaded-animations/",
+   "category": "trends",
+   "type": "article",
+   "accessed": "2026-12-18",
+   "notes": "A December 2026 platform report, opened and verified live: the 27.3 release moves accelerated animations onto a dedicated thread so more motion stays smooth while the page is busy, with no code change; newly accelerated cases are the offset property for motion paths, a playbackRate other than 1, add or accumulate composition, and cubic-bezier easing with values outside the 0 to 1 range, which previously fell back to the main thread and could stutter; acceleration for linear() and steps() easing is described only for the preview release, so it must not be assumed in stable; favour non-layout properties such as transform and opacity for motion and test animation-heavy pages in the new release."
   }
  ]
 }
