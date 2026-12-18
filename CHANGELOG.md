@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extension: Preorder purchase — completing roadmap action 776,
+  added and implemented in this run. Two further improvement actions
+  added — 777 In-product feedback and problem report extension and 778
+  Visa application extension; the three are the thinnest pattern rows
+  without an open action. 3 new source records (2023 total); the three
+  guides behind the new actions were opened and verified live.
+  Research: no new substantive finding from the platform scan; held
+  items (browser release in early stable since 9 December, full stable
+  5 January 2027; next browser release scheduled 12 January 2027).
+
+- Standards outlook: the 2026 cross-browser completion for
+  baseline alignment noted — an inline element now declares
+  which of its baselines aligns with its parent's in every
+  major engine, so mixed scripts, symbols, and drawn-text
+  labels sit level without manual offsets. 1 new source
+  record (2020 total); the announcement and its linked
+  feature record were opened and verified live.
+
 - Row extensions: Quote reply, Restore purchases, and Real-time
   departure board — completing roadmap actions 755, 756, and 757.
   Three new improvement actions added — 773 Deposit refund status

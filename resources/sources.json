@@ -16153,6 +16153,38 @@
    "type": "guide",
    "accessed": "2026-12-18",
    "notes": "An accessible tree view guide, opened and verified live: the decide-if-a-tree rule reserving the tree pattern for browsing and selecting within one view, with nested link lists for navigation and accordions for flat show-and-hide sections; the expose-the-structure rule using a named tree container, tree items, groups for children, selected state, and level, set size, and position in set for every node; the expanded-on-parents-only rule placing expanded state on parent nodes and never on leaves, with each parent named by its own label rather than its contents; the hide-collapsed-children rule hiding a collapsed branch group together with its expanded state so children leave the keyboard route and reading order; the complete-keyboard-contract rule with up and down through visible nodes, right opening then stepping to the first child, left closing or stepping to the parent, Home and End, type-ahead, and a single Tab stop for the whole tree; and the focus-never-stranded rule moving focus to the parent when a branch collapses, keeping focus styling distinct from selection, and testing by keyboard and assistive technology since no native element supplies the pattern."
+  },
+  {
+   "title": "Baseline alignment property reaches cross-browser support",
+   "url": "https://bsky.app/profile/web-features.bsky.social/post/3n4pqfpkuvb2n",
+   "category": "trends",
+   "type": "article",
+   "accessed": "2026-12-18",
+   "notes": "Opened and verified live on 2026-12-18: alignment-baseline is Baseline newly available, setting which baseline of an element aligns with the corresponding baseline of its parent; the linked feature explorer, also opened live, dates the cross-browser completion to 21 July 2026 (Firefox 153) after long-standing support in other engines, with widely available expected 21 January 2029."
+  },
+  {
+   "title": "Preorder setup guide",
+   "url": "https://nextlevelecommerce.co/ecommerce-preorders-setup-for-product-launches-and-inventory/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-18",
+   "notes": "A preorder setup guide, opened and verified live: the window-as-range rule publishing the dispatch window as a range with its trigger and repeating the same window in the same words on the product view, cart line, payment screen, and confirmation; the three-payment-questions rule answering what is paid today, when any later charge is taken, and what happens if timing slips, with refund terms and the cancellation cutoff beside the payment action; the balance-on-allocation rule charging the remainder only at the ready-to-ship milestone and warning ahead of a later charge; the mixed-cart rule stating before payment whether available and preorder lines ship together or apart, what each parcel costs, and which window belongs to which line; the stated-cap rule capping quantity where supply is scarce and closing the preorder when the allocation is gone; and the milestone-messages rule confirming at once, noting progress during a long wait, and sending a dispatch notice with tracking, each repeating the window and the one action open."
+  },
+  {
+   "title": "In-product feedback widget guide",
+   "url": "https://stepsome.com/blog/in-app-feedback-widget/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-18",
+   "notes": "An in-product feedback widget guide, opened and verified live: the ask-only-what-they-know rule asking what the person tried and what happened while attaching the screen, product area, version, device, language, time zone, and recent errors automatically; the one-required-field rule keeping the message as the single required field with an optional short type choice and a contact address only where the person is not already known, leaving severity and steps-to-reproduce to triage; the screenshot-on-choice rule taking a capture or short recording only when the person chooses it, shown back for review and marking before sending; the stated-context rule saying in one line what travels with the report; the placed-where-it-happens rule keeping a quiet entry inside the product and beside error states, out of checkout; and the close-the-loop rule grouping duplicates in one owned inbox and telling the person when what they reported is fixed."
+  },
+  {
+   "title": "Visa application process guide",
+   "url": "https://yoogo.to/articles/planning/how-to-apply-for-a-visa",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-18",
+   "notes": "A visa application process guide, opened and verified live: the needed-at-all rule settling first whether an application is required or an electronic authorisation or visa-free entry applies; the category-first rule choosing by purpose, since categories carry different requirements, waits, and permitted activity; the documents-before-form rule gathering passport, photographs to specification, travel and accommodation proof, funds evidence, purpose evidence, and insurance before the form opens; the match-the-documents rule entering names as in the passport with complete travel history and no blank fields; the appointment-is-the-timeline rule booking as soon as the system allows, bringing originals, and stating that the passport is retained during the decision; the check-three-things rule verifying entry type, validity window, and permitted stay separately on grant; and the refusal-decides-the-next-step rule letting the stated reason choose between appeal, a fresh application addressing the ground, or waiting for changed circumstances, with the refusal declared on later applications."
   }
  ]
 }

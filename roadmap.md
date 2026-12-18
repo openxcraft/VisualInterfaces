@@ -12390,6 +12390,131 @@ Done when the row passes all quality gates. (Implemented this run.)
    and the focus-never-stranded rule, recorded as a new source record.
    Done when the extended row passes all quality gates.
 
+776. Extend the Preorder purchase row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: give the wait a shape the
+   person can plan around — state the dispatch window as a range with
+   its trigger, production finishing, a batch closing, or stock
+   arriving, rather than a single day the service cannot defend, and
+   repeat the same window, in the same words, on the product view, the
+   cart line, the payment screen, and the confirmation, so no screen
+   quietly promises an earlier date than another. Answer the three
+   payment questions in one short block beside the buy action: what is
+   paid today, when any later charge is taken, and what happens if
+   timing slips — refund, keep waiting, or cancel — with the refund
+   terms and the cancellation cutoff beside the payment action, not
+   buried in a policy page. Charge the balance only when the unit is
+   allocated and ready to ship, never merely because the calendar
+   reached a date, and warn ahead of a later charge so a card that has
+   expired or been replaced in the meantime can be updated before it
+   fails. Where the cart mixes available and preorder lines, state
+   before payment whether they ship together or apart, what each
+   parcel costs, and which window belongs to which line, never letting
+   the earliest date appear to cover the whole order. Cap the quantity
+   one person may preorder where supply is scarce, state the cap
+   plainly, and when the allocation is gone, close the preorder and
+   say so rather than selling past the supply that exists. Keep the
+   person informed without making them ask: a confirmation at once, a
+   progress note during a long wait, and a dispatch notice with
+   tracking, each repeating the same window and the one action open to
+   them — change the address until a stated cutoff, cancel the delayed
+   line, or keep waiting. Define delay in plain numbers, later than
+   the stated window by a named margin, and attach the choice to it
+   before the window passes, not after a complaint — distinct from the
+   waitlist row, which holds a place without payment, and from the
+   back-in-stock alert request row, which only reports a return.
+   Sources so far are a preorder setup guide, with the window-as-range
+   rule, the three-payment-questions rule, the balance-on-allocation
+   rule, the mixed-cart rule, the stated-cap rule, and the milestone-
+   messages rule, recorded as a new source record. Done when the
+   extended row passes all quality gates. (Implemented this run.)
+
+777. Extend the In-product feedback and problem report row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: split the report by who can supply what — ask only for what
+   the person alone knows, what they tried and what happened, and
+   attach automatically what the product already knows: the screen and
+   its address, the product area, the browser or app version, the
+   device and window size, the language and time zone, and any recent
+   error the screen threw, since a report that names the failure plus
+   the error behind it is half diagnosed before anyone opens it. Keep
+   the form to one required thing, the message, prompted with what
+   they were trying to do and what happened, plus a few optional aids
+   that help sorting: a short type choice such as fault, idea, or
+   other, and a contact address only where the person is not already
+   known — never ask again for what sign-in already gave. Leave
+   severity scales, long category lists, and steps-to-reproduce fields
+   to triage, not to the person in the moment. Offer a screenshot or a
+   short recording in one action, taken only when the person chooses
+   it, shown back for review and marking before sending, with parts
+   removable, and never attach a capture, form values, or secrets
+   silently; state in one line what travels with the report. Place the
+   entry where problems happen as well as where people look for it — a
+   quiet persistent control inside the product and a route beside
+   error and empty states — and keep it out of checkout and other
+   moments where an extra control only distracts; word the title for
+   what is wanted, since a something-not-working prompt invites faults
+   while a general feedback prompt invites anything. Decide where
+   reports land before offering the entry: one inbox with an owner,
+   duplicates grouped so three reports about one screen read as one
+   problem, and the loop closed by telling the person when what they
+   reported is fixed — distinct from the content reporting and
+   blocking row, which reports an item or a person, and from the
+   rating and review submission row, which judges one item for other
+   readers. Sources so far are an in-product feedback widget guide,
+   with the ask-only-what-they-know rule, the one-required-field rule,
+   the screenshot-on-choice rule, the stated-context rule, the placed-
+   where-it-happens rule, and the close-the-loop rule, recorded as a
+   new source record. Done when the extended row passes all quality
+   gates.
+
+778. Extend the Visa application row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: start by settling whether an
+   application is needed at all and which category fits the purpose —
+   tourism, business, study, work, transit, and family visit carry
+   different requirements, waits, and rules for what may be done after
+   arrival, and the wrong category wastes the whole application —
+   pointing to the issuing authority's own statement rather than
+   guessing where two categories look alike. Gather the documents
+   before the form opens, since applications stall on a missing
+   document far more often than on unsuitability: a passport valid
+   beyond the planned departure by the stated margin with blank pages,
+   photographs to the exact size, background, and age specified,
+   travel and accommodation proof covering the whole stay, funds
+   evidence for a stated recent period, purpose evidence for the
+   category, and insurance to a stated minimum where required. Match
+   the form to the documents exactly — names as they appear in the
+   passport, hyphenation and middle names included, dates in the
+   stated format, travel history complete rather than summarised, and
+   no field left blank, since a blank reads as an omission. Treat the
+   appointment as part of the timeline, not an afterthought:
+   availability is often the longest wait, so offer booking as soon as
+   the system allows, state what originals and confirmation to bring,
+   and say plainly that the passport is normally retained while the
+   decision is made. State the wait as an estimate whose clock starts
+   at the appointment, keep tracking to named stages through the
+   official channel, and warn against non-refundable travel booked
+   around an unissued visa, offering a cancellable reservation where
+   an itinerary must be shown. On grant, have the person check three
+   separate things before travelling — entry type, validity window,
+   and permitted length of stay — since a long validity can still
+   allow only short stays, and raise any error with the issuing
+   authority at once. On refusal, give the reason, code included, in
+   plain words and let it decide the next step: a missing or
+   inconsistent document is usually fixable in a fresh application
+   that addresses the stated ground, a questioned purpose or ties
+   rarely improves without changed circumstances, an appeal or review
+   route carries its deadline where one exists, and the refusal itself
+   is declared honestly on later applications — distinct from the
+   government document application row, which covers the shared flow
+   for any official document, and from the identity verification
+   onboarding row, which proves identity for a new account. Sources so
+   far are a visa application process guide, with the needed-at-all
+   rule, the category-first rule, the documents-before-form rule, the
+   match-the-documents rule, the appointment-is-the-timeline rule, the
+   check-three-things rule, and the refusal-decides-the-next-step
+   rule, recorded as a new source record. Done when the extended row
+   passes all quality gates.
+
 ## Review notes
 
 - Completed this review (deep editorial 2026-11-18): three new
@@ -17509,6 +17634,46 @@ Done when the row passes all quality gates. (Implemented this run.)
   536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
   630, 631, 645, 646, 660, 661, 758, 759, 760, 762, 763, 764, 765,
   766, 767, 768, 769, 770, 771, 772, 773, 774, 775.
+
+- Completed this review (daily planning 2026-12-18): since the last
+  daily run the deep cycles completed row extensions for roadmap
+  actions 745, 746, 747, 748, 749, 750, 751, 752, 753, 754, 755, 756,
+  and 757 and added actions 764, 765, 766, 767, 768, 769, 770, 771,
+  772, 773, 774, and 775, and the light cycles added the standards,
+  automotive, and component-library notes recorded since; their
+  outcomes are recorded in the changelog entries below this one. Three
+  new improvement actions then added (776 Preorder purchase extension,
+  777 In-product feedback and problem report extension, 778 Visa
+  application extension), the three thinnest pattern rows without an
+  open action, at 1363, 1364, and 1364 characters against a median of
+  1849; whitespace-tolerant dedup confirmed no existing action for any
+  of the three. Action 776 implemented in the same run — the Preorder
+  purchase row extension is one file section — with the full depth
+  from the preorder setup guide. 3 new source records (2023 total);
+  the three guides behind the new actions — a preorder setup guide, an
+  in-product feedback widget guide, and a visa application process
+  guide — were opened and verified live this cycle. Coverage matrix
+  unchanged by this review (569 pattern rows, Full 580, Gap 65; row
+  extensions add depth, not rows). Research: no new substantive
+  finding from the platform scan — December items (anchor positioning
+  and cross-document view transitions newly available across browsers
+  on 8 December, background-clip border-area, blocking render,
+  multiple import maps, media pseudo-classes) are already recorded or
+  held. Held items: the browser release in early stable since 9
+  December, full stable 5 January 2027; the next browser release
+  scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 758, 759, 760, 762, 763, 764, 765,
+  766, 767, 768, 769, 770, 771, 772, 773, 774, 775, 777, 778.
 
 ## Pre-publish checklist
 

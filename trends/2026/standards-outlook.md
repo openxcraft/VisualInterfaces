@@ -125,6 +125,21 @@ The current stable guidelines (2.x) as the build target; the draft 3.0 direction
   long phrase, since forcing it together only moves the overflow
   elsewhere, and keep marker content decorative or duplicated in
   the item text, never the sole carrier of completion state.
+- Note the 2026 cross-browser completion for baseline alignment:
+  `alignment-baseline` now runs in every major engine — Firefox
+  153 (21 July 2026) completes the set after long-standing support
+  elsewhere — so an inline element declares which of its baselines
+  aligns with its parent's: `alphabetic` for ordinary text,
+  `middle` or `central` for a symbol or icon sitting beside a
+  label, `hanging` or `ideographic` where the script's own
+  baseline differs, and `text-top` or `text-bottom` for a marker
+  tied to the text box edge. Practical stance: use it where mixed
+  scripts, symbols, or drawn-text labels currently need manual
+  offsets or wrapper elements to sit level, keep the offset as
+  the fallback for older engines, which ignore the property, and
+  check the result at large text sizes, since a baseline that
+  looks right at one size can drift when the label wraps or the
+  font changes.
 
 ## States
 
