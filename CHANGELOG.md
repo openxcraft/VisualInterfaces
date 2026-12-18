@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Standards outlook: December 2026 single-engine addition noted —
+  live controls inside drawn scenes (HTML-in-Canvas stable in
+  Chrome 157): a real button or panel inside a canvas-drawn surface
+  stays a live element, with drawable markup, geometry reporting so
+  clicks and the focus ring track the drawn position in WebGL and
+  WebGPU scenes, feature detection, and an ordinary HTML overlay as
+  the fallback. 1 new source record (2015 total); the report was
+  opened and verified live.
+
 - Row extensions: Pinned message, Backup payment method, and Warranty
   claim — completing roadmap actions 752, 753, and 754. Three new
   improvement actions added — 770 Pass or ticket transfer extension,

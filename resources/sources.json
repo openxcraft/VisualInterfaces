@@ -1,6 +1,6 @@
 {
  "version": "0.1.0",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "sources": [
   {
    "title": "Design trends overview for 2026",
@@ -16113,6 +16113,14 @@
    "type": "guide",
    "accessed": "2026-12-17",
    "notes": "A parking driver guide, opened and verified live: the start-without-download rule scanning the sign code or texting the place code to open checkout, signing in with a phone verification code active fifteen minutes; the plate-is-the-key rule that patrollers and cameras check the plate, with saved vehicles for one-tap booking; the switch-without-paying-twice rule reassigning a session or monthly permit to the correct plate instantly; the itemised-before-payment rule showing first-hour minimum, thirty-minute increments, time-of-day rates, a 24-hour daily maximum, and fees in the total before confirming, with flat event passes shown as upcoming; the extend-from-anywhere rule charging the same card and updating the end time instantly, extra time free once the daily maximum is reached; and the warn-with-a-working-link rule sending a warning fifteen minutes before expiry with a link that adds time without signing in again, plus citation lookup by plate with time, place, photo, and a dispute route."
+  },
+  {
+   "title": "HTML-in-Canvas stable release report",
+   "url": "http://WebGPU.com/stories/html-in-canvas-webgl-webgpu-chrome-157/",
+   "category": "trends",
+   "type": "guide",
+   "accessed": "2026-12-18",
+   "notes": "A report on HTML-in-Canvas reaching stable release in Chrome 157, opened and verified live: markup changed from the trial form to content=\"drawable\" on the canvas plus drawable on the element to draw; drawElementImage() updates element position by default in a two-dimensional canvas; WebGL and WebGPU upload a snapshot of the panel to a texture, so the page must pass the mapping matrix to canvas.updateElementGeometry() whenever the view changes for clicks and the focus ring to land on the drawn control; check for support before use and keep an HTML overlay as a fallback."
   }
  ]
 }
