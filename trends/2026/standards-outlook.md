@@ -158,6 +158,28 @@ The current stable guidelines (2.x) as the build target; the draft 3.0 direction
   stick to the page; never rely on a syntax-only support check
   for this, and confirm keyboard scrolling still reaches every
   cell in both versions.
+- Note the 2026 additions for cascade fallback and wrapped rows:
+  `revert-rule` now runs in every current engine and makes a
+  property behave as if the current rule had never matched, so
+  the next declaration in the cascade wins. Pair it with a
+  conditional value: a variant rule overrides the base value
+  only where its condition matches, and falls back to the base
+  rule elsewhere instead of repeating the base value in an
+  else branch; an engine without the conditional drops the
+  declaration and keeps the base value anyway, so both paths
+  end in the same place. `flex-wrap: balance` evens wrapped
+  flex rows the way balanced text wrapping evens headline
+  lines: it finds the fewest lines that fit, then distributes
+  the items across them, so a tag or filter list stops leaving
+  one orphan on its own row. Practical stance: keep the plain
+  `flex-wrap: wrap` declaration first and the balanced value
+  after it — engines without the balanced value ignore the
+  second declaration and keep wrapping, while deleting the
+  first line as a duplicate leaves the no-wrap default, which
+  is a very different fallback. Neither feature may carry
+  meaning on its own: row balance is presentation only, and
+  the base rule must stay correct wherever the variant never
+  applies.
 
 ## States
 

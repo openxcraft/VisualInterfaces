@@ -12682,7 +12682,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    the keep-moving-or-explain rule, the switch-in-the-same-shape rule,
    the consistent-place rule, and the halt-with-consequence rule,
    recorded as a new source record. Done when the extended row passes
-   all quality gates.
+   all quality gates. (Implemented this run.)
 
 783. Extend the Security incident notice row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: answer five
@@ -12720,6 +12720,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the honest-scoping rule, the true-now-holding-notice rule,
    and the scam-warning-and-verifiable-channel rule, recorded as a new
    source record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 784. Extend the Transaction dispute row in `catalog/patterns.md` with
    the full pattern depth the row now lacks: state eligibility before
@@ -12757,7 +12758,122 @@ Done when the row passes all quality gates. (Implemented this run.)
    the reason-drives-evidence rule, the stop-the-card-first rule, the
    named-sequence rule, the money-position rule, and the final-credit
    rule, recorded as a new source record. Done when the extended row
-   passes all quality gates.
+   passes all quality gates. (Implemented this run.)
+
+785. Extend the Stored payment method label row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: match the label form to the surface — in a compact picker
+   list people scan, put the method kind and masked last digits first
+   in a consistent order so rows compare at a glance, while in a
+   sentence at review, confirmation, or failure, write the digits out
+   as ending in, so the reader is not asked to switch from prose to
+   notation mid-sentence; switching form between picker and review is
+   fine as long as kind and digits stay the same. Keep the mask short
+   and fixed, a cue that digits are omitted rather than a diagram of
+   the full number, keep the last digits visually distinct and
+   unwrapped on narrow screens, and move secondary details such as a
+   default badge, expiry, or remove action to another line rather than
+   squeezing the identifier. Never let an icon do the identifying work
+   alone: keep the kind in visible words in case the image fails or is
+   unfamiliar, and mark the selected row with more than colour or
+   emphasis, since the person must know which method will be charged.
+   Treat the last digits as a recognition aid, not a unique
+   identifier: where two stored methods share kind and ending, add a
+   detail that actually differs, such as expiry or a name the person
+   chose, keep kind and digits visible beside any chosen name so it
+   can be checked, and never infer personal or business use from
+   incomplete information. Keep status separate from identity, so
+   default says which method is usually chosen and expired says why
+   one may be unusable, neither replacing the label, and where an
+   expired method is listed say whether it can be updated, removed, or
+   simply passed over rather than greying the row without explanation.
+   Give the selectable control a spoken label in words, with its
+   selected or unavailable state announced rather than left to
+   styling, and name each action for its method, so a list of bare
+   remove buttons never leaves the person guessing which method each
+   affects; preserve leading zeroes in the last digits, which must
+   never collapse because the suffix was treated as a number —
+   distinct from the saved payment method selection row, which chooses
+   among stored methods at checkout, and from the expiring payment
+   method replacement row, which swaps a method nearing expiry.
+   Sources so far are a saved card labels guide, with the form-
+   matches-surface rule, the short-fixed-mask rule, the words-not-
+   icon-alone rule, the second-point-of-difference rule, the status-
+   separate-from-identity rule, and the spoken-label rule, recorded as
+   a new source record. Done when the extended row passes all quality
+   gates.
+
+786. Extend the Media chapters row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: treat chapters as navigation,
+   not decoration, splitting long media into labelled sections people
+   can jump between, return to, and share, so the structure is visible
+   at a glance and nobody must scrub blindly to find the part they
+   came for. Place boundaries where the listener's reason for
+   listening changes — a new topic, question, segment, or stage —
+   planned while editing when natural breaks are known, rather than at
+   every speaker turn or fixed interval, and merge neighbouring
+   candidates that serve the same purpose. Write titles that say
+   exactly what the section holds, specific enough that two
+   neighbouring titles could not swap places without changing meaning,
+   and short enough to read on a phone screen; a vague numbered part
+   tells nobody why to jump there. Keep the count sensible for the
+   length, since too few chapters help little and too many clutter the
+   seek bar and the list, with roughly five to ten for an hour of
+   audio and one per track where the media is a sequence of tracks.
+   Carry the same chapters in every place the media can be reached —
+   embedded in the file where supported and as a timestamp list in the
+   description — starting at zero, in ascending order, with at least
+   three entries and none so short it cannot be landed on, so no
+   surface silently lacks the map. Verify after publishing that
+   chapters appear and land where intended on the surfaces people
+   actually use, since a chapter starting seconds early or late feels
+   careless and undermines trust, and label sponsored segments plainly
+   where they form a section of their own — distinct from the
+   transcript editing row, which corrects the spoken text, and from
+   the playback queue row, which orders separate items rather than
+   sections within one. Sources so far are a chapter markers guide,
+   with the navigation-not-decoration rule, the boundary-where-intent-
+   changes rule, the specific-short-title rule, the sensible-count
+   rule, the same-chapters-every-surface rule, and the verify-where-
+   it-lands rule, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
+787. Extend the Progressive disclosure row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: show the few options
+   most people need first and keep advanced or rarely used options one
+   clear step away, so the first screen stays short, the main action
+   stands out, and risky or rare settings are not in the way of the
+   common task. Decide the split from evidence of use — usage data for
+   a live product, task analysis for a new one — never from intuition
+   alone, and if most people use an option it is a core feature that
+   belongs up front, not behind a reveal. Make the way to the rest
+   obvious: label the reveal with what is inside, such as shipping
+   options or advanced colour settings, never a bare more, make the
+   trigger look operable with a turning indicator, group the hidden
+   options by job so people check one place, and show that more exists
+   with a count where it helps. Keep to two levels at most, since
+   deeper nesting loses people; where a third level seems needed,
+   simplify or regroup the feature set first, and use one consistent
+   reveal form on a screen rather than several competing ones. Never
+   hide what a decision depends on: prices, fees, terms, warnings, and
+   anything people must see to choose fairly stay visible before
+   commitment, and where everything is needed at once to compare, show
+   every option. Remember the person's choice where they open the same
+   section every time, keeping it open for them, and test with new and
+   frequent users whether anyone fails to find a hidden option, since
+   hidden easily becomes unseen. Build the reveal so its state is
+   stated to assistive technology, with hidden content unreachable by
+   keyboard and unread while closed, and distinguish the pattern from
+   staged disclosure, where everyone walks the same steps in order
+   rather than choosing to open a secondary set — distinct from the
+   accordion disclosure row, which expands headed sections of one
+   page, and from the wizard row, which sequences steps everyone
+   completes. Sources so far are a progressive disclosure guide, with
+   the core-first rule, the split-from-evidence rule, the obvious-
+   labelled-way-in rule, the two-levels-at-most rule, the never-hide-
+   the-decision rule, and the remember-and-test rule, recorded as a
+   new source record. Done when the extended row passes all quality
+   gates.
 
 ## Review notes
 
@@ -17989,6 +18105,38 @@ Done when the row passes all quality gates. (Implemented this run.)
   536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
   630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
   769, 770, 771, 772, 773, 774, 775, 777, 778, 782, 783, 784.
+
+- Completed this review (deep editorial 2026-12-18, fourth cycle of
+  the day): three row extensions in `catalog/patterns.md` —
+  Background-task progress, Security incident notice, and Transaction
+  dispute — completing roadmap actions 782, 783, and 784. Each
+  extension follows the guide recorded with its action when it was
+  written. Three new improvement actions added (785 Stored payment
+  method label extension, 786 Media chapters extension, and 787
+  Progressive disclosure extension), the three thinnest pattern rows
+  without an open action, at 1372, 1373, and 1374 characters against a
+  median of 1880; whitespace-tolerant dedup confirmed no existing
+  action for any of the three. 3 new source records (2034 total); the
+  three guides behind the new actions — a saved card labels guide, a
+  chapter markers guide, and a progressive disclosure guide — were
+  opened and verified live this cycle. Coverage matrix unchanged by
+  this review (569 pattern rows, Full 580, Gap 65; row extensions add
+  depth, not rows). Research: December platform items already recorded
+  or held. Held items: the browser release in early stable since 9
+  December, full stable 5 January 2027; the next browser release
+  scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
+  769, 770, 771, 772, 773, 774, 775, 777, 778, 785, 786, 787.
 
 ## Pre-publish checklist
 

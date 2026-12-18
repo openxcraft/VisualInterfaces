@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Background-task progress, Security incident notice,
+  and Transaction dispute — completing roadmap actions 782, 783, and
+  784. Three new improvement actions added — 785 Stored payment method
+  label extension, 786 Media chapters extension, and 787 Progressive
+  disclosure extension — the three thinnest pattern rows without an
+  open action. 3 new source records (2034 total); the three guides
+  behind the new actions were opened and verified live. Research:
+  December platform items already recorded or held; held items
+  (browser release in early stable since 9 December, full stable 5
+  January 2027; next browser release scheduled 12 January 2027).
+
+- Standards outlook: the 2026 additions for cascade fallback
+  and wrapped rows noted — `revert-rule` lets a variant rule
+  fall back to the base rule instead of repeating its value,
+  and `flex-wrap: balance` evens wrapped flex rows so a tag
+  or filter list leaves no orphan row, with the plain wrap
+  declaration kept first as the fallback. No new source
+  record (2031 total); the roundup behind the note was
+  already recorded and was opened and verified live again.
+
 - Row extensions: Call history, Conversation export, and Reading view
   — completing roadmap actions 779, 780, and 781. Three new
   improvement actions added — 782 Background-task progress extension,

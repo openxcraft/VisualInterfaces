@@ -16249,6 +16249,30 @@
    "type": "guide",
    "accessed": "2026-12-18",
    "notes": "A card transaction disputes guide, opened and verified live: the eligibility-first rule that only posted transactions can be disputed within 120 days of settlement, a pending transaction cannot, and a dispute cannot exceed the original amount; the reason-drives-evidence rule that the reason classification determines required evidence and document categories, gathered comprehensively at creation; the stop-the-card-first rule that the card must be terminated before a fraud dispute can be created; the named-sequence rule following evidence gathering, evaluation, chargeback, representment, pre-arbitration, and arbitration, with withdrawn, refunded, expired, and rejected as distinct endings; the money-position rule that provisional credit may be issued during investigation under the applicable timeline, or the disputed amount excluded from balances due, and may be reversed; and the final-credit rule reversing provisional credit and posting a final credit on write-off or resolution, closing the dispute."
+  },
+  {
+   "title": "Saved card labels guide",
+   "url": "https://kenmooredesign.com/posts/saved-card-labels-masked-digits-versus-ending-in/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-18",
+   "notes": "A saved card labels guide, opened and verified live: the form-matches-surface rule using masked digits where people scan a compact list and written ending-in wording where the label sits in a sentence at review, confirmation, or failure, with kind and digits unchanged across the switch; the short-fixed-mask rule keeping four bullets as a cue that digits are omitted, the last digits distinct and unwrapped, and secondary details on another line; the words-not-icon-alone rule keeping the kind in visible words and marking selection with more than colour; the second-point-of-difference rule adding expiry or a chosen name where two cards share kind and ending, since last digits recognise rather than uniquely identify; the status-separate-from-identity rule keeping default and expired apart from the label, with expired rows explaining update, remove, or pass over; and the spoken-label rule giving the control a spoken ending-in label with selected state, naming actions for their card, and preserving leading zeroes."
+  },
+  {
+   "title": "Chapter markers listening guide",
+   "url": "https://tunetrackernews.com/blog/chapter-markers-podcast-listening-experience-79491baaf1b04ccb9cb8ad8ea5f85aa3",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-18",
+   "notes": "A chapter markers guide, opened and verified live: the navigation-not-decoration rule splitting long media into labelled sections people can jump between, return to, and share; the boundary-where-intent-changes rule placing chapters at natural breaks such as topic shifts and guest segments, planned while editing; the specific-short-title rule writing titles that say exactly what the section holds, short enough for a phone screen, never a vague numbered part; the sensible-count rule keeping roughly five to ten chapters for an hour of audio and one per track in a mix, since too many clutter navigation; the same-chapters-every-surface rule carrying chapters both embedded in the file and as description timestamps, starting at zero with at least three ascending entries of at least ten seconds; and the verify-where-it-lands rule testing on the surfaces people use so chapters appear and start where intended, with sponsored segments labelled plainly."
+  },
+  {
+   "title": "Progressive disclosure design guide",
+   "url": "https://better-design.com/blog/progressive-disclosure",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-18",
+   "notes": "A progressive disclosure guide, opened and verified live: the core-first rule showing the few options people need first with advanced or rarely used options one step away, keeping the main action prominent; the split-from-evidence rule listing options by frequency of use from usage data or task analysis, with widely used options treated as core; the obvious-labelled-way-in rule labelling the reveal with what is inside rather than a bare more, grouping hidden options by job, and making the trigger look operable; the two-levels-at-most rule since deeper nesting loses people, simplifying the feature set before adding levels; the never-hide-the-decision rule keeping prices, fees, terms, and warnings visible before commitment and showing every option where comparison needs all of them; and the remember-and-test rule keeping a section open for people who always open it and testing whether anyone fails to find a hidden option, with the expanded state stated to assistive technology and hidden content unreachable while closed."
   }
  ]
 }
