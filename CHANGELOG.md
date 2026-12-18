@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Call history, Conversation export, and Reading view
+  — completing roadmap actions 779, 780, and 781. Three new
+  improvement actions added — 782 Background-task progress extension,
+  783 Security incident notice extension, and 784 Transaction dispute
+  extension — the three thinnest pattern rows without an open action.
+  3 new source records (2031 total); the three guides behind the new
+  actions were opened and verified live. Research: December platform
+  items already recorded or held; held items (browser release in early
+  stable since 9 December, full stable 5 January 2027; next browser
+  release scheduled 12 January 2027).
+
 - Row extensions: Hotel room controls, Live broadcast chat overlay,
   and In-product help — completing roadmap actions 758, 759, and 760.
   Three new improvement actions added — 779 Call history extension,

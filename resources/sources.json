@@ -16225,6 +16225,30 @@
    "type": "guide",
    "accessed": "2026-12-18",
    "notes": "A guide to simplifying pages for reading, opened and verified live: the main-content-only rule stripping advertisements, pop-ups, sidebars, and autoplay media while keeping the main text and essential images; the reader-controls rule offering adjustable font size, typeface, line spacing, text spacing, background colour, line focus, and read-aloud where available; the typography-defaults rule setting body text at least 16 pixels, line height around 1.5 to 1.7, line length roughly 60 to 80 characters, and no more than two type families; the contrast rule holding at least 4.5 to 1 for normal text and avoiding text over busy images without an overlay; the respect-existing-settings rule honouring zoom, minimum font sizes, preferred typefaces, larger text, high contrast, dark appearance, and reduced motion; and the accessible-view rule keeping semantic headings and landmarks, alternative text, keyboard navigation, large tap targets, and text that resizes without breaking the layout."
+  },
+  {
+   "title": "Progress indicators guide",
+   "url": "https://developer.apple.com/design/human-interface-guidelines/progress-indicators",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-18",
+   "notes": "A progress indicators guide, opened and verified live: the determinate-when-known rule preferring a filling track where duration is defined so people can judge whether to wait, do something else, restart later, or abandon, with indeterminate form for unquantifiable work; the honest-pace rule reporting advancement as accurately as possible and evening the pace, since racing to 90 percent then crawling feels stalled or deceptive; the keep-moving-or-explain rule keeping indicators moving because a stationary one reads as frozen, with feedback on the problem and remedy where a process stalls; the switch-in-the-same-shape rule switching indeterminate to determinate once duration is known, without swapping circular form for a bar; the consistent-place rule showing the indicator in a consistent location with an accurate succinct description, avoiding vague terms; and the halt-with-consequence rule offering cancel where halting is harmless, pause beside cancel where progress could be lost, and a confirmation naming the loss with an option to resume."
+  },
+  {
+   "title": "Telling people about a data breach guide",
+   "url": "https://sylvanassurance.com/blog/telling-your-customers-about-a-breach",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-18",
+   "notes": "A guide to telling people about a data breach, opened and verified live: the five-questions-in-order rule answering what happened, what data was and was not involved, what has been done, what the reader should do, and where to ask questions, in plain language; the specific-in-both-directions rule naming data involved and not involved, saying what is known now and when an update follows where facts are incomplete; the no-minimising rule avoiding hedged minimising wording and sophisticated-attacker framing, with the reader action at the top rather than buried; the honest-scoping rule giving the count that can be stood behind, flagging what is still being counted, and never stating a floor as the total; the true-now-holding-notice rule sending a short true notice with a promised update time and keeping it even where the update is still investigating; and the scam-warning-and-verifiable-channel rule warning about follow-up deception, mirroring the notice where it can be verified, keeping channels consistent, briefing support before sending, and saying plainly where there is nothing for the reader to do."
+  },
+  {
+   "title": "Card transaction disputes guide",
+   "url": "https://docs.synctera.com/v2/docs/card-transaction-disputes",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-18",
+   "notes": "A card transaction disputes guide, opened and verified live: the eligibility-first rule that only posted transactions can be disputed within 120 days of settlement, a pending transaction cannot, and a dispute cannot exceed the original amount; the reason-drives-evidence rule that the reason classification determines required evidence and document categories, gathered comprehensively at creation; the stop-the-card-first rule that the card must be terminated before a fraud dispute can be created; the named-sequence rule following evidence gathering, evaluation, chargeback, representment, pre-arbitration, and arbitration, with withdrawn, refunded, expired, and rejected as distinct endings; the money-position rule that provisional credit may be issued during investigation under the applicable timeline, or the disputed amount excluded from balances due, and may be reversed; and the final-credit rule reversing provisional credit and posting a final credit on write-off or resolution, closing the dispute."
   }
  ]
 }

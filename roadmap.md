@@ -12561,7 +12561,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    sliding-chain rule, the same-number-across-formats rule, the three-
    handling-states rule, the one-callback-closes rule, and the manual-
    mark-with-reason rule, recorded as a new source record. Done when
-   the extended row passes all quality gates.
+   the extended row passes all quality gates. (Implemented this run.)
 
 780. Extend the Conversation export row in `catalog/patterns.md` with
    the full pattern depth the row now lacks: offer the whole
@@ -12606,7 +12606,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    what-is-missing rule, the keep-the-file-unchanged rule, the
    collection-note rule, and the route-that-does-not-change-it rule,
    recorded as a new source record. Done when the extended row passes
-   all quality gates.
+   all quality gates. (Implemented this run.)
 
 781. Extend the Reading view row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: keep only the main content
@@ -12648,6 +12648,114 @@ Done when the row passes all quality gates. (Implemented this run.)
    simplifying pages for reading, with the main-content-only rule, the
    reader-controls rule, the typography-defaults rule, the contrast
    rule, the respect-existing-settings rule, and the accessible-view
+   rule, recorded as a new source record. Done when the extended row
+   passes all quality gates. (Implemented this run.)
+
+782. Extend the Background-task progress row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: prefer a determinate
+   indicator wherever the share of work is known, because a filling
+   track lets the person judge whether to wait, do something else
+   meanwhile, restart later, or abandon the task, while an
+   indeterminate indicator only says something is happening. Report
+   advancement honestly and pace it evenly, since racing to near-
+   complete and then crawling through the last tenth reads as stalled
+   or deceptive; where the total is genuinely unknowable, say so with
+   an indeterminate form and never invent a percentage. Keep the
+   indicator moving or explain the stall, because a stationary
+   indicator is read as a frozen product: where a task stalls, state
+   the problem and what the person can do about it instead of leaving
+   a still bar. Where an indeterminate task reaches a point where its
+   duration becomes known, switch it to determinate in the same shape
+   and place, never swapping a circular form for a bar mid-task, which
+   disrupts the view and confuses what is being watched. Show the
+   indicator in one consistent place across views, with a short
+   accurate description of the work where it adds context, avoiding
+   vague words that add nothing, and let it disappear once the task
+   completes rather than lingering as decoration. Where the person can
+   halt the work without harm, offer cancel; where halting would lose
+   what is already done, offer pause beside cancel and confirm before
+   discarding progress, naming what will be lost and offering to
+   resume instead — distinct from the download manager row, which
+   lists fetched files, and from the pull-to-refresh row, which
+   reloads a view in place. Sources so far are a progress indicators
+   guide, with the determinate-when-known rule, the honest-pace rule,
+   the keep-moving-or-explain rule, the switch-in-the-same-shape rule,
+   the consistent-place rule, and the halt-with-consequence rule,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates.
+
+783. Extend the Security incident notice row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: answer five
+   questions in order and in plain words — what happened in two or
+   three sentences without a tour of the machinery, what data was and
+   was not involved, what has been done, what the person should do,
+   and where to ask questions — because a notice that frightens
+   without informing helps no one. Be specific in both directions,
+   naming the kinds of data involved and the kinds that were not, and
+   where that is not yet known say what is known now and when an
+   update will follow, earning the not-involved sentence carefully
+   since it is the one readers scan for. Never minimise with hedges or
+   call an attacker sophisticated, which reads as self-defence; if it
+   was serious enough to write, write it straight, and put the action
+   the person must take at the top rather than buried near the end,
+   since notices are skimmed. Scope the numbers honestly: give the
+   count that can be stood behind, flag what is still being counted,
+   and commit to a dated update, never stating a floor as the total
+   and then revising it upwards in stages. Where impact on
+   identifiable people is confirmed before every fact is final, send a
+   short true holding notice now — what is being investigated, what is
+   known, what is being done, what the person can do meanwhile, and
+   the time of the next update — and keep that update time even if the
+   update is only that work continues. Warn that copied notices and
+   follow-up deception are likely, say how the service will and will
+   not make contact, mirror the notice where it can be verified, keep
+   every channel saying the same thing, and brief the people answering
+   questions before the notice goes out, with a short answers sheet;
+   where there is genuinely nothing for the reader to do, say so
+   plainly — distinct from the banking fraud alert row, which flags a
+   single suspicious transaction, and from the service status notice
+   row, which reports availability. Sources so far are a guide to
+   telling people about a data breach, with the five-questions-in-
+   order rule, the specific-in-both-directions rule, the no-minimising
+   rule, the honest-scoping rule, the true-now-holding-notice rule,
+   and the scam-warning-and-verifiable-channel rule, recorded as a new
+   source record. Done when the extended row passes all quality gates.
+
+784. Extend the Transaction dispute row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: state eligibility before
+   the form starts — only a posted transaction can be disputed, a
+   pending one must settle first, the disputed amount can never exceed
+   the original charge, and a filing window runs from settlement, so a
+   charge outside it is explained plainly rather than accepted and
+   then refused. Treat the chosen reason as the classification that
+   drives everything after it, since the reason decides which evidence
+   is needed and which rules and clocks apply: gather the evidence
+   that reason requires at creation, in named categories such as a
+   cancellation confirmation, a return receipt, or correspondence with
+   the seller, and say which items are required before the case can be
+   filed rather than asking later in stages. Where the reason is
+   unauthorised use, stop the card first and say so, so no further
+   charges arrive while the case is open, and offer the replacement
+   route in the same flow. Show the case as a named sequence the
+   person can follow — evidence gathering, evaluation, filed, seller
+   response, further review, decided — with withdrawn, refunded
+   directly by the seller, expired, and rejected as distinct endings,
+   each with its own plain explanation, rather than one vague in-
+   progress state for months. State the money position at every stage:
+   where a provisional credit is given while the case is investigated,
+   label it provisional with the date it may be reversed, where the
+   disputed amount is simply excluded from what is due, say that
+   instead, and never let a provisional credit read as a final refund.
+   Close by reversing any provisional credit and posting the final
+   credit, or by stating the amount upheld and why, with the seller
+   evidence summarised where it decided the case and a route to add
+   the document that answers it and ask for a further review —
+   distinct from the banking fraud alert row, which flags a suspicious
+   transaction before any dispute, and from the return and exchange
+   request row, which asks the seller directly. Sources so far are a
+   card transaction disputes guide, with the eligibility-first rule,
+   the reason-drives-evidence rule, the stop-the-card-first rule, the
+   named-sequence rule, the money-position rule, and the final-credit
    rule, recorded as a new source record. Done when the extended row
    passes all quality gates.
 
@@ -17846,6 +17954,41 @@ Done when the row passes all quality gates. (Implemented this run.)
   536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
   630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
   769, 770, 771, 772, 773, 774, 775, 777, 778, 779, 780, 781.
+
+- Completed this review (deep editorial 2026-12-18, third cycle of the
+  day): three row extensions in `catalog/patterns.md` — Call history,
+  Conversation export, and Reading view — completing roadmap actions
+  779, 780, and 781. Each extension follows the guide recorded with
+  its action when it was written. Three new improvement actions added
+  (782 Background-task progress extension, 783 Security incident
+  notice extension, and 784 Transaction dispute extension), the three
+  thinnest pattern rows without an open action, at 1369, 1372, and
+  1372 characters against a median of 1868; whitespace-tolerant dedup
+  confirmed no existing action for any of the three. 3 new source
+  records (2031 total); the three guides behind the new actions — a
+  progress indicators guide, a guide to telling people about a data
+  breach, and a card transaction disputes guide — were opened and
+  verified live this cycle. Coverage matrix unchanged by this review
+  (569 pattern rows, Full 580, Gap 65; row extensions add depth, not
+  rows). Research: December platform items from the scan (anchor
+  positioning and cross-document view transitions newly available
+  across browsers on 8 December, background-clip border-area, multiple
+  import maps, media pseudo-classes, the typed values interface) are
+  already recorded or held. Held items: the browser release in early
+  stable since 9 December, full stable 5 January 2027; the next
+  browser release scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
+  769, 770, 771, 772, 773, 774, 775, 777, 778, 782, 783, 784.
 
 ## Pre-publish checklist
 
