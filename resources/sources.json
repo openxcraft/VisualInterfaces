@@ -16193,6 +16193,38 @@
    "type": "article",
    "accessed": "2026-12-18",
    "notes": "A December 2026 platform report, opened and verified live: the 27.3 release moves accelerated animations onto a dedicated thread so more motion stays smooth while the page is busy, with no code change; newly accelerated cases are the offset property for motion paths, a playbackRate other than 1, add or accumulate composition, and cubic-bezier easing with values outside the 0 to 1 range, which previously fell back to the main thread and could stutter; acceleration for linear() and steps() easing is described only for the preview release, so it must not be assumed in stable; favour non-layout properties such as transform and opacity for motion and test animation-heavy pages in the new release."
+  },
+  {
+   "title": "CSS Wrapped 2026 sorted by failure behaviour",
+   "url": "https://abhisawant.me/blog/css-wrapped-2026-sorted-by-failure/",
+   "category": "trends",
+   "type": "article",
+   "accessed": "2026-12-18",
+   "notes": "A December 2026 roundup of 33 stylesheet and platform features sorted by how each behaves where unsupported, opened and verified live: single-axis scroll containers let a box scroll on one axis only (from version 156 of one engine family), so a wide table wrapper no longer captures the header row and each sticky axis finds its own scroller; engines without the behaviour still parse overflow scroll clip and compute it to scroll hidden, so a syntax-only support check passes while the header never sticks to the page; the behaviour check named-feature(single-axis-scroll-container) distinguishes the two, with the bounded both-axes version kept as the base and the upgrade inside the check."
+  },
+  {
+   "title": "Missed-call grouping and handling guide",
+   "url": "https://docs.4phone.uz/en/docs/setup/missed-call-analytics",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-18",
+   "notes": "A missed-call grouping and handling guide, opened and verified live: the one-inquiry grouping rule counting a run of missed calls from the same number as a single inquiry with a repeat badge and collapsed repeat rows; the sliding-chain rule measuring the grouping window from the immediately preceding call, with a configurable window and the group attributed to the day of its first call; the same-number-across-formats rule matching numbers with or without country code and spacing, never grouping hidden or empty numbers, and breaking the chain where an answered conversation intervenes; the three-handling-states rule dividing missed inquiries into unhandled, called back, and handled manually, with summary cards filtering the list; the one-callback-closes rule closing a group on an answered call from the same number or, where enabled, an outbound call after the last missed call, choosing between answered-only and any attempt, matched across the whole company and excluding internal and automated calls; and the manual-mark-with-reason rule marking a whole group handled with a preset reason and optional comment, recording who and when, allowing unmarking, and starting a fresh unhandled inquiry on a later missed call, with raw call records never altered."
+  },
+  {
+   "title": "Conversation export guide",
+   "url": "https://factumprobatum.com/exports",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-18",
+   "notes": "A conversation export guide, opened and verified live: the whole-with-media rule exporting the full history with media rather than a date range; the overlapping-ranges rule splitting a long conversation into consecutive ranges overlapping by a day and stating the ranges, with a second export without media where a message cap stops the first short of the start; the state-what-is-missing rule naming view-once media, disappeared and deleted messages, and absent delivery and read times, and naming a participant privacy setting where export is blocked; the keep-the-file-unchanged rule sending the file exactly as produced, since re-saving can change encoding and line endings and renaming media breaks its link to the message; the collection-note rule recording who exported, from which device and versions, on which date and time zone, by which menu, what was excluded, and known gaps, with a checksum where available; and the route-that-does-not-change-it rule saving the whole archive to files or a computer rather than pasting text or passing it through another messaging service that re-compresses media, with screenshots treated as a picture of a selection offered only where no export is possible."
+  },
+  {
+   "title": "Simplifying pages for reading guide",
+   "url": "https://www.zklocal.com/blog/how-to-simplify-web-pages-for-reading",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-18",
+   "notes": "A guide to simplifying pages for reading, opened and verified live: the main-content-only rule stripping advertisements, pop-ups, sidebars, and autoplay media while keeping the main text and essential images; the reader-controls rule offering adjustable font size, typeface, line spacing, text spacing, background colour, line focus, and read-aloud where available; the typography-defaults rule setting body text at least 16 pixels, line height around 1.5 to 1.7, line length roughly 60 to 80 characters, and no more than two type families; the contrast rule holding at least 4.5 to 1 for normal text and avoiding text over busy images without an overlay; the respect-existing-settings rule honouring zoom, minimum font sizes, preferred typefaces, larger text, high contrast, dark appearance, and reduced motion; and the accessible-view rule keeping semantic headings and landmarks, alternative text, keyboard navigation, large tap targets, and text that resizes without breaking the layout."
   }
  ]
 }

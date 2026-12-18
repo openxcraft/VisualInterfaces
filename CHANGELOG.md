@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Hotel room controls, Live broadcast chat overlay,
+  and In-product help — completing roadmap actions 758, 759, and 760.
+  Three new improvement actions added — 779 Call history extension,
+  780 Conversation export extension, and 781 Reading view extension —
+  the three thinnest pattern rows without an open action. 3 new source
+  records (2028 total); the three guides behind the new actions were
+  opened and verified live. Research: December platform items already
+  recorded or held; held items (browser release in early stable since
+  9 December, full stable 5 January 2027; next browser release
+  scheduled 12 January 2027).
+
+- Standards outlook: the 2026 single-engine addition for
+  single-axis scroll containers noted — a wide table wrapper
+  can scroll sideways only, so its header row sticks to the
+  page while the first column sticks inside the wrapper, with
+  the bounded both-axes version kept as the base and the
+  upgrade guarded by a behaviour check. 1 new source record
+  (2025 total); the report was opened and verified live.
+
 - Standards outlook: the December 2026 single-engine change
   for animation smoothness noted — accelerated animations
   move onto a dedicated thread, covering motion paths,

@@ -11698,7 +11698,8 @@ Done when the row passes all quality gates. (Implemented this run.)
    three-routes-one-state rule, the privacy-beside-comfort rule, the
    request-progress rule, the access-tied-to-the-stay rule, and the
    network-down-keeps-the-room rule, recorded as a new source record.
-   Done when the extended row passes all quality gates.
+   Done when the extended row passes all quality gates. (Implemented
+   this run.)
 
 759. Extend the Live broadcast chat overlay row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -11738,6 +11739,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    going-live rule, the tool-matched-to-the-trouble rule, the honest-
    ban-limits rule, and the stated-retention rule, recorded as a new
    source record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 760. Extend the In-product help row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: rename before explaining —
@@ -11778,6 +11780,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    trigger rule, the prompt-fatigue-budget rule, the every-input-route
    rule, and the owned-and-measured rule, recorded as a new source
    record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 761. Extend the Message edit and delete row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: state who may do
@@ -12512,6 +12515,139 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the category-first rule, the documents-before-form rule, the
    match-the-documents rule, the appointment-is-the-timeline rule, the
    check-three-things rule, and the refusal-decides-the-next-step
+   rule, recorded as a new source record. Done when the extended row
+   passes all quality gates.
+
+779. Extend the Call history row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: count one inquiry, not every
+   ring — group a run of missed calls from the same number into a
+   single entry with a repeat count, where each repeat joins the group
+   if it arrives within a stated number of minutes of the call before
+   it, a sliding chain rather than a fixed window, so calls every few
+   minutes stay one inquiry however long the run lasts. Recognise the
+   same number across formats, with and without a country code or
+   spacing, never group a hidden or empty number, and break the chain
+   where an answered conversation falls between two missed calls,
+   since that caller did get through. Attribute a group to the day of
+   its first call even where the chain crosses midnight, collapse the
+   repeats behind a repeat badge by default, and offer a show-repeats
+   control that reveals every individual attempt, because grouping
+   changes the counting and never the record: no call entry or
+   recording is altered or deleted by being grouped. Give every missed
+   inquiry one of three handling states that always add up —
+   unhandled, called back, or handled manually — and let summary
+   counts for each state filter the list when chosen, rather than
+   leaving the person to scan for what still needs attention. Close a
+   group with one callback: an answered call from the same number
+   afterwards, or, where that route is enabled, an outbound call to
+   the number after the last missed call, with a stated choice between
+   counting only an answered outbound call and counting any attempt,
+   matched across the whole service rather than one extension, and
+   never counting internal or automated service calls. Allow a manual
+   handled mark with a reason from a preset list and an optional
+   comment, recording who marked it and when, applying to the whole
+   group, removable back to unhandled, and kept with its original
+   reason label even if the list is later renamed; a new missed call
+   after a mark starts a fresh unhandled inquiry instead of reopening
+   the old one silently, and an automatic callback takes precedence
+   over a manual mark. State the settings plainly where they change
+   the numbers — the grouping window, the reason list, and the
+   callback matching choice — and warn that enabling grouping lowers
+   the missed count, so periods are compared under the same settings —
+   distinct from a missed-call notification, which announces one call
+   as it happens, and from the voicemail greeting row, which covers
+   the message callers hear. Sources so far are a missed-call grouping
+   and handling guide, with the one-inquiry grouping rule, the
+   sliding-chain rule, the same-number-across-formats rule, the three-
+   handling-states rule, the one-callback-closes rule, and the manual-
+   mark-with-reason rule, recorded as a new source record. Done when
+   the extended row passes all quality gates.
+
+780. Extend the Conversation export row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: offer the whole
+   conversation with its media as the default scope rather than a date
+   range, and where a conversation is too long for one file, split it
+   into consecutive ranges that overlap by a day and state the ranges,
+   so a split never leaves a silent gap at the join. State the limits
+   before the export starts: a cap on messages in one export is
+   commonly lower with media than without, so where an export stops
+   short of the start, offer a second export without media to reach
+   further back and reconcile the two, recording which messages carry
+   media. Say plainly what an export does not contain — view-once
+   media, messages that had already disappeared, messages deleted
+   before the export beyond a placeholder line, and delivery and read
+   times — and where a participant has switched on a privacy setting
+   that blocks exporting, name that as the reason instead of failing
+   without explanation. Keep the produced file exactly as it was made:
+   the same name, the same archive, the same folder, since opening a
+   text export in a word processor and saving it can change its
+   encoding and line endings, and renaming a media file breaks the
+   link between the file and the message that sent it, where the text
+   names each media file at its message. Attach a collection note to
+   every export — who made it, from which device and versions, on
+   which date, in which time zone the device was set, by which menu,
+   what was excluded and why, and anything known to be missing such as
+   a replaced phone or a period without the device — with a checksum
+   where one is available, so the copy can be shown to be the same
+   bytes later. Where it matters, export the same conversation from
+   more than one participant and every channel the parties used, so
+   two copies can be reconciled and a channel not supplied is listed
+   as not supplied rather than assumed empty. Send or store the export
+   by a route that does not change it — saved to files or a computer
+   as a whole archive, never pasted into a message or passed through
+   another messaging service that may re-compress media and rename
+   files — and warn that a screenshot is a picture of a selection with
+   no reliable clock or context, offered only where no export is
+   possible and labelled as such — distinct from the share link row,
+   which lets someone else open the same item in place, and from a
+   whole-account data download, which covers far more than one
+   conversation. Sources so far are a conversation export guide, with
+   the whole-with-media rule, the overlapping-ranges rule, the state-
+   what-is-missing rule, the keep-the-file-unchanged rule, the
+   collection-note rule, and the route-that-does-not-change-it rule,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates.
+
+781. Extend the Reading view row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: keep only the main content
+   and say what was taken away — navigation, banners, sidebars, pop-
+   ups, and autoplaying media removed, headings, links, and essential
+   images kept in the original order — and where extraction is unsure
+   or incomplete, state that plainly with a one-action route back to
+   the full page at the same reading position, rather than presenting
+   a partial text as the whole. Give the reader the controls that
+   change comfort, not decoration: text size, typeface, line spacing,
+   text spacing, and background colour, remembered for the next visit,
+   with a line-focus or read-aloud option where one is offered for
+   readers who track one line at a time. Set the defaults from reading
+   evidence rather than the page design: body text at least sixteen
+   pixels and often larger on a wide screen, line height around one
+   and a half to one and seven tenths, line length roughly sixty to
+   eighty characters, and no more than two type families, so the eye
+   can find the next line without effort. Hold contrast to at least
+   four and a half to one for normal text on every background offered,
+   never place reading text over a busy image without an overlay that
+   keeps that ratio, and test the view outdoors on a small screen as
+   well as at a desk. Structure what remains for scanning before
+   reading: descriptive headings in a clear hierarchy, short
+   paragraphs of a few sentences, and lists where the original used
+   them, with generous margins around the text column instead of text
+   stretched to the screen edge. Respect the settings the person
+   already chose — browser zoom, a minimum font size, a preferred
+   typeface, larger text, high contrast, dark appearance, and reduced
+   motion — instead of overriding them with the view's own defaults,
+   and let text resize without breaking the layout or clipping lines.
+   Keep the view itself accessible: semantic headings and landmarks so
+   assistive technology reads the same structure, alternative text
+   carried over with essential images, full keyboard operation for
+   entering, adjusting, and leaving, and tap targets large enough on a
+   phone with no zooming needed to read — distinct from the print-
+   friendly view row, which prepares a page for paper or a saved
+   document, and from the theme selection row, which chooses an
+   appearance for the whole product. Sources so far are a guide to
+   simplifying pages for reading, with the main-content-only rule, the
+   reader-controls rule, the typography-defaults rule, the contrast
+   rule, the respect-existing-settings rule, and the accessible-view
    rule, recorded as a new source record. Done when the extended row
    passes all quality gates.
 
@@ -17674,6 +17810,42 @@ Done when the row passes all quality gates. (Implemented this run.)
   536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
   630, 631, 645, 646, 660, 661, 758, 759, 760, 762, 763, 764, 765,
   766, 767, 768, 769, 770, 771, 772, 773, 774, 775, 777, 778.
+
+- Completed this review (deep editorial 2026-12-18, second cycle of
+  the day): three row extensions in `catalog/patterns.md` — Hotel room
+  controls, Live broadcast chat overlay, and In-product help —
+  completing roadmap actions 758, 759, and 760. Each extension follows
+  the guide recorded with its action when it was written. Three new
+  improvement actions added (779 Call history extension, 780
+  Conversation export extension, and 781 Reading view extension), the
+  three thinnest pattern rows without an open action, at 1365, 1367,
+  and 1367 characters against a median of 1861; whitespace-tolerant
+  dedup confirmed no existing action for any of the three. 3 new
+  source records (2028 total); the three guides behind the new actions
+  — a missed-call grouping and handling guide, a conversation export
+  guide, and a guide to simplifying pages for reading — were opened
+  and verified live this cycle. Coverage matrix unchanged by this
+  review (569 pattern rows, Full 580, Gap 65; row extensions add
+  depth, not rows). Research: December platform items from the scan
+  (anchor positioning and cross-document view transitions newly
+  available across browsers on 8 December, background-clip border-
+  area, focusgroup, customisable select, media pseudo-classes, the
+  typed values interface, light-dark widely available) are already
+  recorded or held. Held items: the browser release in early stable
+  since 9 December, full stable 5 January 2027; the next browser
+  release scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
+  769, 770, 771, 772, 773, 774, 775, 777, 778, 779, 780, 781.
 
 ## Pre-publish checklist
 

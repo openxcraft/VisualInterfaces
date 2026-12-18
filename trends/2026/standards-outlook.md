@@ -142,6 +142,23 @@ The current stable guidelines (2.x) as the build target; the draft 3.0 direction
   looks right at one size can drift when the label wraps or the
   font changes.
 
+- Note the 2026 single-engine addition for single-axis scroll
+  containers: a box can now scroll on one axis only, where making
+  it scroll sideways previously made it a scroll container
+  vertically as well, so a wide table in a scrolling wrapper can
+  keep its header row stuck to the page while the first column
+  stays stuck inside the wrapper — each sticky axis finds its own
+  scroller. Practical stance: keep the fallback as the base
+  (`overflow: auto` with a bounded height, so both axes stick
+  inside the box) and put the upgrade (`overflow: scroll clip`
+  with no height bound) inside a behaviour check,
+  `@supports named-feature(single-axis-scroll-container)`, since
+  engines without the behaviour still parse the declaration and
+  compute it to `scroll hidden`, leaving the header unable to
+  stick to the page; never rely on a syntax-only support check
+  for this, and confirm keyboard scrolling still reaches every
+  cell in both versions.
+
 ## States
 
 Every element and page in this group defines all seven states. Missing states are treated as incomplete work.
