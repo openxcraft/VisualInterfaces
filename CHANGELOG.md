@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Quote reply, Restore purchases, and Real-time
+  departure board — completing roadmap actions 755, 756, and 757.
+  Three new improvement actions added — 773 Deposit refund status
+  extension, 774 Converted price display extension, and 775 Tree view
+  extension — the three thinnest pattern rows without an open action.
+  3 new source records (2019 total); the three guides behind the new
+  actions were opened and verified live. Research: December platform
+  items already recorded or held; held items (browser release in early
+  stable since 9 December, full stable 5 January 2027; next browser
+  release scheduled 12 January 2027).
+
+- Component libraries: a styled component set reaching its 1.0 line
+  (18 December 2026) noted — 798 components in 61 families, each
+  drawn in eight styles from Default and Compact to Glass and
+  Skeuomorphic, a loading state for every component, animated
+  icons, interface sounds by use case, and free components beside
+  a paid fuller set. 1 new source record (2016 total); the
+  changelog was opened and verified live.
+
 - Standards outlook: December 2026 single-engine addition noted —
   live controls inside drawn scenes (HTML-in-Canvas stable in
   Chrome 157): a real button or panel inside a canvas-drawn surface

@@ -16121,6 +16121,38 @@
    "type": "guide",
    "accessed": "2026-12-18",
    "notes": "A report on HTML-in-Canvas reaching stable release in Chrome 157, opened and verified live: markup changed from the trial form to content=\"drawable\" on the canvas plus drawable on the element to draw; drawElementImage() updates element position by default in a two-dimensional canvas; WebGL and WebGPU upload a snapshot of the panel to a texture, so the page must pass the mapping matrix to canvas.updateElementGeometry() whenever the view changes for clicks and the focus ring to land on the drawn control; check for support before use and keep an HTML overlay as a fallback."
+  },
+  {
+   "title": "FacetUI changelog",
+   "url": "https://facetui.dev/changelog",
+   "category": "resources",
+   "type": "guide",
+   "accessed": "2026-12-18",
+   "notes": "Component library changelog, opened and verified live: the 1.0 line (18 December 2026) is the first full release, with 798 components in 61 families, free components installable from the package registry and the fuller set behind a paid account token, animated icons, interface sounds by use case, and a Glass style for every component; earlier entries record eight styles in one order (Default, Compact, Futuristic, Verse, Glass, ASCII, Skeuomorphic and Game), seven metric tiles and event badges in every style, a Compact denser scale for dashboards, and a loading state for every component."
+  },
+  {
+   "title": "Security deposit lifecycle guide",
+   "url": "https://vivin.app/blog/security-deposit-lifecycle-disputes-refunds",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-18",
+   "notes": "A security deposit lifecycle guide, opened and verified live: the six-statuses rule with not paid, partial paid, and fully paid following allocated payments, on hold and ready to refund as team decisions, and refunded set when a refund is recorded; the timeline-groups rule splitting deposits into total, upcoming before check-in, ongoing, pending refund after check-out up to the due date, and overdue, each card filtering the list; the computed-due-date rule adding a stated number of days to the contract end or check-out date with a per-booking override and sorting by due date; the hold-as-safeguard rule keeping a deposit back for a final bill or damage check, confirming before refunding a held deposit, releasing the hold when settled, and refusing refunds before contract end by default; the estimated-refund-arithmetic rule showing deposit paid minus charges already settled plus overpayment, never below zero, with each step listed at refund; and the recorded-versus-sent rule recording the refund separately from the bank transfer with its real date, correcting an invoiced deposit by credit note, and reverting a refund recorded by mistake."
+  },
+  {
+   "title": "Multi-currency checkout guide",
+   "url": "https://pabaa.eu/multi-currency-checkout/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-18",
+   "notes": "A multi-currency checkout guide, opened and verified live: the display-versus-charging rule separating a display conversion charged in the store currency, where the bank rate and fees decide the statement amount, from real local pricing where the order is created, charged, and recorded in the buyer currency; the stated-rate-policy rule choosing live rates updated a few times a day, fixed price lists reviewed at least quarterly, or a mix, with a buffer for conversion fees and the rate recorded on every order; the lock-at-basket rule locking the rate when the cart is created until payment so the price never changes mid-checkout; the round-per-currency rule rounding after conversion to expected endings, no decimals for currencies without a minor unit, a stated gross-or-net tax choice, and discounts set per currency or rounded the same way; the never-mix-currencies rule making currency part of the page cache key or loading prices separately, with a visible remembered switcher beside any location guess and gateway support checked before a currency is offered; and the refund-in-paid-currency rule refunding the original amount in the paid currency, never at the rate on the refund day, storing paid currency, amount, and rate beside the base figure."
+  },
+  {
+   "title": "Accessible tree view guide",
+   "url": "https://accessibility-build-main-website.vercel.app/guides/accessible-tree-view",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-18",
+   "notes": "An accessible tree view guide, opened and verified live: the decide-if-a-tree rule reserving the tree pattern for browsing and selecting within one view, with nested link lists for navigation and accordions for flat show-and-hide sections; the expose-the-structure rule using a named tree container, tree items, groups for children, selected state, and level, set size, and position in set for every node; the expanded-on-parents-only rule placing expanded state on parent nodes and never on leaves, with each parent named by its own label rather than its contents; the hide-collapsed-children rule hiding a collapsed branch group together with its expanded state so children leave the keyboard route and reading order; the complete-keyboard-contract rule with up and down through visible nodes, right opening then stepping to the first child, left closing or stepping to the parent, Home and End, type-ahead, and a single Tab stop for the whole tree; and the focus-never-stranded rule moving focus to the parent when a branch collapses, keeping focus styling distinct from selection, and testing by keyboard and assistive technology since no native element supplies the pattern."
   }
  ]
 }

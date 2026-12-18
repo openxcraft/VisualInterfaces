@@ -11590,7 +11590,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    current-while-composing rule, the jump-loads-and-highlights rule,
    the cross-thread-jump rule, and the same-permission-every-entry
    rule, recorded as a new source record. Done when the extended row
-   passes all quality gates.
+   passes all quality gates. (Implemented this run.)
 
 756. Extend the Restore purchases row in `catalog/patterns.md` with
    the full pattern depth the row now lacks: state what restoring is
@@ -11626,6 +11626,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    tap rule, the unlock-at-once rule, the nothing-found-is-normal
    rule, and the linked-behind-the-scenes rule, recorded as a new
    source record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 757. Extend the Real-time departure board row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: mark every time for
@@ -11660,7 +11661,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    liveness rule, the due-state rule, the alerts-beside-departures
    rule, the largest-most-needed rule, and the named-failure-shapes
    rule, recorded as a new source record. Done when the extended row
-   passes all quality gates.
+   passes all quality gates. (Implemented this run.)
 
 758. Extend the Hotel room controls row in `catalog/patterns.md` with
    the full pattern depth the row now lacks: offer one-touch scenes
@@ -12261,6 +12262,132 @@ Done when the row passes all quality gates. (Implemented this run.)
    plate-is-the-key rule, the switch-without-paying-twice rule, the
    itemised-before-payment rule, the extend-from-anywhere rule, and
    the warn-with-a-working-link rule, recorded as a new source record.
+   Done when the extended row passes all quality gates.
+
+773. Extend the Deposit refund status row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: give every deposit
+   one status from a small named set that follows the money and the
+   decision separately — not paid, partly paid, and fully paid as
+   payments are allocated, on hold and ready to refund as decisions
+   someone makes, and refunded only when a refund is recorded — so a
+   status is never a guess about which stage a case has reached. Put
+   the timeline beside the status: upcoming before the stay or booking
+   starts, ongoing, pending refund after it ends up to the due date,
+   and overdue past it, each with its count and amount, and let
+   choosing a group filter the list rather than leaving the person to
+   search separate records. Compute a refund due date for every case
+   from the contract end or departure date plus a stated number of
+   days, allow one case to override that term, and sort by due date so
+   the oldest refunds come first instead of the loudest. Make a hold a
+   safeguard, not a label: holding keeps a deposit back while a final
+   bill or a damage check is pending, refunding a held deposit asks
+   for confirmation first, releasing the hold puts it back in line
+   once the last charge is settled, and refunding before the contract
+   ends is off unless deliberately allowed. Show the estimated refund
+   as arithmetic the person can check — deposit paid, minus any part
+   already used for outstanding charges, plus any overpayment, never
+   below zero — and list each step again when the refund is made, so a
+   deduction for unpaid amounts or damage is settled in the open
+   rather than discovered afterwards. Separate recording from moving
+   money: state whether the refund has been sent or only recorded,
+   keep the real date the money left, correct an invoiced deposit with
+   a credit note rather than deleting the invoice, and allow a refund
+   recorded by mistake to be reverted with the record kept — distinct
+   from the booking deposit row, which states the refund rule before
+   payment, and from the transaction dispute row, which disputes a
+   charge already paid. Sources so far are a security deposit
+   lifecycle guide, with the six-statuses rule, the timeline-groups
+   rule, the computed-due-date rule, the hold-as-safeguard rule, the
+   estimated-refund-arithmetic rule, and the recorded-versus-sent
+   rule, recorded as a new source record. Done when the extended row
+   passes all quality gates.
+
+774. Extend the Converted price display row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: name which of the
+   two things local currency means before showing any figure — a
+   display conversion that estimates in the buyer's money while the
+   card is still charged in the seller's, or real local pricing where
+   the order is created, charged, and recorded in the buyer's currency
+   — because the first leaves the statement amount to the buyer's bank
+   rate and fees while the second makes the checkout price the charged
+   price, and a display that hides that difference reads as a promise.
+   Choose a rate policy and state it: a live rate updated a few times
+   a day keeps prices near the market but makes them wobble, a fixed
+   price list per currency looks cleaner and prices for each market
+   but carries the risk when a currency moves, and a mix of fixed
+   prices for best sellers with live rates for the long tail is a
+   stated choice rather than drift. Add a small buffer to live rates
+   for conversion fees, review fixed lists at least each quarter,
+   record the rate used on every order, and lock the rate when the
+   basket is created until payment, since a price that changes between
+   basket and payment looks like a bait and switch even when it moved
+   by a cent. Round after conversion to a pattern each currency
+   expects, with no decimals where a currency has no minor unit,
+   decide whether the rounded figure is the final amount including tax
+   or the amount before tax, and give discounts the same treatment — a
+   set amount per currency or the same rounding — tested in a full
+   basket in each currency before launch. Never let a stored page mix
+   currencies: make the currency part of how pages are stored or load
+   prices separately, offer a visible switcher beside any location
+   guess and remember the choice, and check the payment route accepts
+   every currency shown before adding it to the switcher, since some
+   routes pay out in one currency and convert again at their own rate.
+   Refund in the currency the buyer paid, for the amount they paid,
+   never recalculated at the rate on the refund day, store the paid
+   currency, amount, and rate beside the base-currency figure, and
+   give shipping and any free-shipping threshold a sensible value in
+   each currency rather than a converted oddity — distinct from the
+   locale-aware formatting rules in `catalog/primitives.md`, which
+   format a price, and from the promo-code entry row, which reduces a
+   total. Sources so far are a multi-currency checkout guide, with the
+   display-versus-charging rule, the stated-rate-policy rule, the
+   lock-at-basket rule, the round-per-currency rule, the never-mix-
+   currencies rule, and the refund-in-paid-currency rule, recorded as
+   a new source record. Done when the extended row passes all quality
+   gates.
+
+775. Extend the Tree view row in `catalog/patterns.md` with the full
+   pattern depth the row now lacks: decide whether a tree is needed at
+   all before building one, since rows that are links to other pages
+   belong in a nested list of links with disclosure buttons, and a
+   flat set of show-and-hide sections belongs in an accordion, while a
+   tree is reserved for browsing and selecting within one view —
+   folders, a category taxonomy, nested settings — where expanding and
+   selecting is the interaction itself. Where a tree is right, expose
+   the whole structure rather than implying it with indentation: a
+   named tree container, an item for every node, a group wrapping each
+   branch's children, expanded state on parent nodes only and never on
+   a leaf that cannot open, selected state on nodes that can be
+   chosen, and level with position among siblings for every node,
+   essential once nodes are loaded in parts. Keep each parent's name
+   to its own label rather than the text of everything beneath it, and
+   hide a collapsed branch's group as one operation with its expanded
+   state, so hidden children leave both the arrow-key route and the
+   reading order instead of staying reachable where nobody can see
+   them. Complete the keyboard contract rather than half of it: up and
+   down move through visible nodes only without opening or closing
+   anything, right opens a closed branch and leaves focus on it then
+   steps to the first child while doing nothing on a leaf, left closes
+   an open branch or steps out to the parent so it always gets back to
+   the top, Home and End jump to the first and last visible nodes,
+   typing jumps to the next node starting with those characters, and
+   one Tab press leaves the whole tree however many branches are open.
+   Keep focus and selection visibly different — a clear focus
+   indicator distinct from the selected styling, selection shown by
+   more than colour, and the expand control and focus ring strong
+   enough against their background — and when a branch collapses, move
+   focus to its parent rather than stranding it on a node that has
+   just been hidden. Test the result by hand with keyboard alone and
+   with assistive technology, since no native element supplies this
+   pattern: entering announces the tree name with level and position,
+   opening announces the expanded state, and the selected node is
+   announced as selected — distinct from the list navigation row,
+   which moves through a flat list, and from the accordion disclosure
+   row, which shows and hides flat sections. Sources so far are an
+   accessible tree view guide, with the decide-if-a-tree rule, the
+   expose-the-structure rule, the expanded-on-parents-only rule, the
+   hide-collapsed-children rule, the complete-keyboard-contract rule,
+   and the focus-never-stranded rule, recorded as a new source record.
    Done when the extended row passes all quality gates.
 
 ## Review notes
@@ -17346,6 +17473,42 @@ Done when the row passes all quality gates. (Implemented this run.)
   536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
   630, 631, 645, 646, 660, 661, 755, 756, 757, 758, 759, 760, 762,
   763, 764, 765, 766, 767, 768, 769, 770, 771, 772.
+
+- Completed this review (deep editorial 2026-12-18, first cycle of the
+  day): three row extensions in `catalog/patterns.md` — Quote reply,
+  Restore purchases, and Real-time departure board — completing
+  roadmap actions 755, 756, and 757. Each extension follows the guide
+  recorded with its action when it was written. Three new improvement
+  actions added (773 Deposit refund status extension, 774 Converted
+  price display extension, and 775 Tree view extension), the three
+  thinnest pattern rows without an open action, at 1359, 1360, and
+  1362 characters against a median of 1844; whitespace-tolerant dedup
+  confirmed no existing action for any of the three. 3 new source
+  records (2019 total); the three guides behind the new actions — a
+  security deposit lifecycle guide, a multi-currency checkout guide,
+  and an accessible tree view guide — were opened and verified live
+  this cycle. Coverage matrix unchanged by this review (569 pattern
+  rows, Full 580, Gap 65; row extensions add depth, not rows).
+  Research: December platform items from the scan (anchor positioning
+  and cross-document view transitions newly available across browsers
+  on 8 December, background-clip border-area, blocking render,
+  multiple import maps, media pseudo-classes, the typed values
+  interface, light-dark widely available) are already recorded or
+  held. Held items: the browser release in early stable since 9
+  December, full stable 5 January 2027; the next browser release
+  scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 758, 759, 760, 762, 763, 764, 765,
+  766, 767, 768, 769, 770, 771, 772, 773, 774, 775.
 
 ## Pre-publish checklist
 
