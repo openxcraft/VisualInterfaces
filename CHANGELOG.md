@@ -7,6 +7,28 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Stored payment method label, Media chapters, and
+  Progressive disclosure — completing roadmap actions 785, 786, and
+  787. Three new improvement actions added — 788 Paywall and upgrade
+  prompt extension, 789 Supervised usage limits extension, and 790
+  Deep-link landing extension — the three thinnest pattern rows
+  without an open action. No new source records (2035 total); the
+  three guides behind the new actions were already recorded and were
+  opened and verified live again. Research: the search service was
+  unavailable this cycle; December platform items remain as already
+  recorded or held; held items (browser release in early stable since
+  9 December, full stable 5 January 2027; next browser release
+  scheduled 12 January 2027).
+
+- Standards outlook: the December 2026 cross-browser
+  completion for close requests noted — `CloseWatcher`
+  lets a modal, popover, or sidebar respond to the
+  platform's own close request, with a visible close
+  control, focus return, and one-layer-at-a-time
+  unwinding kept in every case. 1 new source record
+  (2035 total); the listing behind the note was opened
+  and verified live.
+
 - Row extensions: Background-task progress, Security incident notice,
   and Transaction dispute — completing roadmap actions 782, 783, and
   784. Three new improvement actions added — 785 Stored payment method

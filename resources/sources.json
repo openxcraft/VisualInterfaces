@@ -1,6 +1,6 @@
 {
  "version": "0.1.0",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "sources": [
   {
    "title": "Design trends overview for 2026",
@@ -16273,6 +16273,14 @@
    "type": "guide",
    "accessed": "2026-12-18",
    "notes": "A progressive disclosure guide, opened and verified live: the core-first rule showing the few options people need first with advanced or rarely used options one step away, keeping the main action prominent; the split-from-evidence rule listing options by frequency of use from usage data or task analysis, with widely used options treated as core; the obvious-labelled-way-in rule labelling the reveal with what is inside rather than a bare more, grouping hidden options by job, and making the trigger look operable; the two-levels-at-most rule since deeper nesting loses people, simplifying the feature set before adding levels; the never-hide-the-decision rule keeping prices, fees, terms, and warnings visible before commitment and showing every option where comparison needs all of them; and the remember-and-test rule keeping a section open for people who always open it and testing whether anyone fails to find a hidden option, with the expanded state stated to assistive technology and hidden content unreachable while closed."
+  },
+  {
+   "title": "Web features explorer - Newly available",
+   "url": "https://web-platform-dx.github.io/web-features-explorer/newly-available/",
+   "category": "trends",
+   "type": "reference",
+   "accessed": "2026-12-19",
+   "notes": "CloseWatcher is Baseline newly available since 14 December 2026: Safari 27.3 (14 December 2026) completes the cross-browser set after Chrome 126 (11 June 2024) and Firefox 149 (24 March 2026); the interface listens and responds to close requests on in-page components such as modals, popovers, and sidebars. Opened and verified live, including the feature detail page."
   }
  ]
 }

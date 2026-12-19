@@ -12801,7 +12801,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    icon-alone rule, the second-point-of-difference rule, the status-
    separate-from-identity rule, and the spoken-label rule, recorded as
    a new source record. Done when the extended row passes all quality
-   gates.
+   gates. (Implemented this run.)
 
 786. Extend the Media chapters row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: treat chapters as navigation,
@@ -12836,7 +12836,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    changes rule, the specific-short-title rule, the sensible-count
    rule, the same-chapters-every-surface rule, and the verify-where-
    it-lands rule, recorded as a new source record. Done when the
-   extended row passes all quality gates.
+   extended row passes all quality gates. (Implemented this run.)
 
 787. Extend the Progressive disclosure row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: show the few options
@@ -12873,7 +12873,110 @@ Done when the row passes all quality gates. (Implemented this run.)
    labelled-way-in rule, the two-levels-at-most rule, the never-hide-
    the-decision rule, and the remember-and-test rule, recorded as a
    new source record. Done when the extended row passes all quality
+   gates. (Implemented this run.)
+
+788. Extend the Paywall and upgrade prompt row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: open on the value the person came for, in a headline and a
+   few plain benefit lines tied to what they were doing or answered,
+   rather than a generic claim, so the offer reads as a continuation
+   of the task instead of an interruption. Keep the screen plain
+   enough to take in at once — headline, benefits, trial timeline
+   where one applies, plan choices, one clearly labelled purchase
+   control, and the disclosure line — since a crowded comparison of
+   every feature can bury the price and the exit. Make the amount that
+   will actually be billed the most prominent price on the screen,
+   with any per-week or per-month breakdown smaller and below it, and
+   name the real price and period in every variant including a later
+   alternative offer, never a saving alone. Mark a pre-selected plan
+   as selected in words as well as styling, keep at least the plans
+   being compared on the same terms, and let changing the selection
+   update the purchase control and disclosure at once so nothing on
+   screen describes a different plan. Keep a restore-purchases route
+   visible beside the offer for people who already paid elsewhere,
+   separate from buying again, and state plainly that cancelling stops
+   renewal without losing the period already paid for. Use only proof
+   that is real and current — a rating, a count, or a review that can
+   be checked — and never invent urgency, scarcity, or a countdown the
+   offer does not have. Where the offer follows questions, show a
+   short summary of the answers it rests on and let the person correct
+   them, rather than presenting a personalised plan they cannot
+   inspect — distinct from the subscription plan change row, which
+   switches an existing paid plan, and from the limited-time offer
+   countdown row, which governs a timed price. Sources so far are a
+   paywall practices guide already recorded, with the value-first
+   rule, the plain-screen rule, the billed-amount-most-prominent rule,
+   the marked-selection rule, the restore-beside-buying rule, and the
+   real-proof-only rule, opened and verified live again this cycle; no
+   new source record. Done when the extended row passes all quality
    gates.
+
+789. Extend the Supervised usage limits row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: start from how the
+   supervised account is actually used, showing current time by app or
+   category beside each limit control, and move toward a lower limit
+   gradually rather than cutting sharply at once, since a sudden large
+   reduction invites conflict and workarounds instead of a settled
+   routine. Set a limit with the activity in mind, discussing how long
+   the thing itself takes — finishing a game, a lesson, or a call — so
+   the limit lands at a natural stopping point rather than mid-task,
+   and allow different limits by day where weekends and school or work
+   days genuinely differ. Distinguish three states plainly for every
+   app: allowed without a limit, allowed until a limit, and not
+   allowed at all, so a guardian never sets a time limit believing it
+   blocks the app, or blocks it believing a limit remains. Treat
+   downtime as a wind-down as well as a lock, starting before sleep
+   rather than at it, with only calls and named essentials reachable,
+   and state who can unlock it and how, so the supervised person is
+   never stranded without a route to the guardian. Show the supervised
+   person the same numbers the guardian sees — time used, time left,
+   and when downtime starts — in their own view before the limit
+   bites, never as a surprise lock, and keep a plain record of
+   extensions granted and limits changed so both sides can see what
+   was agreed. Review the limits as the person grows, loosening or
+   tightening them deliberately at stated intervals rather than
+   leaving an early setting in force by inertia — distinct from the
+   guardian approval request row, which approves one item at a time,
+   and from the focus mode schedule row, which silences interruptions
+   for the person who set it. Sources so far are a supervised controls
+   guide already recorded, with the start-from-current-use rule, the
+   gradual-reduction rule, the natural-stopping-point rule, the three-
+   states-plainly rule, the wind-down-downtime rule, and the same-
+   numbers-both-sides rule, opened and verified live again this cycle;
+   no new source record. Done when the extended row passes all quality
+   gates.
+
+790. Extend the Deep-link landing row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: treat the link as
+   recreating the navigation state the person would be in had they
+   tapped their way there, not merely opening a screen, so tab
+   selection, back route, and surrounding context all agree with the
+   destination. Carry the destination through every interruption on
+   the way — sign-in, consent, or a fresh install — resuming the exact
+   content afterwards rather than dropping the person on a generic
+   home screen, and where the destination can no longer be honoured
+   after install, say so and offer the nearest equivalent. Test the
+   link in each state it can arrive in: the app already open on an
+   unrelated screen, open mid-flow with unsaved work, backgrounded,
+   fully closed, and not installed, since a link that works from a
+   notification can still break on a cold start. Where the person is
+   mid-flow, preserve their unsaved work and let them return to it,
+   rather than letting an incoming link silently discard a half-
+   finished form. Watch for silent failure after release by recording
+   whether links reach their destination or fall back, since a
+   misconfigured link often falls through to a browser or home screen
+   with no error shown anywhere. Revisit link handling after any
+   navigation redesign, because reorganised tabs or a split detail
+   screen can invalidate the back stack a link rebuilds — distinct
+   from the share link row, which sends the person's own item
+   elsewhere, and from the external-link departure row, which leaves
+   the current service. Sources so far are a deep-link navigation
+   guide already recorded, with the recreate-the-state rule, the
+   carry-through-interruptions rule, the test-every-arrival-state
+   rule, the preserve-unsaved-work rule, the watch-for-silent-fallback
+   rule, and the revisit-after-redesign rule, opened and verified live
+   again this cycle; no new source record. Done when the extended row
+   passes all quality gates.
 
 ## Review notes
 
@@ -18137,6 +18240,40 @@ Done when the row passes all quality gates. (Implemented this run.)
   536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
   630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
   769, 770, 771, 772, 773, 774, 775, 777, 778, 785, 786, 787.
+
+- Completed this review (deep editorial 2026-12-19, first cycle of the
+  day): three row extensions in `catalog/patterns.md` — Stored payment
+  method label, Media chapters, and Progressive disclosure —
+  completing roadmap actions 785, 786, and 787. Each extension follows
+  the guide recorded with its action when it was written. Three new
+  improvement actions added (788 Paywall and upgrade prompt extension,
+  789 Supervised usage limits extension, and 790 Deep-link landing
+  extension), the three thinnest pattern rows without an open action,
+  at 1376, 1377, and 1378 characters against a median of 1900;
+  whitespace-tolerant dedup confirmed no existing action for any of
+  the three. No new source records (2035 total); the three guides
+  behind the new actions were already recorded and were opened and
+  verified live again this cycle, and the staged standards outlook
+  note from the previous light cycle is carried with this publish.
+  Coverage matrix unchanged by this review (569 pattern rows, Full
+  580, Gap 65; row extensions add depth, not rows). Research: the
+  search service was unavailable this cycle, so no new platform scan
+  could be verified; December platform items remain as already
+  recorded or held. Held items: the browser release in early stable
+  since 9 December, full stable 5 January 2027; the next browser
+  release scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
+  769, 770, 771, 772, 773, 774, 775, 777, 778, 788, 789, 790.
 
 ## Pre-publish checklist
 
