@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Standards outlook: the December 2026 cross-browser
+  completions for text fitting noted — font metric
+  overrides keep a fallback font close to the line box
+  of the font that replaces it, and
+  `hyphenate-limit-chars` bounds where words may break,
+  so text swaps and narrow columns move content less.
+  No new source record (2038 total); the listing behind
+  the note was already recorded and was opened and
+  verified live again.
+
 - Row extension: Sleep and rest data — completing roadmap action 791,
   added and implemented in this run. Two further improvement actions
   added — 792 Temporary home access code extension and 793 Mobile
