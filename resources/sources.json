@@ -16353,6 +16353,14 @@
    "type": "guide",
    "accessed": "2026-12-19",
    "notes": "A read receipts at work guide, opened and verified live: the plain-states rule separating sending, sent, delivered, and read, with a seen-by list in groups and listened or watched states for voice and video; the read-means-read rule stating that read never means agreed, done, or a reply promised now; the reply-time-by-place rule setting expectations by channel so a receipt does not create an instant-reply duty; the focus-time rule keeping blocked time and do-not-disturb ahead of receipt pressure; the even-handed-switch rule applying one receipts setting to everyone rather than letting some hide while others cannot; and the privacy rule showing only that a message was opened, never how long was spent on it, with counts rather than message text in any report."
+  },
+  {
+   "title": "December 2026 browser releases: style-reading corrections",
+   "url": "https://neurobober.com/en/digests/it_development/daily/20261215/10-web-standards-557-firefox-162-chrome-159-baseline/",
+   "category": "trends",
+   "type": "article",
+   "accessed": "2026-12-19",
+   "notes": "A December 2026 browser release summary, opened and verified live: the 8 December 2026 releases complete cross-browser support for anchor positioning, cross-document view transitions, render blocking, gradient borders clipped to the border area, and multiple import maps on one page; the same release corrects two style-reading behaviours in one engine, so computed values for list-based properties such as the background group return only the values actually written instead of repeating missing entries, and an import rule whose supports condition fails reports a null sheet, which code must check before use."
   }
  ]
 }

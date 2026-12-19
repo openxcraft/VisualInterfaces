@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Standards outlook: December 2026 style-reading
+  corrections noted — computed list values return only
+  the values actually written, and an import rule whose
+  condition fails reports a null sheet, so theme and
+  contrast code must handle both as normal outcomes.
+  1 new source record (2045 total), opened and verified
+  live.
+
 - Row extensions: Follow, Expiring payment method replacement, and
   Limited-time offer countdown — completing roadmap actions 794, 795,
   and 796. Three new improvement actions added — 797 Subscription plan
