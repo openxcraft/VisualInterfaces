@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extension: Sleep and rest data — completing roadmap action 791,
+  added and implemented in this run. Two further improvement actions
+  added — 792 Temporary home access code extension and 793 Mobile
+  cheque deposit extension; the three are the thinnest pattern rows
+  without an open action. 3 new source records (2038 total); the three
+  guides behind the new actions were opened and verified live.
+  Research: no new substantive finding from the platform scan; held
+  items (browser release in early stable since 9 December, full stable
+  5 January 2027; next browser release scheduled 12 January 2027).
+
 - Row extensions: Stored payment method label, Media chapters, and
   Progressive disclosure — completing roadmap actions 785, 786, and
   787. Three new improvement actions added — 788 Paywall and upgrade

@@ -16281,6 +16281,30 @@
    "type": "reference",
    "accessed": "2026-12-19",
    "notes": "CloseWatcher is Baseline newly available since 14 December 2026: Safari 27.3 (14 December 2026) completes the cross-browser set after Chrome 126 (11 June 2024) and Firefox 149 (24 March 2026); the interface listens and responds to close requests on in-page components such as modals, popovers, and sidebars. Opened and verified live, including the feature detail page."
+  },
+  {
+   "title": "Sleep tracking uses and limits guide",
+   "url": "https://www.aevum.nexus/protocols/sleep-tracking-uses-limits/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-19",
+   "notes": "A sleep tracking uses and limits guide, opened and verified live: the timing-and-duration-first rule using total sleep time, bedtime, and wake time as the primary measures; the stages-as-rough-estimates rule treating light, deep, and dreaming sleep minutes as estimates never to act on from a single night; the stated-direction-of-error rule that quiet wake is often missed so total sleep tends to read high; the felt-rating cross-check rule pairing a daily morning feeling rating with the sensor reading; the compare-weeks rule judging seven-day trends rather than single nights; the quieter-setting rule reducing or stopping tracking where scores raise anxiety; and the warning-signs rule routing loud snoring, witnessed breathing pauses, gasping, unintentional daytime sleep, or persistent poor sleep to a clinician rather than to the chart."
+  },
+  {
+   "title": "Guest access code management guide",
+   "url": "https://safehomeupgrade.com/manage-guest-codes-rental/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-19",
+   "notes": "A guest access code management guide, opened and verified live: the one-code-per-visit rule creating a unique code for each stay instead of reusing one across guests; the separate-administration-code rule keeping the master and household codes unshared; the window-around-the-visit rule activating shortly before arrival and expiring shortly after departure; the send-close-and-confirm rule sending the code near the visit with when it works, how to use the keypad, and what to do if it fails; the test-and-fallback rule testing before arrival and keeping a backup entry route; the watch-the-record rule checking entry history for failed attempts or out-of-window access; and the close-out-and-review rule revoking at departure, noting the revocation, and reviewing the log for codes never revoked."
+  },
+  {
+   "title": "Mobile cheque deposit guide",
+   "url": "https://stackmath.co/learn/how-to-deposit-a-check-with-your-phone",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-19",
+   "notes": "A mobile cheque deposit guide, opened and verified live: the check-the-cheque-first rule confirming payee, date, and matching amounts before capture; the exact-endorsement-wording rule copying the required wording word for word, since a missing signature or wrong wording gets the deposit rejected; the limits-before-capture rule stating per-cheque and daily limits the service sets; the three-named-states rule separating received, pending, and funds available under the stated availability policy and cut-off; the available-is-not-final rule that money showing in the balance does not prove a cheque is genuine and none of an unexpected cheque should be sent on; the named-rejection rule giving blurry corners, endorsement, amount mismatch, and over-limit items as stated reasons; and the mark-keep-destroy rule marking the deposit date on the paper, keeping it until the deposit is final, then shredding it."
   }
  ]
 }

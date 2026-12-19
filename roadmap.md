@@ -12978,6 +12978,119 @@ Done when the row passes all quality gates. (Implemented this run.)
    again this cycle; no new source record. Done when the extended row
    passes all quality gates.
 
+791. Extend the Sleep and rest data row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: rank the measures by how
+   well they can be known: total time asleep, bedtime, and wake time
+   carry the headline, because timing and duration are what a wrist or
+   finger sensor detects most reliably, while stage minutes — light,
+   deep, and dreaming sleep — sit one level down, labelled as rough
+   estimates in rounded units rather than exact minutes, since the
+   stages are defined by brain activity the sensor cannot record and
+   are inferred from movement and pulse instead. State the direction
+   of the known error in plain words beside the totals: quiet
+   wakefulness is often counted as sleep, so the total tends to read
+   high and time awake in the night tends to read low, and a single
+   night can be off by tens of minutes even when the weekly average is
+   sound. Ask for the person's own reading alongside the sensor's — a
+   one-tap morning rating of how rested they feel — and show the two
+   together in the trend, letting the felt rating break the tie when
+   the two disagree night after night. Compare weeks, not nights:
+   present change as this week against the weeks before it, and treat
+   a one-night swing in any stage as noise that needs no action and no
+   explanation. Keep the exit open: offer a quieter setting that shows
+   the weekly trend only, with nightly scores and morning
+   notifications off, for anyone whom the numbers make anxious, and
+   say plainly that stopping is a reasonable choice. Route warning
+   signs away from the chart: loud snoring, witnessed pauses in
+   breathing, gasping, falling asleep unintentionally in the day, or
+   poor sleep most nights for months each get a short line pointing to
+   a clinician, never a score, a diagnosis, or reassurance drawn from
+   the sensor. Never let a good score override felt sleepiness, and
+   never present the estimate as a clinical measurement or a
+   substitute for a sleep study. Distinct from the focus mode schedule
+   row, which silences interruptions for sleep, and from the sleep
+   timer row, which stops playback after a chosen time. Sources so far
+   are a sleep tracking uses and limits guide, with the timing-and-
+   duration-first rule, the stages-as-rough-estimates rule, the
+   stated-direction-of-error rule, the felt-rating cross-check rule,
+   the compare-weeks rule, the quieter-setting rule, and the warning-
+   signs-to-a-clinician rule, recorded as a new source record. Done
+   when the extended row passes all quality gates. (Implemented this
+   run.)
+
+792. Extend the Temporary home access code row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: issue one unique code per person and per visit, never
+   reusing a code across guests or stays, since reuse is how a past
+   guest quietly keeps access and how an entry record stops naming
+   anyone. Keep the administration code and the household's own codes
+   separate from every guest code and never share them, so revoking a
+   guest never means changing the household's way in. Schedule the
+   active window around the visit itself — starting shortly before the
+   agreed arrival and ending shortly after departure — rather than
+   from the moment the code is created, and send the code close to the
+   visit, not days ahead, with when it works, which door it opens, how
+   the keypad sequence runs, and what to do if it fails, asking the
+   person to confirm receipt. Test the code inside its window before
+   arrival where the lock allows it, and state the fallback plainly —
+   a second entry route or a person to contact — so a flat battery or
+   a scheduling error never becomes a lockout at the door. Watch the
+   entry record during the visit for repeated failed attempts or
+   entries outside the window, and treat either as a reason to revoke
+   and reissue rather than to wait. Close the visit out in order:
+   confirm the person has left, revoke or confirm expiry at once
+   rather than at the next visit, and note the revocation in the
+   access list, with a periodic review that surfaces codes never
+   revoked, codes reused, and long gaps between departure and
+   revocation. If a code is lost, shared, or suspected, revoke it
+   immediately, issue a fresh one if the visit continues, and review
+   the entry record for the period it was live — distinct from the
+   digital car key sharing row, which shares a vehicle key, and from
+   the guest mode row, which lends a device session rather than entry
+   to a place. Sources so far are a guest code management guide, with
+   the one-code-per-visit rule, the separate-administration-code rule,
+   the window-around-the-visit rule, the send-close-and-confirm rule,
+   the test-and-fallback rule, the watch-the-record rule, and the
+   close-out-and-review rule, recorded as a new source record. Done
+   when the extended row passes all quality gates.
+
+793. Extend the Mobile cheque deposit row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: check the cheque
+   itself before capture — payable to the person depositing it, dated
+   and not post-dated, and the amount in figures matching the amount
+   in words — and stop with a plain reason where any of these fail,
+   rather than letting the deposit be rejected later without
+   explanation. Show the exact endorsement wording the service
+   requires, with a sample to copy word for word, since a missing
+   signature or the wrong wording is a common rejection and the
+   required form varies. State the deposit limits before capture — per
+   cheque, per day, and per month where they apply — and route an
+   over-limit cheque to a branch or cash machine instead of letting
+   the person photograph it first. Separate the three states the
+   person actually cares about and name each one as it happens:
+   received, accepted after review, and funds available, with any hold
+   stated as an amount and a date, and never let a balance that
+   includes pending money read as money that is final. Warn plainly
+   that available funds do not prove a cheque is genuine, that a false
+   cheque can surface weeks later with the amount taken back, and that
+   no part of an unexpected cheque should ever be sent on to anyone.
+   Give every rejection a named reason and the next step — retake for
+   a blurry corner, correct the endorsement, match the amount, or use
+   another route for an over-limit item — keeping the entered details
+   so a retake starts from the photograph, not from the beginning.
+   Tell the person to mark the paper with the deposit date, keep it in
+   one safe place until the deposit is final and any stated retention
+   period has passed, then destroy it securely rather than discarding
+   it whole — distinct from the document scanner row, which captures a
+   paper record without acting on its amount, and from the receipt
+   capture row, which records a purchase rather than presenting a
+   payment instrument. Sources so far are a mobile cheque deposit
+   guide, with the check-the-cheque-first rule, the exact-endorsement-
+   wording rule, the limits-before-capture rule, the three-named-
+   states rule, the available-is-not-final rule, the named-rejection
+   rule, and the mark-keep-destroy rule, recorded as a new source
+   record. Done when the extended row passes all quality gates.
+
 ## Review notes
 
 - Completed this review (deep editorial 2026-11-18): three new
@@ -18274,6 +18387,39 @@ Done when the row passes all quality gates. (Implemented this run.)
   536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
   630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
   769, 770, 771, 772, 773, 774, 775, 777, 778, 788, 789, 790.
+
+- Completed this review (daily planning 2026-12-19): one row extension
+  in `catalog/patterns.md` — Sleep and rest data — completing roadmap
+  action 791, added and implemented in this run as a small self-
+  contained change. Two further improvement actions added (792
+  Temporary home access code extension and 793 Mobile cheque deposit
+  extension), left to the deep cycle; the three are the thinnest
+  pattern rows without an open action, at 1378, 1379, and 1379
+  characters against a median of 1900 before extension; whitespace-
+  tolerant dedup confirmed no existing action for any of the three.
+  Completed items from the light and deep cycles since the last daily
+  run are already recorded in `CHANGELOG.md` (actions 779 to 787 and
+  the standards outlook notes), so nothing further moves across. 3 new
+  source records (2038 total); the three guides behind the new actions
+  were opened and verified live. Coverage matrix unchanged by this
+  review (569 pattern rows, Full 580, Gap 65; row extensions add
+  depth, not rows). Research: December platform items already recorded
+  or held; held items: the browser release in early stable since 9
+  December, full stable 5 January 2027; the next browser release
+  scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
+  769, 770, 771, 772, 773, 774, 775, 777, 778, 788, 789, 790, 792,
+  793.
 
 ## Pre-publish checklist
 
