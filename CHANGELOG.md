@@ -7,6 +7,28 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Follow, Expiring payment method replacement, and
+  Limited-time offer countdown — completing roadmap actions 794, 795,
+  and 796. Three new improvement actions added — 797 Subscription plan
+  change extension, 798 Group scheduling poll extension, and 799 Read
+  receipt extension — the three thinnest pattern rows without an open
+  action. 3 new source records (2044 total); the three guides behind
+  the new actions were opened and verified live. Research: December
+  platform items already recorded or held; held items (browser release
+  in early stable since 9 December, full stable 5 January 2027; next
+  browser release scheduled 12 January 2027).
+
+- Standards outlook: the 2026 cross-browser additions
+  for scheme-aware images and animation events noted —
+  `light-dark()` accepts images as well as colours, so
+  a background swaps with the element's own colour
+  scheme in one declaration, and `event.animation`
+  identifies the exact animation that finished, so
+  cleanup needs no search by name. No new source
+  record (2041 total); the roundup behind the note was
+  already recorded and was opened and verified live
+  again.
+
 - Row extensions: Paywall and upgrade prompt, Supervised usage limits,
   and Deep-link landing — completing roadmap actions 788, 789, and
   790. Three new improvement actions added — 794 Follow extension, 795

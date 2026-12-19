@@ -16329,6 +16329,30 @@
    "type": "guide",
    "accessed": "2026-12-19",
    "notes": "A countdown timers guide, opened and verified live: the explainable-deadline rule finishing the sentence naming what changes when the timer reaches zero, with a real event behind it; the full-contract rule recording start, end, authoritative zone, eligibility, what changes, what happens to an open cart, and what happens after expiry; the copy-names-the-event rule stating what the timer measures instead of a bare hurry, with conditions near the timer; the placement-by-decision rule showing the timer only where the deadline is relevant and the item eligible, without stacked interruptions; the clarity-not-panic rule using the smallest useful time unit, readable labels, and no flashing or shaking; and the expiry-state-first rule replacing the offer with an accurate ended state and never quietly restarting or extending without explanation."
+  },
+  {
+   "title": "Subscription proration and plan changes guide",
+   "url": "https://numuspayments.com/subscription-billing-proration-and-plan-changes-a-2026-guide/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-19",
+   "notes": "A subscription proration and plan changes guide, opened and verified live: the preview-before-confirming rule showing old and new plan, effective time, unused-time credit, remaining-time charge, discounts, tax estimate, existing balance, amount due now, and next renewal amount; the separate-states rule keeping service, invoice, balance, and payment states distinct so a failed payment never silently changes the plan; the credit-is-not-a-refund rule explaining whether unused value becomes an immediate credit, a balance, a deferred change, or a refund, and when it can be used; the four-timing-choices rule stating when a change is requested, takes effect, is invoiced, and is paid for; the auditable-invoice rule labelling credit and charge lines with the periods they cover rather than one generic adjustment; and the duplicate-protection rule making a timed-out submission safe to retry without a second charge or a second change."
+  },
+  {
+   "title": "Group availability poll guide",
+   "url": "https://www.whenworks.cc/blog/group-availability-poll-guide",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-19",
+   "notes": "A group availability poll guide, opened and verified live: the decision-first rule recording outcome, duration, who is required, important, or optional, and the decision date before collecting answers; the stated-voting-rule rule telling participants how the time will be chosen rather than promising a simple majority and overriding it later; the short-real-options rule offering five to eight viable options with the full duration shown and none the organiser would refuse; the stand-alone-poll rule carrying purpose, duration, location, voting rule, and deadline in the poll itself, with any maybe answer defined; the deadline-and-reminder rule tying the deadline to a decision and reminding only those who have not answered; and the confirm-completely rule closing with a real invitation and a confirmation in the channel where the poll was shared, never leaving people to infer that the leading option became final."
+  },
+  {
+   "title": "Read receipts at work guide",
+   "url": "https://collabiro.com/blog/read-receipts-at-work",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-19",
+   "notes": "A read receipts at work guide, opened and verified live: the plain-states rule separating sending, sent, delivered, and read, with a seen-by list in groups and listened or watched states for voice and video; the read-means-read rule stating that read never means agreed, done, or a reply promised now; the reply-time-by-place rule setting expectations by channel so a receipt does not create an instant-reply duty; the focus-time rule keeping blocked time and do-not-disturb ahead of receipt pressure; the even-handed-switch rule applying one receipts setting to everyone rather than letting some hide while others cannot; and the privacy rule showing only that a message was opened, never how long was spent on it, with counts rather than message text in any report."
   }
  ]
 }

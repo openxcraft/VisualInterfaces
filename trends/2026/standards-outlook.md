@@ -183,6 +183,25 @@ The current stable guidelines (2.x) as the build target; the draft 3.0 direction
   the base rule must stay correct wherever the variant never
   applies.
 
+- Note the 2026 cross-browser additions for scheme-aware
+  images and animation events: `light-dark()` now accepts
+  images as well as colours, so a background, gradient, or
+  illustration swaps with the element's own colour scheme
+  in one declaration instead of a separate scheme query;
+  both arguments must be images, so a gradient can pair
+  with an image reference but not with a plain colour.
+  `event.animation` on an animation or transition end
+  event hands over the exact animation that finished, so
+  cleanup after a closing panel or a completed reveal
+  acts on that animation directly instead of searching
+  the running list by name and guessing which match
+  fired. Practical stance: treat both as newly available
+  across current engines, keep a single-scheme image and
+  a name-based lookup as the fallback for older engines,
+  and never let the swapped image carry meaning that the
+  fallback image does not, since the two must say the
+  same thing in either scheme.
+
 ## States
 
 Every element and page in this group defines all seven states. Missing states are treated as incomplete work.

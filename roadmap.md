@@ -13122,7 +13122,8 @@ Done when the row passes all quality gates. (Implemented this run.)
    and-destination preview rule, the explainable-reason rule, the
    separate-delivery-settings rule, the same-context-unfollow rule,
    and the permission-loss rule, recorded as a new source record. Done
-   when the extended row passes all quality gates.
+   when the extended row passes all quality gates. (Implemented this
+   run.)
 
 795. Extend the Expiring payment method replacement row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -13156,7 +13157,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    billing-address-match rule, the finish-verification rule, the set-
    as-default-and-retry rule, and the every-service-separately rule,
    recorded as a new source record. Done when the extended row passes
-   all quality gates.
+   all quality gates. (Implemented this run.)
 
 796. Extend the Limited-time offer countdown row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -13194,6 +13195,114 @@ Done when the row passes all quality gates. (Implemented this run.)
    the-event rule, the placement-by-decision rule, the clarity-not-
    panic rule, and the expiry-state-first rule, recorded as a new
    source record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
+
+797. Extend the Subscription plan change row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: preview the whole
+   change before confirmation — old plan, new plan, effective time,
+   credit for unused time, charge for the remaining time, discounts,
+   tax estimate, existing balance, amount due now, and the next
+   renewal amount — so the person never has to infer whether a figure
+   is a one-off adjustment or the recurring price. State the four
+   timing choices separately where they differ: when the change is
+   requested, when it takes effect, when it is invoiced, and when
+   payment is attempted, with the renewal anchor named where it moves.
+   Keep a credit distinct from a refund in words and in the account
+   view: say whether unused value offsets this change, sits as a
+   balance for later, defers the change to renewal, or returns as
+   money, when it becomes usable, and whether it expires. Label
+   invoice lines with the periods they cover — unused-time credit and
+   remaining-time charge, each with its dates — rather than one
+   generic adjustment line, and keep the detail reachable from the
+   invoice itself. Decide the failed-payment outcome before it happens
+   and state it in the flow: the old plan stays, the new plan starts
+   with a balance owed, or the change waits pending payment, with a
+   secure route to finish bank authentication or choose another method
+   instead of a bare try-again message. Make a timed-out submission
+   safe to retry, so one confirmation can never charge twice or apply
+   the change twice, and confirm afterwards which plan is active, what
+   was charged or credited, and when the next renewal falls — distinct
+   from the subscription cancellation row, which ends the
+   subscription, and from the subscription billing-date change row,
+   which moves the anchor without changing the tier. Sources so far
+   are a subscription proration and plan changes guide, with the
+   preview-before-confirming rule, the separate-states rule, the
+   credit-is-not-a-refund rule, the four-timing-choices rule, the
+   auditable-invoice rule, and the duplicate-protection rule, recorded
+   as a new source record. Done when the extended row passes all
+   quality gates.
+
+798. Extend the Group scheduling poll row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: settle the decision
+   before collecting answers — what the meeting is for, how long it
+   needs, who is required, important, or optional, and the date by
+   which the time will be confirmed — and state the choosing rule to
+   participants in the poll itself, such as the highest-overlap time
+   that includes every required person, rather than promising a simple
+   majority and overriding it afterwards. Offer a short list of real
+   options, five to eight as a starting range, spread across days and
+   parts of the day, each showing its full duration, with any time the
+   organiser cannot support or a required person is known to miss
+   removed before sending, and never an option the organiser would
+   refuse to choose. Write the poll to stand alone when forwarded: a
+   specific title with the duration, and a description carrying
+   purpose, place or link, the voting rule, and the deadline, with a
+   maybe answer defined in words so it means the same thing from
+   everyone. Show every option in each participant's own zone with the
+   organiser's zone stated as a reference, and let people answer
+   without creating an account. Tie the deadline to the decision —
+   answers by a stated time, invitation follows after — and remind
+   only those who have not answered, contacting a silent required
+   person directly before finalising rather than re-asking the whole
+   group. Read results in order: remove options missing a required
+   person, compare firm yes answers, use important attendees then
+   optional ones as tie-breakers, and treat maybe as context rather
+   than a firm yes; where no option includes every required person,
+   say so and run a narrower second round instead of forcing a result.
+   Close by sending a real invitation with date, start, end, zone,
+   place or link, and purpose, plus a confirmation in the channel
+   where the poll was shared, so nobody has to infer that the leading
+   option became final — distinct from the calendar and scheduling
+   row, which manages events once a time exists, and from the poll
+   row, which gathers opinion rather than availability. Sources so far
+   are a group availability poll guide, with the decision-first rule,
+   the stated-voting-rule rule, the short-real-options rule, the
+   stand-alone-poll rule, the deadline-and-reminder rule, and the
+   confirm-completely rule, recorded as a new source record. Done when
+   the extended row passes all quality gates.
+
+799. Extend the Read receipt row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: keep the states few and plain
+   — sending, sent, delivered, read — each with a shape and a text
+   name as well as any colour change, a seen-by list naming readers in
+   groups, and listened or watched states where voice or video needs
+   them, never a new symbol per state that nobody can remember. State
+   in the interface and in any shared guidance that read means opened
+   and nothing more: not agreed, not done, and not a reply promised
+   now, with reply-time expectations set by place — direct messages
+   within the working day, channels within a day or two, urgent
+   matters by a call — so the receipt never becomes an instant-reply
+   duty. Protect focus time explicitly: a receipt shown during blocked
+   time or do-not-disturb creates no expectation, and a quick reaction
+   is accepted as a seen-and-will-return signal where a full reply
+   must wait. Apply the receipts switch even-handedly: where receipts
+   can be turned off, say whether the choice is personal and mutual or
+   set once for a whole workspace, since a setting where some people
+   hide while others cannot creates its own pressure, and state
+   plainly where group conversations keep receipts regardless. Show
+   only that a message was opened, never how long was spent on it or
+   what was thought of it, and keep any reporting to counts without
+   message text, so receipts confirm arrival rather than measure
+   people. Announce state changes to assistive technology as status
+   text without moving focus, and keep the receipt off messages still
+   sending or failed, where a retry route matters more — distinct from
+   the typing indicator row, which shows composition in progress, and
+   from the collaborative editing presence row, which shows who is in
+   a shared document. Sources so far are a read receipts at work
+   guide, with the plain-states rule, the read-means-read rule, the
+   reply-time-by-place rule, the focus-time rule, the even-handed-
+   switch rule, and the privacy rule, recorded as a new source record.
+   Done when the extended row passes all quality gates.
 
 ## Review notes
 
@@ -18556,6 +18665,38 @@ Done when the row passes all quality gates. (Implemented this run.)
   630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
   769, 770, 771, 772, 773, 774, 775, 777, 778, 792, 793, 794, 795,
   796.
+
+- Completed this review (deep editorial 2026-12-19, third cycle of the
+  day): three row extensions in `catalog/patterns.md` — Follow,
+  Expiring payment method replacement, and Limited-time offer
+  countdown — completing roadmap actions 794, 795, and 796. Each
+  extension follows the guide recorded with its action when it was
+  written. Three new improvement actions added (797 Subscription plan
+  change extension, 798 Group scheduling poll extension, and 799 Read
+  receipt extension), the three thinnest pattern rows without an open
+  action, at 1382, 1384, and 1384 characters against a median of 1923;
+  whitespace-tolerant dedup confirmed no existing action for any of
+  the three. 3 new source records (2044 total); the three guides
+  behind the new actions were opened and verified live this cycle.
+  Coverage matrix unchanged by this review (569 pattern rows, Full
+  580, Gap 65; row extensions add depth, not rows). Research: December
+  platform items already recorded or held, with no new substantive
+  finding from the platform scan. Held items: the browser release in
+  early stable since 9 December, full stable 5 January 2027; the next
+  browser release scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
+  769, 770, 771, 772, 773, 774, 775, 777, 778, 792, 793, 797, 798,
+  799.
 
 ## Pre-publish checklist
 
