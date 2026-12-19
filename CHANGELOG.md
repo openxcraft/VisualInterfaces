@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Paywall and upgrade prompt, Supervised usage limits,
+  and Deep-link landing — completing roadmap actions 788, 789, and
+  790. Three new improvement actions added — 794 Follow extension, 795
+  Expiring payment method replacement extension, and 796 Limited-time
+  offer countdown extension — the three thinnest pattern rows without
+  an open action. 3 new source records (2041 total); the three guides
+  behind the new actions were opened and verified live. Research:
+  December platform items already recorded or held; held items
+  (browser release in early stable since 9 December, full stable 5
+  January 2027; next browser release scheduled 12 January 2027).
+
 - Standards outlook: the December 2026 cross-browser
   completions for text fitting noted — font metric
   overrides keep a fallback font close to the line box

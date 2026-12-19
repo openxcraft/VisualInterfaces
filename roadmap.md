@@ -12909,7 +12909,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    the marked-selection rule, the restore-beside-buying rule, and the
    real-proof-only rule, opened and verified live again this cycle; no
    new source record. Done when the extended row passes all quality
-   gates.
+   gates. (Implemented this run.)
 
 789. Extend the Supervised usage limits row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: start from how the
@@ -12944,7 +12944,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    states-plainly rule, the wind-down-downtime rule, and the same-
    numbers-both-sides rule, opened and verified live again this cycle;
    no new source record. Done when the extended row passes all quality
-   gates.
+   gates. (Implemented this run.)
 
 790. Extend the Deep-link landing row in `catalog/patterns.md` with
    the full pattern depth the row now lacks: treat the link as
@@ -12976,7 +12976,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the preserve-unsaved-work rule, the watch-for-silent-fallback
    rule, and the revisit-after-redesign rule, opened and verified live
    again this cycle; no new source record. Done when the extended row
-   passes all quality gates.
+   passes all quality gates. (Implemented this run.)
 
 791. Extend the Sleep and rest data row in `catalog/patterns.md` with
    the full pattern depth the row now lacks: rank the measures by how
@@ -13090,6 +13090,110 @@ Done when the row passes all quality gates. (Implemented this run.)
    states rule, the available-is-not-final rule, the named-rejection
    rule, and the mark-keep-destroy rule, recorded as a new source
    record. Done when the extended row passes all quality gates.
+
+794. Extend the Follow row in `catalog/patterns.md` with the full
+   pattern depth the row now lacks: name the exact target and its
+   scope on the control itself — one item, one thread, a page and what
+   sits under it, a whole space, or a saved search — so following a
+   part is never mistaken for following the whole, and a broader watch
+   already in force is shown rather than silently duplicated. Preview
+   what following will bring before it is switched on: which kinds of
+   event produce an update, where updates appear, and how often, so
+   the promise is visible before the person accepts it rather than
+   discovered from the first interruption. Where a follow began
+   automatically — because the person replied, was mentioned, wrote
+   the item, or was assigned it — say so in place and in the followed
+   list, with the reason named, so no subscription is a mystery and
+   ending it takes one action from the same context. Keep delivery
+   choices separate from the follow itself: event kinds, destination,
+   immediate or digest, and quiet periods each change without
+   unfollowing, and narrowing a noisy follow is offered beside ending
+   it. When access to a followed target is lost, or the target is
+   archived, completed, or deleted, stop or downgrade its updates and
+   explain the stale entry in the list, never sending links the person
+   can no longer open. Announce follow, unfollow, mute, and a failed
+   change as status text, keep focus where it was when the label
+   changes, and give the control a name that carries the target and
+   its current state — distinct from the saved-item collection row,
+   which keeps a single item for a later return, and from the
+   notification preferences row, which governs channels and cadence
+   across all topics. Sources so far are a follow and subscribe
+   pattern guide, with the named-target-and-scope rule, the events-
+   and-destination preview rule, the explainable-reason rule, the
+   separate-delivery-settings rule, the same-context-unfollow rule,
+   and the permission-loss rule, recorded as a new source record. Done
+   when the extended row passes all quality gates.
+
+795. Extend the Expiring payment method replacement row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: warn early enough to act without a gap — in the weeks before
+   the expiry date, and again as it nears — naming the method by its
+   last digits and expiry month, what will fail if nothing changes,
+   and the date of the next charge it would miss, rather than leaving
+   the person to discover it from a declined payment with an unhelpful
+   message. Treat the replacement as a new method where the saved
+   entry cannot be edited: collect the current number, expiry,
+   security code, and billing address exactly as held on file, warning
+   that an address mismatch is a common rejection the error message
+   rarely explains, and keep the person inside the flow until any bank
+   verification finishes, since details left unverified often do not
+   stick. Say plainly where a small temporary authorisation hold may
+   appear to confirm the method is active, so it is not mistaken for a
+   charge. Once saved, confirm the replacement is the default for
+   every recurring charge that used the old method, not merely present
+   on the account, and offer to retry a charge that already failed and
+   to resume a schedule paused after repeated failures, since neither
+   always restarts on its own. Remove or retire the expired entry once
+   the replacement is active, so it cannot be chosen by accident or
+   remain the default unnoticed. Remind the person that each service
+   billing the same card holds its own saved copy, so updating here
+   updates nowhere else, and list what to update next in order of
+   soonest charge — distinct from the stored payment method expiry
+   warning row, which warns before expiry, and from the saved payment
+   method selection row, which chooses a method at checkout. Sources
+   so far are an expired saved payment method guide, with the warn-
+   before-expiry rule, the replacement-as-new-method rule, the
+   billing-address-match rule, the finish-verification rule, the set-
+   as-default-and-retry rule, and the every-service-separately rule,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates.
+
+796. Extend the Limited-time offer countdown row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: begin from a deadline that can be explained in one sentence
+   naming what changes at zero — a published promotion ends, same-day
+   dispatch closes, registration closes, a pre-order window ends — and
+   refuse the countdown where the only answer is a wish for more
+   orders today, since a permanent offer does not become limited
+   because a clock sits beside it. Record the whole arrangement behind
+   the timer before showing it: start and end, the authoritative zone,
+   which items, regions, and people are eligible, what benefit
+   changes, what happens to an open cart, and what happens after
+   expiry, with the zone displayed wherever the audience may be
+   elsewhere. Write the words to name the event — order within this
+   time for today's dispatch, the introductory price ends at the
+   stated time, registration closes when the timer ends — with
+   eligibility conditions beside the timer rather than held back until
+   checkout, and never pair it with a scarcity claim the stock figures
+   do not support. Place it only where the decision is made and the
+   item is eligible, repeating it in the cart only while the contents
+   still qualify, and never stack it with popups, notifications, and
+   sticky prompts competing for the same decision. Design for clarity
+   rather than panic: readable labels, the smallest time unit that is
+   genuinely useful, no flashing or shaking, and a check on narrow
+   screens, larger text, keyboard order, and reduced motion. Build the
+   expiry state first, deciding before launch whether a checkout begun
+   before zero keeps the offer, is rechecked at payment, or loses it,
+   and say which before the person invests time in the form; a per-
+   person window is shown only where it is a real personal window,
+   never an invented last chance that restarts for each arrival —
+   distinct from the session-expiry warning row, which ends a session,
+   and from the scheduled action row, which runs an action at a future
+   time. Sources so far are a countdown timers guide, with the
+   explainable-deadline rule, the full-contract rule, the copy-names-
+   the-event rule, the placement-by-decision rule, the clarity-not-
+   panic rule, and the expiry-state-first rule, recorded as a new
+   source record. Done when the extended row passes all quality gates.
 
 ## Review notes
 
@@ -18420,6 +18524,38 @@ Done when the row passes all quality gates. (Implemented this run.)
   630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
   769, 770, 771, 772, 773, 774, 775, 777, 778, 788, 789, 790, 792,
   793.
+
+- Completed this review (deep editorial 2026-12-19, second cycle of
+  the day): three row extensions in `catalog/patterns.md` — Paywall
+  and upgrade prompt, Supervised usage limits, and Deep-link landing —
+  completing roadmap actions 788, 789, and 790. Each extension follows
+  the guide recorded with its action when it was written. Three new
+  improvement actions added (794 Follow extension, 795 Expiring
+  payment method replacement extension, and 796 Limited-time offer
+  countdown extension), the three thinnest pattern rows without an
+  open action, at 1380, 1381, and 1382 characters against a median of
+  1913; whitespace-tolerant dedup confirmed no existing action for any
+  of the three. 3 new source records (2041 total); the three guides
+  behind the new actions were opened and verified live this cycle.
+  Coverage matrix unchanged by this review (569 pattern rows, Full
+  580, Gap 65; row extensions add depth, not rows). Research: December
+  platform items already recorded or held, with no new substantive
+  finding from the platform scan. Held items: the browser release in
+  early stable since 9 December, full stable 5 January 2027; the next
+  browser release scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
+  769, 770, 771, 772, 773, 774, 775, 777, 778, 792, 793, 794, 795,
+  796.
 
 ## Pre-publish checklist
 

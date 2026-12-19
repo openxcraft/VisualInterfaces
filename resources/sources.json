@@ -16305,6 +16305,30 @@
    "type": "guide",
    "accessed": "2026-12-19",
    "notes": "A mobile cheque deposit guide, opened and verified live: the check-the-cheque-first rule confirming payee, date, and matching amounts before capture; the exact-endorsement-wording rule copying the required wording word for word, since a missing signature or wrong wording gets the deposit rejected; the limits-before-capture rule stating per-cheque and daily limits the service sets; the three-named-states rule separating received, pending, and funds available under the stated availability policy and cut-off; the available-is-not-final rule that money showing in the balance does not prove a cheque is genuine and none of an unexpected cheque should be sent on; the named-rejection rule giving blurry corners, endorsement, amount mismatch, and over-limit items as stated reasons; and the mark-keep-destroy rule marking the deposit date on the paper, keeping it until the deposit is final, then shredding it."
+  },
+  {
+   "title": "Follow and subscribe pattern guide",
+   "url": "https://uxpatternsguide.com/patterns/follow-subscribe/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-19",
+   "notes": "A follow and subscribe pattern guide, opened and verified live: the named-target-and-scope rule showing exactly what object, scope, or query the control subscribes the person to; the events-and-destination preview rule stating which future events produce updates and where they appear before following; the explainable-reason rule showing why updates arrive, including manual, automatic, parent-scope, or mention reasons; the separate-delivery-settings rule keeping scope, event type, channel, frequency, digest, and quiet behaviour distinct; the same-context-unfollow rule keeping unfollow, mute, and reduced frequency reachable without leaving the object; and the permission-loss rule stopping or downgrading updates when access is lost or the target is archived, completed, or deleted, so no dead links are sent."
+  },
+  {
+   "title": "Expired saved payment method guide",
+   "url": "https://thevss.shop/blog/what-to-do-when-a-saved-payment-method-on-your-exchange-account-expires",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-19",
+   "notes": "An expired saved payment method guide, opened and verified live: the warn-before-expiry rule acting on a reminder in the weeks before the date so there is no gap in which payments fail; the replacement-as-new-method rule adding the replacement with its current details where the saved entry cannot be edited; the billing-address-match rule entering the address exactly as held on file, since a mismatch is a common unexplained rejection; the finish-verification rule completing the bank check inside the flow, since unfinished details often do not stick; the set-as-default-and-retry rule confirming the replacement is the default for recurring charges and retrying or resuming any that failed; and the every-service-separately rule updating each service that bills the same card, soonest first, since each holds its own saved copy."
+  },
+  {
+   "title": "Countdown timers for real deadlines guide",
+   "url": "https://jsyxi.com/blog/countdown-timers-honest-urgency",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-19",
+   "notes": "A countdown timers guide, opened and verified live: the explainable-deadline rule finishing the sentence naming what changes when the timer reaches zero, with a real event behind it; the full-contract rule recording start, end, authoritative zone, eligibility, what changes, what happens to an open cart, and what happens after expiry; the copy-names-the-event rule stating what the timer measures instead of a bare hurry, with conditions near the timer; the placement-by-decision rule showing the timer only where the deadline is relevant and the item eligible, without stacked interruptions; the clarity-not-panic rule using the smallest useful time unit, readable labels, and no flashing or shaking; and the expiry-state-first rule replacing the offer with an accurate ended state and never quietly restarting or extending without explanation."
   }
  ]
 }
