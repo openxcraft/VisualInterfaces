@@ -265,6 +265,18 @@ The current stable guidelines (2.x) as the build target; the draft 3.0 direction
   routes tested, and never let a revealed password stay revealed
   past submission.
 
+- Note the December 2026 addition in a large open styled set: a
+  read-only code-diff view with unified and split layouts, syntax
+  highlighting, review annotations, optional line-number buttons,
+  folds for unchanged runs, and collapsible file headers, plus a
+  helper that splits a combined diff text into per-file sources.
+  Practical stance: offer split only where width keeps both sides
+  readable and fall back to unified on narrow screens; mark added
+  and removed lines with a sign or label as well as colour; keep
+  annotations anchored to the line they discuss when folds open or
+  close; and keep line-number actions reachable by keyboard
+  without turning every line into a tab stop.
+
 ## States
 
 Every element and page in this group defines all seven states. Missing states are treated as incomplete work.

@@ -7,6 +7,13 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Standards outlook: December 2026 code-diff addition noted — a
+  read-only diff view with unified and split layouts, review
+  annotations, optional line-number buttons, folds, and
+  collapsible file headers, with the narrow-screen unified
+  fallback and the not-colour-alone stance. 1 new source record
+  (2063 total), opened and verified live.
+
 - Row extensions: Proctored exam, Verification-code entry, and
   In-conversation message search — completing roadmap actions 807,
   808, and 809. Three new improvement actions added — 812 Expense

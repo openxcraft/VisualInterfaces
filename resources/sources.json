@@ -16497,6 +16497,14 @@
       "type": "guide",
       "accessed": "2026-12-20",
       "notes": "A cookie banner design guide, opened and verified live: the first-layer rule naming purposes in plain language with accept, reject, and customise actions of equal size, style, and position level, and a link to full details; the settings rule grouping choices into a small number of categories, every non-essential category off by default, the necessary category marked always active rather than given a toggle that does nothing, and vendor detail behind an expandable section; the placement rule keeping the banner noticeable without hiding refusal or degrading the page, stacking full-width actions on small screens, and rendering as an overlay so content does not shift; the operability rule building from real buttons with a labelled container, visible focus, sufficient contrast on every action including reject, and named category controls with a stated state; and the after-choice rule applying the choice at once, stopping optional loading and removing controlled cookies on withdrawal, keeping a persistent settings route, re-asking only after a reasonable period or a meaningful change, and recording what was chosen, when, and which banner version was shown."
+    },
+    {
+      "title": "Code diff component release report",
+      "url": "https://starstruk.ai/repository/meta/astryx/release/v0.7.30",
+      "category": "primitives",
+      "type": "release-notes",
+      "accessed": "2026-12-20",
+      "notes": "A December 2026 release report, opened and verified live: a new read-only code-diff component with syntax-highlighted unified or split diffs, review annotations, optional line-number buttons, folds, and collapsible file headers, plus a helper that splits a combined diff text into per-file sources."
     }
   ]
 }
