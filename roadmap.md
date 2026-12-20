@@ -13428,6 +13428,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    reference rule, the who-and-documents rule, the seat rule, the
    optional-extras rule, and the offline-pass rule, recorded as a new
    source record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 804. Extend the Tax filing and self-assessment row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -13457,7 +13458,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    guide, with the shape-first rule, the tailor rule, the wrong-answer
    rule, the source-figure rule, the repeat-section rule, and the
    after-declaration rule, recorded as a new source record. Done when
-   the extended row passes all quality gates.
+   the extended row passes all quality gates. (Implemented this run.)
 
 805. Extend the Waitlist row in `catalog/patterns.md` with the full
    pattern depth the row now lacks: settle four decisions before the
@@ -13488,7 +13489,8 @@ Done when the row passes all quality gates. (Implemented this run.)
    guide, with the four-decisions rule, the short-form rule, the
    disclosed-priority rule, the fit rule, the offer-window rule, and
    the separate-states rule, recorded as a new source record. Done
-   when the extended row passes all quality gates.
+   when the extended row passes all quality gates. (Implemented this
+   run.)
 
 806. Extend the Age verification gate row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: match the evidence
@@ -13611,6 +13613,100 @@ Done when the row passes all quality gates. (Implemented this run.)
    truthful-conditions rule, the resend-as-request rule, and the
    confirm-and-return rule, recorded as a new source record. Done when
    the extended row passes all quality gates.
+
+809. Extend the In-conversation message search row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: keep the search bar anchored to the conversation while
+   stepping, so the query, the counter, and the previous and next
+   controls stay in reach however far the view jumps, and step by
+   keyboard as well as by control, forwards and backwards, with a
+   clear close action that returns focus to where the search opened.
+   Offer a jump list beside the search once a conversation grows long,
+   earlier messages listed by time and first words, so a remembered
+   exchange is reached by recognition where the exact wording is
+   forgotten, and mark the landed message briefly in words or shape as
+   well as colour so it can be spotted among its neighbours. Keep date
+   context while jumping, day separators in the list and a floating
+   date label while scrolling, so a found message never loses its
+   when. Show a back-to-the-latest control only while the reader is
+   away from the newest message, stating how many newer messages wait
+   below where that count is known, and never move the reader when a
+   new message arrives mid-search. Fold very long messages behind a
+   read-more control during search so matches stay scannable,
+   expanding the one that holds the current match. Where a match sits
+   in a part of the conversation not yet loaded, load around it and
+   land with neighbouring messages either side, never on the matched
+   message alone — distinct from the find-in-page row, which searches
+   a page or document, and from the conversation catch-up summary row,
+   which condenses what was missed rather than finding one message.
+   Sources so far are a long-conversation navigation guide, with the
+   in-conversation search rule, the step-through rule, the jump-list
+   rule, the back-to-bottom rule, the date-context rule, and the
+   folding rule, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
+810. Extend the Broadcast emergency alert row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: build every warning
+   from five parts in a settled order, the source named in full first
+   so credibility is judged at once, then the hazard, the location,
+   the timing, and the guidance, with the guidance moved earlier where
+   the warning is heard rather than read, since a listener cannot re-
+   read. Write the hazard as a consequence in plain words, never a
+   technical state, a gauge reading, or an abbreviation, and name
+   places people recognise, settlements, bridges, and landmarks,
+   rather than administrative areas alone, so each reader can tell in
+   seconds whether the warning concerns them. State exactly where to
+   go, a named safe place or route, never a bare instruction to leave,
+   and do not hedge the action where the hazard itself is uncertain:
+   put the uncertainty in the hazard part and keep the action clear.
+   Give clock times, when to act by and when the next update comes,
+   never soon or shortly, and keep a short direct headline that stands
+   alone on devices showing only that field, with the full text behind
+   it. Keep the same hazard, place, and time on every channel, repeat
+   only consistent content, and close the event with an all-clear or a
+   cancelling message, so a warning never simply stops. Never let
+   colour carry severity alone: pair it with the severity word and the
+   action in text — distinct from the notification escalation row,
+   which grades in-app interruptions by urgency, and from the service
+   status notice row, which reports an outage rather than a danger.
+   Sources so far are a warning-message writing guide, with the five-
+   parts rule, the order rule, the plain-words rule, the known-places
+   rule, the clock-time rule, the headline rule, and the consistency
+   rule, recorded as a new source record. Done when the extended row
+   passes all quality gates.
+
+811. Extend the Threaded message reply row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: record the exact
+   message being answered when a reply starts and show that target in
+   the composer throughout, so a reply never lands under the wrong
+   parent after another branch expands, and let the target be changed
+   or cleared before sending without losing the draft. Cap visual
+   depth: where replies nest, stop indenting before the text column
+   narrows into unreadability and switch to quoted parent snippets or
+   branch cards, keeping who answered whom readable on the narrowest
+   screen. Keep unread and last-read state per thread and per branch,
+   cleared only when the reader actually reaches the new replies,
+   never by opening the thread alone, and return the reader to the
+   exact last-read reply on a later visit. Scope follow, mute, mark-
+   read, collapse, and moderation controls to the thread or branch
+   they affect, stating that scope in the control's label, so muting
+   one branch never silences the whole conversation by accident. Let a
+   notification or copied link open the exact reply, highlighted, with
+   the parent and branch context preserved even where that reply sits
+   in a collapsed, paginated, or moderated branch, and state plainly
+   where the target was deleted or access was removed rather than
+   landing nowhere. Where a thread can be resolved, keep the accepted
+   or resolving reply findable from the thread summary even while its
+   branch is collapsed. Expose the hierarchy through headings, list
+   structure, or labels, never through indentation alone — distinct
+   from the quote reply row, which answers inside the main flow with a
+   preview, and from the annotation and comment thread row, which
+   anchors discussion to document content. Sources so far are a
+   threaded discussion pattern guide, with the persistent-parent rule,
+   the reply-target rule, the branch-depth rule, the unread rule, the
+   scoped-controls rule, the direct-link rule, and the hierarchy rule,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates.
 
 ## Review notes
 
@@ -19102,6 +19198,38 @@ Done when the row passes all quality gates. (Implemented this run.)
   630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
   769, 770, 771, 772, 773, 774, 775, 777, 778, 792, 793, 803, 804,
   805, 807, 808.
+
+- Completed this review (deep editorial 2026-12-20, second cycle of
+  the day): three row extensions in `catalog/patterns.md` — Travel
+  check-in, Tax filing and self-assessment, and Waitlist — completing
+  roadmap actions 803, 804, and 805. Each extension follows the guide
+  recorded with its action when it was written. Three new improvement
+  actions added (809 In-conversation message search extension, 810
+  Broadcast emergency alert extension, and 811 Threaded message reply
+  extension), the three thinnest pattern rows without an open action,
+  at 1401, 1402, and 1404 characters against a median of 1948;
+  whitespace-tolerant dedup confirmed no existing action for any of
+  the three. 3 new source records (2058 total); the three guides
+  behind the new actions were opened and verified live this cycle.
+  Coverage matrix unchanged by this review (569 pattern rows, Full
+  580, Gap 65; row extensions add depth, not rows). Research: December
+  platform items already recorded or held, with no new substantive
+  finding from the platform scan. Held items: the browser release in
+  early stable since 9 December, full stable 5 January 2027; the next
+  browser release scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
+  769, 770, 771, 772, 773, 774, 775, 777, 778, 792, 793, 807, 808,
+  809, 810, 811.
 
 ## Pre-publish checklist
 

@@ -16441,6 +16441,30 @@
    "type": "guide",
    "accessed": "2026-12-20",
    "notes": "A verification code entry guide, opened and verified live: the destination-first rule showing where the code was sent, masked to suit the setting, with a change route that never lets a code for the old address verify the new one; the sequence-not-a-quantity rule preserving a leading zero through entry, paste, and autofill with one logical field and one accessible label; the guidance-versus-error rule treating an incomplete entry as guidance, trimming pasted spaces without guessing or dropping characters, and advancing only on a confirmed response; the truthful-conditions rule giving incomplete, mismatched, expired, and unreachable states their own message and next action, with combined wording where the service combines conditions; the resend-as-request rule giving resend its own pending and result states, a cooldown labelled apart from code expiry, and a plain statement of whether a new code retires the previous one; and the confirm-and-return rule confirming the result without claiming more than was proved and returning to the intended task."
+  },
+  {
+   "title": "Finding your way around a long chat guide",
+   "url": "https://www.azcom.ai/help/secretary/finding-your-way-in-a-long-chat/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-20",
+   "notes": "A long-conversation navigation guide, opened and verified live: the in-conversation search rule opening search from the conversation header so the scope stays inside the one conversation; the step-through rule highlighting every match with a current-over-total counter, stepping forwards and backwards by keyboard as well as by control, and closing with a clear action or the escape key; the jump-list rule offering a list of earlier messages by time and first words once a conversation grows long, with the landed message marked briefly so it can be spotted; the back-to-bottom rule showing a return control only while the reader is scrolled away from the newest message; the date-context rule separating days and keeping a floating date label while scrolling so a found message keeps its when; and the folding rule collapsing very long messages behind a read-more control so the conversation stays scannable while searching."
+  },
+  {
+   "title": "Writing warning messages people act on guide",
+   "url": "https://climmatech.com/resources/blog/writing-warning-messages-people-act-on",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-20",
+   "notes": "A warning-message writing guide, opened and verified live: the five-parts rule carrying source, hazard, location, time, and guidance in every warning, since each part is linked to people taking protective action; the order rule opening with the source named in full, then hazard, location, timing, and guidance, with guidance earlier where the message is heard rather than read; the plain-words rule replacing technical states and abbreviations with consequences and full names; the known-places rule naming landmarks and settlements people recognise rather than administrative areas alone, and stating exactly where to go; the clock-time rule giving an absolute time for action and a stated time for the next update instead of soon; the headline rule keeping a short direct headline for devices that show only that field, with the full text behind it; and the consistency rule keeping the same hazard, place, and time on every channel, repeating only consistent content, and closing with an all-clear or a cancelling message."
+  },
+  {
+   "title": "Threaded discussion pattern guide",
+   "url": "https://uxpatternsguide.com/patterns/threaded-discussion/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-20",
+   "notes": "A threaded discussion pattern guide, opened and verified live: the persistent-parent rule keeping the parent message, its author, time, and reply count visible at the head of the thread surface; the reply-target rule recording the exact message being answered and showing that target while composing, so a reply never lands under the wrong parent after another branch expands; the branch-depth rule capping visual indentation, switching to quoted parent snippets or branch cards on narrow screens rather than indenting until replies are unreadable; the unread rule keeping unread and last-read state per thread and per branch, cleared only when the reader reaches the new replies; the scoped-controls rule keeping follow, mute, mark-read, collapse, and moderation controls scoped to the thread or branch they affect; the direct-link rule opening the exact reply from a notification or copied link, highlighted, with parent context preserved even where the reply sits in a collapsed or paginated branch; and the hierarchy rule exposing reply structure through headings, list structure, or labels rather than visual indentation alone."
   }
  ]
 }

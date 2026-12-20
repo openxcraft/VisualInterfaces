@@ -227,6 +227,28 @@ The current stable guidelines (2.x) as the build target; the draft 3.0 direction
   lacks, and check enlarged text at the largest system
   setting for clipped labels and overlapping controls.
 
+- Note the 2026 single-engine addition for out-of-order
+  streaming, shipped in one engine family only so far: the
+  server sends a named placeholder where slow content will
+  land, then sends that content later in the same response
+  inside a template aimed at the placeholder, so the page
+  shell arrives and reads in order while a slow section
+  fills in without any script moving nodes into place. A
+  template patches only markers inside its own parent,
+  unless it sits directly in the page body, where it can
+  reach the whole document. Practical stance: treat it as
+  progressive enhancement with a real fallback, never as
+  the only route to the content — where support is missing
+  the template stays inert and the placeholder would read
+  as loading for ever, so ship a small script fallback or
+  render the section in order, keep the placeholder the
+  same size as the arriving content so nothing shifts,
+  label the placeholder as loading for assistive
+  technology, and announce the arrived content once
+  instead of leaving a silent swap. Test the unsupported
+  path first: the section must still arrive, readable and
+  in the right place, with the enhancement switched off.
+
 ## States
 
 Every element and page in this group defines all seven states. Missing states are treated as incomplete work.

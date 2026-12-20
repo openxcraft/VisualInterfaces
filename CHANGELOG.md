@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Travel check-in, Tax filing and self-assessment, and
+  Waitlist — completing roadmap actions 803, 804, and 805. Three new
+  improvement actions added — 809 In-conversation message search
+  extension, 810 Broadcast emergency alert extension, and 811 Threaded
+  message reply extension — the three thinnest pattern rows without an
+  open action. 3 new source records (2058 total); the three guides
+  behind the new actions were opened and verified live. Research:
+  December platform items already recorded or held; held items
+  (browser release in early stable since 9 December, full stable 5
+  January 2027; next browser release scheduled 12 January 2027).
+
+- Standards outlook: 2026 single-engine addition for
+  out-of-order streaming noted — a named placeholder sent
+  first and its content later in the same response, with
+  the inert-template risk, the parent-scope limit, and the
+  script-or-in-order fallback stance. No new source record;
+  the roundup behind the note was already recorded and was
+  opened and verified live again.
+
 - Row extension: Age verification gate — completing roadmap action
   806, added and implemented in this run. Two further improvement
   actions added — 807 Proctored exam extension and 808 Verification-
