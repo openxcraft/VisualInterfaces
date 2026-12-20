@@ -13673,7 +13673,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    parts rule, the order rule, the plain-words rule, the known-places
    rule, the clock-time rule, the headline rule, and the consistency
    rule, recorded as a new source record. Done when the extended row
-   passes all quality gates.
+   passes all quality gates. (Implemented this run.)
 
 811. Extend the Threaded message reply row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: record the exact
@@ -13706,7 +13706,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    the reply-target rule, the branch-depth rule, the unread rule, the
    scoped-controls rule, the direct-link rule, and the hierarchy rule,
    recorded as a new source record. Done when the extended row passes
-   all quality gates.
+   all quality gates. (Implemented this run.)
 
 812. Extend the Expense claim submission row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: build the claim from
@@ -13715,29 +13715,31 @@ Done when the row passes all quality gates. (Implemented this run.)
    directly from the claim so approval never waits on a separate hunt
    for evidence. Show the running total apart from what is owed to the
    claimant, so an item paid on a shared card passes the same approval
-   without being reimbursed, and a claim made only of card items closes
-   once approved with nothing added to pay. Where a category is priced
-   per unit, mileage by distance or an allowance by the day, ask for the
-   quantity and work the amount out from a rate shown under the field,
-   never asking the claimant to do the arithmetic unseen. Where a
-   receipt is in another currency, take the amount exactly as it appears
-   on the receipt with its currency code and the rate charged, show the
-   converted figure beside them, and let reviewers check the rate
-   against the receipt rather than trusting it silently. State policy as
-   the person types: a per-item limit, a threshold above which a receipt
-   is required, and a threshold above which a justification is required,
-   with a draft saveable while a rule is broken and submission refused,
-   naming the rule, until it is put right. Lock a submitted claim
-   against editing, allow cancellation only before a decision with a
-   plain outcome where a decision lands at the same moment, state which
-   pay period an approved claim will be reimbursed in and when it
-   becomes paid, and show the reviewer reason on a rejected claim —
-   distinct from the receipt capture row, which records one receipt, and
-   from the document scanner row, which captures a document. Sources so
-   far are an expense claims guide, with the line-item rule, the
-   owed-versus-card rule, the per-unit rule, the other-currency rule,
-   the policy-as-you-type rule, and the state rule, recorded as a new
-   source record. Done when the extended row passes all quality gates.
+   without being reimbursed, and a claim made only of card items
+   closes once approved with nothing added to pay. Where a category is
+   priced per unit, mileage by distance or an allowance by the day,
+   ask for the quantity and work the amount out from a rate shown
+   under the field, never asking the claimant to do the arithmetic
+   unseen. Where a receipt is in another currency, take the amount
+   exactly as it appears on the receipt with its currency code and the
+   rate charged, show the converted figure beside them, and let
+   reviewers check the rate against the receipt rather than trusting
+   it silently. State policy as the person types: a per-item limit, a
+   threshold above which a receipt is required, and a threshold above
+   which a justification is required, with a draft saveable while a
+   rule is broken and submission refused, naming the rule, until it is
+   put right. Lock a submitted claim against editing, allow
+   cancellation only before a decision with a plain outcome where a
+   decision lands at the same moment, state which pay period an
+   approved claim will be reimbursed in and when it becomes paid, and
+   show the reviewer reason on a rejected claim — distinct from the
+   receipt capture row, which records one receipt, and from the
+   document scanner row, which captures a document. Sources so far are
+   an expense claims guide, with the line-item rule, the owed-versus-
+   card rule, the per-unit rule, the other-currency rule, the policy-
+   as-you-type rule, and the state rule, recorded as a new source
+   record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 813. Extend the Gym and fitness class booking row in
    `catalog/patterns.md` with the full pattern depth the row now lacks:
@@ -13805,6 +13807,91 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the placement rule, the operability rule, and the after-choice
    rule, recorded as a new source record. Done when the extended row
    passes all quality gates.
+
+815. Extend the Order editing after placement row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: state the cutoff as an order state, editable while placed,
+   confirmed, preparing, or packed and read-only once shipped,
+   delivered, or cancelled, with the edit action removed and the
+   reason shown rather than left to fail on saving. Keep a removed
+   line on screen marked as removed with an undo until the edit is
+   saved, so a mistaken removal is reversed in place instead of
+   searched for again. Warn on the row where an added item is nearly
+   out of stock, a hard warning blocking saving until the quantity
+   drops and a softer one naming that stock would go below zero before
+   it is accepted. Show a summary of changes before saving, the old
+   and new totals and what is left to collect or refund, leaving an
+   approved deposit as it is and showing the remainder, and settle
+   that difference in the same step rather than leaving a pending
+   balance unnamed. Where a delivery is already booked, update or
+   recreate it after saving and say so, since the courier otherwise
+   keeps the old amount. Require a plain-words reason for the edit,
+   saved in the order timeline for the team and never shown to the
+   buyer, and update stock on save, removed items returning and added
+   items reserved — distinct from the order cancellation row, which
+   ends the order, and from the saved-cart recovery row, which revives
+   a cart never placed. Sources so far are an order-editing guide,
+   with the cutoff rule, the removed-item rule, the stock rule, the
+   summary rule, the delivery rule, and the reason rule, recorded as a
+   new source record. Done when the extended row passes all quality
+   gates.
+
+816. Extend the Link preview row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: build the card from page-head
+   metadata, title, type, image, and canonical address, with a one-or-
+   two-sentence description and site name, and let card-specific tags
+   fall back to the shared ones so one well-kept set serves every
+   surface. Choose who fetches the page deliberately and state the
+   trade: fetching on each reader's device exposes that reader to the
+   site on arrival, fetching on the sender's device keeps a private
+   conversation private and gives everyone the same card, and fetching
+   on a server gives one consistent cacheable card while exposing the
+   link to that server. Harden a server fetcher against addresses it
+   should never reach, rejecting private and special-purpose
+   destinations at connection time, re-checking every redirect,
+   capping response size and time, and never running page scripts.
+   Show the real domain on the card, since metadata is self-reported
+   and a page can claim any title or image, so a mismatch is visible
+   before anyone taps. Version image addresses when they change so
+   caches do not keep stale titles and pictures, proxy preview images
+   so rendering does not report each reader to the image host, and
+   render the plain link, still tappable, where preview data is
+   missing or timed out rather than an empty card — distinct from the
+   system share sheet row, which sends content onward, and from the
+   quote reply row, which answers a message inside the flow. Sources
+   so far are a link preview guide, with the metadata rule, the
+   fetcher rule, the hardening rule, the trust rule, the freshness
+   rule, and the fallback rule, recorded as a new source record. Done
+   when the extended row passes all quality gates.
+
+817. Extend the Order receipt row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: serve two jobs in order,
+   answering whether the order worked at once and, for a later visit
+   by someone who has forgotten the purchase, what exactly was bought,
+   what it cost, when it arrives, and how to change or return it,
+   treating the page as a receipt that happens to be celebrating. Hold
+   the whole record in plain text: items in the words and variants
+   chosen, the total with currency, tax, and how it was paid including
+   whether a second charge is coming, the arrival date or window and
+   what happens if it misses, a working route when something goes
+   wrong, the change and return deadline stated as a date, and the
+   terms version that applied at purchase rather than whatever is
+   current. Put the reference number in the page heading and in the
+   confirmation message subject, and give dates rather than durations,
+   so the record is found by searching messages and read without
+   remembering the order day. Pair the page with a durable copy the
+   buyer can keep and reproduce unchanged, at a stable address keyed
+   to the reference, never a record that expires with the session or
+   only promises a later message. State success in text and move focus
+   to the confirmation heading, so it is announced rather than drawn
+   as a tick alone, and order the screen record first, outcome second,
+   one mark of achievement third, and nothing sold — distinct from the
+   order tracking row, which follows a parcel after dispatch, and from
+   the order cancellation row, which ends the order. Sources so far
+   are a checkout confirmation guide, with the two-jobs rule, the
+   record rule, the retrieval rule, the durability rule, the
+   announcement rule, and the ordering rule, recorded as a new source
+   record. Done when the extended row passes all quality gates.
 
 ## Review notes
 
@@ -19359,6 +19446,38 @@ Done when the row passes all quality gates. (Implemented this run.)
   605, 606, 607, 615, 616, 630, 631, 645, 646, 660, 661, 762, 763, 764,
   765, 766, 767, 768, 769, 770, 771, 772, 773, 774, 775, 777, 778, 792,
   793, 810, 811, 812, 813, 814.
+
+- Completed this review (deep editorial 2026-12-20, fourth cycle of
+  the day): three row extensions in `catalog/patterns.md` — Broadcast
+  emergency alert, Threaded message reply, and Expense claim
+  submission — completing roadmap actions 810, 811, and 812. Each
+  extension follows the guide recorded with its action when it was
+  written. Three new improvement actions added (815 Order editing
+  after placement extension, 816 Link preview extension, and 817 Order
+  receipt extension), the three thinnest pattern rows without an open
+  action, at 1407, 1411, and 1412 characters against a median of 1964;
+  whitespace-tolerant dedup confirmed no existing action for any of
+  the three. 3 new source records (2066 total); the three guides
+  behind the new actions were opened and verified live this cycle.
+  Coverage matrix unchanged by this review (569 pattern rows, Full
+  580, Gap 65; row extensions add depth, not rows). Research: December
+  platform items already recorded or held, with no new substantive
+  finding from the platform scan. Held items: the browser release in
+  early stable since 9 December, full stable 5 January 2027; the next
+  browser release scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
+  769, 770, 771, 772, 773, 774, 775, 777, 778, 792, 793, 813, 814,
+  815, 816, 817.
 
 ## Pre-publish checklist
 

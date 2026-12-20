@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Broadcast emergency alert, Threaded message reply,
+  and Expense claim submission — completing roadmap actions 810, 811,
+  and 812. Three new improvement actions added — 815 Order editing
+  after placement extension, 816 Link preview extension, and 817 Order
+  receipt extension — the three thinnest pattern rows without an open
+  action. 3 new source records (2066 total); the three guides behind
+  the new actions were opened and verified live. Research: December
+  platform items already recorded or held; held items (browser release
+  in early stable since 9 December, full stable 5 January 2027; next
+  browser release scheduled 12 January 2027).
+
 - Standards outlook: December 2026 code-diff addition noted — a
   read-only diff view with unified and split layouts, review
   annotations, optional line-number buttons, folds, and
