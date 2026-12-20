@@ -1,6 +1,6 @@
 {
  "version": "0.1.0",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "sources": [
   {
    "title": "Design trends overview for 2026",
@@ -16385,6 +16385,62 @@
    "type": "guide",
    "accessed": "2026-12-19",
    "notes": "A home screen widget design guide, opened and verified live: the one-verb rule finishing the sentence this widget lets me with a single verb phrase, so a tap never does one of several unpredictable things; the glanceable-density rule showing the essential information first, neither so sparse the widget seems unnecessary nor so dense it stops reading at a glance; the size-tier rule adding a layer of information at each larger size rather than stretching the smallest layout, and offering a size only where it adds value; the tinted-appearance rule designing for full-colour, tinted, and monochrome renderings so meaning never lives in colour alone; the refresh-budget rule showing only content still true minutes later, stating when it was last updated where freshness matters, and keeping the stale state honest; and the recoverable-tap rule giving any in-widget action an undo or editable history against stray taps, with private labels kept off lock-screen surfaces visible to anyone holding the device."
+  },
+  {
+   "title": "December 2026 style features roundup",
+   "url": "https://buildbetterwebsite.com/css-wrapped-2026-10-new-css-features-worth-using-now/",
+   "category": "trends",
+   "type": "guide",
+   "accessed": "2026-12-20",
+   "notes": "A December 2026 roundup of the year's style and platform additions, opened and verified live: a text-scale page declaration, available in one engine family since early 2026, letting a page follow the reader's system text-size preference; margin-trim, shipped later in 2026, letting a container trim the margins of its first and last children at its edges so padding stays even without first- and last-element rules; and overscroll-behavior applying on dialogs even where the dialog does not overflow, so scrolling inside an open dialog stops at its edge instead of chaining into the page behind it. The same roundup repeats already-recorded items: contrast-based text colour, text fitting, gap decorations, balanced flex wrapping, scroll-state queries, media state pseudo-classes, a customisable select listbox, and arrow-key group navigation."
+  },
+  {
+   "title": "Web check-in guide",
+   "url": "https://www.easemytrip.com/blog/how-to-do-web-check-in",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-20",
+   "notes": "A web check-in guide, opened and verified live: the window rule stating when check-in opens and closes for this booking, since every operator sets its own window and the closing time is the one people forget; the reference rule asking for the operator booking reference and the family name exactly as ticketed, and naming the mix-up where a portal booking identifier is not the operator reference behind most booking-not-found errors; the who-and-documents rule selecting which travellers are checking in together and verifying travel document details digit by digit where the route needs them; the seat rule showing free and paid seats distinctly, with a taken or unconfirmable seat falling back to an assigned one rather than blocking check-in; the optional-extras rule keeping meals, baggage, and priority offers skippable in one action; and the offline-pass rule saving the pass to a wallet, a file, and an image that work without a connection, while stating plainly whether a bag drop or document check at the counter is still required."
+  },
+  {
+   "title": "Self-assessment return pages guide",
+   "url": "https://www.rhodiumaccounting.co.uk/self-assessment-tax-return-pages-explained",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-20",
+   "notes": "A self-assessment return guide, opened and verified live: the shape-first rule showing the whole return before the first question, which sections everyone completes, which only some people need, and which early answers decide the rest, since most of a return does not apply to a given filer; the tailor rule turning page selection into plain questions at the start where each yes switches on the matching section; the wrong-answer rule warning that a mistaken early answer is the commonest reason a needed section never appears, with a route back to change it; the source-figure rule naming where each figure comes from, copied from a supplied statement where one exists and from the filer's own records where none does, with gross amounts before fees or expenses; the repeat-section rule giving one section per job or source rather than merging them; and the after-declaration rule stating the payment, refund, and amendment routes and their deadlines once the declaration is signed."
+  },
+  {
+   "title": "Waitlist form guide",
+   "url": "https://formlova.com/en/blog/waitlist-form-guide-en",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-20",
+   "notes": "A waitlist form guide, opened and verified live: the four-decisions rule settling the capacity trigger, the priority order, the offer window, and the confirmation step before the form is published, since an undefined rule is where waitlists fail; the short-form rule asking only for a name, a contact channel, what is being waited for, quantity where capacity counts seats, and consent to be contacted, because the person is not receiving the thing yet; the disclosed-priority rule stating the order on the form itself, first come first served by default and any segment priority named openly rather than discovered later; the fit rule matching an opening to party size and flexibility so a two-seat opening is not offered to a party of four; the offer-window rule sending one offer at a time with an absolute deadline, long enough to sleep and travel yet short enough that silence does not block the queue; and the separate-states rule keeping joined, offered, accepted, declined, and expired distinct, since an offer is not a confirmation."
+  },
+  {
+   "title": "Age gate pattern guide",
+   "url": "http://uxpatternsguide.com/patterns/age-gate/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-20",
+   "notes": "An age gate pattern guide, opened and verified live: the evidence-matched-to-risk rule using the least intrusive age evidence that fits the surface, from a declared age or age band up to a stronger assurance handoff; the separate-decisions rule keeping parent or guardian consent apart from marketing, tracking, cookie, terms, and device permission choices; the block-the-leaks rule closing previews, search snippets, recommendations, notifications, and deep links until eligibility is known; the route-not-a-dead-end rule giving an under-threshold person a child-safe alternative, a guardian route, and a correction and appeal path with retention stated; the bounded-retries rule preventing unlimited birth-date guessing while allowing genuine correction; the truthful-handoff-states rule handling pending, failed, cancelled, and unavailable assurance results without claiming success; and the known-age-session rule avoiding repeat prompts for a signed-in known age until policy, region, account state, or session risk changes."
+  },
+  {
+   "title": "Online proctored exam guide",
+   "url": "https://certgrid.app/blog/online-proctored-exam-what-to-expect",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-20",
+   "notes": "An online proctored exam guide, opened and verified live: the rehearse-twice rule running the system check at booking and again the day before on the actual machine, room, and network, since failures are environmental; the same-exam-either-route rule that a test centre offers the identical exam and pass mark with the environment supplied, while the online route leaves every technical risk with the candidate; the fix-the-name-match-early rule that the name on the photo document must match the booking character for character and a mismatch cannot be repaired on the day; the early-check-in rule using the full check-in window for the identity check, room sweep, and cleared desk; the named-flag-behaviours rule listing reading aloud, looking away, leaving the frame, another person entering, and a sounding phone, with a flag as a marker for human review rather than an automatic failure; and the scripted-failure-route rule staying seated and in frame, using the in-session support route, relaunching with the same booking to resume, and raising a case the same day where resuming is impossible."
+  },
+  {
+   "title": "Verification code entry guide",
+   "url": "https://pixso.net/articles/verification-code-ui-design/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-20",
+   "notes": "A verification code entry guide, opened and verified live: the destination-first rule showing where the code was sent, masked to suit the setting, with a change route that never lets a code for the old address verify the new one; the sequence-not-a-quantity rule preserving a leading zero through entry, paste, and autofill with one logical field and one accessible label; the guidance-versus-error rule treating an incomplete entry as guidance, trimming pasted spaces without guessing or dropping characters, and advancing only on a confirmed response; the truthful-conditions rule giving incomplete, mismatched, expired, and unreachable states their own message and next action, with combined wording where the service combines conditions; the resend-as-request rule giving resend its own pending and result states, a cooldown labelled apart from code expiry, and a plain statement of whether a new code retires the previous one; and the confirm-and-return rule confirming the result without claiming more than was proved and returning to the intended task."
   }
  ]
 }

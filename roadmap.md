@@ -13334,7 +13334,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    reason-first rule, the matched-alternative rule, the warmth-over-
    pressure rule, the failed-payment-is-not-cancellation rule, and the
    close-cleanly rule, recorded as a new source record. Done when the
-   extended row passes all quality gates.
+   extended row passes all quality gates. (Implemented this run.)
 
 801. Extend the Donation at checkout row in `catalog/patterns.md` with
    the full pattern depth the row now lacks: pick one cause at a time
@@ -13364,7 +13364,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    with the one-cause rule, the placement rule, the two-formats rule,
    the exact-amount rule, the never-pre-ticked rule, and the
    remittance rule, recorded as a new source record. Done when the
-   extended row passes all quality gates.
+   extended row passes all quality gates. (Implemented this run.)
 
 802. Extend the Home-screen widget row in `catalog/patterns.md` with
    the full pattern depth the row now lacks: give the widget one job
@@ -13397,7 +13397,220 @@ Done when the row passes all quality gates. (Implemented this run.)
    glanceable-density rule, the size-tier rule, the tinted-appearance
    rule, the refresh-budget rule, and the recoverable-tap rule,
    recorded as a new source record. Done when the extended row passes
-   all quality gates.
+   all quality gates. (Implemented this run.)
+
+803. Extend the Travel check-in row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: state the check-in window for
+   this booking in absolute times, when it opens and when it closes,
+   since every operator sets its own window and the closing time is
+   the one people forget, and say what missing it costs, whether a
+   counter queue, a fee, or a lost seat choice. Ask for the operator
+   booking reference and the family name exactly as ticketed, accept a
+   ticket number or contact address where the operator allows it, and
+   name the common mix-up plainly where a portal booking identifier is
+   not the operator reference, since that confusion sits behind most
+   booking-not-found errors. Let the traveller select who is checking
+   in where a booking holds several people, and verify travel document
+   details digit by digit only where the route requires them, warning
+   that a typo here surfaces at the departure point. Show free and
+   paid seats distinctly on the seat choice, keep extras such as
+   meals, baggage, and priority skippable in one action without
+   blocking progress, and where a chosen seat cannot be confirmed fall
+   back to an assigned seat with the change stated rather than failing
+   the whole check-in. End with a pass that works offline, saved to a
+   wallet, a file, and an image, and state plainly what remains:
+   straight to security with hand baggage only, a bag drop with its
+   own cutoff that check-in does not extend, or a document check at
+   the counter where the route still requires one — distinct from the
+   flight search and booking row, which buys the ticket, and from the
+   appointment check-in row, which confirms arrival at a place.
+   Sources so far are a web check-in guide, with the window rule, the
+   reference rule, the who-and-documents rule, the seat rule, the
+   optional-extras rule, and the offline-pass rule, recorded as a new
+   source record. Done when the extended row passes all quality gates.
+
+804. Extend the Tax filing and self-assessment row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: show the shape of the whole return before the first
+   question, which sections everyone completes, which only some filers
+   need, and which early answers decide the rest, since most of a
+   return does not apply to a given filer and seeing that first
+   removes the fear of the full list. Turn section selection into
+   plain tailor questions at the start where each yes switches on the
+   matching section, and warn that a mistaken early answer is the
+   commonest reason a needed section never appears, with a visible
+   route back to change an answer and have sections appear or
+   disappear without losing figures already entered. Name where each
+   figure comes from beside its field, copied from a supplied
+   statement where one exists and taken from the filer's own records
+   where none does, and state gross amounts before fees or expenses
+   where that is what is asked, since net figures are the classic
+   silent error. Give one repeatable section per job or income source
+   rather than merging them, save and resume across sittings, and keep
+   a running estimate separate from the final calculation. Close with
+   a review of every section, a declaration in plain words, and the
+   after-filing routes stated with deadlines: how to pay, where a
+   refund lands, and how long an amendment stays possible — distinct
+   from the form flow row, which covers structured input in general,
+   and from the expense claim submission row, which claims money back
+   from an employer. Sources so far are a self-assessment return pages
+   guide, with the shape-first rule, the tailor rule, the wrong-answer
+   rule, the source-figure rule, the repeat-section rule, and the
+   after-declaration rule, recorded as a new source record. Done when
+   the extended row passes all quality gates.
+
+805. Extend the Waitlist row in `catalog/patterns.md` with the full
+   pattern depth the row now lacks: settle four decisions before the
+   form is published and state them where people join, the capacity
+   count at which confirmed places switch to waitlist entries, the
+   priority order when a place opens, how long an offer stays open,
+   and what the offered person must do to confirm, since an undefined
+   rule is where waitlists fail and an empty place waits while
+   fairness is argued. Keep the join form shorter than a confirmed
+   registration, a name, a contact channel, what is being waited for,
+   quantity where capacity counts seats, flexibility about
+   alternatives, and consent to be contacted, because the person is
+   not receiving the thing yet and should not work as if they were.
+   Disclose the priority order on the form itself, first come first
+   served by default, any segment priority named openly rather than
+   discovered later, and fit matching where an opening suits only some
+   entries, so a two-seat opening is never offered to a party of four.
+   Send one offer at a time for one opening, with an absolute deadline
+   in a named time zone, long enough to sleep and travel yet short
+   enough that silence does not block the queue, and say in the offer
+   whether confirming first is what secures the place where several
+   offers run at once. Keep joined, offered, accepted, declined, and
+   expired as separate visible states with a leave action throughout,
+   since an offer is not a confirmation and a promotion is not a yes —
+   distinct from the high-demand queue row, which holds people before
+   a sale opens, and from the appointment standby list row, which
+   fills a single day's gaps. Sources so far are a waitlist form
+   guide, with the four-decisions rule, the short-form rule, the
+   disclosed-priority rule, the fit rule, the offer-window rule, and
+   the separate-states rule, recorded as a new source record. Done
+   when the extended row passes all quality gates.
+
+806. Extend the Age verification gate row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: match the evidence
+   to the risk in named steps — a declared age or age band where only
+   coarse adaptation is needed, a fuller date where the threshold is
+   exact, and a stronger assurance handoff only where regulated
+   content, payments, or child-data collection require higher
+   confidence — and say at each step what is collected, why that much,
+   and what is kept afterwards, since the gate itself becomes a
+   privacy risk when it gathers identity evidence a coarse decision
+   never needed. Keep every surrounding decision separate and
+   separately labelled: a parent or guardian route where a child may
+   continue only with adult authorisation, never bundled with
+   marketing, tracking, cookie, terms, or device-permission choices.
+   Block the leaks around the gate as well as the gate itself —
+   previews, search snippets, recommendations, notifications, and deep
+   links stay closed until eligibility is known, and nothing
+   restricted shows behind or before the prompt. Make the under-
+   threshold outcome a route, not a dead end: a child-safe or general
+   alternative where one exists, the guardian route where it applies,
+   and a correction and appeal path for a genuine mistake, with what
+   data is retained or deleted stated plainly. Bound the retries so
+   the answer cannot simply be guessed again and again until one
+   passes, while keeping the honest correction route open. Handle the
+   handoff states in full where a stronger check is used — pending,
+   failed, cancelled, and unavailable each return to a truthful state
+   that never claims success — and let a known-age signed-in session
+   skip repeat prompts until policy, region, account state, or session
+   risk changes. Announce each outcome as status text and keep the
+   guardian, correction, appeal, privacy, and alternative routes
+   reachable by keyboard. Distinct from the guardian approval request
+   row, which carries the adult authorisation itself, and from the age
+   assurance flow row, which covers the stronger check the gate may
+   hand off to. Sources so far are an age gate pattern guide, with the
+   evidence-matched-to-risk rule, the separate-decisions rule, the
+   block-the-leaks rule, the route-not-a-dead-end rule, the bounded-
+   retries rule, the truthful-handoff-states rule, and the known-age-
+   session rule, recorded as a new source record. Done when the
+   extended row passes all quality gates. (Implemented this run.)
+
+807. Extend the Proctored exam row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: rehearse the sitting, not
+   just the subject — run the system check twice, once at booking and
+   again the day before on the actual machine, in the actual room, on
+   the actual network, since the failures are environmental: a managed
+   work laptop, a connection that reconnects itself, a second display
+   still attached, a virtual camera left behind, updates on an evening
+   schedule. State the choice plainly at booking where a test centre
+   exists: the same exam and the same pass mark either way, with the
+   online route handing the candidate the room, the machine, and every
+   technical risk, so an unreliable connection or a room that cannot
+   stay empty makes the centre the lower-risk choice rather than the
+   easier exam. Fix the identity match weeks ahead, not at check-in:
+   the name on the photo document and the name on the booking must
+   agree character for character, a middle name on one and not the
+   other being a common turn-away that cannot be repaired on the day.
+   Open check-in early enough to absorb trouble — the identity check,
+   the room sweep including under the desk and the walls behind, the
+   cleared desk — and publish what the sweep looks for and what is
+   permitted, down to water, scratch paper, and the on-screen notepad,
+   before the slot rather than during it. Name the behaviours that
+   draw a flag before the sitting starts — reading aloud, looking away
+   for long stretches, leaving the frame, another person entering, a
+   phone sounding in the room — and state that a flag is a marker for
+   human review, not an automatic failure, so ordinary thinking is not
+   treated as misconduct. Script the failure route in advance and show
+   it at the moment of failure: stay seated and in frame, use the in-
+   session support route so the failure itself is on the record,
+   relaunch with the same booking rather than starting a fresh attempt
+   where the session is saved and resumes at the same question, and
+   raise a case the same day while the session record is current where
+   resuming proves impossible. Distinct from the identity verification
+   onboarding row, which verifies a person once for an account, and
+   from the live call controls row, which governs a call rather than a
+   supervised sitting. Sources so far are an online proctored exam
+   guide, with the rehearse-twice rule, the same-exam-either-route
+   rule, the fix-the-name-match-early rule, the early-check-in rule,
+   the named-flag-behaviours rule, and the scripted-failure-route
+   rule, recorded as a new source record. Done when the extended row
+   passes all quality gates.
+
+808. Extend the Verification-code entry row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: show the destination
+   before asking for the code — where it was sent, masked to suit the
+   setting, since a heavily masked address can hide the very typing
+   mistake the person needs to spot while a shared screen or a
+   recovery flow calls for greater privacy — with a visible route to
+   change the destination that returns to an editable address, keeps
+   the surrounding context, and never lets a code sent to the old
+   address complete verification of the new one. Treat the code as a
+   sequence to reproduce, not a quantity: a leading zero survives
+   entry, paste, and autofill, with no separators, steppers, or
+   arithmetic formatting, and any segmented appearance stays one
+   logical field with one accessible label rather than a row of
+   unexplained boxes. Keep guidance and error apart: an incomplete
+   entry is guidance until a complete value is submitted, surrounding
+   spaces on a pasted code are trimmed without guessing missing
+   characters or silently dropping any from the middle, and the next
+   screen follows a confirmed response, never the mere presence of the
+   right number of digits, with duplicate submission prevented while
+   checking is in progress. Give each reported condition its own
+   truthful message and next action — incomplete, mismatched, expired,
+   attempts exhausted, and service unreachable, where the last never
+   claims the code was wrong — and where the service combines
+   conditions, use combined wording rather than inventing a precise
+   diagnosis. Make resend a request with its own pending and result
+   states, not a promise of delivery: a cooldown that reflects a real
+   limit and is labelled apart from the code expiry period, a plain
+   statement of whether requesting a new code retires the previous
+   one, and, once resending is exhausted, a switch to the alternate
+   route instead of an endless resend control. Confirm the result
+   plainly and return to the intended task without claiming more than
+   was proved, give an already-verified destination its own
+   understandable outcome, and keep the original screen usable where
+   the code is opened on another device. Distinct from the second-
+   factor sign-in row, which chooses the factor, and from the passkey
+   sign-in row, which avoids codes entirely. Sources so far are a
+   verification code entry guide, with the destination-first rule, the
+   sequence-not-a-quantity rule, the guidance-versus-error rule, the
+   truthful-conditions rule, the resend-as-request rule, and the
+   confirm-and-return rule, recorded as a new source record. Done when
+   the extended row passes all quality gates.
 
 ## Review notes
 
@@ -18824,6 +19037,71 @@ Done when the row passes all quality gates. (Implemented this run.)
   630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
   769, 770, 771, 772, 773, 774, 775, 777, 778, 792, 793, 800, 801,
   802.
+
+- Completed this review (deep editorial 2026-12-20, first cycle of the
+  day): three row extensions in `catalog/patterns.md` — Recurring
+  donation, Donation at checkout, and Home-screen widget — completing
+  roadmap actions 800, 801, and 802. Each extension follows the guide
+  recorded with its action when it was written. Three new improvement
+  actions added (803 Travel check-in extension, 804 Tax filing and
+  self-assessment extension, and 805 Waitlist extension), the three
+  thinnest pattern rows without an open action, at 1389, 1390, and
+  1392 characters against a median of 1942; whitespace-tolerant dedup
+  confirmed no existing action for any of the three. 3 new source
+  records (2052 total); the three guides behind the new actions were
+  opened and verified live this cycle. Coverage matrix unchanged by
+  this review (569 pattern rows, Full 580, Gap 65; row extensions add
+  depth, not rows). Research: December platform items already recorded
+  or held, with no new substantive finding from the platform scan.
+  Held items: the browser release in early stable since 9 December,
+  full stable 5 January 2027; the next browser release scheduled 12
+  January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
+  769, 770, 771, 772, 773, 774, 775, 777, 778, 792, 793, 803, 804,
+  805.
+
+- Completed this review (daily planning 2026-12-20): one row extension
+  in `catalog/patterns.md` — Age verification gate — completing
+  roadmap action 806, added and implemented in this run as a small
+  self-contained change. Two further improvement actions added (807
+  Proctored exam extension and 808 Verification-code entry extension),
+  left to the deep cycle; the three are the thinnest pattern rows
+  without an open action, at 1394, 1394, and 1397 characters against a
+  median of 1942 before extension; whitespace-tolerant dedup confirmed
+  no existing action for any of the three. Completed items from the
+  light and deep cycles since the last daily run are already recorded
+  in `CHANGELOG.md` (actions 792 to 802 and the standards outlook
+  notes), so nothing further moves across. 3 new source records (2055
+  total); the three guides behind the new actions were opened and
+  verified live. Coverage matrix unchanged by this review (569 pattern
+  rows, Full 580, Gap 65; row extensions add depth, not rows).
+  Research: December platform items already recorded or held; held
+  items: the browser release in early stable since 9 December, full
+  stable 5 January 2027; the next browser release scheduled 12 January
+  2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
+  769, 770, 771, 772, 773, 774, 775, 777, 778, 792, 793, 803, 804,
+  805, 807, 808.
 
 ## Pre-publish checklist
 

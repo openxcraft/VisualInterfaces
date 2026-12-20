@@ -203,6 +203,30 @@ The current stable guidelines (2.x) as the build target; the draft 3.0 direction
   fallback image does not, since the two must say the
   same thing in either scheme.
 
+- Note the 2026 single-engine additions for text scaling,
+  edge spacing, and dialog scrolling, shipped in one engine
+  family only so far: a `text-scale` page declaration lets a
+  page follow the reader's system text-size preference
+  instead of holding a fixed size, so enlarged text arrives
+  as the reader set it rather than after a pinch or a
+  settings detour; `margin-trim` on a container trims the
+  margins of its first and last children at the container
+  edges, so padding stays even without special rules for
+  the first and last element and without the doubled gap
+  where a child margin meets container padding; and
+  `overscroll-behavior` now applies on a dialog even where
+  the dialog itself does not overflow, so scrolling inside
+  an open dialog stops at its edge instead of chaining
+  into the page behind it. Practical stance: treat all
+  three as progressive enhancement — keep layouts correct
+  at fixed text size, keep first- and last-child spacing
+  rules as the fallback where trimming is unsupported, and
+  keep the page behind a dialog inert while it is open so
+  chained scrolling has nothing to move; never let the
+  trimmed or scaled result carry meaning the fallback
+  lacks, and check enlarged text at the largest system
+  setting for clipped labels and overlapping controls.
+
 ## States
 
 Every element and page in this group defines all seven states. Missing states are treated as incomplete work.

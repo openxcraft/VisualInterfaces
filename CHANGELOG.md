@@ -7,6 +7,36 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extension: Age verification gate — completing roadmap action
+  806, added and implemented in this run. Two further improvement
+  actions added — 807 Proctored exam extension and 808 Verification-
+  code entry extension; the three are the thinnest pattern rows
+  without an open action. 3 new source records (2055 total); the three
+  guides behind the new actions were opened and verified live.
+  Research: no new substantive finding from the platform scan; held
+  items (browser release in early stable since 9 December, full stable
+  5 January 2027; next browser release scheduled 12 January 2027).
+
+- Row extensions: Recurring donation, Donation at checkout, and Home-
+  screen widget — completing roadmap actions 800, 801, and 802. Three
+  new improvement actions added — 803 Travel check-in extension, 804
+  Tax filing and self-assessment extension, and 805 Waitlist extension
+  — the three thinnest pattern rows without an open action. 3 new
+  source records (2052 total); the three guides behind the new actions
+  were opened and verified live. Research: December platform items
+  already recorded or held; held items (browser release in early
+  stable since 9 December, full stable 5 January 2027; next browser
+  release scheduled 12 January 2027).
+
+- Standards outlook: 2026 single-engine additions for text
+  scaling, edge spacing, and dialog scrolling noted — a
+  text-scale page declaration following the reader's system
+  text-size preference, container margin trimming at the
+  edges, and overscroll containment on dialogs that do not
+  themselves overflow, each with its fallback stance.
+  1 new source record (2049 total), opened and verified
+  live.
+
 - Row extensions: Subscription plan change, Group scheduling poll, and
   Read receipt — completing roadmap actions 797, 798, and 799. Three
   new improvement actions added — 800 Recurring donation extension,
