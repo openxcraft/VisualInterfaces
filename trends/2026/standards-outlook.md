@@ -249,6 +249,22 @@ The current stable guidelines (2.x) as the build target; the draft 3.0 direction
   path first: the section must still arrive, readable and
   in the right place, with the enhancement switched off.
 
+- Note the December 2026 preview additions in a widely used
+  unstyled primitive set: a filterable select, an always-visible
+  listbox, and a password field with a show-and-hide toggle, all
+  marked preview so their interfaces may still change. The
+  filterable select puts a filter input, a clear control, and an
+  empty message inside the popup, and typing works as soon as it
+  opens; the listbox stays on screen with a roving highlight, but
+  it does not submit its value with a form or join field labelling
+  and error handling, so a select remains the form choice and a
+  listbox suits a visible picking surface; the password toggle
+  re-hides on submit and returns to its starting visibility on
+  reset. Practical stance: treat preview primitives as trials
+  behind a local wrapper, keep the empty, clear, and keyboard
+  routes tested, and never let a revealed password stay revealed
+  past submission.
+
 ## States
 
 Every element and page in this group defines all seven states. Missing states are treated as incomplete work.

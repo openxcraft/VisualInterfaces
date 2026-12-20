@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Proctored exam, Verification-code entry, and
+  In-conversation message search — completing roadmap actions 807,
+  808, and 809. Three new improvement actions added — 812 Expense
+  claim submission extension, 813 Gym and fitness class booking
+  extension, and 814 Cookie consent banner extension — the three
+  thinnest pattern rows without an open action. 3 new source records
+  (2062 total); the three guides behind the new actions were opened
+  and verified live. Research: December platform items already
+  recorded or held; held items (browser release in early stable since
+  9 December, full stable 5 January 2027; next browser release
+  scheduled 12 January 2027).
+
+- Standards outlook: December 2026 preview primitives noted — a
+  filterable select with in-popup filter, clear control, and empty
+  message; an always-visible listbox that does not submit with a
+  form, so a select remains the form choice; and a password field
+  whose show-and-hide toggle re-hides on submit and resets with
+  the form. 1 new source record (2059 total), opened and verified
+  live.
+
 - Row extensions: Travel check-in, Tax filing and self-assessment, and
   Waitlist — completing roadmap actions 803, 804, and 805. Three new
   improvement actions added — 809 In-conversation message search

@@ -13570,7 +13570,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    rule, the fix-the-name-match-early rule, the early-check-in rule,
    the named-flag-behaviours rule, and the scripted-failure-route
    rule, recorded as a new source record. Done when the extended row
-   passes all quality gates.
+   passes all quality gates. (Implemented this run.)
 
 808. Extend the Verification-code entry row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: show the destination
@@ -13612,7 +13612,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    sequence-not-a-quantity rule, the guidance-versus-error rule, the
    truthful-conditions rule, the resend-as-request rule, and the
    confirm-and-return rule, recorded as a new source record. Done when
-   the extended row passes all quality gates.
+   the extended row passes all quality gates. (Implemented this run.)
 
 809. Extend the In-conversation message search row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -13643,7 +13643,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    in-conversation search rule, the step-through rule, the jump-list
    rule, the back-to-bottom rule, the date-context rule, and the
    folding rule, recorded as a new source record. Done when the
-   extended row passes all quality gates.
+   extended row passes all quality gates. (Implemented this run.)
 
 810. Extend the Broadcast emergency alert row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: build every warning
@@ -13707,6 +13707,104 @@ Done when the row passes all quality gates. (Implemented this run.)
    scoped-controls rule, the direct-link rule, and the hierarchy rule,
    recorded as a new source record. Done when the extended row passes
    all quality gates.
+
+812. Extend the Expense claim submission row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: build the claim from
+   line items, each carrying its category, date, amount, who paid, and
+   an optional receipt, with reviewers able to open each receipt
+   directly from the claim so approval never waits on a separate hunt
+   for evidence. Show the running total apart from what is owed to the
+   claimant, so an item paid on a shared card passes the same approval
+   without being reimbursed, and a claim made only of card items closes
+   once approved with nothing added to pay. Where a category is priced
+   per unit, mileage by distance or an allowance by the day, ask for the
+   quantity and work the amount out from a rate shown under the field,
+   never asking the claimant to do the arithmetic unseen. Where a
+   receipt is in another currency, take the amount exactly as it appears
+   on the receipt with its currency code and the rate charged, show the
+   converted figure beside them, and let reviewers check the rate
+   against the receipt rather than trusting it silently. State policy as
+   the person types: a per-item limit, a threshold above which a receipt
+   is required, and a threshold above which a justification is required,
+   with a draft saveable while a rule is broken and submission refused,
+   naming the rule, until it is put right. Lock a submitted claim
+   against editing, allow cancellation only before a decision with a
+   plain outcome where a decision lands at the same moment, state which
+   pay period an approved claim will be reimbursed in and when it
+   becomes paid, and show the reviewer reason on a rejected claim —
+   distinct from the receipt capture row, which records one receipt, and
+   from the document scanner row, which captures a document. Sources so
+   far are an expense claims guide, with the line-item rule, the
+   owed-versus-card rule, the per-unit rule, the other-currency rule,
+   the policy-as-you-type rule, and the state rule, recorded as a new
+   source record. Done when the extended row passes all quality gates.
+
+813. Extend the Gym and fitness class booking row in
+   `catalog/patterns.md` with the full pattern depth the row now lacks:
+   set capacity from whichever limit runs out first, floor space and
+   equipment or how many people one coach can watch safely, and write
+   the reason beside the number so raising it later shows which limit
+   would be pushed past; where a specific place or machine is chosen at
+   booking, state what a person promoted from the waitlist receives.
+   Open booking a stated number of days ahead at a fixed time rather
+   than at midnight, and cap active future bookings so popular slots are
+   not blocked by bookings that will not be used. Match the cancellation
+   window to the class time, longer for early classes so a released spot
+   can still be filled from the waitlist and shorter off-peak, keeping
+   the number of different windows small enough to remember, and treat a
+   late cancel apart from a no-show, since only one of them releases the
+   spot. Promote from the waitlist in join order until a hard cutoff
+   before the class, cap the list or show each person their position so
+   expectations stay honest, and waive the late-cancel penalty where
+   promotion lands inside the cancellation window, since that person
+   never had a fair chance to cancel on time. Keep any late-cancel fee
+   small, agreed in advance, and stated at booking, with a named route
+   to waive it for illness, injury, or emergency and a record of each
+   waiver. Show the cancellation deadline as a clock time on the
+   confirmation, remind before the window closes rather than only before
+   the class, make cancelling as easy as booking, tell the member when a
+   penalty is applied with the class, time, and reason, and keep the
+   same rules at booking, in confirmations, and in the agreement —
+   distinct from the waitlist row, which queues for a place in general,
+   and from the appointment management row, which manages appointments
+   already booked. Sources so far are a class booking rules guide, with
+   the capacity rule, the window rule, the cancellation rule, the
+   waitlist rule, the penalty rule, and the communication rule, recorded
+   as a new source record. Done when the extended row passes all quality
+   gates.
+
+814. Extend the Cookie consent banner row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: name the purposes in plain
+   language on the first layer, including where partners are involved,
+   with accept, reject, and customise actions of equal size, style, and
+   position level and a link to full details, since a reassuring
+   headline above a single acknowledgement informs no one. Group the
+   settings layer into a small number of categories, every non-essential
+   category off by default, each with a one-sentence description and
+   concrete examples, the necessary category marked always active rather
+   than given a toggle that does nothing, and vendor-level detail behind
+   an expandable section so the choice stays scannable. Place the banner
+   so it is noticeable without hiding refusal or degrading the page,
+   stack full-width actions of identical styling within thumb reach on
+   small screens, and render it as an overlay so the content beneath
+   does not shift when it appears. Build it from real buttons inside a
+   labelled container, with visible focus, sufficient contrast on every
+   action including reject, category controls carrying an accessible
+   name and state, and zoom and small screens supported without hiding
+   any action, since a visitor who cannot operate the banner can neither
+   give nor refuse consent. Apply the choice at once and remember it:
+   load optional tools only after acceptance, stop loading them and
+   remove the cookies under the site's control on refusal or withdrawal,
+   keep a persistent settings route so withdrawing stays as easy as
+   giving, re-ask only after a reasonable period or a meaningful change
+   in purposes, and record what was chosen, when, and which banner
+   version was shown — distinct from the consent choice row, which
+   governs a single accept-or-decline decision, and from the granular
+   consent row, which governs per-category control. Sources so far are a
+   cookie banner design guide, with the first-layer rule, the settings
+   rule, the placement rule, the operability rule, and the after-choice
+   rule, recorded as a new source record. Done when the extended row
+   passes all quality gates.
 
 ## Review notes
 
@@ -19230,6 +19328,37 @@ Done when the row passes all quality gates. (Implemented this run.)
   630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
   769, 770, 771, 772, 773, 774, 775, 777, 778, 792, 793, 807, 808,
   809, 810, 811.
+
+- Completed this review (deep editorial 2026-12-20, third cycle of
+  the day): three row extensions in `catalog/patterns.md` — Proctored
+  exam, Verification-code entry, and In-conversation message search —
+  completing roadmap actions 807, 808, and 809. Each extension follows
+  the guide recorded with its action when it was written. Three new
+  improvement actions added (812 Expense claim submission extension,
+  813 Gym and fitness class booking extension, and 814 Cookie consent
+  banner extension), the three thinnest pattern rows without an open
+  action, at 1404, 1405, and 1407 characters against a median of 1952;
+  whitespace-tolerant dedup confirmed no existing action for any of
+  the three. 3 new source records (2062 total); the three guides
+  behind the new actions were opened and verified live this cycle.
+  Coverage matrix unchanged by this review (569 pattern rows, Full
+  580, Gap 65; row extensions add depth, not rows). Research:
+  December platform items already recorded or held, with no new
+  substantive finding from the platform scan. Held items: the browser
+  release in early stable since 9 December, full stable 5 January
+  2027; the next browser release scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336, 343,
+  344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364, 365, 366,
+  367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386, 387, 389, 390,
+  391, 392, 393, 404, 415, 416, 421, 422, 423, 424, 425, 426, 427, 428,
+  429, 430, 431, 432, 433, 434, 436, 437, 438, 439, 440, 441, 442, 443,
+  445, 446, 447, 448, 449, 450, 451, 452, 462, 467, 468, 469, 470, 476,
+  477, 479, 484, 486, 487, 488, 495, 496, 497, 499, 504, 505, 523, 524,
+  527, 528, 529, 530, 531, 532, 536, 537, 538, 583, 585, 586, 600, 601,
+  605, 606, 607, 615, 616, 630, 631, 645, 646, 660, 661, 762, 763, 764,
+  765, 766, 767, 768, 769, 770, 771, 772, 773, 774, 775, 777, 778, 792,
+  793, 810, 811, 812, 813, 814.
 
 ## Pre-publish checklist
 
