@@ -16361,6 +16361,30 @@
    "type": "article",
    "accessed": "2026-12-19",
    "notes": "A December 2026 browser release summary, opened and verified live: the 8 December 2026 releases complete cross-browser support for anchor positioning, cross-document view transitions, render blocking, gradient borders clipped to the border area, and multiple import maps on one page; the same release corrects two style-reading behaviours in one engine, so computed values for list-based properties such as the background group return only the values actually written instead of repeating missing entries, and an import rule whose supports condition fails reports a null sheet, which code must check before use."
+  },
+  {
+   "title": "Recurring donation cancellation save-flow guide",
+   "url": "https://raisingmoremoney.com/how-to-handle-donors-canceling-recurring-donations/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-19",
+   "notes": "A recurring donation cancellation guide, opened and verified live: the decision-moment rule treating a cancel click as a reason to ask rather than a final verdict; the reason-first rule capturing the reason in one click and routing to the matching fix; the matched-alternative rule offering a payment update for a failed card, a lower amount or pause for a tight month, communication preferences for message fatigue, and one concise impact reminder where the mission feels distant; the warmth-over-pressure rule acknowledging the choice first, never shaming or arguing, and keeping the whole flow to seconds; the failed-payment-is-not-cancellation rule recovering expired cards with update routes and reminders instead of silently ending the gift; and the close-cleanly rule confirming a pause, reduction, or cancellation and its new status at once, with a pause offered only where it can be honoured reliably."
+  },
+  {
+   "title": "Checkout donations guide",
+   "url": "https://blog.trygivly.com/how-do-checkout-donations-work-for-an-online-store",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-19",
+   "notes": "A checkout donations guide, opened and verified live: the one-cause rule picking a single cause describable in one plain sentence about what a donation does; the placement rule putting the control at the cart close to the total, never as a blocking popup and never earlier on a product page; the two-formats rule offering a round-up to the next whole unit beside two or three set amounts, with no open-ended field and no grid of choices; the exact-amount rule showing the precise figure on the control before anyone taps; the never-pre-ticked rule requiring a deliberate opt-in with removal as easy as selection; and the remittance rule deciding the sending rhythm before the first donation lands, recording which orders carried one, dropping refunded orders from the total, and reporting the collected total back."
+  },
+  {
+   "title": "Home screen widget design guide",
+   "url": "https://mobixify.com/blog/designing-home-screen-widgets/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-19",
+   "notes": "A home screen widget design guide, opened and verified live: the one-verb rule finishing the sentence this widget lets me with a single verb phrase, so a tap never does one of several unpredictable things; the glanceable-density rule showing the essential information first, neither so sparse the widget seems unnecessary nor so dense it stops reading at a glance; the size-tier rule adding a layer of information at each larger size rather than stretching the smallest layout, and offering a size only where it adds value; the tinted-appearance rule designing for full-colour, tinted, and monochrome renderings so meaning never lives in colour alone; the refresh-budget rule showing only content still true minutes later, stating when it was last updated where freshness matters, and keeping the stale state honest; and the recoverable-tap rule giving any in-widget action an undo or editable history against stray taps, with private labels kept off lock-screen surfaces visible to anyone holding the device."
   }
  ]
 }

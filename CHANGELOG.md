@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Subscription plan change, Group scheduling poll, and
+  Read receipt — completing roadmap actions 797, 798, and 799. Three
+  new improvement actions added — 800 Recurring donation extension,
+  801 Donation at checkout extension, and 802 Home-screen widget
+  extension — the three thinnest pattern rows without an open action.
+  3 new source records (2048 total); the three guides behind the new
+  actions were opened and verified live. Research: December platform
+  items already recorded or held; held items (browser release in early
+  stable since 9 December, full stable 5 January 2027; next browser
+  release scheduled 12 January 2027).
+
 - Standards outlook: December 2026 style-reading
   corrections noted — computed list values return only
   the values actually written, and an import rule whose

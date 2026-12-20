@@ -13230,7 +13230,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    credit-is-not-a-refund rule, the four-timing-choices rule, the
    auditable-invoice rule, and the duplicate-protection rule, recorded
    as a new source record. Done when the extended row passes all
-   quality gates.
+   quality gates. (Implemented this run.)
 
 798. Extend the Group scheduling poll row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: settle the decision
@@ -13269,7 +13269,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    the stated-voting-rule rule, the short-real-options rule, the
    stand-alone-poll rule, the deadline-and-reminder rule, and the
    confirm-completely rule, recorded as a new source record. Done when
-   the extended row passes all quality gates.
+   the extended row passes all quality gates. (Implemented this run.)
 
 799. Extend the Read receipt row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: keep the states few and plain
@@ -13302,7 +13302,102 @@ Done when the row passes all quality gates. (Implemented this run.)
    guide, with the plain-states rule, the read-means-read rule, the
    reply-time-by-place rule, the focus-time rule, the even-handed-
    switch rule, and the privacy rule, recorded as a new source record.
-   Done when the extended row passes all quality gates.
+   Done when the extended row passes all quality gates. (Implemented
+   this run.)
+
+800. Extend the Recurring donation row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: treat a cancel click as a
+   decision moment rather than a final verdict — acknowledge the
+   choice first, ask the reason in one click, and route straight to
+   the fix that matches it instead of a dead-end confirmation page.
+   Match the alternative to the stated reason: an instant payment
+   update where a card expired or a payment failed, a lower amount or
+   a pause where money is tight, communication preferences where
+   messages are too many, one concise impact reminder where the
+   purpose feels distant, and a temporary pause where a break is all
+   that is wanted — never shame, guilt, or an argument about
+   frequency, and keep the whole flow to seconds. Keep a failed
+   payment distinct from a cancellation in words and in state: recover
+   expired cards with an update route and a reminder before the gift
+   lapses, and never let a silent failure end a gift the donor still
+   intends. Offer pause or skip for a stated number of intervals and a
+   frequency change beside cancelling, and offer a pause only where it
+   can be honoured reliably, since a pause that quietly becomes a
+   cancellation destroys more trust than a straightforward exit. Close
+   cleanly whatever is chosen: confirm a pause, reduction, or
+   cancellation and the new status at once, thank the donor without
+   pressure, and leave a one-action route back — distinct from the
+   donation at checkout row, which adds one gift to one order, and
+   from the subscription cancellation row, which ends a paid service
+   rather than a gift. Sources so far are a recurring donation
+   cancellation save-flow guide, with the decision-moment rule, the
+   reason-first rule, the matched-alternative rule, the warmth-over-
+   pressure rule, the failed-payment-is-not-cancellation rule, and the
+   close-cleanly rule, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
+801. Extend the Donation at checkout row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: pick one cause at a time
+   and describe it in one plain sentence naming who receives the gift
+   and what a donation does, since a specific outcome reads as real in
+   the seconds a shopper gives the control and a vague category does
+   not. Place the control at the cart close to the total, under the
+   items and beside the subtotal where the eye already travels, never
+   as a blocking popup, never collapsed out of sight, and never
+   earlier on a product page where the buying decision is unfinished.
+   Offer two formats only — a round-up to the next whole unit beside
+   two or three set amounts that fit the basket — with no open-ended
+   amount field and no grid of choices turning a reflex into a
+   decision. Show the exact figure on the control before anyone taps,
+   for the round-up as much as for a set amount, and never pre-tick
+   the choice: opting in is deliberate, removal is as easy as
+   selection, and the total updates at once either way. Keep the gift
+   on the same transaction and the same receipt as its own line, with
+   no second checkout, no separate account, and no card entered twice.
+   Decide the remittance rhythm before the first donation lands,
+   record which orders carried one, drop refunded or cancelled orders
+   from the amount owed, keep totals separate where the cause rotates,
+   and report the collected total back where shoppers can see it —
+   distinct from the recurring donation row, which repeats a gift on
+   an interval, and from the tip selection row, which rewards the
+   service provider. Sources so far are a checkout donations guide,
+   with the one-cause rule, the placement rule, the two-formats rule,
+   the exact-amount rule, the never-pre-ticked rule, and the
+   remittance rule, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
+802. Extend the Home-screen widget row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: give the widget one job
+   that finishes the sentence this widget lets me with a single verb
+   phrase, prefer information that changes through the day over a
+   static summary, and never replicate an app icon or a miniature of
+   the whole app. Balance density for a glance — the essential answer
+   first, readable in the time it takes to unlock the device, with a
+   longer look revealing more, neither so sparse the widget seems
+   unnecessary nor so dense it stops reading at a glance. Let each
+   larger size add a layer of information or action rather than
+   stretching the smallest layout, offer a size only where it adds
+   value, and plan for size ranges rather than exact cells where the
+   platform resizes freely. Design for every appearance the system may
+   apply — full colour, tinted, and monochrome — so no meaning lives
+   in colour alone, and keep contrast high enough for bright light and
+   a moving hand. Design around the refresh budget: scheduled updates
+   are limited and the system decides when a redraw happens, so show
+   only content still true minutes later, state when it was last
+   updated where freshness matters, keep the stale state honest rather
+   than hiding it behind a placeholder, and let a tap be the way to
+   force a catch-up. Make any in-widget action recoverable with an
+   undo or an editable history, since an always-visible surface
+   collects stray taps, and keep private labels off lock-screen
+   surfaces that anyone holding the device can see, showing a count or
+   ring there instead — distinct from the notification list row, which
+   reports events, and from the simplified view row, which reduces a
+   full view rather than summarising it from outside. Sources so far
+   are a home screen widget design guide, with the one-verb rule, the
+   glanceable-density rule, the size-tier rule, the tinted-appearance
+   rule, the refresh-budget rule, and the recoverable-tap rule,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates.
 
 ## Review notes
 
@@ -18697,6 +18792,38 @@ Done when the row passes all quality gates. (Implemented this run.)
   630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
   769, 770, 771, 772, 773, 774, 775, 777, 778, 792, 793, 797, 798,
   799.
+
+- Completed this review (deep editorial 2026-12-19, fourth cycle of
+  the day): three row extensions in `catalog/patterns.md` —
+  Subscription plan change, Group scheduling poll, and Read receipt —
+  completing roadmap actions 797, 798, and 799. Each extension follows
+  the guide recorded with its action when it was written. Three new
+  improvement actions added (800 Recurring donation extension, 801
+  Donation at checkout extension, and 802 Home-screen widget
+  extension), the three thinnest pattern rows without an open action,
+  at 1384, 1387, and 1387 characters against a median of 1937;
+  whitespace-tolerant dedup confirmed no existing action for any of
+  the three. 3 new source records (2048 total); the three guides
+  behind the new actions were opened and verified live this cycle.
+  Coverage matrix unchanged by this review (569 pattern rows, Full
+  580, Gap 65; row extensions add depth, not rows). Research: December
+  platform items already recorded or held, with no new substantive
+  finding from the platform scan. Held items: the browser release in
+  early stable since 9 December, full stable 5 January 2027; the next
+  browser release scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
+  769, 770, 771, 772, 773, 774, 775, 777, 778, 792, 793, 800, 801,
+  802.
 
 ## Pre-publish checklist
 
