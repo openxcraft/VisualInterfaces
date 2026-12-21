@@ -13864,7 +13864,8 @@ Done when the row passes all quality gates. (Implemented this run.)
    so far are a link preview guide, with the metadata rule, the
    fetcher rule, the hardening rule, the trust rule, the freshness
    rule, and the fallback rule, recorded as a new source record. Done
-   when the extended row passes all quality gates.
+   when the extended row passes all quality gates. (Implemented this
+   run.)
 
 817. Extend the Order receipt row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: serve two jobs in order,
@@ -13894,6 +13895,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    record rule, the retrieval rule, the durability rule, the
    announcement rule, and the ordering rule, recorded as a new source
    record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
 
 818. Extend the Accessibility preferences row in `catalog/patterns.md`
    with the full pattern depth the row now lacks: treat the panel as a
@@ -13927,7 +13929,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    with the baseline rule, the text rule, the contrast and motion
    rule, the focus rule, the statement rule, and the panel-itself
    rule, recorded as a new source record. Done when the extended row
-   passes all quality gates.
+   passes all quality gates. (Implemented this run.)
 
 819. Extend the Energy tariff comparison and switching row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -14133,6 +14135,98 @@ Done when the row passes all quality gates. (Implemented this run.)
    degrade-not-block rule, and the test-where-people-arrive rule,
    recorded as a new source record. Done when the extended row passes
    all quality gates.
+
+824. Extend the Smart garden and plant care row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: start each plant with little asked — a photo, an optional
+   name, the room it lives in, and how experienced the keeper is — and
+   treat not sure as a first-class answer for the species rather than
+   blocking setup on identification. Phrase reminders as a check, not
+   a command: check the soil today rather than water now, since
+   watering on a fixed timer regardless of soil is the commonest way
+   plants are harmed, with a flexible schedule per plant, longer
+   intervals in the dormant season, and a snooze that carries no
+   guilt, so a missed week is recovered from rather than punished.
+   Make light guidance practical in room terms — which window, roughly
+   how far from it, and a plain warning where direct sun scorches
+   leaves — instead of vague labels, and never overpromise precision
+   from a phone sensor reading. Answer a symptom report with ranked
+   likely causes and next steps rather than one confident verdict:
+   what to do today, what to stop doing, and when to check the roots,
+   in a calm tone, since the same yellowing can mean too much water,
+   too little, low light, or pests. Keep a photo and care-event
+   journal per plant so a change can be tied to a move or a watering
+   change, and treat the photos as home interiors: say what is stored
+   and why, do not force sign-in on the first day, and keep the
+   journal exportable and deletable — distinct from the smart home
+   dashboard row, which reports connected household devices, and from
+   the notification preferences row, which governs message channels in
+   general. Sources so far are a plant care app guide, with the low-
+   friction start rule, the check-soil rule, the practical-light rule,
+   the ranked-causes rule, the journal rule, and the privacy rule,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates.
+
+825. Extend the Delivery slot picker row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: treat each window as a
+   share of van and picking capacity, not a plain timetable entry, so
+   the same hour can be open for one address and closed for the next
+   depending on the delivery zone, the fulfilment type, and the size
+   of the basket, and changing the address or the basket re-checks the
+   grid rather than carrying a stale promise. Separate four states in
+   words — available, limited, full, and closed — since each means
+   something different: a full window may reopen on a cancellation, a
+   closed one will not because the cut-off passed or the store is
+   shut, and a nearly-full hint is shown only when places are
+   genuinely few. Show the price inside each window, including any
+   free-over basket threshold, update it when the basket crosses that
+   threshold, and charge exactly the price shown. Keep shown
+   availability fresh to seconds while the picker is open and never
+   promise a window the server will refuse: the server is the only
+   judge of capacity, two shoppers never both take the last place, and
+   a retried booking never books twice. Where a window is booked
+   before shopping, hold it for a stated time with a visible expiry
+   the shopper can extend, carry it into checkout, and say plainly
+   when a hold is lost and why — taken, expired, or outgrown by the
+   basket. Show every window in the local time at the door, including
+   clock-change days, cut-offs, and closed days — distinct from the
+   delivery reschedule row, which moves a delivery already booked, and
+   from the delivery instructions row, which records how to hand the
+   parcel over. Sources so far are a grocery delivery slot picker
+   guide, with the capacity rule, the four-states rule, the price-in-
+   slot rule, the freshness rule, the long-hold rule, and the local-
+   time rule, recorded as a new source record. Done when the extended
+   row passes all quality gates.
+
+826. Extend the Price-drop alert row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: send alerts only to people
+   who showed they want the item — saved it, viewed it, or started
+   checkout with it — within a stated recent window, treating saving
+   as the clearest signal of waiting rather than refusing. Set the bar
+   for a drop worth reporting by how the prices actually move: any
+   drop where prices rarely change, a tenth or more where they move by
+   a little, a fifth or more where markdowns are frequent, and a fixed
+   amount on low-priced items, since a person told about every cent
+   learns to ignore the alerts. Compare against the price when the
+   item was saved, re-check before sending so a price that rose again
+   is never announced, and send promptly while the item can still be
+   bought — never for an out-of-stock or withdrawn item, which sends
+   the person to a dead end. Send once per drop on a phone, hold
+   night-time alerts until morning on the person's clock, and put the
+   news in the message itself: the product named as the store names
+   it, the new price stated without a tap, its photo where the channel
+   allows, and a tap landing on the product page ready to buy, never
+   an invented deadline where the end of the lower price is unknown.
+   Ask before sending selling alerts, keep a switch to change the
+   answer, and cap frequency so a burst of genuine drops never reads
+   as noise — distinct from the back-in-stock alert request row, which
+   reports availability returning, and from the price history display
+   row, which shows past prices on the page. Sources so far are a
+   price drop alerts guide, with the shown-interest rule, the worth-a-
+   tap rule, the prompt-but-bounded rule, the news-in-the-message
+   rule, the saved-price rule, and the consent-and-caps rule, recorded
+   as a new source record. Done when the extended row passes all
+   quality gates.
 
 ## Review notes
 
@@ -19785,6 +19879,38 @@ Done when the row passes all quality gates. (Implemented this run.)
   630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
   769, 770, 771, 772, 773, 774, 775, 777, 778, 792, 793, 816, 817,
   818, 819, 820, 822, 823.
+
+- Completed this review (deep editorial 2026-12-21, second cycle of
+  the day): three row extensions in `catalog/patterns.md` — Link
+  preview, Order receipt, and Accessibility preferences — completing
+  roadmap actions 816, 817, and 818. Each extension follows the guide
+  recorded with its action when it was written. Three new improvement
+  actions added (824 Smart garden and plant care extension, 825
+  Delivery slot picker extension, and 826 Price-drop alert extension),
+  the three thinnest pattern rows without an open action, at 1423,
+  1425, and 1425 characters against a median of 2004; whitespace-
+  tolerant dedup confirmed no existing action for any of the three. 3
+  new source records (2075 total); the three guides behind the new
+  actions were opened and verified live this cycle. Coverage matrix
+  unchanged by this review (569 pattern rows, Full 581, Gap 64; row
+  extensions add depth, not rows). Research: December platform items
+  already recorded or held, with no new substantive finding from the
+  platform scan. Held items: the browser release in early stable since
+  9 December, full stable 5 January 2027; the next browser release
+  scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
+  769, 770, 771, 772, 773, 774, 775, 777, 778, 792, 793, 819, 820,
+  822, 823, 824, 825, 826.
 
 ## Pre-publish checklist
 

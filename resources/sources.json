@@ -16577,6 +16577,30 @@
    "type": "guide",
    "accessed": "2026-12-21",
    "notes": "An in-app browser guide, opened and verified live: the foundation-choice rule choosing between a raw embedded view the host controls, with script injection and request interception, and a system-provided browser tab where the host cannot read the page and the real address shows with its security mark; the state-differences rule covering fresh cookie stores, missing wallet payment, host-dependent downloads, unavailable push and install, and refused embedded sign-in; the authorisation-in-system-tab rule keeping credential entry out of embedded views; the privacy-trade rule that host control costs visitor privacy and page fidelity, mitigated by displaying the full origin, preferring system tabs, relying on the updatable system engine, and offering open-in-browser; the degrade-not-block rule detecting the embedded context conservatively and triggering hints rather than hard failures; and the test-where-people-arrive rule testing inside the referring apps, not only in a full browser."
+  },
+  {
+   "title": "Plant care app development guide",
+   "url": "https://olearis.com/blog/plant-care-app-development",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-21",
+   "notes": "A plant care app guide, opened and verified live: the low-friction start rule asking only for a photo, an optional name, the room, and experience, with not-sure as a first-class answer for the species; the check-soil rule phrasing reminders as a check rather than a command to water, since watering on a fixed timer is the commonest mistake, with flexible per-plant schedules, seasonal adjustment, and a guilt-free snooze; the practical-light rule replacing vague light labels with room-based guidance such as distance from a window and a warning where direct sun scorches, without overpromising precision from phone sensors; the ranked-causes rule answering a symptom report with likely causes in order, what to do today, what to stop, and when to check roots, in a calm tone; the journal rule keeping a photo and care-event timeline so changes can be tied to a move or a watering change; and the privacy rule explaining what photos are stored and why, not forcing sign-in on day one, and keeping the journal exportable and deletable."
+  },
+  {
+   "title": "Grocery delivery slot picker design guide",
+   "url": "https://completefrontend.com/system-design/problems/grocery-slots",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-21",
+   "notes": "A grocery delivery slot picker guide, opened and verified live: the capacity rule treating each window as a share of van and picking capacity rather than a plain timetable entry, so availability depends on the address zone, the fulfilment type, and the basket; the four-states rule separating available, limited, full, and closed, since each reads differently and a full window may reopen while a closed one will not; the price-in-slot rule showing the price per window, including any free-over threshold, updating it when the basket crosses that threshold, and matching the price charged at checkout; the freshness rule keeping shown availability seconds-fresh while the picker is open and never promising a window the server will refuse, with the server as the only judge of capacity and retries unable to book twice; the long-hold rule keeping a booked window while shopping continues, with a visible expiry that can be extended and a clear statement when a hold is lost; and the local-time rule showing every window in the local time at the door, including clock-change days and cut-offs."
+  },
+  {
+   "title": "Price drop alerts guide",
+   "url": "https://confiano.com/blog/price-drop-alerts",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-21",
+   "notes": "A price drop alerts guide, opened and verified live: the shown-interest rule sending alerts to people who saved, viewed, or started checkout with the item within a stated recent window, with saving as the clearest signal; the worth-a-tap rule setting the bar by how prices move, any drop where prices rarely change, a tenth or more where they move by a little, and a fifth or more where markdowns are frequent, with a fixed amount on low-priced items; the prompt-but-bounded rule sending at once while the item can still be bought, never for an out-of-stock or withdrawn item, once per drop on a phone, and holding night-time alerts until morning; the news-in-the-message rule naming the product as the store names it and giving the new price in the message itself, with its photo, opening the product page on tap, and never inventing a deadline; the saved-price rule comparing against the price when the item was saved and re-checking before sending so a price that rose again is not announced; and the consent-and-caps rule asking before sending selling alerts, offering a switch to change the answer, quiet hours, and a frequency limit."
   }
  ]
 }

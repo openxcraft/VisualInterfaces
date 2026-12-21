@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Link preview, Order receipt, and Accessibility
+  preferences — completing roadmap actions 816, 817, and 818. Three
+  new improvement actions added — 824 Smart garden and plant care
+  extension, 825 Delivery slot picker extension, and 826 Price-drop
+  alert extension — the three thinnest pattern rows without an open
+  action. 3 new source records (2075 total); the three guides behind
+  the new actions were opened and verified live. Research: December
+  platform items already recorded or held; held items (browser release
+  in early stable since 9 December, full stable 5 January 2027; next
+  browser release scheduled 12 January 2027).
+
 - Volunteer shift signup: new layout page in
   `layouts/volunteer-shift-signup.md` — open shifts browsed by time or
   by role with the role, meeting point, start and end time, and places
