@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Gym and fitness class booking, Cookie consent
+  banner, and Order editing after placement — completing roadmap
+  actions 813, 814, and 815. Three new improvement actions added — 818
+  Accessibility preferences extension, 819 Energy tariff comparison
+  and switching extension, and 820 Gift option extension — the three
+  thinnest pattern rows without an open action. 3 new source records
+  (2069 total); the three guides behind the new actions were opened
+  and verified live. Research: December platform items already
+  recorded or held; held items (browser release in early stable since
+  9 December, full stable 5 January 2027; next browser release
+  scheduled 12 January 2027).
+
 - Row extensions: Broadcast emergency alert, Threaded message reply,
   and Expense claim submission — completing roadmap actions 810, 811,
   and 812. Three new improvement actions added — 815 Order editing

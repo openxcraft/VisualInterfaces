@@ -1,6 +1,6 @@
 {
  "version": "0.1.0",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "sources": [
   {
    "title": "Design trends overview for 2026",
@@ -16529,6 +16529,30 @@
    "type": "guide",
    "accessed": "2026-12-20",
    "notes": "A checkout confirmation guide, opened and verified live: the two-jobs rule answering whether the order worked now and what was bought, what it cost, when it arrives, and how to reverse it later, treating the page as a receipt that happens to be celebrating; the record rule holding what was bought in the words chosen, the total and how it was paid, the arrival date or window, the reference number, the route when something goes wrong, the change and return deadline as a date, and the terms version that applied; the retrieval rule putting the reference in the page heading and the message subject and giving dates rather than durations; the durability rule pairing a durable message with a stable receipt page keyed to the reference, never a record that expires with the session; the announcement rule stating success in text and moving focus to the confirmation heading rather than drawing a tick alone; and the ordering rule putting the record first, the outcome second, one mark of achievement third, and nothing sold on the same screen."
+  },
+  {
+   "title": "Building an accessibility panel guide",
+   "url": "https://medium.com/@ArunprakashS/building-an-accessibility-panel-what-to-include-and-what-not-to-overpromise-26ebcefa5e86",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-21",
+   "notes": "An accessibility panel guide, opened and verified live: the baseline rule treating the panel as a preference amplifier on top of a default experience that already meets the standard, framed as display settings rather than an accessibility mode; the text rule offering three or four discrete size steps built on relative units, persisted, with a visible indicator of the current setting; the contrast and motion rule testing a high-contrast theme as a whole and deferring to the system reduced-motion preference first, with the toggle as a deliberate override; the focus rule listing keyboard shortcuts and offering an enhanced focus indicator that amplifies a baseline already present; the statement rule linking an accessibility statement with known limitations and a human-monitored contact route; and the panel-itself rule building the panel from real buttons with pressed state, keyboard opening and closing with focus returned, announced state changes, choices applied before first paint, and focus never hidden behind the panel."
+  },
+  {
+   "title": "How to switch electricity supplier guide",
+   "url": "https://www.electricitybillcalculator.com/news/switch-electricity-supplier-guide",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-21",
+   "notes": "An electricity switching guide, opened and verified live: the inputs rule collecting annual use and whether it rests on actual readings, unit rate, daily standing charge, separate day and night rates, tariff end date, exit fee, payment method, and meter type before comparing; the whole-cost rule applying the same usage to every tariff, annual use times unit rate plus 365 times the standing charge, each time band calculated separately, any one-off exit fee added, and temporary or conditional discounts checked; the terms rule confirming fixed or variable rates, contract length, billing frequency, and what happens when the deal ends, since a fixed tariff fixes the rates and not the total bill; the meter rule confirming the new supplier supports the meter and any prepayment or time-of-use arrangement before switching; the switch rule stating the cooling-off period and taking a dated meter reading on the switch date, every rate on a multi-rate meter; and the after rule checking the final bill against the switch reading, any credit refunded, and the new account starting from the same reading on the agreed tariff, with a monthly payment treated as a schedule rather than the tariff cost."
+  },
+  {
+   "title": "How to design gift options in a checkout guide",
+   "url": "https://webshoptoolbox.com/how-to-design-gift-options-in-an-ecommerce-checkout-gift-wrap-messages-and-recipient-details/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-21",
+   "notes": "A gift options checkout guide, opened and verified live: the prompt rule asking plainly whether the purchase is a gift near the order summary or delivery details, revealing only the relevant fields, keeping the choice reversible, and preserving entered text if it is turned off and back on; the wrap rule choosing item-level or order-level wrapping deliberately, showing what is included and any charge before payment, and stating at the point of choice where an item cannot be wrapped or a shipment may split; the message rule labelling the field for what happens to the words, card or packing slip, with a visible character limit reflecting the space on the final card, kept apart from delivery instructions and tied to its item where there is more than one; the recipient rule labelling buyer and recipient details apart, collecting recipient contact details only where delivery needs them and explaining any notification, and checking invoices, packing slips, and customs paperwork before promising a price-free parcel; the review rule showing any wrapping or card charge at selection and in the total, saying plainly where it is free, and summarising what is gifted, what extras were selected, and where it goes before the order is placed; and the promise rule offering only what fulfilment can reliably deliver and carrying the same choices into the confirmation and the packing view."
   }
  ]
 }

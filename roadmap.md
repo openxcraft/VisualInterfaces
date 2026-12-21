@@ -13742,71 +13742,73 @@ Done when the row passes all quality gates. (Implemented this run.)
    (Implemented this run.)
 
 813. Extend the Gym and fitness class booking row in
-   `catalog/patterns.md` with the full pattern depth the row now lacks:
-   set capacity from whichever limit runs out first, floor space and
-   equipment or how many people one coach can watch safely, and write
-   the reason beside the number so raising it later shows which limit
-   would be pushed past; where a specific place or machine is chosen at
-   booking, state what a person promoted from the waitlist receives.
-   Open booking a stated number of days ahead at a fixed time rather
-   than at midnight, and cap active future bookings so popular slots are
-   not blocked by bookings that will not be used. Match the cancellation
-   window to the class time, longer for early classes so a released spot
-   can still be filled from the waitlist and shorter off-peak, keeping
-   the number of different windows small enough to remember, and treat a
-   late cancel apart from a no-show, since only one of them releases the
-   spot. Promote from the waitlist in join order until a hard cutoff
-   before the class, cap the list or show each person their position so
-   expectations stay honest, and waive the late-cancel penalty where
-   promotion lands inside the cancellation window, since that person
-   never had a fair chance to cancel on time. Keep any late-cancel fee
-   small, agreed in advance, and stated at booking, with a named route
-   to waive it for illness, injury, or emergency and a record of each
-   waiver. Show the cancellation deadline as a clock time on the
-   confirmation, remind before the window closes rather than only before
-   the class, make cancelling as easy as booking, tell the member when a
-   penalty is applied with the class, time, and reason, and keep the
-   same rules at booking, in confirmations, and in the agreement —
-   distinct from the waitlist row, which queues for a place in general,
-   and from the appointment management row, which manages appointments
-   already booked. Sources so far are a class booking rules guide, with
-   the capacity rule, the window rule, the cancellation rule, the
-   waitlist rule, the penalty rule, and the communication rule, recorded
-   as a new source record. Done when the extended row passes all quality
-   gates.
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: set capacity from whichever limit runs out first, floor
+   space and equipment or how many people one coach can watch safely,
+   and write the reason beside the number so raising it later shows
+   which limit would be pushed past; where a specific place or machine
+   is chosen at booking, state what a person promoted from the
+   waitlist receives. Open booking a stated number of days ahead at a
+   fixed time rather than at midnight, and cap active future bookings
+   so popular slots are not blocked by bookings that will not be used.
+   Match the cancellation window to the class time, longer for early
+   classes so a released spot can still be filled from the waitlist
+   and shorter off-peak, keeping the number of different windows small
+   enough to remember, and treat a late cancel apart from a no-show,
+   since only one of them releases the spot. Promote from the waitlist
+   in join order until a hard cutoff before the class, cap the list or
+   show each person their position so expectations stay honest, and
+   waive the late-cancel penalty where promotion lands inside the
+   cancellation window, since that person never had a fair chance to
+   cancel on time. Keep any late-cancel fee small, agreed in advance,
+   and stated at booking, with a named route to waive it for illness,
+   injury, or emergency and a record of each waiver. Show the
+   cancellation deadline as a clock time on the confirmation, remind
+   before the window closes rather than only before the class, make
+   cancelling as easy as booking, tell the member when a penalty is
+   applied with the class, time, and reason, and keep the same rules
+   at booking, in confirmations, and in the agreement — distinct from
+   the waitlist row, which queues for a place in general, and from the
+   appointment management row, which manages appointments already
+   booked. Sources so far are a class booking rules guide, with the
+   capacity rule, the window rule, the cancellation rule, the waitlist
+   rule, the penalty rule, and the communication rule, recorded as a
+   new source record. Done when the extended row passes all quality
+   gates. (Implemented this run.)
 
-814. Extend the Cookie consent banner row in `catalog/patterns.md` with
-   the full pattern depth the row now lacks: name the purposes in plain
-   language on the first layer, including where partners are involved,
-   with accept, reject, and customise actions of equal size, style, and
-   position level and a link to full details, since a reassuring
-   headline above a single acknowledgement informs no one. Group the
-   settings layer into a small number of categories, every non-essential
-   category off by default, each with a one-sentence description and
-   concrete examples, the necessary category marked always active rather
-   than given a toggle that does nothing, and vendor-level detail behind
-   an expandable section so the choice stays scannable. Place the banner
-   so it is noticeable without hiding refusal or degrading the page,
-   stack full-width actions of identical styling within thumb reach on
-   small screens, and render it as an overlay so the content beneath
-   does not shift when it appears. Build it from real buttons inside a
-   labelled container, with visible focus, sufficient contrast on every
-   action including reject, category controls carrying an accessible
-   name and state, and zoom and small screens supported without hiding
-   any action, since a visitor who cannot operate the banner can neither
-   give nor refuse consent. Apply the choice at once and remember it:
-   load optional tools only after acceptance, stop loading them and
-   remove the cookies under the site's control on refusal or withdrawal,
-   keep a persistent settings route so withdrawing stays as easy as
-   giving, re-ask only after a reasonable period or a meaningful change
-   in purposes, and record what was chosen, when, and which banner
+814. Extend the Cookie consent banner row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: name the purposes in
+   plain language on the first layer, including where partners are
+   involved, with accept, reject, and customise actions of equal size,
+   style, and position level and a link to full details, since a
+   reassuring headline above a single acknowledgement informs no one.
+   Group the settings layer into a small number of categories, every
+   non-essential category off by default, each with a one-sentence
+   description and concrete examples, the necessary category marked
+   always active rather than given a toggle that does nothing, and
+   vendor-level detail behind an expandable section so the choice
+   stays scannable. Place the banner so it is noticeable without
+   hiding refusal or degrading the page, stack full-width actions of
+   identical styling within thumb reach on small screens, and render
+   it as an overlay so the content beneath does not shift when it
+   appears. Build it from real buttons inside a labelled container,
+   with visible focus, sufficient contrast on every action including
+   reject, category controls carrying an accessible name and state,
+   and zoom and small screens supported without hiding any action,
+   since a visitor who cannot operate the banner can neither give nor
+   refuse consent. Apply the choice at once and remember it: load
+   optional tools only after acceptance, stop loading them and remove
+   the cookies under the site's control on refusal or withdrawal, keep
+   a persistent settings route so withdrawing stays as easy as giving,
+   re-ask only after a reasonable period or a meaningful change in
+   purposes, and record what was chosen, when, and which banner
    version was shown — distinct from the consent choice row, which
    governs a single accept-or-decline decision, and from the granular
-   consent row, which governs per-category control. Sources so far are a
-   cookie banner design guide, with the first-layer rule, the settings
-   rule, the placement rule, the operability rule, and the after-choice
-   rule, recorded as a new source record. Done when the extended row
-   passes all quality gates.
+   consent row, which governs per-category control. Sources so far are
+   a cookie banner design guide, with the first-layer rule, the
+   settings rule, the placement rule, the operability rule, and the
+   after-choice rule, recorded as a new source record. Done when the
+   extended row passes all quality gates. (Implemented this run.)
 
 815. Extend the Order editing after placement row in
    `catalog/patterns.md` with the full pattern depth the row now
@@ -13834,7 +13836,7 @@ Done when the row passes all quality gates. (Implemented this run.)
    with the cutoff rule, the removed-item rule, the stock rule, the
    summary rule, the delivery rule, and the reason rule, recorded as a
    new source record. Done when the extended row passes all quality
-   gates.
+   gates. (Implemented this run.)
 
 816. Extend the Link preview row in `catalog/patterns.md` with the
    full pattern depth the row now lacks: build the card from page-head
@@ -13892,6 +13894,113 @@ Done when the row passes all quality gates. (Implemented this run.)
    record rule, the retrieval rule, the durability rule, the
    announcement rule, and the ordering rule, recorded as a new source
    record. Done when the extended row passes all quality gates.
+
+818. Extend the Accessibility preferences row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: treat the panel as a
+   preference amplifier on top of a default experience that already
+   meets the standard, framed as display settings with plain labels
+   such as adjust text size or reduce motion, never as an
+   accessibility mode that implies the default is inaccessible or a
+   badge claiming full conformance. Offer text size in three or four
+   discrete steps built on relative units so the whole layout
+   responds, persisted across visits with a visible indicator of the
+   current setting, and spacing controls only within a capped range
+   tested at the extremes so wider spacing never overflows. Test a
+   high-contrast theme as a whole against contrast requirements rather
+   than element by element, and defer to the system reduced-motion
+   preference first, the toggle serving as a deliberate override for
+   this site rather than the mechanism that protects. List the
+   keyboard shortcuts the product supports and offer an enhanced focus
+   indicator that amplifies a baseline already present, since neither
+   creates the underlying support. Link an accessibility statement
+   naming the standard aimed at, the known limitations, and a human-
+   monitored route for reporting problems, so a person who hits a wall
+   has recourse beyond the toggles. Build the panel itself accessibly:
+   real buttons carrying pressed state inside a labelled dialog,
+   keyboard opening and closing with focus returned to the trigger,
+   state changes announced, choices applied before first paint so no
+   flash of the wrong theme appears, and content and focus never
+   hidden behind the panel — distinct from the theme selection row,
+   which chooses light, dark, or system appearance, and from the
+   reduced-motion preference row, which honours one stated preference
+   on every screen. Sources so far are an accessibility panel guide,
+   with the baseline rule, the text rule, the contrast and motion
+   rule, the focus rule, the statement rule, and the panel-itself
+   rule, recorded as a new source record. Done when the extended row
+   passes all quality gates.
+
+819. Extend the Energy tariff comparison and switching row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: collect the figures the comparison rests on first, annual
+   use and whether it comes from actual readings or an estimate, unit
+   rate, daily standing charge, any separate day and night rates,
+   tariff end date, exit fee, payment method, and meter type, since a
+   deal that suits a standard meter may be unavailable or poor value
+   for another pattern of use. Apply the same usage to every tariff
+   and compare the whole annual cost, annual use times the unit rate
+   plus 365 times the standing charge, each time band calculated
+   separately, any one-off exit fee added to the first year, and
+   temporary or conditional discounts named rather than folded
+   silently into the saving. Confirm whether rates are fixed or
+   variable, the contract length, billing frequency, and what happens
+   when the deal ends, stating that a fixed tariff fixes the rates and
+   not the total bill, so using more still costs more. Check meter
+   compatibility before agreeing, that a smart meter keeps sending
+   readings and that any prepayment, storage-heating, vehicle, or
+   other time-of-use arrangement is supported by the new supplier.
+   State the cooling-off period and the expected switch timing, and
+   prompt for a dated meter reading on the switch date, every rate on
+   a multi-rate meter, kept until both bills agree so the same energy
+   is never charged twice. After the switch, check the final bill
+   against the switch reading and rates, any credit refunded within a
+   stated period, and the new account starting from the same reading
+   on the agreed tariff and payment method, treating a monthly payment
+   as a schedule to review against actual readings rather than proof
+   of a cheaper tariff — distinct from the comparison row, which lines
+   options up by fixed criteria in general, and from the home energy
+   usage dashboard row, which shows ongoing consumption. Sources so
+   far are an electricity switching guide, with the inputs rule, the
+   whole-cost rule, the terms rule, the meter rule, the switch rule,
+   and the after rule, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
+820. Extend the Gift option row in `catalog/patterns.md` with the full
+   pattern depth the row now lacks: ask plainly whether the purchase
+   is a gift near the order summary or delivery details, where the
+   buyer is already thinking about how the parcel arrives, reveal only
+   the relevant wrapping, message, and recipient fields so every other
+   checkout stays short, keep the choice reversible, and preserve
+   entered text where it is turned off and back on. Choose item-level
+   or order-level wrapping deliberately to match how parcels are
+   packed, show what the wrapping includes and any charge before
+   payment, and state at the point of choice, not after the order is
+   placed, where an item cannot be wrapped for size or handling or
+   where a split shipment means items may not arrive together in one
+   parcel. Label the message field for what happens to the words,
+   printed on a card or included on a packing slip, show a character
+   limit before typing that reflects the space on the final card, keep
+   the message apart from delivery instructions so the wrong text
+   never appears in the package, and tie each message to its item or
+   recipient where more than one is allowed. Label buyer and recipient
+   details apart, payment and order contact with the buyer and
+   delivery with the recipient, collect recipient contact details only
+   where delivery genuinely needs them, and explain any notification
+   they may receive, since a tracking message can spoil a surprise.
+   Check the invoice, packing slip, and any customs or partner
+   paperwork before promising a price-free parcel, describing the
+   promise as it actually stands where a declared value is required.
+   Show any wrapping or card charge when it is selected and in the
+   order total, say plainly where it is free, summarise what is
+   gifted, what extras were selected, and where it goes before the
+   order is placed, and carry the same choices into the buyer
+   confirmation and the packing view so they never disappear
+   downstream — distinct from the gift receipt row, which proves the
+   purchase for exchange without prices, and from the gift card
+   purchase row, which buys stored value through its own path. Sources
+   so far are a gift options checkout guide, with the prompt rule, the
+   wrap rule, the message rule, the recipient rule, the review rule,
+   and the promise rule, recorded as a new source record. Done when
+   the extended row passes all quality gates.
 
 ## Review notes
 
@@ -19478,6 +19587,39 @@ Done when the row passes all quality gates. (Implemented this run.)
   630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
   769, 770, 771, 772, 773, 774, 775, 777, 778, 792, 793, 813, 814,
   815, 816, 817.
+
+- Completed this review (deep editorial 2026-12-21, first cycle of the
+  day): three row extensions in `catalog/patterns.md` — Gym and
+  fitness class booking, Cookie consent banner, and Order editing
+  after placement — completing roadmap actions 813, 814, and 815. Each
+  extension follows the guide recorded with its action when it was
+  written. Three new improvement actions added (818 Accessibility
+  preferences extension, 819 Energy tariff comparison and switching
+  extension, and 820 Gift option extension), the three thinnest
+  pattern rows without an open action, at 1414, 1415, and 1416
+  characters against a median of 1981; whitespace-tolerant dedup
+  confirmed no existing action for any of the three. 3 new source
+  records (2069 total); the three guides behind the new actions were
+  opened and verified live this cycle. Coverage matrix unchanged by
+  this review (569 pattern rows, Full 580, Gap 65; row extensions add
+  depth, not rows). Research: December platform items already recorded
+  or held, with no new substantive finding from the platform scan.
+  Held items: the browser release in early stable since 9 December,
+  full stable 5 January 2027; the next browser release scheduled 12
+  January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
+  769, 770, 771, 772, 773, 774, 775, 777, 778, 792, 793, 816, 817,
+  818, 819, 820.
 
 ## Pre-publish checklist
 
