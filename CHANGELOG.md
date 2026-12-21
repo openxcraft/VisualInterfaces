@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Calendar and scheduling pattern extended — a temporary display zone
+  previews the whole grid in another zone without changing the primary
+  zone, notifications, or how availability appears to others; switching
+  happens from the zone column header by searching any zone or selecting
+  a configured secondary or tertiary label, a newly chosen zone fills an
+  open secondary or tertiary slot for reuse and can be removed from the
+  same header, the active display zone stays highlighted beside the grid
+  with a reset control, views without zone columns carry a banner naming
+  it with a return control labelled by the primary zone, and the
+  temporary zone persists across navigation within the calendar but
+  resets when the tab closes or reloads. 1 new source record (2104
+  total), opened and verified live. Research: December television
+  streaming and accessibility items already covered or below the bar.
+
 - Smart home security camera pattern extended — where a camera joins a
   second home platform only in part, the split is stated before pairing
   and kept visible: live view, two-way talk, motion alerts, and

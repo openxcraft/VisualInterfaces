@@ -16825,6 +16825,14 @@
       "type": "guide",
       "accessed": "2026-12-21",
       "notes": "Updated 16 December 2026, opened and verified live: an 8 December firmware and app update adds wired cameras and a wired video doorbell to a second home platform for live view and notifications only, with two-way audio and motion detection usable as an automation sensor, while recordings and the clip timeline stay in the maker's app and battery-powered cameras are excluded. Pairing starts in the maker's app, each camera is added individually by choosing the camera rather than the bridge even where the bridge is already linked, and a home hub is needed for alerts, automations, and remote viewing while local live view needs only a phone or tablet."
+    },
+    {
+      "title": "Easily view your Google Calendar in another time zone",
+      "url": "http://workspaceupdates.googleblog.com/2026/12/easily-view-your-google-calendar-in-another-time-zone.html",
+      "category": "patterns",
+      "type": "release-notes",
+      "accessed": "2026-12-21",
+      "notes": "Release notes dated 14 December 2026, opened and verified live: a web calendar can be viewed temporarily in another time zone from the grid without changing the primary time zone settings or reloading, so notifications and how availability appears to others stay unchanged. Switching is by searching any zone from the primary zone column header or selecting a configured secondary or tertiary label; a newly selected zone is saved automatically into an open secondary or tertiary slot and can be removed from the grid header. The active display zone is highlighted beside the grid with a reset control, views without zone columns show a banner with a return button naming the primary zone, and the temporary zone persists across navigation within the calendar but resets when the tab closes or reloads."
     }
   ]
 }
