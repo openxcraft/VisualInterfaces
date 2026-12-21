@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Shared whiteboard pattern extended — a corner mini-map on large
+  boards showing where the current view sits among surrounding
+  content, with drag or point choice moving the main view, a hide
+  control, and a keyboard route to the same jump; automatic zoom
+  when a newly added text box would be too small to read, honouring
+  reduced-motion settings, with a one-action return to the previous
+  zoom and position and no view movement while following or
+  presenting; and a suggested connector to a nearby shape shown as
+  a dismissible suggestion naming its target, created only on
+  acceptance. 1 new source record (2121 total), opened and
+  verified live.
+
 - Theme selection pattern extended — a home-screen background built by
   the person, including an animated one made from their own images in
   a companion editor on another device and carried over on removable

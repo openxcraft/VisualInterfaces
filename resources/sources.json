@@ -16961,6 +16961,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "9 December 2026 console update report, opened and verified live: preview-group members can design animated home-screen backgrounds from their own images in a companion editor on a computer and transfer them to the console on a removable drive, then select the result in personalisation settings under a new custom category; eligibility requires preview enrolment on both the console and the computer. The same update refreshes the what's-new section so recent system features are organised in one place with direct access to each new function and full release notes kept available, adds tiered profile badges for rare achievements with a total count, and lets the achievement tracker overlay be configured to show descriptions, individual completion percentages, and progress toward the next rare-achievement milestone, with hidden descriptions staying concealed until revealed."
+    },
+    {
+      "title": "Whiteboard December 2026 large-board navigation and diagramming update",
+      "url": "https://community.atlassian.com/forums/discussion/3321855/new-features-to-help-you-find-your-way-around-large-boards-create-polished-diagrams-and-more",
+      "category": "patterns",
+      "type": "release-notes",
+      "accessed": "2026-12-22",
+      "notes": "14 December 2026 whiteboard update, opened and verified live: a mini-map helps people see where they are and where surrounding content sits on a large board, and dragging around it orients the view and jumps to another part without losing place; adding a small text box automatically zooms in so the new text is easier to see, with a smoother zoom transition; adding a shape can show a suggestion to connect it automatically to a nearby shape; connectors and shapes gain a refreshed hand-drawn marker style; stickies and notes gain more room for context. Rolling out over the following weeks."
     }
   ]
 }
