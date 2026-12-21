@@ -277,6 +277,26 @@ The current stable guidelines (2.x) as the build target; the draft 3.0 direction
   close; and keep line-number actions reachable by keyboard
   without turning every line into a tab stop.
 
+- Note the December 2026 experimental addition for swipe-opened
+  panels, available behind a flag and in trial in one engine family
+  only so far: a container marked `overscrollcontainer` and a panel
+  marked `overscrollarea` let a pull-out drawer, side menu, bottom
+  sheet, or pull-down shade open and close by swipe in markup and
+  styles alone, with the panel parked off-screen by logical
+  positioning and snapping fully open or fully closed rather than
+  resting halfway. The panel does not activate at all without a
+  paired trigger button carrying a toggle, show, or hide command,
+  so a swipe is never the only route in; open and closed states are
+  exposed for styling, a backdrop takes the click that dismisses,
+  the closed panel is inert so keyboard focus cannot fall into it,
+  and opening it makes the page behind inert instead. Practical
+  stance: treat this as a trial, not a shipped baseline — keep the
+  scripted or plain-button drawer as the working route, reserve
+  edge swipes for installed web apps where the gesture does not
+  fight the system back and forward gestures, and on ordinary pages
+  keep the visible trigger primary, since intercepting an edge
+  swipe there takes a gesture the person expects the system to own.
+
 ## States
 
 Every element and page in this group defines all seven states. Missing states are treated as incomplete work.

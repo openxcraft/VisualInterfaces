@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Standards outlook: experimental swipe-opened panels noted — a
+  marked container and panel let a drawer, side menu, bottom sheet,
+  or pull-down shade open by swipe in markup and styles alone,
+  snapping fully open or closed; the panel stays inactive without a
+  paired trigger button, so a swipe is never the only route in, the
+  closed panel is inert to keyboard focus, opening it makes the
+  page behind inert, and a backdrop takes the dismissing click.
+  Flag-and-trial only in one engine family so far, so the scripted
+  or plain-button drawer stays the working route and edge swipes
+  are reserved for installed web apps, away from the system back
+  and forward gestures. 1 new source record (2110 total), opened
+  and verified live. Research: December web-platform, component,
+  and accessibility items otherwise already recorded, single-
+  organisation, or below the bar.
+
 - Mobile banking app pattern extended — a home screen that can be
   personalised like a phone home screen (background colour, icon
   style, widgets, a dock of the features used most) never hides the

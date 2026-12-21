@@ -16873,6 +16873,14 @@
       "type": "article",
       "accessed": "2026-12-21",
       "notes": "7 December 2026 banking app upgrade, opened and verified live: the home screen is personalised like a phone home screen (background colours, app icons, widgets, a dock of frequently used features), a feature library lets customers add banking services to the home screen, remove rarely used ones, and restore them whenever needed; one contact can hold several payment methods (bank account and wallet details for the same person) with the preferred method chosen when transacting; shared-expense tracking records borrowed money, repayments, and group contributions; savings discovery starts from a few questions and compares suitable products; statements and tax, balance, solvency, and scheme certificates download free of charge as documents without a branch visit."
+    },
+    {
+      "title": "Native swipe menus and drawers with overscroll areas",
+      "url": "https://vnaumenko.ru/en/blog/native-swipe-menus-overscrollarea",
+      "category": "trends",
+      "type": "article",
+      "accessed": "2026-12-21",
+      "notes": "15 December 2026 article, opened and verified live: an experimental overscroll-areas feature builds pull-out drawers, side menus, bottom sheets, and pull-down shades in markup and styles without swipe-handler script. The parent carries overscrollcontainer and the panel overscrollarea, parked off-screen with logical positioning; the panel will not activate without a paired trigger button using a toggle, show, or hide command. Open and closed pseudo-classes and a click-to-dismiss backdrop are provided, the closed panel is inert so keyboard focus cannot enter it, and opening it makes the main page inert instead; mandatory snapping keeps the panel from resting halfway. Available behind an experimental flag in a preview browser with a trial rolling out in the stable browser of the same engine family; edge-swipe interception conflicts with system back and forward gestures on ordinary pages and suits installed web apps better."
     }
   ]
 }
