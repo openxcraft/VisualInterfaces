@@ -16833,6 +16833,14 @@
       "type": "release-notes",
       "accessed": "2026-12-21",
       "notes": "Release notes dated 14 December 2026, opened and verified live: a web calendar can be viewed temporarily in another time zone from the grid without changing the primary time zone settings or reloading, so notifications and how availability appears to others stay unchanged. Switching is by searching any zone from the primary zone column header or selecting a configured secondary or tertiary label; a newly selected zone is saved automatically into an open secondary or tertiary slot and can be removed from the grid header. The active display zone is highlighted beside the grid with a reset control, views without zone columns show a banner with a return button naming the primary zone, and the temporary zone persists across navigation within the calendar but resets when the tab closes or reloads."
+    },
+    {
+      "title": "The redesigned Apple Health app is now available",
+      "url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-21",
+      "notes": "Updated 14 December 2026, opened and verified live: a redesigned health app adds an Insights tab with a personalised summary updating across heart, sleep, readiness, fitness, vitals, and cycle tracking, ordering by time of day and data shifts (sleep or readiness in the morning, activity progress later), with a For You section of recommendations and articles. A Longevity tab analyses longitudinal data across heart health, sleep, mental wellbeing, movement health, metabolic health, hearing, and nutrition, including a glanceable Health Age figure from daily habits and changeable measures such as VO2 max, resting heart rate, sleep, and heart-rate variability, with optional laboratory data and per-metric drill-down showing what raises or lowers it. Data is pulled from phone, watch, earbuds, clinical records, and third-party apps and devices; twelve at-home physical assessments use the phone camera with a watch or earbuds, run entirely on device with no video recorded, stored, or shared, and give real-time audio guidance. Health data is encrypted on device behind passcode or biometric unlock."
     }
   ]
 }

@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Health insights and longevity summary pattern added — a daily
+  summary updates across heart, sleep, readiness, fitness, vitals, and
+  cycle data with trends stated against the person's own usual range,
+  ordering follows time of day and recent change with the reason shown,
+  and recommendations sit beside the data that prompted them; the long
+  term gets its own view across heart, sleep, mental wellbeing,
+  movement, metabolic health, hearing, and nutrition, with a glanceable
+  composite figure whose raising and lowering inputs are each one tap
+  away, optional laboratory data, named sources with last-sync times,
+  and a plain statement that the figure is not a diagnosis; at-home
+  camera assessments state on-device processing with no video kept
+  before starting. 1 new source record (2105 total), opened and
+  verified live. Research: December travel itinerary items already
+  recorded; component releases already covered or below the bar.
+
 - Calendar and scheduling pattern extended — a temporary display zone
   previews the whole grid in another zone without changing the primary
   zone, notifications, or how availability appears to others; switching
