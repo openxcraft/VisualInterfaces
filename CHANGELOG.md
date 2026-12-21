@@ -7,6 +7,28 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- New pattern row: Doorway entry reader — pair local
+  phone proximity with one broad pressure pad that
+  answers a palm, a gloved hand, or an elbow, so
+  entry never depends on a wearable or a precise tap
+  on glass; ignore light brushes, show a charge arc
+  filling with steady pressure, let pulling back
+  cancel, and confirm with pulse, shape, and words
+  together. Keep friction asymmetric: entry is one
+  steady push or an opted-in hands-free pass, while
+  cancelling an active pass needs a sustained hold.
+  Keep the credential check local, state what is
+  sensed and kept, and keep a permanent high-
+  contrast manual code fallback on the same reader.
+  Brush and charge thresholds are settings to
+  validate with glove wearers and people with
+  tremors. 1 new source record (2094 total), opened
+  and verified live; the source is an unbuilt
+  concept with hardware and live testing still to
+  come, stated plainly. Research: December Baseline
+  items and component-library releases already
+  recorded or below the bar.
+
 - Row extension: Live captions — where spoken
   content arrives as a nearby broadcast audio
   stream, joining needs no pairing first: scan a

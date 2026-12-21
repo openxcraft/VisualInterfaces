@@ -16745,6 +16745,14 @@
       "type": "article",
       "accessed": "2026-12-21",
       "notes": "Report opened and verified live: a December phone update expands broadcast audio so speaking into the phone or a wired headset microphone reaches nearby compatible hearing aids, earbuds, or other phones as a personal transmitter for one-to-one conversation in noise; nearby broadcasts join by scanning a code or tapping via near-field communication, a quick-settings audio-streams tile finds nearby streams or notifies when a local broadcast is available for gate announcements or muted room screens, broadcasts can carry on-device live captions and on-screen translation, and hearing-aid controls such as volume sit on the lock screen without unlocking. Features began shipping 2 December, roll out over coming months, need a compatible phone, and depend on venues and device makers adopting the broadcast standard."
+    },
+    {
+      "title": "December 2026 doorway reader concept: proximity plus pressure pad, asymmetric friction, manual fallback",
+      "url": "https://medium.com/@sag224/adaptive-access-error-proof-hardware-free-entry-for-real-world-thresholds-854271073e27",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-21",
+      "notes": "Concept write-up opened and verified live, published 18 December 2026: a mounted vertical doorway reader pairs local phone proximity with a broad analogue pressure pad answering a palm, gloved hand, or elbow for people with full hands, tremors, gloves, or digital-only identification, where wearables may be prohibited and capacitive glass fails. Light contact up to a brush threshold is ignored, a charge arc fills in proportion to pressure with a rising haptic cue and pulling back cancels, and full pressure confirms with a double pulse; entry stays low-friction with opt-in hands-free passing while closing or cancelling a pass needs a sustained hold so stray brushes never drop it. States pair colour with shape, text, and haptic pulses; the credential handshake stays on-device, hands-free passing is opt-in, and a high-contrast manual identification or code fallback covers a flat battery. It is an unbuilt concept: physical sensing hardware and live usability testing, including calibrating the brush threshold, are stated as next steps."
     }
   ]
 }
