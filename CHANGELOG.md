@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Smart home dashboard pattern extended — cover drawings matched to
+  the actual type (blind, shutter, gate, awning, window) with the open
+  state marked beyond colour alone, saved positions such as half-open
+  beside the drawing and marked current only on a matching reported
+  position, physical buttons, remotes and wall switches offering
+  single, double, triple and held presses as distinct automation
+  triggers in one mapping view with a recognition test and
+  stop-on-release for gradual change, and an energy view showing
+  measured stored-power flow between grid, solar, home use and export
+  with estimates labelled and connected-but-unadded meters flagged
+  with an add action. 1 new source record (2119 total), opened and
+  verified live.
+
 - Online course lesson player and progress pattern extended — guided
   study assigned for a piece of work with its title, instructions,
   and supporting files preloaded, stepwise help and practice drawn

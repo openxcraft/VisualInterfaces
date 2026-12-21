@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "sources": [
     {
       "title": "Design trends overview for 2026",
@@ -16945,6 +16945,14 @@
       "type": "article",
       "accessed": "2026-12-21",
       "notes": "December 2026 education update, opened and verified live: administrators can pre-select and lock learners to a guided study experience across the main chat, browser, and messaging surfaces, with staff views unchanged and some premium document surfaces explicitly outside the lock; educators can assign guided study for a piece of work with its title, instructions, and supporting files already in context, so learners work through concepts step by step and practise with flashcards, quizzes, matching, and fill-in-the-blank activities drawn from the assignment instead of receiving a finished answer; learners can also turn their own handouts, slides, and notes into a study guide with an overview, original diagrams, key topics, a glossary, and common misconceptions, then practise and take a quiz that explains each answer."
+    },
+    {
+      "title": "Smart home platform December 2026 cover, button and energy controls",
+      "url": "https://www.howtogeek.com/home-assistant-202612-home-energy-use-fixes-confusing-controls/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "December 2026 smart home release report, opened and verified live: cover dialogs now show a visual representation of the actual cover — blinds, shutters, garage doors, gates, awnings and windows each drawn as the real object, open covers marked in colour — controlled by dragging the drawing, with saved positions such as half-open and tilt control for compatible blinds; camera feeds gain pinch or scroll zoom, drag to pan, and shrink to a small floating window; physical buttons, remotes and wall switches recognise single, double, triple and held presses as distinct automation triggers regardless of maker, with a held press dimming lights gradually or moving blinds; the energy view shows exactly where home battery power comes from and goes to — grid, solar, house, or back to the grid — instead of estimates, and flags connected energy, gas and water meters never added to the dashboard."
     }
   ]
 }
