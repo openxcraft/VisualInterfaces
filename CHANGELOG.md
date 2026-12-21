@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extension: Button — a button that takes the
+  person to another place carries a real link
+  destination, with target and relationship where they
+  apply, while keeping the button look, so opening in a
+  new tab, copying the link, and the list of links on
+  the page work as for any link; a control that only
+  acts in place must not wear a link destination it
+  does not have. 1 new source record (2087 total),
+  opened and verified live. Research: education,
+  weather, and video-meeting results niche, already
+  covered, or below the bar.
+
 - Row extension: Sheet — a non-modal sheet or drawer
   closes on Escape only while focus is inside the panel;
   an Escape pressed elsewhere on the page leaves it open,
