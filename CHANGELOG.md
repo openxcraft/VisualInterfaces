@@ -7,6 +7,30 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: In-app browser, Smart garden and plant care, and
+  Delivery slot picker — completing roadmap actions 823, 824, and 825.
+  Three new improvement actions added — 830 Simplified view extension,
+  831 Insurance claim submission extension, and 832 Government citizen
+  services portal extension — the three thinnest pattern rows without
+  an open action. Coverage matrix updated to match reality (572
+  pattern rows, Full 584, Gap 64), listing the health insights and
+  longevity summary row in Full. 3 new source records (2116 total);
+  the three guides behind the new actions were opened and verified
+  live.
+
+- Accessibility preferences pattern extended — a pointer
+  indicator as its own opt-in setting for people who lose the
+  pointer on a large or high-resolution screen: switched on in
+  accessibility settings, then called up or dismissed with one
+  stated keyboard shortcut so it appears only when needed,
+  distinct from the pointer and from hover highlight, visible
+  without relying on colour alone, with a plain statement when
+  the setting is still rolling out and may not yet appear.
+  Source already recorded (2113 total), opened and verified
+  live; the pointer-indicator aspect was not yet covered.
+  Research: December browser workspace and live-caption source
+  items already recorded; component-library items below the bar.
+
 - Chat and messaging pattern extended — a two-state message
   composer: at rest the attachment, sticker, camera, and voice
   shortcuts sit with the text field in one bar, and once typing
