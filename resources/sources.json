@@ -16553,6 +16553,30 @@
    "type": "guide",
    "accessed": "2026-12-21",
    "notes": "A gift options checkout guide, opened and verified live: the prompt rule asking plainly whether the purchase is a gift near the order summary or delivery details, revealing only the relevant fields, keeping the choice reversible, and preserving entered text if it is turned off and back on; the wrap rule choosing item-level or order-level wrapping deliberately, showing what is included and any charge before payment, and stating at the point of choice where an item cannot be wrapped or a shipment may split; the message rule labelling the field for what happens to the words, card or packing slip, with a visible character limit reflecting the space on the final card, kept apart from delivery instructions and tied to its item where there is more than one; the recipient rule labelling buyer and recipient details apart, collecting recipient contact details only where delivery needs them and explaining any notification, and checking invoices, packing slips, and customs paperwork before promising a price-free parcel; the review rule showing any wrapping or card charge at selection and in the total, saying plainly where it is free, and summarising what is gifted, what extras were selected, and where it goes before the order is placed; and the promise rule offering only what fulfilment can reliably deliver and carrying the same choices into the confirmation and the packing view."
+  },
+  {
+   "title": "Keyless rental owner guide",
+   "url": "https://pages.gomore.com/gomore-keyless-owner-guide",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-21",
+   "notes": "A keyless rental owner guide, opened and verified live: the late-location-reveal rule giving the renter the exact location only 30 minutes before the rental starts, with only the home address before then; the evidence-before-access rule taking eight photos from each angle and confirming the condition before unlocking, with the mileage count and fuel level confirmed against the readings shown; the truthful-lock-state rule that a car locked through the service can only be unlocked through it and its engine starts only after that unlock, with the physical key kept in the glove compartment and returned there; the readiness-checks rule testing lock and unlock, location reporting, mileage and fuel readings, and the immobiliser before first rental and yearly; the mirrored-return rule taking eight condition photos again on return, putting the key back, and locking in the service, with a final contract sent to both sides; the named-automatic-charges rule charging missing fuel and excess distance automatically at return; and the symmetrical-damage-evidence rule photo-documenting existing and new damage before and after each rental and reporting unreported damage at once."
+  },
+  {
+   "title": "Booking deposits and final-balance reconciliation guide",
+   "url": "https://bookinghandbook.com/guides/deposit-balance/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-21",
+   "notes": "A booking deposits and balance reconciliation guide, opened and verified live: the one-obligation rule that a deposit is one payment against a customer obligation, not a separate price, with the outstanding balance calculated as the current amount due minus successful payments less refunds; the whole-agreement rule recording price, tax, fees, discounts, deposit type, due timing, refund rule, and currency, and showing total, deposit rule, amount collected, and remaining balance before confirmation; the collect-once rule confirming success from the payment system and making retries safe against duplicate deposits; the recalculate-after-change rule updating the amount due after price, discount, cancellation, or refund events while preserving earlier events; the kinds-kept-apart rule distinguishing fixed, percentage, full-prepayment, card-hold, and separate-checkout deposits and their states; the carry-forward rule keeping or transferring a deposit on reschedule only under the declared rule, and applying cancellation policy as a new recorded event; and the attempts-versus-collection rule leaving the correct balance open after a failed final payment, preventing duplicate capture, and reconciling receipt, staff, payment, and export views before settlement."
+  },
+  {
+   "title": "In-app browser guide",
+   "url": "https://webiano.digital/knowledge-base/mobile/mobile-web/in-app-browser/",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-21",
+   "notes": "An in-app browser guide, opened and verified live: the foundation-choice rule choosing between a raw embedded view the host controls, with script injection and request interception, and a system-provided browser tab where the host cannot read the page and the real address shows with its security mark; the state-differences rule covering fresh cookie stores, missing wallet payment, host-dependent downloads, unavailable push and install, and refused embedded sign-in; the authorisation-in-system-tab rule keeping credential entry out of embedded views; the privacy-trade rule that host control costs visitor privacy and page fidelity, mitigated by displaying the full origin, preferring system tabs, relying on the updatable system engine, and offering open-in-browser; the degrade-not-block rule detecting the embedded context conservatively and triggering hints rather than hard failures; and the test-where-people-arrive rule testing inside the referring apps, not only in a full browser."
   }
  ]
 }

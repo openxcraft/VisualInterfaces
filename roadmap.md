@@ -14002,6 +14002,138 @@ Done when the row passes all quality gates. (Implemented this run.)
    and the promise rule, recorded as a new source record. Done when
    the extended row passes all quality gates.
 
+821. Extend the Keyless shared-car pickup row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: reveal the exact
+   location only shortly before the booking starts — a home area or
+   meeting point until then, the precise place inside a stated window
+   such as the last half hour — so a parked car is not advertised to
+   everyone holding a future booking, and say when the precise place
+   appears. Sequence the handover so evidence comes before access: a
+   fixed set of guided photos from every angle and a condition
+   confirmation first, then the unlock control, with the distance
+   count and fuel or charge level shown for confirmation against what
+   the car reports, since a mismatch found later has no agreed
+   starting point. Make the lock state truthful about its
+   consequences: a car locked through the service unlocks only through
+   the service, the engine starts only after that unlock, and any
+   physical key waits in a stated place inside the car, retrieved and
+   returned there rather than carried away. State the readiness checks
+   behind the booking — location reporting correctly, distance and
+   fuel readings matching, lock and unlock tested, the immobiliser
+   tested on a stated cycle — and never offer a car for keyless pickup
+   while any of them fails. Mirror the start at the end: the same
+   guided photos on return, the key back in its stated place, windows
+   and doors closed, the final lock in the service, and a closing
+   record sent to both sides. Name the automatic charges before the
+   trip, not after it: missing fuel and distance beyond the included
+   amount are measured at return and charged without a separate claim,
+   so the allowances and rates belong on the booking. Keep damage
+   evidence symmetrical — photos before and after every rental,
+   existing damage described where the next driver will see it, and
+   new damage reported at once with photos — so an undocumented mark
+   is never settled by memory. Give the failure states a route while
+   the driver is still with the car: unlock refused, location wrong,
+   readings mismatched, or a warning light showing each lead to a
+   staffed contact and a replacement or release, never a silent retry
+   loop at the kerb. Distinct from the digital car key sharing row,
+   which shares a key held in a wallet, and from the shared bike and
+   scooter rental row, which covers short sessions on two-wheeled
+   vehicles. Sources so far are a keyless rental owner guide, with the
+   late-location-reveal rule, the evidence-before-access rule, the
+   truthful-lock-state rule, the readiness-checks rule, the mirrored-
+   return rule, the named-automatic-charges rule, the symmetrical-
+   damage-evidence rule, and the failure-route rule, recorded as a new
+   source record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
+
+822. Extend the Booking deposit row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: treat the deposit as one
+   payment against a single obligation, never a separate price and
+   never proof the booking is fully paid, with the remaining balance
+   always calculated from the current amount due minus successful
+   payments less refunds, rather than worked out by hand or
+   remembered. Define the whole money agreement before collecting —
+   service price, tax, fees, discounts, deposit type, due timing,
+   refund rule, currency, and which later events may change the amount
+   owed — and show the current total, the deposit rule, the amount
+   collected, and the remaining balance together before confirmation.
+   Collect the deposit once: confirm success from the payment system
+   before marking value collected, attach each successful charge to
+   the same booking, and make retries safe so a refresh or a repeated
+   callback can never become a second deposit. Recalculate after every
+   change — price, discount, tax, cancellation, or refund — preserving
+   the earlier events rather than overwriting them, and explain any
+   new remainder or overpayment before checkout, since a fixed deposit
+   can exceed a discounted or shortened service. Keep the deposit
+   kinds apart and labelled as what they are: a fixed amount, a
+   percentage with its price basis and rounding recorded, full
+   prepayment that is not called a deposit, and a card hold or
+   guarantee distinguished as authorised, captured, voided, expired,
+   or failed rather than money collected. Carry money forward
+   deliberately when the booking moves, keeping or transferring the
+   deposit only under the declared rule so a second deposit is never
+   requested by accident; when the person cancels or does not attend,
+   apply the policy as a new recorded event with the retained amount,
+   refund, credit, and receipt stated explicitly, and when the
+   business cancels, release the obligation and reconcile what was
+   collected. Separate attempts from collection at the end as at the
+   start: a failed final payment leaves the correct balance open, a
+   retry cannot capture twice, and a later refund or dispute reopens
+   the state without rewriting history, with the customer receipt,
+   staff view, payment record, and export all telling the same money
+   story before the booking is called settled — distinct from the
+   appointment late-cancellation and no-show policy row, which states
+   the fees, from the payment instalment plan row, which spreads a
+   total by schedule, and from the deposit refund status row, which
+   follows a refund already on its way. Sources so far are a booking
+   deposits and balance reconciliation guide, with the one-obligation
+   rule, the whole-agreement rule, the collect-once rule, the
+   recalculate-after-change rule, the kinds-kept-apart rule, the
+   carry-forward rule, and the attempts-versus-collection rule,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates.
+
+823. Extend the In-app browser row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: choose the foundation
+   deliberately and state what it decides — a raw embedded view
+   controlled entirely by the host, which owns the navigation stack,
+   the toolbar, and the bridge to native features and can inject
+   scripts, intercept requests, and read the loaded document, against
+   a system-provided browser tab, where the page runs in the browser's
+   own process, the host cannot read its content, and the person sees
+   the real address with its security mark. Name the state differences
+   before they surprise anyone: a fresh cookie store with no saved
+   passwords, wallet payment often missing or restricted, downloads
+   and file choice dependent on host handling, push and install
+   usually unavailable, and sign-in through an identity provider often
+   refused outright in an embedded view, so authorisation belongs in a
+   system tab where typed credentials cannot be captured. Treat the
+   privacy trade as the central cost of host control: an embedded view
+   can observe taps, form fields, and page text on a third-party site,
+   a truncated or hidden address removes the person's only
+   authenticity check, and a bundled or stale rendering engine ages
+   with the app rather than with the system, so always display the
+   full origin, prefer system tabs, rely on the updatable system
+   engine, and offer an open-in-browser option on every page. Design
+   the page side to degrade rather than block: detect the embedded
+   context conservatively, since the tokens that reveal it are
+   informal and change without notice, and let detection trigger hints
+   — an open-in-browser prompt before social sign-in, feature
+   detection before wallet payment, a message-link route where cookies
+   do not carry over, dynamic viewport units where toolbars change the
+   visible height — never a hard failure for arriving the wrong way.
+   Test inside the referring apps people actually arrive from, not
+   only in a full browser, because a checkout that works in the
+   browser can fail silently in the embedded view — distinct from the
+   lightweight app entry row, which opens one task without installing
+   the full app, and from the share link row, which hands a link to
+   someone else. Sources so far are an in-app browser guide, with the
+   foundation-choice rule, the state-differences rule, the
+   authorisation-in-system-tab rule, the privacy-trade rule, the
+   degrade-not-block rule, and the test-where-people-arrive rule,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates.
+
 ## Review notes
 
 - Completed this review (deep editorial 2026-11-18): three new
@@ -19620,6 +19752,39 @@ Done when the row passes all quality gates. (Implemented this run.)
   630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
   769, 770, 771, 772, 773, 774, 775, 777, 778, 792, 793, 816, 817,
   818, 819, 820.
+
+- Completed this review (daily planning 2026-12-21): one row extension
+  in `catalog/patterns.md` — Keyless shared-car pickup — completing
+  roadmap action 821, added and implemented in this run as a small
+  self-contained change. Two further improvement actions added (822
+  Booking deposit extension and 823 In-app browser extension), left to
+  the deep cycle; the three are the thinnest pattern rows without an
+  open action, at 1417, 1418, and 1419 characters against a median of
+  1981 before extension; whitespace-tolerant dedup confirmed no
+  existing action for any of the three. Completed items from the light
+  and deep cycles since the last daily run are already recorded in
+  `CHANGELOG.md` (actions 806 to 815 and the standards outlook notes),
+  so nothing further moves across. 3 new source records (2072 total);
+  the three guides behind the new actions were opened and verified
+  live. Coverage matrix unchanged by this review (569 pattern rows,
+  Full 580, Gap 65; row extensions add depth, not rows). Research:
+  December platform items already recorded or held, with no new
+  substantive finding from the platform scan; held items: the browser
+  release in early stable since 9 December, full stable 5 January
+  2027; the next browser release scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
+  769, 770, 771, 772, 773, 774, 775, 777, 778, 792, 793, 816, 817,
+  818, 819, 820, 822, 823.
 
 ## Pre-publish checklist
 
