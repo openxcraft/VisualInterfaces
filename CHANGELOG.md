@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extension: Theme selection — a conversation theme (wallpaper and message-bubble colour together) asks its
+  scope at apply time in plain words, everyone in the
+  conversation or only the person choosing, with the
+  preselected scope stated before confirming because a
+  custom photo shared as wallpaper reaches every
+  participant; a shared change posts a system note naming
+  who changed it with a shortcut to change it again; any
+  participant can keep or restore their own look alone
+  without changing what others see; and the shared theme,
+  custom image included, travels under the same end-to-end
+  protection as the messages. 1 new source record (2082
+  total), opened and verified live. Research: camera and
+  maps results otherwise already covered or below the bar.
+
 - Row extension: E-reader and reading app — sync on sleep as an
   opt-in only, off by default because it delays sleep and uses
   extra charge, running only with a saved wireless network in

@@ -16649,6 +16649,14 @@
    "type": "article",
    "accessed": "2026-12-21",
    "notes": "Release notes dated 15 December 2026, opened and verified live: a sync-on-sleep setting syncs the current book when the device sleeps, requires a saved wireless network in range and at least 20 percent battery, and is off by default because sleeping takes a few extra seconds and uses more battery; progress sync also carries bookmarks and reading sessions where the server supports them. The same release adds a separate interface font setting for menus, library titles, and the rest of the interface, and an option that flips the side buttons in landscape, matching what the front buttons already could do."
+  },
+  {
+   "title": "Shared chat themes with everyone-or-only-you scope, system note, and encrypted custom wallpaper",
+   "url": "https://wabetainfo.com/whatsapp-is-rolling-out-a-feature-to-sync-chat-themes-on-ios/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-21",
+   "notes": "Beta report dated 21 November 2026, opened and verified live, with a December 2026 wider launch reported separately: a chat theme (wallpaper and bubble colour, including a custom photo from the library) can be applied to everyone in a one-to-one or group conversation or kept personal, chosen in a sheet at apply time with the shared scope preselected; a system message in the chat names who changed the theme and carries a shortcut to change it; recipients can keep their own look; shared themes and wallpaper images are protected by the same end-to-end encryption as messages."
   }
  ]
 }
