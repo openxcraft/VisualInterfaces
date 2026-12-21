@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Smart home security camera pattern extended — where a camera joins a
+  second home platform only in part, the split is stated before pairing
+  and kept visible: live view, two-way talk, motion alerts, and
+  motion-triggered automations in the host app, recordings, clip
+  timeline, and advanced detection in the maker's app; eligibility is
+  named by power source where only permanently powered cameras qualify;
+  what a home hub adds is stated against local live view alone; and
+  each camera is paired individually from the maker's app, choosing the
+  camera rather than an already linked bridge. 1 new source record
+  (2103 total), opened and verified live. Research: December appliance
+  display and 3D map items already covered or below the bar.
+
 - Kiosk layout extended — records made while offline are queued and
   retried rather than deleted on a failed sync, with attachments
   uploading alongside the record and the queued-versus-synced state
