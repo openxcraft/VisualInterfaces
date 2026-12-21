@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- New pattern row: Photo tone and mask editing — drag
+  each histogram region directly with the control
+  named and its value in text, keeping named keyboard
+  sliders for precise steps; build masks from a
+  simulated light direction and the photo's contours
+  with a toggleable overlay; copy edits as exact
+  values or adapted to each destination photo's
+  lighting and colour with a preview before applying;
+  convert scanned film negatives to editable positives
+  with trimming, straightening, and illumination
+  correction as separate reversible steps; automatic
+  corrections expose strength and a with-and-without
+  preview. 1 new source record (2095 total), opened
+  and verified live; early-access limits stated in
+  place. Research: banking, camera, and maps results
+  already recorded, niche, or below the bar.
+
 - New pattern row: Doorway entry reader — pair local
   phone proximity with one broad pressure pad that
   answers a palm, a gloved hand, or an elbow, so
