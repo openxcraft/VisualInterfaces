@@ -16729,6 +16729,14 @@
       "type": "support",
       "accessed": "2026-12-21",
       "notes": "Support answer opened and verified live: collections now appear as tags on the e-reader, existing collections converted automatically with the same content under the same name with a hash prefix and favourited ones with a star, a tags bar at the top of the library shows recently modified or read tags with an All Tags route, other devices continue to show Collections while changes sync automatically, deleting a tag does not delete its items, and favourited tags appear first in the bar and first when sorting by most recent."
+    },
+    {
+      "title": "December 2026 desktop update: rebuilt system search with inline actions",
+      "url": "https://9to5windows.com/windows-11-december-2026-update-kb5135566/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-21",
+      "notes": "Update report opened and verified live: system search rebuilt as one compact list replacing a dashboard with a large preview pane after nearly every click came from the results list; file rows preview without opening and show last-modified time, saved location, and creator; typing a setting returns a live toggle or control in the results for wireless, appearance, brightness, mute, and window arrangement instead of opening settings; a connected phone adds call, message, locate, and do-not-disturb actions; quick factual answers appear in results with better typo and synonym handling; the new search launches in one language first under a gradual rollout, does not yet follow a moved taskbar, and searching from the start menu still opens the older search."
     }
   ]
 }

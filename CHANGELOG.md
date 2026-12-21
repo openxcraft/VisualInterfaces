@@ -7,6 +7,28 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extension: Search — where search spans the
+  whole device, a query naming a setting may return
+  the live control itself in the results, a switch,
+  slider, or mute control that acts in place with its
+  current value shown, rather than only a link into
+  settings; actions on a connected second device
+  appear only while the connection is live, with the
+  target device named. One compact results list is
+  preferred over a dashboard with a large preview
+  pane where nearly every choice comes from the list,
+  with file rows previewing without opening and
+  stating last change, saved location, and creator,
+  and quick factual answers labelled as answers.
+  The surface anchors to the edge the person uses,
+  and a gradual, one-language-first arrival or a
+  second entry point still on the older search is
+  stated in place. 1 new source record (2092 total),
+  opened and verified live. Research: December
+  web-platform items already recorded; component
+  results single-organisation or niche sets covering
+  already-catalogued components.
+
 - Row extension: Saved-item collection — when a
   grouping concept is renamed across a library, as
   collections becoming tags, every existing group
