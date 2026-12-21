@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Volunteer shift signup: new layout page in
+  `layouts/volunteer-shift-signup.md` — open shifts browsed by time or
+  by role with the role, meeting point, start and end time, and places
+  left on every card, clearance requirements stated before signup, a
+  request that stays a request until confirmed, signup without an
+  account through one link, a waitlist when the last place goes,
+  reminders and an urgent call-out, cancellation that reopens the
+  place at once, swaps that keep capacity enforced, day-of check-in,
+  and an approved hours log; coverage matrix updated (volunteer shift
+  signup moves from Gap to Full; 569 pattern rows; Full 581; Gap 64).
+
 - Row extension: Keyless shared-car pickup — completing roadmap action
   821, added and implemented in this run. Two further improvement
   actions added — 822 Booking deposit extension and 823 In-app browser
