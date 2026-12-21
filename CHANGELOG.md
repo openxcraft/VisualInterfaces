@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extension: Travel itinerary view — still-considered
+  stays, flights, and activities sit in a saved section
+  beside the booked timeline without mixing the two states,
+  where prices can be compared, booking can start when
+  ready, or an item can be placed on a specific day, with
+  personal plans, places, and notes in the same day view;
+  travel time and distance between consecutive stops show
+  on the timeline; a whole-trip map marks booked and saved
+  stops as distinct pins with a filter between them, and a
+  card row beneath it follows the timeline order, so moving
+  through cards highlights each stop and details open
+  without leaving the trip. 1 new source record (2084
+  total), opened and verified live. Research: podcast
+  chapter-skip and in-advertisement checkout results
+  otherwise niche or below the bar.
+
 - Row extension: Mobile banking app — connecting an external
   assistant is authorised inside the banking app, with
   reading account information and preparing payments chosen
