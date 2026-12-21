@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Television layout extended — a game overlay bar opens over the running
+  game with live input lag, resolution, frame rate, high dynamic range,
+  and variable refresh rate values, unsupported controls dimmed, an
+  unsupported automatic option not listed, and governed controls dimmed
+  with their governed value shown; a central optimiser identifies the
+  game type, applies picture and motion settings, and shows or hides a
+  centre aiming reticle with colour adjusted to on-screen conditions
+  while manual colour, automatic-hide, and position controls remain;
+  minimap zoom detects the minimap fixed location automatically and can
+  still be moved with the directional pad and resized with select, with
+  placement and support limits following the screen ratio and connected
+  source. 1 new source record (2101 total), opened and verified live.
+  Research: December mobile and email, calendar, and messaging items
+  already recorded or below the bar.
+
 - Desktop layout extended — a named tab workspace can be locked
   so its tabs stay hidden until the person authenticates, with no
   titles or previews while locked, a lock-now command, re-lock on

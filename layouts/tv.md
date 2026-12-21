@@ -83,6 +83,35 @@ voice-search entry point beside a step-through on-screen keyboard.
 - Keep one primary action reachable within a few presses; reduce the steps
   needed to reach the most-used content.
 
+- A game overlay bar opens over the running game without leaving it, for
+  example by a long press on a remote transport button while game mode is on
+  or automatic. It gathers picture, motion, screen-ratio, and help controls
+  beside a live status read-out of input lag, resolution, frame rate, high
+  dynamic range state, and variable refresh rate, so the person can check
+  performance and adjust settings in one place. A control the connected
+  source cannot use appears dimmed rather than vanishing, an automatic
+  option the set cannot offer is not listed at all, and a control governed
+  by a central optimiser appears dimmed with its governed value shown, so
+  dimmed, hidden, and governed states stay distinct. Supported overlay
+  features also accept spoken commands, and a setting that cannot change
+  while a game is running, such as screen ratio, says so before the person
+  tries it.
+- Automatic game optimisation can identify the game type and apply picture
+  and motion settings for it from one central switch. An on-screen aiming
+  reticle at the centre of the screen can then appear or hide as the game
+  needs it, with its colour adjusted to on-screen conditions; the person
+  still chooses the reticle colour, can switch automatic hiding off, and
+  finds position editing off by default, so automatic help never removes the
+  manual controls or moves the reticle unasked.
+- A minimap zoom enlarges and repositions the in-game minimap for easier
+  reading at room distance. Automatic detection finds the minimap's fixed
+  location and zooms to it without manual adjustment, while the person can
+  still move the zoomed area with the directional pad and resize it with
+  select. Placement choices follow the screen ratio, such as left or right
+  on a standard ratio and top or bottom on an ultrawide ratio, and any limit
+  by ratio or connected source is stated where the control appears rather
+  than after it fails.
+
 ## States
 
 Every element and page in this group defines all seven states. Missing states are treated as incomplete work.

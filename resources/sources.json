@@ -16801,6 +16801,14 @@
    "type": "article",
    "accessed": "2026-12-21",
    "notes": "A 21 December 2026 browser update report, opened and verified live: hovering a pinned or favourite tab previews what is new on that page (upcoming events, unread messages, recent pages or files) with create actions in the preview and no tab switch, a calendar preview counts down to the next meeting and offers a join button once it begins, each preview runs on the tab's own existing session so data is not sent elsewhere and can be switched off individually in settings; typing a site name or address in the address bar and pressing Tab searches that site directly, extending to installed search engines and their keywords; split views give each pane its own toolbar with address, site information and a layout menu for moving panes, adding a split on any side, detaching a tab, or toggling stacked and side-by-side arrangements, pane toolbars pick up the page colour with a setting to turn that off, and a split can be saved among favourites as one tile bearing each pane's icon; a tab workspace can be locked so its tabs stay hidden until the person authenticates, re-locking automatically on sleep or after five minutes of inactivity, with a lock-now command and one unlock opening every locked workspace across all windows."
+  },
+  {
+   "title": "Enjoy the Game Bar features on your 2026 Smart TV",
+   "url": "https://www.samsung.com/nz/support/tv-audio-video/enjoy-the-game-bar-features-on-your-2026-samsung-smart-tv/",
+   "category": "layouts",
+   "type": "guide",
+   "accessed": "2026-12-21",
+   "notes": "A support guide updated 16 December 2026, opened and verified live: a game overlay bar opens by a long press on the remote transport button while game mode is on or automatic, gathering picture, motion, screen-ratio, and help controls beside live input lag, resolution, frame rate, high dynamic range, and variable refresh rate values; unsupported controls appear dimmed, an automatic genre option is not listed when unsupported, and controls governed by the central optimiser appear dimmed with the governed value shown; supported features accept spoken commands and screen ratio cannot change while a game is running. The central optimiser identifies the game type and applies picture and motion settings, turns the centre aiming reticle on or off as needed, and adjusts reticle visibility and colour to on-screen conditions, while the person chooses reticle colour, can switch automatic hiding off, and finds position editing off by default. Minimap zoom detects the minimap fixed location automatically and zooms to it, with directional-pad repositioning and select-to-resize, placement choices following the screen ratio and support limits varying by ratio and connected source."
   }
  ]
 }
