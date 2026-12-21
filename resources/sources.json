@@ -16617,6 +16617,14 @@
       "type": "article",
       "accessed": "2026-12-21",
       "notes": "A December 2026 accessibility update report, opened and verified live: live captions gain an explicit choice of what they listen to — system audio, microphone audio, or both — where choosing the source was previously harder; microphone-only captioning lets an in-person room conversation be followed as text without system audio mixed in, turning the device into a captioning aid for the room, while system-only captioning follows device sound during a meeting or video; the changes reached the stable December update after a November preview, arriving by gradual rollout so availability varies by device."
+    },
+    {
+      "title": "Live captions on refreshable Braille displays in a December 2026 preview",
+      "url": "https://learn.microsoft.com/en-us/windows-insider/release-notes/experimental/preview-build-26340-10280",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-21",
+      "notes": "Official preview release notes dated 16 December 2026, opened and verified live: live captions can be read on a refreshable Braille display through the screen reader, letting people who are deafblind follow meetings, classrooms, and live conversations independently; the person can move through captions at their own pace, review earlier lines, and jump back to the latest caption, and one quick command switches the display between screen-reader output and captions. The audio source (system audio or microphone input) is chosen in the caption settings. Preview-channel feature: the notes state such features might change, be removed, or never reach a general release, so the pattern is recorded as design guidance rather than as a shipped guarantee."
     }
   ]
 }

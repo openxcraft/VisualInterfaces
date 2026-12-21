@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extension: Live captions — captions offered as tactile
+  text on a refreshable Braille display as a first-class output,
+  with movement through captions at the person's own pace (next,
+  previous, review earlier lines, jump back to the latest) without
+  new captions forcing the display forward, one quick command to
+  switch a shared display between screen reading and captions
+  with the active stream stated and each stream's place kept, and
+  speaker labels, non-speech sounds, and the audio-source choice
+  carried into the tactile stream. 1 new source record (2078
+  total), opened and verified live. Research: December
+  web-platform and component-library items otherwise already
+  recorded or below the bar.
+
 - Row extension: Live captions — an explicit choice of what the
   captions listen to (system audio, microphone audio, or both),
   with the current source stated in words beside the caption area,
