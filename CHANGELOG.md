@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Theme selection pattern extended — a home-screen background built by
+  the person, including an animated one made from their own images in
+  a companion editor on another device and carried over on removable
+  media, states the whole route before starting and is chosen under
+  its own named category beside the supplied backgrounds; preview-
+  group eligibility on both devices is stated beside the entry point
+  with supplied backgrounds staying usable, the preview runs behind
+  the real home-screen text and tiles, a still or supplied fallback
+  stays one action away, reduced-motion settings hold a still frame,
+  and an unreadable background is refused or dimmed with the reason
+  stated. 1 new source record (2120 total), opened and verified live.
+
 - Smart home dashboard pattern extended — cover drawings matched to
   the actual type (blind, shutter, gate, awning, window) with the open
   state marked beyond colour alone, saved positions such as half-open

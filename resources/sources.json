@@ -16953,6 +16953,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "December 2026 smart home release report, opened and verified live: cover dialogs now show a visual representation of the actual cover — blinds, shutters, garage doors, gates, awnings and windows each drawn as the real object, open covers marked in colour — controlled by dragging the drawing, with saved positions such as half-open and tilt control for compatible blinds; camera feeds gain pinch or scroll zoom, drag to pan, and shrink to a small floating window; physical buttons, remotes and wall switches recognise single, double, triple and held presses as distinct automation triggers regardless of maker, with a held press dimming lights gradually or moving blinds; the energy view shows exactly where home battery power comes from and goes to — grid, solar, house, or back to the grid — instead of estimates, and flags connected energy, gas and water meters never added to the dashboard."
+    },
+    {
+      "title": "Console December 2026 custom animated home backgrounds",
+      "url": "https://noisypixel.net/xbox-update-custom-dynamic-backgrounds-mythic-achievements-pc-backward-compatible-games/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "9 December 2026 console update report, opened and verified live: preview-group members can design animated home-screen backgrounds from their own images in a companion editor on a computer and transfer them to the console on a removable drive, then select the result in personalisation settings under a new custom category; eligibility requires preview enrolment on both the console and the computer. The same update refreshes the what's-new section so recent system features are organised in one place with direct access to each new function and full release notes kept available, adds tiered profile badges for rare achievements with a total count, and lets the achievement tracker overlay be configured to show descriptions, individual completion percentages, and progress toward the next rare-achievement milestone, with hidden descriptions staying concealed until revealed."
     }
   ]
 }
