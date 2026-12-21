@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Online course lesson player and progress pattern extended — guided
+  study assigned for a piece of work with its title, instructions,
+  and supporting files preloaded, stepwise help and practice drawn
+  from that material instead of a finished answer, the covered and
+  uncovered surfaces and any administrator-set lock stated in plain
+  words with staff views unchanged, and a study guide built from the
+  learner's own handouts, slides, and notes keeping original
+  diagrams beside key topics, a glossary, and common misconceptions,
+  with source files named and a check quiz that explains each
+  answer. 1 new source record (2118 total), opened and verified
+  live.
+
 - Agent checkpoint pattern extended — a connected tool returning an
   interactive view with its result: shown in the conversation for a
   one-off check or kept in a side panel across later turns instead of
