@@ -48,6 +48,21 @@ confirmation that states what was done and that the session is closed.
 - One-tap session reset is always available; the terminal moves between
   steps in under about two seconds and ships an offline fallback mode
   rather than a dead end.
+- Records made while offline are queued and retried, never deleted
+  because a sync attempt failed: check-ins, sign-outs, and any
+  attachments captured with them upload together when the connection
+  returns, and the queued-versus-synced state stays visible to the
+  operator until the queue clears.
+- A failed layout update never blanks the screen: the terminal keeps
+  showing the last working layout, retries the update without
+  interrupting the current session, and only swaps layouts once the
+  new one has loaded in full.
+- Every visible string follows the selected language, including the
+  subtitles and helper text under options, not only headings and
+  button labels; a partly translated screen is treated as a defect.
+- Connected peripherals report their state distinctly in settings —
+  connected, connecting, or not connected — so a missing device is
+  never mistaken for one that is ready.
 - Printed information needed to verify the transaction — receipts,
   tickets, confirmation codes — is also available through speech.
 - Offer a socket for a personal headset, and run spoken output

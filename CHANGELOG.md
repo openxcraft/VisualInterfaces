@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Kiosk layout extended — records made while offline are queued and
+  retried rather than deleted on a failed sync, with attachments
+  uploading alongside the record and the queued-versus-synced state
+  visible to the operator; a failed layout update keeps the last
+  working layout on screen instead of going blank and only swaps
+  once the new layout has loaded in full; every visible string,
+  including option subtitles and helper text, follows the selected
+  language; connected peripherals report connected, connecting, or
+  not connected distinctly in settings. 1 new source record (2102
+  total), opened and verified live. Research: December vehicle
+  dashboard and e-reader items already recorded; payment terminal
+  items below the bar.
+
 - Television layout extended — a game overlay bar opens over the running
   game with live input lag, resolution, frame rate, high dynamic range,
   and variable refresh rate values, unsupported controls dimmed, an
