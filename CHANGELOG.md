@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Spatial interfaces trend extended — display glasses mirror phone
+  alerts into one lens only by explicit opt-in, off by default and
+  labelled as a trial, with enabling split between the companion app
+  and the phone system's own notification-sharing switch, each alert
+  brief and clearing on its own while the phone stays the place to
+  read and reply in full; walking directions use two depths, a single
+  directional arrow in view while walking and the full route map only
+  on a deliberate look down, with availability named by place rather
+  than failing silently at a border; web apps can be added by address
+  without a developer mode, with the trust boundary stated beside the
+  entry field — not reviewed, no camera or microphone access, widgets
+  labelled with their source address; and a listed update is not a
+  delivered one, so features switching on account by account carry
+  their early-access, country, language, and age limits in place with
+  a plain not-yet-on-this-account state instead of a missing menu.
+  1 new source record (2108 total), opened and verified live.
+  Research: December vehicle-charging and robot-vacuum items already
+  covered or below the bar.
+
 - Weather app interface pattern extended — where more than one
   forecast source is offered, the source behind the figures on
   screen is named and can be chosen per place, with a comparison

@@ -195,6 +195,34 @@ replacing it.
   cannot — a direction, a name, a short confirmation — and let it
   disappear again once read. Visuals never persist, never fill the view,
   and never hold the only copy of anything important.
+- Mirror phone alerts into the lens only by explicit opt-in, off by
+  default, and label the state plainly where it is still a trial:
+  enabling takes a deliberate step in the companion app on the phone,
+  plus the phone's own notification-sharing permission where the phone
+  system requires a second switch, so neither side alone starts the
+  mirror. Show each alert briefly in one lens — sender and a short
+  line, never the full thread — and let it clear on its own; the
+  phone stays the place to read and reply in full.
+- Walking directions on display glasses need two depths, not one map:
+  a single directional arrow in view for the next move while walking,
+  and the full route map only on a deliberate look down, returning to
+  the arrow when the head lifts. State that the arrow guides rather
+  than replaces watching the surroundings, and name where walking
+  directions are and are not available instead of failing silently at
+  a border.
+- Let wearers add a web app by its address without a developer mode,
+  and state the trust boundary beside the entry field: address-added
+  apps are not reviewed by the platform, so they get no camera or
+  microphone access, and any widget they place on the lens is labelled
+  with the address it came from. Age and account limits on adding apps
+  are stated before the address is typed, not after.
+- A listed update is not a delivered update: where features switch on
+  account by account after the software arrives, say so in place —
+  an early-access or trial label, the country, language, and age
+  limits that apply, and a plain "not yet on this account" state
+  instead of a missing menu. A wearer who reads a feature list should
+  be able to tell, from the glasses or the companion app, which items
+  are live for them today.
 
 ## States
 
