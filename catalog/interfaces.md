@@ -288,6 +288,22 @@ tasks only, and essential functions never touchscreen-only.
 - Adapt to driving context instead of showing everything at once: the same
   surface narrows its content as attention demands rise and restores it
   when the vehicle is parked.
+- A passenger question about a place outside the vehicle — what a
+  building, sign, or landmark is — may use gaze or head direction
+  together with the spoken words to resolve which place is meant,
+  because words alone leave the referent ambiguous while the vehicle
+  moves. Treat the result as a candidate, not a certainty: name the
+  place found, offer the next candidate when confidence is low or two
+  places sit close together, and let the passenger correct it by voice
+  or a short list without repeating the whole question.
+- Keep outside-place answers on the passenger side: do not put the
+  query, the candidates, or the answer on the driver surface or in
+  driver audio while the vehicle moves, and do not ask the driver to
+  confirm a passenger referent. Capture gaze or head direction only
+  for the moment of the question, state when it is active, and keep
+  no history of where a passenger looked; where direction cannot be
+  read, fall back to asking for a street, side of the road, or nearby
+  named place rather than guessing.
 
 ## Game interfaces
 

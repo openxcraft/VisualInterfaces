@@ -16713,6 +16713,14 @@
       "type": "article",
       "accessed": "2026-12-21",
       "notes": "Report on a 15 December 2026 announcement, opened and verified live: subscribers on a paid tier can build and manage video queues on a television with the remote, pressing and holding select over a title on the home screen to add it and choosing play next or the end of the queue while watching; queues disappear when the app closes and cannot be carried to other devices; the same queuing has been free on desktop since November 2019 and is paid on phones, tablets, and now televisions."
+    },
+    {
+      "title": "Outside-vehicle referencing: gaze and speech resolve a landmark query",
+      "url": "https://arxiv.org/abs/2609.14691",
+      "category": "interfaces",
+      "type": "research",
+      "accessed": "2026-12-21",
+      "notes": "Research abstract submitted 13 September 2026, opened and verified live: querying a physical landmark from inside a moving vehicle is hard because of vehicle motion and referential ambiguity; combining passenger gaze with natural language identified the intended point of interest, in a study of 46 people mapping head orientation into a three-dimensional geospatial representation, reaching 83.33 percent top-one and 87.72 percent top-two accuracy at 24.3 milliseconds average inference time."
     }
   ]
 }

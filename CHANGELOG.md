@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Section extension: Automotive HMI — a passenger
+  question about a place outside the vehicle may use
+  gaze or head direction with the spoken words to
+  resolve which building, sign, or landmark is meant
+  while the vehicle moves; the result is named as a
+  candidate with the next candidate offered when
+  confidence is low, correction needs no repeated
+  question, the exchange stays off the driver surface
+  and out of driver audio, direction is captured only
+  for the moment of the question with no look history
+  kept, and an unreadable direction falls back to
+  street, side of road, or a nearby named place. 1 new
+  source record (2090 total), opened and verified
+  live. Research: December web-platform items already
+  recorded; component results niche or covering
+  already-catalogued components.
+
 - Row extension: Playback queue — on a television,
   press-and-hold on the remote select button over a
   title adds it to the queue and opening another title
