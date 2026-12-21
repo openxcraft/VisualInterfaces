@@ -16633,6 +16633,14 @@
    "type": "article",
    "accessed": "2026-12-21",
    "notes": "A December 2026 report on the staged in-vehicle interface redesign beta, opened and verified live: navigation extends edge to edge across the dashboard with the media player and other controls floating over the map rather than taking a separate permanent pane, and the dashboard card can be dismissed to see more of the route; the voice assistant's listening waveform stays in the navigation bar instead of covering the map; previewed glanceable widgets are not in the initial rollout because their behaviour while driving is still being worked out, with no arrival date announced; the beta needs a touchscreen (touch plus rotary qualifies, rotary-only does not yet) and stable release is planned to expand in 2027."
+  },
+  {
+   "title": "Wearable December 2026 update with automatic bedtime mode and off-wrist display shut-off",
+   "url": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-edge-december-2026-update/",
+   "category": "layouts",
+   "type": "article",
+   "accessed": "2026-12-21",
+   "notes": "Official product update dated 7 December 2026, opened and verified live: a new automatic bedtime mode dims the display and mutes incoming notifications when the wearer falls asleep, and turns off automatically on waking or when an alarm is dismissed; the always-on display shuts off when the device is removed from the wrist; the same update adds swipe media controls during workouts, a redesigned alarms tile, and system-wide interface themes matching the watch-face colour scheme."
   }
  ]
 }

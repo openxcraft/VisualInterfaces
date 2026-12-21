@@ -86,6 +86,24 @@ actions so the person need not look at the screen.
   dismisses a notification, call, or alarm; it is available only on
   hardware that supports it, and a visible on-screen dismiss is always
   present beside it — the gesture is never the only way to dismiss.
+- Sleep-detected quiet state: where the device can tell the wearer
+  has fallen asleep, it enters quiet on that signal rather than on a
+  clock schedule alone — the display dims or turns off, raise- or
+  tilt-to-wake is disabled so movement in sleep does not light the
+  screen, and calls and notifications are muted while alarms stay
+  active. The state ends on its own when the wearer wakes or
+  dismisses an alarm, and a manual exit is always reachable for a
+  false detection; what was held is summarised on waking rather
+  than delivered as a burst. State plainly, in settings, what the
+  detection silences and what it never silences — an alarm the
+  person set is never muted by sleep detection. This differs from
+  a scheduled focus mode, which runs to stated hours whether or
+  not the person is asleep.
+- Ambient display follows the wrist: the always-on variant switches
+  off entirely when the device is removed from the wrist, instead
+  of showing the time to an empty room, and returns when it is worn
+  again; removal is stated as the reason if the person checks why
+  the face is dark.
 
 ## States
 

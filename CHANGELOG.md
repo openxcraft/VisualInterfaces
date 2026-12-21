@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Layout extension: watch — a sleep-detected quiet state entered
+  on the signal that the wearer has fallen asleep rather than on a
+  clock schedule alone (display dimmed or off, raise- or
+  tilt-to-wake disabled, calls and notifications muted while
+  alarms stay active, automatic exit on waking or dismissing an
+  alarm, manual exit for a false detection, held items summarised
+  on waking), distinct from a scheduled focus mode; plus the
+  ambient always-on variant switching off entirely when the
+  device is removed from the wrist. 1 new source record (2080
+  total), opened and verified live. Research: spatial-headset
+  and productivity results otherwise already covered or below
+  the bar.
+
 - Layout extension: automotive — the December 2026 in-vehicle
   redesign beta floats the media player and other controls over
   the edge-to-edge map instead of a separate permanent pane
