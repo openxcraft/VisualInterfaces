@@ -16657,6 +16657,14 @@
    "type": "article",
    "accessed": "2026-12-21",
    "notes": "Beta report dated 21 November 2026, opened and verified live, with a December 2026 wider launch reported separately: a chat theme (wallpaper and bubble colour, including a custom photo from the library) can be applied to everyone in a one-to-one or group conversation or kept personal, chosen in a sheet at apply time with the shared scope preselected; a system message in the chat names who changed the theme and carries a shortcut to change it; recipients can keep their own look; shared themes and wallpaper images are protected by the same end-to-end encryption as messages."
+  },
+  {
+    "title": "External assistant connection to a bank account with separate read and payment-preparation choices, in-app limits, activity review, withdrawal, and per-payment approval",
+    "url": "https://nu.com/en/newsroom/company/nubank-customers-can-now-use-ai-agents-to-check-their-accounts-and-prepare-online-payments",
+    "category": "patterns",
+    "type": "article",
+    "accessed": "2026-12-21",
+    "notes": "Official launch post dated 14 December 2026, opened and verified live: an external assistant is connected with authorisation in the banking app; the person chooses access to information, payment preparation, or both, and which details to share; permissions and limits are managed in the app, every assistant activity can be monitored, and access may be withdrawn at any time; a prepared payment request is reviewed for merchant and amount and approved each time in the app, and the assistant cannot complete a payment on its own. Initial rollout to part of the eligible customer base, expanding gradually."
   }
  ]
 }

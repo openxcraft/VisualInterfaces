@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extension: Mobile banking app — connecting an external
+  assistant is authorised inside the banking app, with
+  reading account information and preparing payments chosen
+  separately and the visible details stated; permissions and
+  limits stay manageable in the app, every assistant
+  activity is listed for review, and access can be withdrawn
+  at any time; a prepared payment is only a request, so the
+  person reviews the merchant and amount and approves each
+  payment inside the app, and the assistant can never
+  complete a payment on its own. 1 new source record (2083
+  total), opened and verified live. Research: health-app
+  redesign and notes-collaboration results otherwise already
+  covered or below the bar.
+
 - Row extension: Theme selection — a conversation theme (wallpaper and message-bubble colour together) asks its
   scope at apply time in plain words, everyone in the
   conversation or only the person choosing, with the
