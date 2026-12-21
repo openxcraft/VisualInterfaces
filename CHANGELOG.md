@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extension: Live captions — an explicit choice of what the
+  captions listen to (system audio, microphone audio, or both),
+  with the current source stated in words beside the caption area,
+  source changes taking effect at once without stopping captions or
+  clearing the transcript, the choice remembered for the next
+  session, a plain listening indicator while the microphone is
+  live, muted or blocked microphone states stated plainly instead
+  of an empty caption area, and the source never widened without
+  the person's explicit choice. 1 new source record (2077 total),
+  opened and verified live. Research: December automotive,
+  web-platform, and accessibility items otherwise already recorded
+  or below the bar.
+
 - Row extension: Smart home dashboard — cover controls that move
   through space (shutters, blinds, curtains, garage doors) use the
   device drawing itself as a tap-or-drag control with labelled open,
