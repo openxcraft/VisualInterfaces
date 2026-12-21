@@ -7,6 +7,31 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extension: Live captions — where spoken
+  content arrives as a nearby broadcast audio
+  stream, joining needs no pairing first: scan a
+  code, tap the device to a marker, or choose the
+  stream from a quick-settings tile, with a
+  notification when a local stream becomes
+  available, the joined stream and how to leave it
+  stated, and live captions and on-screen
+  translation carried with the stream on the same
+  surface. A phone may act as a personal
+  transmitter, sending a voice spoken into it or
+  a wired headset microphone to nearby hearing
+  devices, earbuds, or phones for a one-to-one
+  conversation in a noisy place, with a plain
+  live indicator and one obvious stop control.
+  Hearing-device controls such as volume stay
+  reachable from the lock screen without
+  unlocking, and compatible-hardware, rollout,
+  and venue-adoption limits are stated plainly.
+  1 new source record (2093 total), opened and
+  verified live. Research: December tactile
+  caption items already recorded; desktop window
+  and voice-assistant results already covered,
+  niche, or below the bar.
+
 - Row extension: Search — where search spans the
   whole device, a query naming a setting may return
   the live control itself in the results, a switch,

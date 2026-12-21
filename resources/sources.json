@@ -16737,6 +16737,14 @@
       "type": "article",
       "accessed": "2026-12-21",
       "notes": "Update report opened and verified live: system search rebuilt as one compact list replacing a dashboard with a large preview pane after nearly every click came from the results list; file rows preview without opening and show last-modified time, saved location, and creator; typing a setting returns a live toggle or control in the results for wireless, appearance, brightness, mute, and window arrangement instead of opening settings; a connected phone adds call, message, locate, and do-not-disturb actions; quick factual answers appear in results with better typo and synonym handling; the new search launches in one language first under a gradual rollout, does not yet follow a moved taskbar, and searching from the start menu still opens the older search."
+    },
+    {
+      "title": "December 2026 phone update: broadcast audio to hearing devices, personal transmitter, lock-screen hearing controls",
+      "url": "https://allianceforaccess.org/announcement/androids-december-update-lets-phones-broadcast-audio-hearing-aids-over-auracast",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-21",
+      "notes": "Report opened and verified live: a December phone update expands broadcast audio so speaking into the phone or a wired headset microphone reaches nearby compatible hearing aids, earbuds, or other phones as a personal transmitter for one-to-one conversation in noise; nearby broadcasts join by scanning a code or tapping via near-field communication, a quick-settings audio-streams tile finds nearby streams or notifies when a local broadcast is available for gate announcements or muted room screens, broadcasts can carry on-device live captions and on-screen translation, and hearing-aid controls such as volume sit on the lock screen without unlocking. Features began shipping 2 December, roll out over coming months, need a compatible phone, and depend on venues and device makers adopting the broadcast standard."
     }
   ]
 }
