@@ -16897,6 +16897,14 @@
       "type": "article",
       "accessed": "2026-12-21",
       "notes": "2 December 2026 article, opened and verified live: a weather app update adds a personal history view showing weather experienced across every place the person has been rather than data for a single location, with records reaching back several years for long-standing use. It tracks personal records with trends, totals, and streaks, including high marks for temperature extremes, precipitation totals, wind speed, ultraviolet index, and air quality, and is available in the app or as a lock-screen or home-screen widget. A year-in-review drawn from the same history was announced for later in the month. The history works on the free tier, while adding historical data requires a paid upgrade."
+    },
+    {
+      "title": "Messaging app tests a wider two-state chat bar",
+      "url": "https://www.indiatvnews.com/technology/news/whatsapp-beta-for-iphone-gets-new-chat-bar-with-wider-text-box-and-redesigned-controls-2026-12-21-1062484",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-21",
+      "notes": "21 December 2026 article, opened and verified live: a messaging app is testing a redesigned chat bar with selected testers, grouping the text field and the attachment, sticker, camera, and voice shortcuts in one translucent container. Once typing starts, the shortcuts move to a separate row below the typing area and the text field expands across the full width of the composer, where the current field stays in a narrow column and grows vertically to five lines before scrolling internally. The wider layout is intended to make long messages easier to write, review, and edit, and to leave room for further shortcuts. No general release date was given."
     }
   ]
 }

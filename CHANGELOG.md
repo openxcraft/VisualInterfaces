@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Chat and messaging pattern extended — a two-state message
+  composer: at rest the attachment, sticker, camera, and voice
+  shortcuts sit with the text field in one bar, and once typing
+  starts they move to a row below while the text field takes the
+  full width, so long messages are written and reviewed across
+  the widest line instead of a narrow column. The field grows to
+  a stated cap of visible lines before scrolling inside itself,
+  the send control stays in one place in both states, shortcuts
+  move only on the first typed character, and clearing the text
+  restores the resting bar with draft and attachments intact.
+  1 new source record (2113 total), opened and verified live.
+  Research: December smart-home cover controls and shared chat
+  themes already covered; travel-booking items below the bar.
+
 - Weather app interface pattern extended — a personal weather
   history presented as weather actually experienced across every
   place visited, not one saved place's archive: records, totals,
