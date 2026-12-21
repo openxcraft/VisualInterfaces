@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Desktop layout extended — a named tab workspace can be locked
+  so its tabs stay hidden until the person authenticates, with no
+  titles or previews while locked, a lock-now command, re-lock on
+  sleep or after a short stated idle period, and the scope of one
+  unlock stated; hovering or focusing a pinned or favourite tab
+  previews what is new on that page with create actions and no tab
+  switch, each preview switchable off on its own and run on the
+  tab's existing signed-in session; each split pane carries its
+  own toolbar with address, site information, and a layout menu
+  for moving, adding, detaching, and toggling stacked or
+  side-by-side arrangements, page colour on the toolbar can be
+  turned off, and a saved split appears as one tile bearing each
+  pane's icon. 1 new source record (2100 total), opened and
+  verified live. Research: December wearable, spatial, and
+  accessibility items already recorded or below the bar.
+
 - Row extensions: Energy tariff comparison and switching, Gift option,
   and Booking deposit — completing roadmap actions 819, 820, and 822.
   Three new improvement actions added — 827 Museum audio guide

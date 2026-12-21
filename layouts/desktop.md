@@ -59,6 +59,25 @@ reference reachable in the product.
   support edge and corner tiling zones; offer saved layouts for
   recurring task sets; keep one window per document with a clear
   active window; keep menu access reachable in full-screen mode.
+- Browser workspaces and split panes: a named tab workspace can be
+  locked so its tabs stay hidden until the person authenticates with
+  a biometric check, password, or PIN, with no tab titles or page
+  previews shown while locked. Offer a lock-now command, re-lock on
+  sleep or after a short stated idle period, and state whether one
+  unlock opens every locked workspace across all windows or only
+  the one in use. Hovering or focusing a pinned or favourite tab
+  may preview what is new on that page — upcoming events, unread
+  items, or recent files — with create actions in the preview,
+  without switching to the tab; keep a keyboard route to the same
+  preview, let each such preview be switched off on its own, and
+  run it on the tab's existing signed-in session rather than
+  sending its data elsewhere. In a split view each pane carries
+  its own toolbar with its address, site information, and a layout
+  menu for moving panes, adding a split on any side, detaching a
+  tab, or toggling between stacked and side-by-side arrangements;
+  a pane toolbar that takes the page colour can have that colour
+  turned off in settings, and a saved split appears as one tile
+  bearing the icon of each pane.
 - Scrolling window strip: as an alternative to tiling, windows may
   sit side by side as columns on a horizontal strip wider than the
   screen, with the display showing only part of it at a time.
