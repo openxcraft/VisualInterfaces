@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extensions: Energy tariff comparison and switching, Gift option,
+  and Booking deposit — completing roadmap actions 819, 820, and 822.
+  Three new improvement actions added — 827 Museum audio guide
+  extension, 828 Notification preferences extension, and 829 Split
+  shipment display extension — the three thinnest pattern rows without
+  an open action. Coverage matrix updated to match reality (571
+  pattern rows, Full 583, Gap 64), listing the doorway entry reader
+  and photo tone and mask editing rows in Full. 3 new source records
+  (2099 total); the three guides behind the new actions were opened
+  and verified live. Research: December platform items already
+  recorded or held; held items (browser release in early stable since
+  9 December, full stable 5 January 2027; next browser release
+  scheduled 12 January 2027).
+
 - Smart thermostat heating schedule row extended —
   a cumulative savings figure is labelled an estimate
   in place with its period and eligibility beside it

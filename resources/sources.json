@@ -16769,6 +16769,30 @@
    "type": "article",
    "accessed": "2026-12-21",
    "notes": "Report opened and verified live, published 9 December 2026: an estimated cumulative energy savings figure appears in the climate space, the thermostat controller, and favourites, limited to two named countries and to households with a single thermostat running for at least a year; a notification is sent when the thermostat goes offline because heating or cooling power was lost, and another when it switches automatically to the eco range on sensing nobody home, with both notice kinds able to be disabled in settings; tapping a date in camera history now opens that day directly without a confirmation step."
+  },
+  {
+   "title": "Accessible audio guides: a practical guide for museums",
+   "url": "https://www.muvo.es/en/guides/accessible-audio-guides",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-21",
+   "notes": "An accessible museum audio guide guide, opened and verified live: the three-part rule that access needs an accessible player, accessible content, and an accessible route to every stop, since any one alone leaves visitors stranded; the player rule covering labelled controls that work with screen readers, the text of every stop on screen, large high-contrast one-hand controls, respect for text size, dark mode, and reduced motion settings, pause, jump back, and speed control, keyboard and switch access, and fast loading on a weak connection; the content rule of plain language with short sentences and one idea per stop, specialist words explained at first use, full transcripts on screen and in print where possible, a separate audio-description track describing what is in front of the visitor, and easy-read and sign-language versions placed where they can be found; the physical-journey rule placing codes between about 90 and 150 centimetres from the floor, large and high-contrast enough to scan without leaning in, with step-free routes between stops, seating along the way, and clear directions in the description stops; and the testing rule inviting disabled visitors, including at least one screen-reader user, one deaf or hard-of-hearing visitor, and one wheelchair user, to use the guide from arrival to the last stop, fixing what they find and paying for their time."
+  },
+  {
+   "title": "Notification preference patterns that respect users",
+   "url": "https://www.zspace.in/blogs/notification-preferences-design",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-21",
+   "notes": "A notification preferences guide, opened and verified live: the essential-versus-optional rule grouping messages needed to deliver the service, such as security alerts, password resets, receipts, and order updates the person asked for, apart from optional activity, reminders, recommendations, and marketing, locking only the essentials on and saying why on the screen; the channel-by-type rule letting the person choose push, email, text message, or in-app per type in a small grid named in the person's own terms, with system notification channels designed around the types people will want to control separately since a channel's importance cannot be changed after creation; the frequency rule offering a daily or weekly digest for frequent non-urgent updates, quiet hours held until morning in the person's own time zone while respecting device focus modes, and a snooze for an hour, until tomorrow, or a week that resumes on its own; the granular rule allowing a noisy thread, project, or item to be muted or followed without touching global settings, and putting a turn-off-notifications-like-this control in the notification itself, the message footer, or the activity feed, linking straight to the exact setting, since people decide at the moment of annoyance; and the consent-and-defaults rule keeping marketing opt-in with an easy opt-out including one-click unsubscribe, starting new accounts with a small useful set rather than everything, storing preferences so they apply across devices, and not asking again where the person has turned notifications off at system level."
+  },
+  {
+   "title": "One order, two parcels: what should the customer see?",
+   "url": "https://asteratek.com/blog/split-shipment-customer-communication-hk",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-21",
+   "notes": "A split shipment customer communication guide, opened and verified live: the three-level rule separating the order as the commercial agreement, each fulfilment as a group and quantity of items prepared for dispatch, and each parcel as a physical shipment with its own evidence, since marking the whole order shipped after the first parcel leaves makes the remaining item look lost; the early-clarity rule showing separate shipments and their methods at checkout where the split is already known, contacting the buyer where a later split changes the arrival sequence, charge, or promised date, never quietly charging a second fee that was not agreed, and saying plainly where the shop absorbs the extra parcel cost; the remaining-items rule naming each group with quantities beside the shipped ones, keeping the full purchased list and payment state in the order summary while each parcel card describes only its own items, and distinguishing a label created from a parcel handed to the carrier, in transit, and delivered, since a tracking number alone does not prove handoff; the message rule saying at first dispatch what left, what remains, and whether another message will follow, identifying the later parcel with its own tracking link, and never using an order-delivered subject while any item is still waiting; and the evidence rule tying every dispatch estimate to the item or parcel it applies to, never showing the first parcel's date as an order-wide arrival date, using an interval or an explicit date-to-be-confirmed for the remainder, and attaching a failed delivery, cancellation, or refund to the affected parcel only while preserving the delivered parcel's history."
   }
  ]
 }
