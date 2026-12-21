@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extension: Sheet — a non-modal sheet or drawer
+  closes on Escape only while focus is inside the panel;
+  an Escape pressed elsewhere on the page leaves it open,
+  and focus returns to the opener only when it was inside
+  on closing, never pulling focus from work elsewhere.
+  One Escape press closes only the innermost stacked
+  layer (tooltip, picker, popover, or menu) and a further
+  press closes the sheet; closing an inner layer must not
+  bubble up as a close of the sheet around it. 1 new
+  source record (2086 total), opened and verified live.
+  Research: December web-platform items already recorded;
+  other component and trend results single-organisation,
+  niche, or already covered.
+
 - Row extension: Checkbox — a rebuilt form control
   (checkbox, switch, radio group, one-time-code field,
   select, autocomplete, or date, time, or range picker)

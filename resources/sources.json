@@ -16681,6 +16681,14 @@
    "type": "release-notes",
    "accessed": "2026-12-21",
    "notes": "Component release notes for version 1.8.0 (21 December 2026), opened and verified live: checkbox, switch, radio group, one-time-code field, select, autocomplete and the date, time and range pickers work in a form like native controls, with the value submitted under the control name, form reset reaching them, and a disabled fieldset disabling them; values copied into hidden inputs with the same name must be removed or each value is sent twice; select, autocomplete and the pickers also come back after going back or reloading, and a range submits as its two ends."
+  },
+  {
+   "title": "Component release notes: non-modal sheet Escape is scoped to focus inside the panel",
+   "url": "https://www-ecru-eight.vercel.app/docs/release-notes",
+   "category": "primitives",
+   "type": "release-notes",
+   "accessed": "2026-12-21",
+   "notes": "Component release notes for version 1.8.0 (21 December 2026), opened and verified live: a modal or drawer with modal behaviour off closes on Escape only while focus is inside the panel, an Escape pressed elsewhere on the page no longer closes it, and focus goes back to the opener only if it was inside; an Escape on a showing tooltip hides only the tooltip and the surrounding modal or drawer closes on the next press; closing a date, time, or range picker, a popover, or a split-button menu inside a drawer no longer closes the drawer, since their open-change events no longer bubble to it."
   }
  ]
 }
