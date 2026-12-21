@@ -118,7 +118,22 @@ Stable information zones (speed, warnings, navigation each in a fixed place); gl
   map use the full display only while the next manoeuvre, speed, and
   warnings keep their fixed zones above it; and stage new layouts by
   input type, since a layout proven on touch is not proven on a
-  rotary dial, where focus order replaces reach.
+  rotary dial, where focus order replaces reach. The same beta
+  floats the media player and other controls over the map instead
+  of giving them a separate permanent pane, keeps the voice
+  assistant's listening waveform inside the navigation bar rather
+  than covering the map, and holds back the previewed glanceable
+  widgets — shortcuts and information meant to stay reachable
+  while navigating — because their behaviour while driving is
+  still being worked out, with no arrival date announced.
+  Practical stance: a floating layer earns its place only while
+  it can be dismissed in one gesture and never covers the next
+  manoeuvre, speed, or warnings; assistant state belongs in the
+  bar or the periphery, never as an overlay on the route; and
+  glanceable widgets are a driving-safety decision before they
+  are a convenience one — ship them only once their glance cost
+  while moving is measured, and say plainly that they are held
+  back rather than letting drivers hunt for a missing feature.
 
 ## States
 

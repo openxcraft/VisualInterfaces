@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Layout extension: automotive — the December 2026 in-vehicle
+  redesign beta floats the media player and other controls over
+  the edge-to-edge map instead of a separate permanent pane
+  (dismissible in one gesture, never covering the next
+  manoeuvre, speed, or warnings), keeps the voice assistant's
+  listening waveform inside the navigation bar rather than
+  overlaying the route, and holds back previewed glanceable
+  widgets while their behaviour while driving is still being
+  worked out — recorded as a driving-safety decision, with the
+  hold-back stated plainly. 1 new source record (2079 total),
+  opened and verified live. Research: December web-platform
+  items already recorded; console and accessibility results
+  otherwise already covered.
+
 - Row extension: Live captions — captions offered as tactile
   text on a refreshable Braille display as a first-class output,
   with movement through captions at the person's own pace (next,
