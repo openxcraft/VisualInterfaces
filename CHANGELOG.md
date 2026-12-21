@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extension: Calendar and scheduling — a repeating
+  task beside the calendar may carry a checklist whose
+  ticked subtasks reopen at each new occurrence only as
+  an explicit opt-in under the recurrence rule, with one
+  undo reversing completion and reopening together; a
+  start time keeps a task out of the today view until
+  its hour, a reminder may repeat at a chosen interval
+  until the task is done, past occurrence completion
+  days stay listed and correctable, and a workspace
+  calendar is visible to all members while only the
+  subscriber sees its address. 1 new source record
+  (2088 total), opened and verified live. Research:
+  in-vehicle redesign already recorded; file-manager
+  results niche or below the bar.
+
 - Row extension: Button — a button that takes the
   person to another place carries a real link
   destination, with target and relationship where they
