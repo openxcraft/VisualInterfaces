@@ -16969,6 +16969,14 @@
       "type": "release-notes",
       "accessed": "2026-12-22",
       "notes": "14 December 2026 whiteboard update, opened and verified live: a mini-map helps people see where they are and where surrounding content sits on a large board, and dragging around it orients the view and jumps to another part without losing place; adding a small text box automatically zooms in so the new text is easier to see, with a smoother zoom transition; adding a shape can show a suggestion to connect it automatically to a nearby shape; connectors and shapes gain a refreshed hand-drawn marker style; stickies and notes gain more room for context. Rolling out over the following weeks."
+    },
+    {
+      "title": "Work account December 2026 passkey as first added sign-in check",
+      "url": "https://tomorrowstechfuture.com/entra-passkey-registration-first-mfa-method/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "13 December 2026 report, opened and verified live, summarising an 11 December notice: password-only work and school accounts can register a passkey or passwordless sign-in as their first added authentication method instead of first registering texted or spoken codes; eligible people are prompted by default, including where registration is triggered by authentication requirements, while administrators keep control through method and access policies; arrival is phased by credential kind from mid-December 2026 to late March 2027 and dates have already slipped once; the registration step itself should be protected by access policy, with a warning that a compliant-device rule can break registration on personal devices and emergency accounts should be excluded; phone setup prerequisites include choosing where codes are kept and picking a credential provider, with a minimum system version in one case; a portable method is advised beside a device-bound credential so a lost device does not leave one factor. Scope is work and school accounts, with no mention of personal accounts."
     }
   ]
 }

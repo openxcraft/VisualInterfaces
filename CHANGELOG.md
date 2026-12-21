@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Passkey sign-in pattern extended — an account with only a
+  password can register a passkey as the first added sign-in check
+  directly, without first setting up a weaker texted or spoken code,
+  prompted by default when the added check is required yet unforced,
+  with account policy on allowed methods stated beside the prompt;
+  phased-arrival eligibility by credential kind and device stated in
+  place with a meanwhile route; the registration step itself
+  protected by a fresh check, trusted place or known device with a
+  personal-device route kept open and emergency-access accounts left
+  out of the prompt; device prerequisites stated before setup; and a
+  portable second method prompted beside a device-bound first
+  credential. 1 new source record (2122 total), opened and verified
+  live.
+
 - Shared whiteboard pattern extended — a corner mini-map on large
   boards showing where the current view sits among surrounding
   content, with drag or point choice moving the main view, a hide
