@@ -16673,6 +16673,14 @@
    "type": "article",
    "accessed": "2026-12-21",
    "notes": "Launch report dated 11 December 2026, opened and verified live: booked flights, stays, and activities are arranged into a day-by-day timeline showing travel time and distance between stops; options still under consideration sit in a saved section where prices can be compared, booking can start when ready, or an item can be added to a specific day, alongside personal plans, places to visit, and trip notes; a map view shows booked and saved stops as pins with filters switching between the two, and a card row beneath the map follows the timeline order so moving through cards shows each stop on the map and details open without leaving the trip."
+  },
+  {
+   "title": "Component release notes: rebuilt form controls take part in forms like native controls",
+   "url": "https://www-ecru-eight.vercel.app/docs/release-notes",
+   "category": "primitives",
+   "type": "release-notes",
+   "accessed": "2026-12-21",
+   "notes": "Component release notes for version 1.8.0 (21 December 2026), opened and verified live: checkbox, switch, radio group, one-time-code field, select, autocomplete and the date, time and range pickers work in a form like native controls, with the value submitted under the control name, form reset reaching them, and a disabled fieldset disabling them; values copied into hidden inputs with the same name must be removed or each value is sent twice; select, autocomplete and the pickers also come back after going back or reloading, and a range submits as its two ends."
   }
  ]
 }

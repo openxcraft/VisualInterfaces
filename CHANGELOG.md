@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extension: Checkbox — a rebuilt form control
+  (checkbox, switch, radio group, one-time-code field,
+  select, autocomplete, or date, time, or range picker)
+  must behave in a form like a native control: its value
+  is submitted under its name, a form reset restores its
+  starting value, and a disabled fieldset disables it,
+  with no hidden copy of the value beside it, since a
+  copied value is submitted twice; the value returns
+  after going back or reloading, a range submits its two
+  ends under clear names, and the set is tested together
+  across submit, reset, disabled fieldset, back, and
+  reload. 1 new source record (2085 total), opened and
+  verified live. Research: December web-platform items
+  already recorded; other component and trend results
+  single-organisation, niche, or already covered.
+
 - Row extension: Travel itinerary view — still-considered
   stays, flights, and activities sit in a saved section
   beside the booked timeline without mixing the two states,
