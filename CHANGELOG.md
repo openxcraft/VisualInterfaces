@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Agent checkpoint pattern extended — a connected tool returning an
+  interactive view with its result: shown in the conversation for a
+  one-off check or kept in a side panel across later turns instead of
+  flattening a chart, diagram, dashboard, or form into text, with
+  plain text kept for tools without such a view; the view as an
+  editable prefilled confirmation of exact parameters before a
+  consequential step, reserved for irreversible or high-impact steps;
+  origin labelling distinct from host confirmation surfaces, no
+  secrets entered into a returned view, a structured text fallback,
+  and a first screen judgeable at a glance. 1 new source record
+  (2117 total), opened and verified live.
+
 - Row extensions: In-app browser, Smart garden and plant care, and
   Delivery slot picker — completing roadmap actions 823, 824, and 825.
   Three new improvement actions added — 830 Simplified view extension,
