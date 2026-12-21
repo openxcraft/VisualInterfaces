@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extension: Playback queue — on a television,
+  press-and-hold on the remote select button over a
+  title adds it to the queue and opening another title
+  starts playback with the queued titles following;
+  from the suggestions below the player the same
+  press-and-hold offers play next or play last, and
+  scrolling down during playback shows or clears the
+  queue without stopping it. A session-only queue
+  that ends when the app closes and does not carry to
+  another device is stated at the point of adding,
+  with saving to a named list as the separate route,
+  and a free-versus-paid difference between device
+  classes is stated beside the action. 1 new source
+  record (2089 total), opened and verified live.
+  Research: console custom backgrounds already
+  recorded; keyboard dictation and television
+  home-screen results niche or below the bar.
+
 - Row extension: Calendar and scheduling — a repeating
   task beside the calendar may carry a checklist whose
   ticked subtasks reopen at each new occurrence only as

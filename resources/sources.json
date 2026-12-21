@@ -16705,6 +16705,14 @@
       "type": "release-notes",
       "accessed": "2026-12-21",
       "notes": "Release notes for version 1.21.1 (14 December 2026), opened and verified live: a repeating task can be a checklist that comes back when reopening subtasks is ticked under its rule, with one Undo taking back both completion and reopening; a start time keeps a task out of Today until then; a reminder can go off again every 15 or 30 minutes or every hour until the task is done; completed repeating tasks list the days occurrences were completed; a calendar subscribed for a workspace is seen by everyone in it while only the subscriber sees its address."
+    },
+    {
+      "title": "Television video queues: press-and-hold to add, play next or play last, session only",
+      "url": "https://www.dexerto.com/youtube/youtube-puts-video-queues-on-tvs-behind-a-paywall-despite-being-free-on-desktop-for-years-3437722/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-21",
+      "notes": "Report on a 15 December 2026 announcement, opened and verified live: subscribers on a paid tier can build and manage video queues on a television with the remote, pressing and holding select over a title on the home screen to add it and choosing play next or the end of the queue while watching; queues disappear when the app closes and cannot be carried to other devices; the same queuing has been free on desktop since November 2019 and is paid on phones, tablets, and now televisions."
     }
   ]
 }
