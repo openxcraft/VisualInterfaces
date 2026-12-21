@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extension: Smart home dashboard — cover controls that move
+  through space (shutters, blinds, curtains, garage doors) use the
+  device drawing itself as a tap-or-drag control with labelled open,
+  stop, and close controls, separate position and slat-angle modes,
+  a swipe past halfway to commit a two-state device, the reported
+  position shown during motion with the requested target marked
+  separately, slider semantics with the reported value spoken, and an
+  unknown state in words on disconnect, jam, or missing position
+  reports. 1 new source record (2076 total), opened and verified
+  live. Research: December wearable, spatial, web-platform, and
+  component-library items otherwise already recorded or below the
+  bar.
+
 - Row extensions: Link preview, Order receipt, and Accessibility
   preferences — completing roadmap actions 816, 817, and 818. Three
   new improvement actions added — 824 Smart garden and plant care

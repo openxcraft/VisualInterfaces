@@ -16601,6 +16601,14 @@
    "type": "guide",
    "accessed": "2026-12-21",
    "notes": "A price drop alerts guide, opened and verified live: the shown-interest rule sending alerts to people who saved, viewed, or started checkout with the item within a stated recent window, with saving as the clearest signal; the worth-a-tap rule setting the bar by how prices move, any drop where prices rarely change, a tenth or more where they move by a little, and a fifth or more where markdowns are frequent, with a fixed amount on low-priced items; the prompt-but-bounded rule sending at once while the item can still be bought, never for an out-of-stock or withdrawn item, once per drop on a phone, and holding night-time alerts until morning; the news-in-the-message rule naming the product as the store names it and giving the new price in the message itself, with its photo, opening the product page on tap, and never inventing a deadline; the saved-price rule comparing against the price when the item was saved and re-checking before sending so a price that rose again is not announced; and the consent-and-caps rule asking before sending selling alerts, offering a switch to change the answer, quiet hours, and a frequency limit."
+  },
+  {
+   "title": "Draggable cover controls separating requested and reported positions",
+   "url": "https://hci.top/en/daily/2026-12-03",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-21",
+   "notes": "A December 2026 interaction roundup, opened and verified live, reporting a stable smart-home release that redesigns shutter, garage-door, and similar cover controls: the device drawing reflects the device type and can be tapped or dragged to a position, two-state devices commit only on a swipe past halfway, labelled open, stop, and close controls sit beside it, and position and slat-angle modes are offered where supported; during motion the drawing shows only what the device reports while the requested target is shown separately, so a sent command is never presented as an accomplished outcome when feedback is delayed, the device reverses, or motion stops; keyboard and screen-reader users get slider semantics, and the spoken value should match the reported position rather than the target; unknown state on disconnect, jam, or missing position reports remains the open question."
   }
  ]
 }
