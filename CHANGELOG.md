@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Weather app interface pattern extended — a personal weather
+  history presented as weather actually experienced across every
+  place visited, not one saved place's archive: records, totals,
+  streaks, and trends for temperature extremes, precipitation,
+  wind, ultraviolet index, and air quality, each figure carrying
+  its place and date, with the covered span and gaps stated. The
+  same summary as a home- or lock-screen widget, a year-in-review
+  previewed and chosen before sharing, opt-in keeping with pause,
+  export, and delete controls that leave saved places and alert
+  choices intact, and paid older-history backfill labelled beside
+  its control with how far back it reaches. 1 new source record
+  (2112 total), opened and verified live. Research: December
+  password-manager and e-book reader items already covered or
+  below the bar.
+
 - Note-taking app pattern extended — a live preview editor for
   notes kept as plain marked-up text: the note reads formatted
   while written, markup symbols show only at the cursor, one

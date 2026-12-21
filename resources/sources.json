@@ -16889,6 +16889,14 @@
       "type": "release-notes",
       "accessed": "2026-12-21",
       "notes": "18 December 2026 release notes, opened and verified live: a live preview editor for marked-up notes where symbols show only where editing happens and a toolbar control shows the note as written, with a side-by-side written-and-read choice on wide screens scrolling together. Tables edit as a grid with Tab and arrow-key cell movement and row/column add, move, align, and delete from a compact menu or dragged grips; callouts, formulae, footnotes, and diagrams draw in place with source beside or below while editing. Blocks drag by a handle, a heading carrying its whole section, and the handle click turns, duplicates, copies, moves, or deletes the block. Note properties are a typed form, a table of contents sits beside the note or in a sheet, and a merge conflict shows each version with its own keep control."
+    },
+    {
+      "title": "Weather app adds personal weather history",
+      "url": "https://www.macrumors.com/2026/12/02/carrot-weather-almanac/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-21",
+      "notes": "2 December 2026 article, opened and verified live: a weather app update adds a personal history view showing weather experienced across every place the person has been rather than data for a single location, with records reaching back several years for long-standing use. It tracks personal records with trends, totals, and streaks, including high marks for temperature extremes, precipitation totals, wind speed, ultraviolet index, and air quality, and is available in the app or as a lock-screen or home-screen widget. A year-in-review drawn from the same history was announced for later in the month. The history works on the free tier, while adding historical data requires a paid upgrade."
     }
   ]
 }
