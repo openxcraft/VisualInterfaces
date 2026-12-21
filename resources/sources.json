@@ -16841,6 +16841,14 @@
       "type": "article",
       "accessed": "2026-12-21",
       "notes": "Updated 14 December 2026, opened and verified live: a redesigned health app adds an Insights tab with a personalised summary updating across heart, sleep, readiness, fitness, vitals, and cycle tracking, ordering by time of day and data shifts (sleep or readiness in the morning, activity progress later), with a For You section of recommendations and articles. A Longevity tab analyses longitudinal data across heart health, sleep, mental wellbeing, movement health, metabolic health, hearing, and nutrition, including a glanceable Health Age figure from daily habits and changeable measures such as VO2 max, resting heart rate, sleep, and heart-rate variability, with optional laboratory data and per-metric drill-down showing what raises or lowers it. Data is pulled from phone, watch, earbuds, clinical records, and third-party apps and devices; twelve at-home physical assessments use the phone camera with a watch or earbuds, run entirely on device with no video recorded, stored, or shared, and give real-time audio guidance. Health data is encrypted on device behind passcode or biometric unlock."
+    },
+    {
+      "title": "Release notes",
+      "url": "https://podmelody.com/release-notes",
+      "category": "patterns",
+      "type": "release-notes",
+      "accessed": "2026-12-21",
+      "notes": "Release notes dated 15 December 2026 and 3 December 2026, opened and verified live: chapters to skip can be chosen before an episode plays from the chapters tab on its episode page or on a wrist device, and from a chapters list on the car display now-playing screen; unticking a chapter makes playback step straight over it on phone, car, and wrist, skipping a chapter once makes later episodes of that show start with it skipped too, and a short sound marks each skip and can be turned off in settings. The scrub bar snaps to chapter starts, glides past skipped chapters, and gives a gentle tick at each one. Episodes a wrist device downloads itself carry chapters too. Chapter skipping is part of the paid tier."
     }
   ]
 }

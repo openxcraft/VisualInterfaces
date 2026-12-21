@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Media chapters pattern extended — chapters to skip can be chosen
+  before playback from the chapter list on the episode page as well
+  as during playback, with each skipped chapter marked in words in
+  the list and on the seek bar rather than removed, so the full map
+  stays visible and a skip can be undone in one action; whether a
+  skip applies to one episode or carries to later episodes of the
+  same show under the same chapter title is stated, with carry-over
+  switchable off per show; stepping over a skipped chapter carries
+  a brief optional sound that can be turned off, elapsed and
+  remaining times state whether skipped chapters count toward them,
+  scrubbing snaps to chapter starts and glides past skipped chapters
+  with a distinct tick at each boundary, the same list and choices
+  stay reachable on wrist and car surfaces and offline in downloads,
+  and a paid gate is stated beside the control. 1 new source record
+  (2106 total), opened and verified live. Research: December
+  document-editor and checkout items already covered or below the
+  bar.
+
 - Health insights and longevity summary pattern added — a daily
   summary updates across heart, sleep, readiness, fitness, vitals, and
   cycle data with trends stated against the person's own usual range,
