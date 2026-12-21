@@ -16641,6 +16641,14 @@
    "type": "article",
    "accessed": "2026-12-21",
    "notes": "Official product update dated 7 December 2026, opened and verified live: a new automatic bedtime mode dims the display and mutes incoming notifications when the wearer falls asleep, and turns off automatically on waking or when an alarm is dismissed; the always-on display shuts off when the device is removed from the wrist; the same update adds swipe media controls during workouts, a redesigned alarms tile, and system-wide interface themes matching the watch-face colour scheme."
+  },
+  {
+   "title": "E-reader December 2026 release with sync on sleep, interface font, and orientation-flipped side buttons",
+   "url": "https://whatsnew.fyi/product/crosspoint-reader/releases/2.1.0",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-21",
+   "notes": "Release notes dated 15 December 2026, opened and verified live: a sync-on-sleep setting syncs the current book when the device sleeps, requires a saved wireless network in range and at least 20 percent battery, and is off by default because sleeping takes a few extra seconds and uses more battery; progress sync also carries bookmarks and reading sessions where the server supports them. The same release adds a separate interface font setting for menus, library titles, and the rest of the interface, and an option that flips the side buttons in landscape, matching what the front buttons already could do."
   }
  ]
 }

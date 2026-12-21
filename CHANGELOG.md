@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extension: E-reader and reading app — sync on sleep as an
+  opt-in only, off by default because it delays sleep and uses
+  extra charge, running only with a saved wireless network in
+  range and charge above a stated floor, with a skipped sync
+  explained on next wake and sleep or wake never blocked on the
+  network; interface typeface kept separate from the book
+  typeface, with the scope of a font choice stated before it is
+  applied; and side page-turn buttons that can flip with
+  orientation in landscape so forward stays under the same hand,
+  with the current mapping shown beside the setting. 1 new
+  source record (2081 total), opened and verified live.
+  Research: smart-home and browser results otherwise already
+  covered or below the bar.
+
 - Layout extension: watch — a sleep-detected quiet state entered
   on the signal that the wearer has fallen asleep rather than on a
   clock schedule alone (display dimmed or off, raise- or
