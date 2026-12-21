@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Note-taking app pattern extended — a live preview editor for
+  notes kept as plain marked-up text: the note reads formatted
+  while written, markup symbols show only at the cursor, one
+  control reveals the note exactly as written, and a side-by-side
+  choice on wide screens scrolls both forms together. Tables edit
+  as a grid (Tab and arrow keys between cells, rows and columns
+  added, moved, aligned, or deleted from a menu or dragged grips),
+  callouts, formulae, footnotes, and diagrams draw in place with
+  their source beside them while edited, blocks drag by a handle
+  with a heading carrying its whole section, note properties are
+  a typed form, a table of contents sits beside the note or in a
+  sheet, and a merge conflict shows each version with its own
+  keep control. 1 new source record (2111 total), opened and
+  verified live. Research: December file-manager and streaming-
+  player items already covered or below the bar.
+
 - Standards outlook: experimental swipe-opened panels noted — a
   marked container and panel let a drawer, side menu, bottom sheet,
   or pull-down shade open by swipe in markup and styles alone,

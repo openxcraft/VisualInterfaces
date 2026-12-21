@@ -16881,6 +16881,14 @@
       "type": "article",
       "accessed": "2026-12-21",
       "notes": "15 December 2026 article, opened and verified live: an experimental overscroll-areas feature builds pull-out drawers, side menus, bottom sheets, and pull-down shades in markup and styles without swipe-handler script. The parent carries overscrollcontainer and the panel overscrollarea, parked off-screen with logical positioning; the panel will not activate without a paired trigger button using a toggle, show, or hide command. Open and closed pseudo-classes and a click-to-dismiss backdrop are provided, the closed panel is inert so keyboard focus cannot enter it, and opening it makes the main page inert instead; mandatory snapping keeps the panel from resting halfway. Available behind an experimental flag in a preview browser with a trial rolling out in the stable browser of the same engine family; edge-swipe interception conflicts with system back and forward gestures on ordinary pages and suits installed web apps better."
+    },
+    {
+      "title": "Note app live preview editor release notes",
+      "url": "https://indieappcatalog.com/app/1797/changelog",
+      "category": "patterns",
+      "type": "release-notes",
+      "accessed": "2026-12-21",
+      "notes": "18 December 2026 release notes, opened and verified live: a live preview editor for marked-up notes where symbols show only where editing happens and a toolbar control shows the note as written, with a side-by-side written-and-read choice on wide screens scrolling together. Tables edit as a grid with Tab and arrow-key cell movement and row/column add, move, align, and delete from a compact menu or dragged grips; callouts, formulae, footnotes, and diagrams draw in place with source beside or below while editing. Blocks drag by a handle, a heading carrying its whole section, and the handle click turns, duplicates, copies, moves, or deletes the block. Note properties are a typed form, a table of contents sits beside the note or in a sheet, and a merge conflict shows each version with its own keep control."
     }
   ]
 }
