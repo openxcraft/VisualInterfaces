@@ -16849,6 +16849,14 @@
       "type": "release-notes",
       "accessed": "2026-12-21",
       "notes": "Release notes dated 15 December 2026 and 3 December 2026, opened and verified live: chapters to skip can be chosen before an episode plays from the chapters tab on its episode page or on a wrist device, and from a chapters list on the car display now-playing screen; unticking a chapter makes playback step straight over it on phone, car, and wrist, skipping a chapter once makes later episodes of that show start with it skipped too, and a short sound marks each skip and can be turned off in settings. The scrub bar snaps to chapter starts, glides past skipped chapters, and gives a gentle tick at each one. Episodes a wrist device downloads itself carry chapters too. Chapter skipping is part of the paid tier."
+    },
+    {
+      "title": "What's New",
+      "url": "https://yetanotherweather.app/whats-new",
+      "category": "patterns",
+      "type": "release-notes",
+      "accessed": "2026-12-21",
+      "notes": "Version 2.2, December 2026, opened and verified live: rain for the next hour can be followed minute by minute by pulling back from Now on the timeline, wherever the chosen forecast source has it, as part of the paid tier. Every forecast source is now free: the default source is free without a limit, while three alternative sources share 100 forecasts a month, with the paid tier lifting the limit. A new data sources page lets the person swipe from source to source, see on a map where each one is strongest, and check how far ahead it forecasts. Radar rain is shown in 10-minute steps for everyone, with pan and zoom, the full 4-hour forecast, and clouds in the paid tier. The October 2026 notes on the same page add that a source can be chosen for each place and that forecast length varies by source."
     }
   ]
 }

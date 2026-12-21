@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Weather app interface pattern extended — where more than one
+  forecast source is offered, the source behind the figures on
+  screen is named and can be chosen per place, with a comparison
+  view stepped through source by source showing on a map where
+  each source is strongest, how far ahead it forecasts, and which
+  details it supplies; any usage limit is stated beside the choice
+  (one source unlimited while alternatives share a monthly
+  allowance) with what happens at the limit, rather than a silent
+  fallback, and a paid tier lifting the limit is stated beside the
+  control. Minute-by-minute rain for the next hour states that it
+  depends on the chosen source, stays on the timeline anchored at
+  now, and marks where the minute view ends; radar step size and
+  span follow source and tier and are stated beside the radar.
+  1 new source record (2107 total), opened and verified live.
+  Research: December food-delivery and transit items already
+  covered or below the bar.
+
 - Media chapters pattern extended — chapters to skip can be chosen
   before playback from the chapter list on the episode page as well
   as during playback, with each skipped chapter marked in words in
