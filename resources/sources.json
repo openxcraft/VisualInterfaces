@@ -16721,6 +16721,14 @@
       "type": "research",
       "accessed": "2026-12-21",
       "notes": "Research abstract submitted 13 September 2026, opened and verified live: querying a physical landmark from inside a moving vehicle is hard because of vehicle motion and referential ambiguity; combining passenger gaze with natural language identified the intended point of interest, in a study of 46 people mapping head orientation into a three-dimensional geospatial representation, reaching 83.33 percent top-one and 87.72 percent top-two accuracy at 24.3 milliseconds average inference time."
+    },
+    {
+      "title": "Library grouping rename: collections become tags, converted automatically, old name kept on other devices",
+      "url": "https://uk.amazonforum.com/s/question/0D5at000015oIrLCAU/what-has-happened-to-the-way-my-library-is-being-displayed",
+      "category": "patterns",
+      "type": "support",
+      "accessed": "2026-12-21",
+      "notes": "Support answer opened and verified live: collections now appear as tags on the e-reader, existing collections converted automatically with the same content under the same name with a hash prefix and favourited ones with a star, a tags bar at the top of the library shows recently modified or read tags with an All Tags route, other devices continue to show Collections while changes sync automatically, deleting a tag does not delete its items, and favourited tags appear first in the bar and first when sorting by most recent."
     }
   ]
 }

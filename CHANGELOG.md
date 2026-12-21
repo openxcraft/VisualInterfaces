@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extension: Saved-item collection — when a
+  grouping concept is renamed across a library, as
+  collections becoming tags, every existing group
+  converts automatically under its same name and
+  contents, the new name shows with its marker in a
+  bar at the top of the library with an all-groups
+  route, and the rename is explained on first sight
+  rather than leaving people to think their
+  groupings vanished. Where other devices still use
+  the old name for the same groups, that is said in
+  place and changes keep syncing both ways under
+  either name; deleting a group never deletes the
+  items inside it, and a favourited group stays
+  first in the bar and first under recency sorting.
+  1 new source record (2091 total), opened and
+  verified live. Research: e-reader sync-on-sleep
+  and wearable automatic bedtime already recorded;
+  browser tab-group results niche or below the bar.
+
 - Section extension: Automotive HMI — a passenger
   question about a place outside the vehicle may use
   gaze or head direction with the spoken words to
