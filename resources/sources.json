@@ -16865,6 +16865,14 @@
       "type": "article",
       "accessed": "2026-12-21",
       "notes": "December 2026 display-glasses update, opened and verified live: mirrored phone notifications appear briefly in the right lens, are in trial on both phone systems, and ship switched off, enabled in the companion app plus a second phone-system notification-sharing switch on one phone system. Walking navigation draws a three-dimensional arrow in view, with the full route map revealed by looking down; walking directions reached two more countries. Adults can add web apps by website address without a developer mode; address-added apps are not reviewed and cannot use the camera or microphone. Only about half of the more than twenty listed features were active on the tested pair, with the rest switching on account by account, and an early-access video-call feature is limited by country, language, and age."
+    },
+    {
+      "title": "Digital banking upgrade adds a personalised home screen and multi-method contacts",
+      "url": "https://www.thedailystar.net/business/news/prime-bank-upgrades-digital-banking-app-personalised-features-4354931",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-21",
+      "notes": "7 December 2026 banking app upgrade, opened and verified live: the home screen is personalised like a phone home screen (background colours, app icons, widgets, a dock of frequently used features), a feature library lets customers add banking services to the home screen, remove rarely used ones, and restore them whenever needed; one contact can hold several payment methods (bank account and wallet details for the same person) with the preferred method chosen when transacting; shared-expense tracking records borrowed money, repayments, and group contributions; savings discovery starts from a few questions and compares suitable products; statements and tax, balance, solvency, and scheme certificates download free of charge as documents without a branch visit."
     }
   ]
 }

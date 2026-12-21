@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Mobile banking app pattern extended — a home screen that can be
+  personalised like a phone home screen (background colour, icon
+  style, widgets, a dock of the features used most) never hides the
+  essentials: balance, fraud or security notices, card freeze, and
+  the support route stay reachable whatever is rearranged, and a
+  feature library adds services to the home screen, removes rarely
+  used ones, and restores them at any time, with removing a shortcut
+  never removing the service itself; one payment contact can hold
+  several payment methods for the same person, with the method
+  chosen at transaction time and named on the confirmation screen;
+  statements and certificates download as documents without a
+  branch visit, any charge stated before download; and savings
+  discovery starts from a few plain questions, then compares the
+  suitable products side by side in everyday language.
+  1 new source record (2109 total), opened and verified live.
+  Research: December video-meeting and photo-editing items already
+  covered or below the bar.
+
 - Spatial interfaces trend extended — display glasses mirror phone
   alerts into one lens only by explicit opt-in, off by default and
   labelled as a trial, with enabling split between the companion app
