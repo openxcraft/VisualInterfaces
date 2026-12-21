@@ -16761,6 +16761,14 @@
    "type": "article",
    "accessed": "2026-12-21",
    "notes": "Release notes opened and verified live (December 2026, version 19.1): all six light controls adjust by dragging directly in the histogram, including contrast in its upper third, with the light panel kept closed; lighting masks are created from a simulated light direction and the photo's contours, with a chosen lighting style or a customised selection, then selective light and colour adjustments; copied light and colour adjustments can adapt to each destination photo to keep a consistent look across different lighting and colour (early access); film negatives convert to editable positives with automatic border trimming, frame straightening, and uneven-illumination correction (early access); eyeglass reflections are detected automatically with adjustable correction strength and a with-and-without preview; colour labels can be renamed with up to five custom labels added for organising, filtering, and sorting."
+  },
+  {
+   "title": "December 2026 smart home update: thermostat savings estimate, power-loss and eco-switch notifications",
+   "url": "https://mobile.androidauthority.com/google-home-december-update-energy-savings-camera-fixes-3744765/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-21",
+   "notes": "Report opened and verified live, published 9 December 2026: an estimated cumulative energy savings figure appears in the climate space, the thermostat controller, and favourites, limited to two named countries and to households with a single thermostat running for at least a year; a notification is sent when the thermostat goes offline because heating or cooling power was lost, and another when it switches automatically to the eco range on sensing nobody home, with both notice kinds able to be disabled in settings; tapping a date in camera history now opens that day directly without a confirmation step."
   }
  ]
 }

@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Smart thermostat heating schedule row extended —
+  a cumulative savings figure is labelled an estimate
+  in place with its period and eligibility beside it
+  (for example one thermostat running at least a
+  year, in the regions served), the same figure in
+  the climate view, the device controller, and
+  favourites, and a plain reason where a household
+  does not qualify; state changes the person did not
+  make are notified with their cause — going offline
+  when heating or cooling power is lost, and an
+  automatic switch to the eco range when nobody is
+  sensed at home, the reason also stated in the
+  controller — and the notices can be switched off
+  in settings. 1 new source record (2096 total),
+  opened and verified live. Research: productivity
+  and messaging results already recorded, niche, or
+  below the bar.
+
 - New pattern row: Photo tone and mask editing — drag
   each histogram region directly with the control
   named and its value in text, keeping named keyboard
