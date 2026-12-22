@@ -17705,6 +17705,14 @@
       "type": "article",
       "accessed": "2026-12-23",
       "notes": "Official notice dated 16 December 2026, opened and verified live: the online ticket purchase service is temporarily unavailable for emergency maintenance, and tickets that have not sold out are also displayed with the unavailable mark, which does not necessarily mean they are sold out; until the service is restored tickets are sold only at the on-site counter on the day of the visit, with no advance reservations by email or other means; the restoration date is not yet determined, entry may involve a wait depending on crowding, individuals cannot be contacted about resumption, and visitors are asked to check the official website for availability and announcements."
+    },
+    {
+      "title": "Travel claims app listing released 11 December 2026",
+      "url": "https://appyonder.com/ios/app/tripclaim-travel-claims/id6844701746?country=mv",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-23",
+      "notes": "Listing opened and verified live, released 11 December 2026: a live file started as soon as something goes wrong records every announcement, new departure time, gate change and meal voucher with its time stamp, photographs of the departure board and receipts, a running delay display, and a rights-right-now panel for meals, refund or rerouting; the eligibility calculator explains every step in plain words and names missing facts rather than guessing; baggage notice deadlines show as a clear track; claim letters can be copied, shared or printed and marked as sent, which notes the reply deadline and moves the claim on; filing, baggage notice, reply, arbitration and limitation deadlines are suggested with on-device reminders, and one document per claim gathers facts, check, log, photos, expenses, baggage and letters."
     }
   ]
 }

@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Flight disruption compensation claim pattern extended —
+  the claim file can start while the disruption is
+  still happening, with each announcement, new
+  departure time, gate change, and voucher added
+  with its time beside photographs of the departure
+  board and receipts, a running delay total, and a
+  plain panel stating what is due right now as each
+  threshold is crossed; the eligibility check
+  explains each step in plain words and names any
+  missing fact rather than guessing it; every
+  deadline — filing, baggage notice, reply,
+  arbitration, and the final time limit — shows as
+  one track with a reminder before each, marking a
+  letter as sent records the reply deadline and
+  moves the claim on, and the whole file exports as
+  one document.
+  1 new source record (2214 total), opened and verified live.
+
 - Museum timed-entry ticket booking pattern extended —
   where online sales are paused while the booking
   service is being repaired, slots that cannot be
