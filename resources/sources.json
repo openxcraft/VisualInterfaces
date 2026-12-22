@@ -17217,6 +17217,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "A 17 December 2026 release announcement, opened and verified live: calls ring on every signed-in device including a browser session with nothing installed, visible alerts combine a brighter flashing light, vibration, and a glow around the screen while a call rings with a test control to check them before a call arrives, a call to the number while signed out brings a missed-call message, and video mail lets the caller record a signed message, watch it, then send or retake it, with the message sitting on the missed call in recents beside play and call-back."
+    },
+    {
+      "title": "Ride booking flexibility release: booking for others, venue points, mid-trip changes, fare splitting",
+      "url": "https://patoko.com/blog/your-ride-your-rules-new-features-are-now-live-on-patoko/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "An 18 December 2026 release announcement, opened and verified live: a ride can be booked for someone else from the booker's account with a shared link for the rider to follow and manage it, rides can be scheduled up to 90 days ahead and edited or rescheduled in place, named venue points give designated pickup and drop-off locations at busy places, another ride can be booked during a trip with up to five rides for other people active at once, stops and destination can change mid-trip and the pickup nudged before arrival, the payment method can be switched until the payment step, the fare can be split with up to three companions equally or in custom amounts via link or one-time code, and a household group of up to nine members has a payment order with fallback and optional monthly per-member spending limits."
     }
   ]
 }

@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Ride booking pattern extended — a ride booked for
+  someone else sends that person a shared link to follow
+  and manage it while the booker keeps payment and
+  receipt, several rides for others can run at once, and
+  a further ride can be booked mid-trip; busy venues
+  offer named meeting points instead of a free pin;
+  far-ahead bookings state their reach and can be edited
+  in place; stops and destination change during the trip
+  with the revised fare shown first; the payment method
+  can switch up to the payment step; a fare splits
+  equally or in custom amounts by link or one-time code;
+  and a household group states its member limit, payment
+  order with fallback, and optional monthly per-member
+  limits. 1 new source record (2153 total), opened and
+  verified live. Research: December hotel and messaging
+  items niche, single-service, or already covered.
+
 - Incoming call pattern extended — where hearing the ring
   cannot be assumed, visible alerts run together while a
   call rings, each switchable on its own, with a test
