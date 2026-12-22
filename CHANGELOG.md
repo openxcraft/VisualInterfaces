@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Cooking mode pattern extended — a recipe can be
+  laid out as a table with ingredients down one
+  side and each step beside them as a box spanning
+  exactly the ingredients it combines, so the
+  whole dish, including a side part that waits
+  until the end, reads across at once; the
+  list-or-table switch sits above the ingredients
+  and the chosen layout is remembered. While
+  cooking, one action shows every step at once
+  opened at the step in progress, finished steps
+  ticked and the current step marked with timers
+  alongside, amounts can be checked or changed
+  from an ingredients switch without losing the
+  place, and choosing any step jumps straight back
+  in. 1 new source record (2175 total), opened and
+  verified live. Research: December transit and
+  weather items were niche, single-service, or
+  already covered; this release note set was not
+  yet recorded.
+
 - Device pairing pattern extended — a powered
   cycle or similar vehicle sits in one garage list
   beside unpowered machines, connecting registers

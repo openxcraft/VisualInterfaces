@@ -17393,6 +17393,14 @@
       "type": "release notes",
       "accessed": "2026-12-22",
       "notes": "8 December 2026 release notes, opened and verified live: selected powered cycles connect for battery information and drive configuration; a new garage holds unpowered and powered cycles together, registers the product automatically and shows what matters at a glance; the home screen is customisable to how the person rides and the ride screen has customisable data fields; a rear radar pairs and is managed from the same place, in supported markets only."
+    },
+    {
+      "title": "Recipe table layout and whole-recipe view while cooking",
+      "url": "https://tapas.cooking/changelog/",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-22",
+      "notes": "15 December 2026 release notes, opened and verified live: any recipe can be laid out as a table with ingredients down the left and each step to their right as a box spanning exactly the ingredients it combines, so the whole dish including side parts can be seen at once, with a list-or-table switch above the ingredients and the chosen layout remembered; while cooking, a view-recipe action shows every step at once opened at the current step with timers alongside, an ingredients switch for checking or changing amounts, and tapping any step jumps straight back in."
     }
   ]
 }
