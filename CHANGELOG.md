@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Dating app profile and matching pattern extended —
+  photos from a linked account are picked one by one
+  during setup rather than imported whole, showing
+  the linked photo grid stays a separate switch in
+  profile editing, and the linked account name is
+  never exposed unless the person chooses to show
+  it; suggested interests from linked-account
+  activity arrive as editable, removable suggestions
+  in their own step, never settled facts, and
+  declining the link leaves a complete profile route;
+  a matching helper that remembers earlier
+  preferences shows what it keeps on its own settings
+  page for review, change, or clearing, with short
+  preference quizzes optional and skippable. 1 new
+  source record (2166 total), opened and verified
+  live. Research: December food-delivery and
+  classroom-education items were niche,
+  single-service, or below the bar.
+
 - Language learning lesson pattern extended — where
   the goal is a dated exam, the home view is that exam
   in one place: days left, where the learner stands

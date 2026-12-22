@@ -17321,6 +17321,14 @@
       "type": "release notes",
       "accessed": "2026-12-22",
       "notes": "22 December 2026 release notes, opened and verified live: the home view is now the learner's exam in one place, showing days left to the exam, where they stand in each skill, and today's ten minutes built from their own mistakes; the level test shows one question at a time with shorter reading texts, can be taken again whenever the learner likes, and keeps all past results visible; writing and speaking results correct the learner's own text sentence by sentence with the reason for each change; on right-to-left pages, exam questions, answers, and the learner's own writing keep the exam language's left-to-right direction."
+    },
+    {
+      "title": "Dating profile photo import, suggested interests, and remembered preferences",
+      "url": "https://www.fonearena.com/blog/497957/facebook-dating-instagram-integration-ai-assistant.html",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "3 December 2026 report, opened and verified live: photos can be selected from a linked photo account during dating profile setup, showing the linked photo grid is a separate setting managed in profile editing, and a new interests step suggests interests from activity on linked accounts which the person can edit, add to, or remove; a matching helper adds lifestyle and relationship-goal quizzes and remembers preferences and context from earlier conversations, reviewable and changeable on its own memory page in settings."
     }
   ]
 }
