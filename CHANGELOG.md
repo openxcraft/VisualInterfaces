@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Route planning pattern extended — public transport
+  opens with from and to in one card, with filters,
+  recent searches, and nearby departures below; a person
+  already at the stop starts with the departure, with no
+  walk leg and no miss warning, and the exact position
+  behind that judgement is not stored and never appears
+  in shared links or logs; a transfer warning appears
+  only when the connection is genuinely at risk, beside
+  step-free access for the change and onward departures
+  at the destination; same-name stops list nearest first;
+  passenger reports read the same on map, route, stop,
+  and service, with one tap to say whether one still
+  applies and interruptions only for something new,
+  serious, and still ahead; usual punctuality shows only
+  past a stated measurement threshold; and journey alerts
+  filter to the line, section, and time being ridden. 1
+  new source record (2136 total), opened and verified
+  live. Research: December habit-tracker and credential-
+  vault items already covered, niche, or below the bar.
+
 - Weather app interface pattern extended — an outfit
   photo is scored against the weather the person will be
   out in, with one line on what to change, updated as any

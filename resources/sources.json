@@ -17081,6 +17081,14 @@
       "type": "release-notes",
       "accessed": "2026-12-22",
       "notes": "Release notes published 8 December 2026, opened and verified live: a photo of an outfit is scored from 0 to 100 for the weather the person will be out in, with one line on what to change, updating as any piece changes; rain advice takes the outfit into account and names the day, and tomorrow's outfit is shown from the evening. Lock-screen cards say when rain is about to start or stop and warn of snow, thunderstorms, strong wind, sharp temperature drops, and official warnings while the app is closed. Earthquakes of magnitude 5 and up within 300 km show on the home screen and arrive as a notification, quietly overnight. A stored wardrobe can be found through the device search, and a wrist view shows today's weather and outfit, the next hours, ten days, and a rain map."
+    },
+    {
+      "title": "Transit planner drops the walk leg at the stop and filters journey alerts",
+      "url": "https://line42.app/en/co-je-noveho",
+      "category": "patterns",
+      "type": "release-notes",
+      "accessed": "2026-12-22",
+      "notes": "Release notes dated 14 to 21 December 2026, opened and verified live: within 50 metres of the platform a journey starts with the departure, without a walk leg or a warning that it will be missed, using exact location that is not stored and appears in neither links nor server logs; the home screen starts with a card holding the from and to fields, with transport filters, recent searches and nearby departures below; journey detail shows a transfer warning only when it matters, plus step-free access and onward departures at the destination, and same-name stops are suggested nearest first; passenger reports look the same on the map, in the route, at a stop and on a single service, one tap says whether they still apply, and an alert on the way comes only for something new and serious still ahead; usual punctuality is shown only with at least 10 days of measurements; journey detail alerts are limited to the line, section and time being ridden, grouped under a single mark."
     }
   ]
 }
