@@ -17401,6 +17401,14 @@
       "type": "release notes",
       "accessed": "2026-12-22",
       "notes": "15 December 2026 release notes, opened and verified live: any recipe can be laid out as a table with ingredients down the left and each step to their right as a box spanning exactly the ingredients it combines, so the whole dish including side parts can be seen at once, with a list-or-table switch above the ingredients and the chosen layout remembered; while cooking, a view-recipe action shows every step at once opened at the current step with timers alongside, an ingredients switch for checking or changing amounts, and tapping any step jumps straight back in."
+    },
+    {
+      "title": "Sleep progress ordered by chosen goal, with 7-day and 28-day comparison",
+      "url": "https://supersleep.app/changelog/1-4-0",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-22",
+      "notes": "10 December 2026 release notes, opened and verified live: a rebuilt progress view puts the measures that matter most to the chosen sleep goal first, whether feeling more rested, falling asleep earlier, waking more easily, or building a steadier routine, with 7-day and 28-day views, period comparison, and sleep, restedness, and habits in one place; the daily check-in centres on one morning question about how rested the person feels, then yesterday's routine and a night summary, earlier restedness ratings can be edited from history, check-in streaks allow an occasional missed morning, the day view shows the next habit and when it starts, widgets show restedness and the next habit, changing the goal reviews recommended habits and updates the routine together, and tapping a night in a chart opens its times, stages, and source."
     }
   ]
 }

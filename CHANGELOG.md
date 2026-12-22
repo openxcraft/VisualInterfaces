@@ -7,6 +7,27 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Sleep and rest data pattern extended — the
+  chosen rest goal orders the progress view, with
+  the measures that matter most to that goal
+  first and the goal named so the ordering
+  explains itself; a switch between the last 7
+  and 28 days compares periods like for like,
+  with sleep, felt restedness, and supporting
+  habits together and missing nights stated. The
+  morning check-in asks one question first, how
+  rested the person feels, earlier ratings can be
+  corrected from the history, a missed morning
+  does not wipe a check-in run, the next habit
+  and its start time show on the day view and an
+  optional widget, and changing the goal reviews
+  recommended habits and updates the routine in
+  one flow. 1 new source record (2176 total),
+  opened and verified live. Research: December
+  grocery and airline items were already covered
+  or recorded; this release note set was not yet
+  recorded.
+
 - Cooking mode pattern extended — a recipe can be
   laid out as a table with ingredients down one
   side and each step beside them as a box spanning
