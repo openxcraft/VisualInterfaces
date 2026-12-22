@@ -17377,6 +17377,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "15 December 2026 report, opened and verified live: tapping a phone against an unpowered camera opens setup at once; the indoor camera tilts from the home app and a privacy mode angles the lens down and disables recording and streaming, manually or by who is home; maker settings for speaker volume, 180-degree rotation, distortion correction and tilt sit inside the host app with no companion app; storage inside each camera keeps recording while the home connection is down; hub and paid plan add event history and person, package and animal alerts."
+    },
+    {
+      "title": "Language learning release notes: level check when needed, capped two-stage flashcards",
+      "url": "https://langsy.co/changelog/",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-22",
+      "notes": "8 to 10 December 2026 release notes, opened and verified live: what the learner writes in the two-minute level check fills in the course and verb tables from the start, and a learner who has not taken it is asked in a quick popup when opening something that needs it, such as a speaking or writing session, instead of being sent straight there; a flashcard session asks 15 cards at most so it is never endless, changeable in profile, and daily goals start exactly what they name; each word has two stages, first recognising it and then typing it from its meaning once recognition is solid, the learner chooses how many new cards start each day with a note on whether that is a good idea, saved extras wait their turn, and new cards pause if reviews pile up."
     }
   ]
 }

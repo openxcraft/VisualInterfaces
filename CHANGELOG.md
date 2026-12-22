@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Language learning lesson pattern extended — the
+  placement check is asked for in a short prompt only
+  when the learner first opens something that needs a
+  level, with its length stated and its answers
+  carried into the course path and verb tables from
+  the start; a flashcard session is capped at a stated
+  number of cards, changeable in profile settings, and
+  a daily goal starts exactly the count it names; each
+  saved word moves through two stages, recognising it
+  first and then typing it from its meaning, the daily
+  new-card pace is chosen with a plain note on whether
+  it is wise, saved extras wait their turn, and new
+  cards pause while reviews pile up. 1 new source
+  record (2173 total), opened and verified live.
+  Research: December parking, recipe, and language
+  items were already recorded and covered; this
+  release note set was not yet recorded.
+
 - Smart home security camera pattern extended —
   setup can start by tapping the phone against the
   unpowered device, with power, hub, and
