@@ -7,6 +7,30 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Meal planning pattern extended — each planned meal is sized
+  for the people eating it, whether the usual household, a day
+  with guests, or one meal made larger, with extras left as
+  written and a note slot for eating out; leftovers from one
+  cooking can be placed on any of the next few days in as many
+  meals as needed, with the first cooking sized for all of
+  them, a chilled keeping time stated when they move further
+  out, and an ahead-of-time list for what starts the evening
+  before; and the whole week joins the shopping list at each
+  meal's planned size, prints on one page, and opens each
+  recipe already scaled. 1 new source record (2132 total),
+  opened and verified live.
+
+- Row extensions: Price-drop alert, Museum audio guide, and Notification
+  preferences — completing roadmap actions 826, 827, and 828. Three new
+  improvement actions added — 833 Loyalty rewards extension, 834
+  Transcript editing extension, and 835 In-app survey extension — the
+  three thinnest pattern rows without an open action. Coverage matrix
+  checked against reality and unchanged (572 pattern rows, Full 584, Gap
+  64); row extensions add depth, not rows. 3 new source records (2131
+  total); the three guides behind the new actions were opened and
+  verified live. Research: December platform items already recorded,
+  with no new substantive finding from the platform scan.
+
 - Note-taking app pattern extended — sharing a photo, video,
   file, link, or text from elsewhere offers adding it to an
   existing note or reminder or starting a new one, with the

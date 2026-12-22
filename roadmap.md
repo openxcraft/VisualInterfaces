@@ -14441,6 +14441,119 @@ hen
    visible-trust rule, and the status-tracking rule, recorded as a new
    source record. Done when the extended row passes all quality gates.
 
+833. Extend the Loyalty rewards row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: make rewards understandable and
+   visible where people already are, since programmes fail at the
+   interface when members forget points, cannot find the balance, do not
+   know how to redeem, or discover rewards expired. Explain joining and
+   earning on one short page — what members get, how to earn, how to
+   redeem, and the key terms — with joining by account creation or
+   opt-in at account, checkout, or order confirmation, never a separate
+   portal with a separate login. Show points to be earned on the item
+   view and in the cart before purchase and confirm points earned in the
+   order confirmation, listing other earning actions with what has been
+   completed, and express points in money terms somewhere visible. Show
+   balance and progress without searching — account overview, header or
+   menu indicator, cart, and checkout — with pending points separate and
+   dated. Redeem where people pay: a clear use-your-points option in
+   cart or checkout in one action, with the value, the new total, and
+   any minimums, restrictions, or non-combination with other discounts
+   stated before the attempt, never a code generated elsewhere and
+   pasted in. Where tiers exist, show the current tier, the next tier,
+   how far away it is in points and approximate spend, what it unlocks
+   in concrete benefits, how tiers are calculated over what period, and
+   what happens when the period resets, with no surprise downgrades.
+   Communicate expiry dates in the account, remind before points expire,
+   give advance notice of programme changes, and keep terms readable and
+   linked from the programme page; keep the balance visible on mobile,
+   redemption controls large and clear, and progress bars with text
+   equivalents — distinct from the gift card and stored-credit
+   redemption row, which spends stored value entered as a code, and from
+   the promo-code entry row, which applies a discount. Sources so far
+   are a loyalty rewards experience guide, with the
+   visible-where-deciding rule, the one-page joining rule, the
+   earn-before-and-after rule, the redeem-at-checkout rule, the
+   tier-progress rule, and the expiry-and-changes rule, recorded as a
+   new source record. Done when the extended row passes all quality
+   gates.
+
+834. Extend the Transcript editing row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: decide before editing whether
+   the transcript is verbatim or cleaned up, since exact words and
+   readable ideas are two different documents, and state which it is at
+   the top with the recording date so readers know how to treat what
+   follows. Label every speaker consistently in one form throughout, a
+   new label at every change including one-word interjections, a stable
+   placeholder rather than a guessed name for unidentified voices, and
+   hand-checked handoffs where speakers talk over each other. Handle
+   fillers and false starts by the chosen style — cut silently where
+   cleaned up without rewriting grammar or adding words, kept where
+   verbatim with meaning-changing non-speech sounds marked in square
+   brackets — and mark overlap rather than inventing a clean sequence of
+   turns. Match timestamp density to use: about every speaker change for
+   an interview, every thirty to sixty seconds for a long monologue,
+   none needed for a short clip, one format throughout at the start of a
+   turn, and a timestamped master kept even where a clean version is
+   published, since stripping stamps is trivial and adding them back
+   means redoing the work. Mark uncertainty visibly rather than guessing
+   — inaudible with its timestamp, a spelling query after an unverified
+   name, unclear where words were caught but not meaning — and check
+   every proper noun against a source outside the audio, with one house
+   rule for numbers and acronyms expanded at first use. Keep transcript,
+   captions, and subtitles distinct as different artefacts, export by
+   destination with plain text for reading and timed formats for caption
+   use, and run a fixed check before publishing: spot-check audio
+   against text including the last minutes, verify names, speaker
+   labels, and timestamp alignment after editing, and decide whether
+   anything sensitive belongs in a public document — distinct from the
+   live captions row, which follows spoken content as it happens, and
+   from the voice message row, which offers a transcript beside a short
+   recording. Sources so far are a transcript best-practices guide, with
+   the verbatim-or-cleaned rule, the speaker-label rule, the
+   filler-and-overlap rule, the timestamp-density rule, the
+   visible-uncertainty rule, and the pre-publish check rule, recorded as
+   a new source record. Done when the extended row passes all quality
+   gates.
+
+835. Extend the In-app survey row in `catalog/patterns.md` with the full
+   pattern depth the row now lacks: treat the trigger rule — which
+   event, which people, how often — as mattering more than the question,
+   since a good question at the wrong moment gets ignored, and record
+   every response with the event, screen, segment, and session context
+   so the score can be tied to a journey stage and routed to an owner.
+   Keep surveys to one to three questions, one screen each, the first
+   answerable with a tap and open text optional and last, asking about
+   the thing in front of the person by name rather than a generic
+   experience question. Match format to the moment: inline for
+   high-volume low-stakes questions, slide-in or bottom sheet for
+   post-action ratings, modal only for the few moments that justify
+   interrupting, and a persistent feedback route for problems people
+   bring themselves. Define each trigger in full before enabling it: a
+   single specific event rather than a page view, the audience segment,
+   timing and delay so it never fires mid-flow, during a form, or in the
+   first session, frequency and cooling rules across all surveys rather
+   than per survey, sampling of eligible people on high-traffic events,
+   and where each answer goes, since triggers that end in a dashboard
+   nobody checks are why programmes stall. Make dismissal obvious and
+   painless with a visible close control and no re-prompt in the same
+   session, design mobile-first with thumb-reachable controls and no
+   matrix grids, localise rather than translate word for word, and
+   respect accessibility from the first draft with labels, keyboard
+   navigation, focus management on appearance, and contrast. Show a
+   thank-you and, where possible, a result or what is being fixed, test
+   on real devices including small screens, dark mode, and slow
+   connections before enabling the trigger, and review trigger
+   performance regularly, retiring or rewriting triggers people ignore
+   or dismiss — distinct from the in-product feedback and problem report
+   row, which reports a problem, from the rating and review submission
+   row, which judges a single item, and from the poll row, which
+   collects a group decision. Sources so far are an in-app survey guide,
+   with the trigger-rule rule, the one-to-three-questions rule, the
+   format-to-moment rule, the full-trigger-definition rule, the
+   painless-dismissal rule, and the routing-and-review rule, recorded as
+   a new source record. Done when the extended row passes all quality
+   gates.
+
 ## Review notes
 
 - Completed this review (deep editorial 2026-11-18): three new
@@ -20188,6 +20301,35 @@ hen
   630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
   769, 770, 771, 772, 773, 774, 775, 777, 778, 792, 793, 826, 827,
   828, 829, 830, 831, 832.
+
+- Completed this review (deep editorial 2026-12-22, first cycle of the
+  day): three row extensions in `catalog/patterns.md` — Price-drop
+  alert, Museum audio guide, and Notification preferences — completing
+  roadmap actions 826, 827, and 828. Each extension follows the guide
+  recorded with its action when it was written. Three new improvement
+  actions added (833 Loyalty rewards extension, 834 Transcript editing
+  extension, and 835 In-app survey extension), the three thinnest
+  pattern rows without an open action, at 1437, 1439, and 1440
+  characters against a median of 2092; whitespace-tolerant dedup
+  confirmed no existing action for any of the three. 3 new source
+  records (2131 total); the three guides behind the new actions were
+  opened and verified live this cycle. Coverage matrix checked against
+  reality and unchanged (572 pattern rows, Full 584, Gap 64): row
+  extensions add depth, not rows, and no new row has been added since
+  the last matrix update. Research: December platform items already
+  recorded, with no new substantive finding from the platform scan. Open
+  actions after this review: 288, 290, 299, 301, 302, 303, 304, 305,
+  307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336, 343, 344,
+  349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364, 365, 366, 367,
+  368, 372, 373, 374, 378, 381, 382, 384, 385, 386, 387, 389, 390, 391,
+  392, 393, 404, 415, 416, 421, 422, 423, 424, 425, 426, 427, 428, 429,
+  430, 431, 432, 433, 434, 436, 437, 438, 439, 440, 441, 442, 443, 445,
+  446, 447, 448, 449, 450, 451, 452, 462, 467, 468, 469, 470, 476, 477,
+  479, 484, 486, 487, 488, 495, 496, 497, 499, 504, 505, 523, 524, 527,
+  528, 529, 530, 531, 532, 536, 537, 538, 583, 585, 586, 600, 601, 605,
+  606, 607, 615, 616, 630, 631, 645, 646, 660, 661, 762, 763, 764, 765,
+  766, 767, 768, 769, 770, 771, 772, 773, 774, 775, 777, 778, 792, 793,
+  829, 830, 831, 832, 833, 834, 835.
 
 ## Pre-publish checklist
 
