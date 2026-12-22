@@ -17249,6 +17249,14 @@
       "type": "changelog",
       "accessed": "2026-12-22",
       "notes": "A 14 December 2026 changelog entry, opened and verified live: drivers now see the operator name, nearby facilities, parking and vehicle types for each site, plus card payment and renewable energy for each charger, and the app only shows what operators have added."
+    },
+    {
+      "title": "Expected onboard connectivity shown during flight booking",
+      "url": "https://teslanorth.com/2026/12/16/united-starlink-wifi-before-you-book/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "16 December 2026 report, opened and verified live: flights expected to have the faster onboard connectivity are now marked during booking on the website and in the app, before a fare is chosen, rather than only in a tracker checked after booking; the word expected matters because aircraft can be swapped before departure, so the marking is not a guarantee and checking again nearer takeoff is advised; on equipped aircraft the connectivity is offered at no charge to loyalty members, with no separate pass to buy."
     }
   ]
 }

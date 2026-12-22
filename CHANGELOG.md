@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Flight search and booking pattern extended —
+  expected onboard connectivity is shown on each
+  flight result before a fare is chosen, so similar
+  departures can be weighed for working in the air
+  without a separate tracker after booking; it is
+  labelled expected, never promised, since aircraft
+  can be swapped before departure, with that caveat
+  where the indicator appears and a prompt to check
+  again nearer departure; the terms sit beside it —
+  included, included for members, or sold as a
+  pass — and the same indicator stays in the booked
+  trip so a later change is visible against what was
+  shown at booking. 1 new source record (2157
+  total), opened and verified live. Research:
+  December banking and fitness items already
+  covered, niche, or below the bar.
+
 - Electric vehicle charging session pattern
   extended — any idle or overstay fee is stated
   before the session starts with the event that
