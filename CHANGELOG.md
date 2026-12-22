@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Hotel self check-in pattern extended — pre-check-in on
+  the guest's own phone shows the stay details beside the
+  form and names exactly what is still missing; arrival
+  facts that change preparation (expected time, arriving
+  by car, bringing a pet) are plain choices changeable
+  before arrival without restarting; the registration form
+  can be signed on the phone with the signed state shown
+  and a correction route kept; saving personal details
+  for a future stay is a separate per-person choice,
+  including accompanying guests, with review, edit, and
+  delete kept in one place and saved details confirmed
+  afresh for each later stay before submission.
+  1 new source record (2197 total), opened and verified live.
+
 - Offline download pattern extended — where remote files
   normally stream on open, keeping a file or folder offline
   is an explicit choice from the file itself and from the

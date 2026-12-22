@@ -17569,6 +17569,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "Changelog entries dated December 2026, opened and verified live: keep offline from the app or the system file browser downloads a file or folder, kept items show an offline tag, a kept folder includes files added later and copies update when remote files change, everything else streams; an offline list shows kept items and space used with removal; a prompt with a button to the system switch appears when the menu entry is missing; services that do not report storage say so instead of showing zero and are left out of totals."
+    },
+    {
+      "title": "Hotel guest app pre-check-in and saved guest details: December 2026 update",
+      "url": "http://help.hotel-mssngr.com/en/articles/18730011-december-2026-update-the-new-app-experience-for-pro-users",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "Update notice updated 3 December 2026, opened and verified live: redesigned mobile pre-check-in with simpler forms, stay details at a glance and guidance on missing information; guests can give expected arrival time and say whether they arrive by car or bring a dog; the registration form can be signed directly on the smartphone; guests can choose to save their own and accompanying guests' personal details so future pre-check-in does not need the same information entered again; the same update gathers every bookable item in one place filterable by availability and marks activities that need booking versus joining directly, with upcoming sessions listed together."
     }
   ]
 }
