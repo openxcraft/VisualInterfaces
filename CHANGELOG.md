@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Order substitution choice pattern extended — for fresh produce, a
+  ripeness preference is stated per item when choosing (ready to eat
+  on arrival, to ripen over the following days, or a split of the
+  quantity across both), expressed as time until eating rather than
+  colour alone, with no preference as the plain default; the choice
+  shows in the cart and on the order, carries into reorders, and
+  falls back through the same per-item substitution preference where
+  the chosen stage cannot be supplied, never silently sending the
+  opposite stage. 1 new source record (2188 total), opened and
+  verified live.
+
 - Seat selection pattern extended — a preview of the view from a seat
   opens from the seat itself inside the selection step so an
   unfamiliar room or a choice between two seats can be judged without
