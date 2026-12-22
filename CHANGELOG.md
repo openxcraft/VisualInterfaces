@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Shared bike and scooter rental pattern extended —
+  where a ride can be paused for a short stop,
+  who may pause and on which vehicles is stated
+  before unlocking; pausing locks the wheels,
+  removes the vehicle from the available set,
+  and keeps the same ride open, with a warning
+  about any lock action that would end the
+  ride instead; the longest pause is stated
+  before it starts with a countdown while
+  paused, and the per-minute charge and total
+  ride time keep running with the cost visible;
+  resuming needs no second scan or unlock fee;
+  a pause that runs out ends the ride at once
+  with any parking fee stated, and pause and
+  end stay clearly separate actions throughout.
+  1 new source record (2218 total), opened and verified live.
+
 - Medication reminder pattern extended —
   where one reminder covers several medicines,
   each is confirmed on its own and those still

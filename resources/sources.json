@@ -17737,6 +17737,14 @@
       "type": "article",
       "accessed": "2026-12-23",
       "notes": "Changelog opened and verified live, entries dated 20 December 2026: confirming a dose in a notification while the refill form is open updates the refill preview and keeps the amounts entered; where not all reminders could be scheduled a notice appears on the day view with a schedule-again retry; doses confirmed offline are shared with companions once the service is open and back online; confirming the same scheduled dose twice keeps the first time and deducts from supply only once; where a reminder covers several medicines some can be confirmed and the rest still show as due; supply counts half and quarter tablets, shown as a fraction; no low-supply warning where supply lasts to the end of the course; a custom hourly interval can be entered; update notices stay hidden on forms and the alarm screen."
+    },
+    {
+      "title": "Shared bike pause ride guidance, December 2026",
+      "url": "https://help.capitalbikeshare.com/hc/en-us/articles/50889955651085-Unlocking-and-riding-an-ebike",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-23",
+      "notes": "Help page opened and verified live, pause feature announced in December 2026: members can pause a ride on the newest electric bikes anywhere in the service area by selecting Pause in the app, parking clear of sidewalks, paths and ramps, and leaving the cable lock in its holder because using the cable lock ends the ride; Resume in the app continues the same ride; a pause lasts up to 55 minutes and the ride ends on its own if not resumed in time, with a possible parking fee away from a station; pausing does not stop the ride, the per-minute rate keeps running and paused time counts toward total ride time; pausing is members only and unavailable on classic bikes and earlier electric bikes; pausing is stated as not the same as ending the ride."
     }
   ]
 }
