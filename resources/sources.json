@@ -17521,6 +17521,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "Entries dated 19-20 December 2026, opened and verified live: a weather layer on a route map shows wind, chance of rain, or temperature across the area around the route with moving streaks for wind direction, a forecast on hover at any spot, and playback as a marker moves along the route at the rider pace; drawn routes gain an editable turn-by-turn cue list that can be printed and carried in exported route files; water, food, rest stops, cautions, and viewpoints marked along the route show on the map and the elevation profile; rolling road no longer counts as a climb or descent unless it really gains or loses height, and climbing totals exclude small bumps in elevation data."
+    },
+    {
+      "title": "Room-by-room heat learning and two-hour temperature forecast: December 2026 launch",
+      "url": "https://investor.wedbush.com/wedbush/article/247pressrelease-2026-12-16-terrestream-launches-energy-navigator-to-show-how-each-room-in-a-home-gains-and-loses-heat",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "Launch notice dated 16 December 2026, opened and verified live: a free app feature learns how each room in a home gains and loses heat from indoor monitors and forecasts each room temperature up to two hours ahead, instead of one thermostat reading in one spot; measured and forecast temperatures appear separately so households can see what a change did; rooms that reliably warm in sunlight prompt a suggestion to open blinds, and a forecast of continued warming gives time to pull shades while the room is still comfortable; with monitors in several rooms, households compare which spaces warm quickly and which hold heat longer; the feature works alongside existing heating and cooling equipment and can control it through home-platform integration where supported, at no extra cost for connected monitors."
     }
   ]
 }

@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Home energy usage dashboard pattern extended — where room sensors
+  are present, the dashboard learns how each room gains and loses heat
+  and forecasts each room's temperature a short span ahead, two hours
+  being enough to act, instead of one thermostat reading for the whole
+  home; measured and forecast temperatures show separately for every
+  room so the effect of a change reads against what was expected, and
+  rooms compare side by side — which warm quickly, which hold heat
+  longer, which cool first; the forecast becomes timed plain
+  suggestions tied to the room, such as opening blinds when sunlight
+  reliably warms a chilly room or pulling shades while a room is still
+  comfortable but forecast to keep warming; the feature works
+  alongside the heating and cooling already installed, offering
+  control only where supported, and states which rooms have a sensor
+  and which are inferred or missing so a forecast is never read as a
+  measurement. 1 new source record (2191 total), opened and verified
+  live.
+
 - Route planning pattern extended — for a long self-powered route, a
   schedule built from start time, planned pace, breaks, and sleep
   stops gives an arrival time for every waypoint and stage end in the
