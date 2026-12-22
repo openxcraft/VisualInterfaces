@@ -7,6 +7,29 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Train ticket booking pattern extended —
+  where a service that usually carries
+  unreserved seats switches to reserved
+  seating only for a busy period, the exact
+  dates, the trains covered, and that the
+  rule applies to part journeys are stated
+  before tickets for those dates are sold;
+  what an unreserved ticket still allows in
+  that period is said plainly, with a warning
+  that crowding can prevent boarding at all;
+  services on the same route keeping usual
+  unreserved seating are named; a route to
+  switch an already bought unreserved ticket
+  to a reserved one is given, with ticket
+  types that cannot be changed and earlier,
+  later, or other-service alternatives where
+  the wanted train is fully booked; a seat
+  availability chart refreshed only once a
+  day is labelled with its refresh rhythm
+  and never presented as showing whether a
+  seat is still free now.
+  1 new source record (2219 total), opened and verified live.
+
 - Shared bike and scooter rental pattern extended —
   where a ride can be paused for a short stop,
   who may pause and on which vehicles is stated
