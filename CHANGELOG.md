@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Podcast app playback pattern extended — every heard stretch
+  is drawn on the progress bar with skipped and not-yet-heard
+  stretches visibly different and bookmarks at exact positions,
+  kept in step where progress syncs; dragging snaps to a chapter
+  start or bookmark with the snapped time stated before release;
+  episode information, bookmarks, chapters, transcript and what
+  plays next share one scroll below the player; and a show page
+  states which episode extras it offers before playback starts.
+  1 new source record (2125 total), opened and verified live.
+
 - Calendar and scheduling pattern extended — on a narrow screen
   the search and add-event actions sit in a bottom bar within
   one-handed reach, in the same place across every view; the
