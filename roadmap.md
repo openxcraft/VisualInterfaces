@@ -14686,6 +14686,97 @@ hen
    named-action rule, and the define-done rule, recorded as a new
    source record. Done when the extended row passes all quality gates.
 
+839. Extend the Delivery photo proof row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: make one photo answer what
+   was delivered and where it was left — the whole parcel in frame in
+   its final place, the door and the house or unit number in the same
+   frame or a second photo, and enough surroundings, step, mat, gate, or
+   door colour, for the recipient to recognise their own door, since
+   close-ups of a parcel against a plain wall could be anywhere. Take
+   the photo after the drop and before walking away, check it is neither
+   dark nor blurred while retaking is still possible, and give damage or
+   refusal its own photo with a note. Stamp the time at capture and
+   record where the device was with its accuracy, treating position as
+   approximate near buildings and indoors, which is why the number in
+   the frame matters, and never present hidden file metadata as the
+   visible evidence. Add a note with the order reference and where the
+   parcel was left, including whether the agreed instructions were
+   followed. Leave out people and faces, the inside of a home through an
+   open door, and anything that helps a thief such as a door code, a key
+   safe, or an open garage. File the original, not a screenshot or a
+   messaging copy, against the order so it can be found months later,
+   keep it only for a stated period with a stated audience, and send the
+   delivered message with the time, the place left, and the photo or a
+   link to it — distinct from the order tracking row, which follows the
+   delivery, and from the delivery instructions row, which states where
+   an order should be left. Sources so far are a proof of delivery photo
+   guide, with the what-and-where rule, the number-in-frame rule, the
+   stamped-time rule, the leave-out rule, and the filed-original rule,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates.
+
+840. Extend the Call recording notice row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: answer four questions in
+   plain words — what is captured, why, who can hear or read it, and
+   what the caller can do if they object — with how long it is kept in
+   the longer written notice. Keep the spoken announcement short, under
+   about ten seconds, before the conversation starts, naming recording,
+   transcript, and summary separately where each is made, since a
+   transcript captures the same conversation in writing and may be
+   recorded is not enough where every call is in fact kept. Put the
+   fuller account where it can be found again: a short line on the
+   contact page and a complete notice covering purpose, access, a fixed
+   retention period, and how to ask for a copy or deletion, with the
+   announcement pointing to it. Settle the settings before the first
+   recorded call — what is captured, one purpose sentence, who has
+   access, a retention period the system actually keeps to, an objection
+   route, who handles requests, and the local rules — and keep greeting,
+   voicemail, contact page, and written notice saying the same thing,
+   since the common failure is a mismatch between what is promised and
+   what is kept. Offer a real alternative where a caller objects, such
+   as continuing unrecorded, a callback, or a written route, and repeat
+   the notice for anyone who joins or is transferred in after the
+   opening. Where an automated voice answers, say so in the first
+   seconds together with the recording notice and a route to a person —
+   distinct from the recording consent row, which governs agreeing to be
+   recorded in a meeting, and from the live call controls row, which
+   governs microphone, camera, and sharing toggles. Sources so far are a
+   call recording announcement guide, with the four-questions rule, the
+   short-spoken rule, the longer-written rule, the settle-first rule,
+   and the no-mismatch rule, recorded as a new source record. Done when
+   the extended row passes all quality gates.
+
+841. Extend the Subscription gifting row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: put the gift route beside
+   the ordinary subscribe route on the item view, never hidden, since a
+   giver who cannot find it buys a single purchase or stored credit
+   instead. Default to a prepaid fixed term, such as three, six, or
+   twelve months, that ends on its own, so the recipient is never signed
+   up for an open-ended charge and never has to pay to receive the gift,
+   and show the whole term price with delivery, cutoffs, and extra
+   charges before payment. Let the giver control timing: choose when the
+   gift is announced and when the first delivery goes out, with cutoffs
+   stated plainly so the first box is not promised for a date the
+   schedule cannot meet. Collect only what the gift needs — recipient
+   name and contact or delivery details and a personal note — and offer
+   a claim route where the recipient confirms their own details and
+   preferences such as size, flavour, or variant before the first
+   delivery, without needing their password or spoiling the surprise
+   earlier than chosen. Build the recipient's first weeks: a warm
+   welcome, easy preference setting, and something useful early, then
+   plan the end of term before it arrives, inviting the recipient about
+   a month ahead to continue at their own expense with continuing and
+   stopping equally easy and no charge without their own agreement. Test
+   the whole flow as giver and as recipient, checking messages, dates,
+   small screens, and delivery notices, since one broken small moment
+   breaks the gift — distinct from the gift option row, which marks one
+   order as a gift, and from the gift card purchase row, which sells
+   stored value. Sources so far are a subscription gifting guide, with
+   the beside-subscribe rule, the prepaid-fixed-term rule, the
+   giver-timing rule, the claim-and-preferences rule, and the
+   planned-end rule, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
 ## Review notes
 
 - Completed this review (deep editorial 2026-11-18): three new
@@ -20495,6 +20586,35 @@ hen
   630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
   769, 770, 771, 772, 773, 774, 775, 777, 778, 792, 793, 829, 830,
   831, 832, 833, 834, 835, 837, 838.
+
+- Completed this review (deep editorial 2026-12-22, second cycle of the
+  day): three row extensions in `catalog/patterns.md` — Split shipment
+  display, Simplified view, and Insurance claim submission — completing
+  roadmap actions 829, 830, and 831. Each extension follows the guide
+  recorded with its action when it was written. Three new improvement
+  actions added (839 Delivery photo proof extension, 840 Call recording
+  notice extension, and 841 Subscription gifting extension), the three
+  thinnest pattern rows without an open action, at 1445, 1445, and 1448
+  characters against a median of 2155; whitespace-tolerant dedup
+  confirmed no existing action for any of the three. 3 new source
+  records (2150 total); the three guides behind the new actions were
+  opened and verified live this cycle. Coverage matrix checked against
+  reality and unchanged (572 pattern rows, Full 584, Gap 64): row
+  extensions add depth, not rows, and no new row has been added since
+  the last matrix update. Research: December platform items already
+  recorded, with no new substantive finding from the platform scan. Open
+  actions after this review: 288, 290, 299, 301, 302, 303, 304, 305,
+  307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336, 343, 344,
+  349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364, 365, 366, 367,
+  368, 369, 372, 373, 374, 378, 381, 382, 384, 385, 386, 387, 389, 390,
+  391, 392, 393, 404, 415, 416, 421, 422, 423, 424, 425, 426, 427, 428,
+  429, 430, 431, 432, 433, 434, 436, 437, 438, 439, 440, 441, 442, 443,
+  445, 446, 447, 448, 449, 450, 451, 452, 462, 467, 468, 469, 470, 476,
+  477, 479, 484, 486, 487, 488, 495, 496, 497, 499, 504, 505, 523, 524,
+  527, 528, 529, 530, 531, 532, 536, 537, 538, 583, 585, 586, 600, 601,
+  605, 606, 607, 615, 616, 630, 631, 645, 646, 660, 661, 762, 763, 764,
+  765, 766, 767, 768, 769, 770, 771, 772, 773, 774, 775, 777, 778, 792,
+  793, 832, 833, 834, 835, 837, 838, 839, 840, 841.
 
 ## Pre-publish checklist
 

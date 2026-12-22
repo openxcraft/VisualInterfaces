@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Split shipment display, simplified view, and insurance claim
+  submission patterns extended — a split order keeps order, fulfilment,
+  and parcel visibly separate, with remaining items beside shipped ones,
+  honest per-parcel stages, messages, and dates; a simplified view rests
+  on real structure, relative type, generous spacing, and survival of
+  the person's own spacing, size, and zoom overrides; and a claim runs
+  one named step at a time with forgiving validation, resilient document
+  upload, explicit states, and a status page notified on every change.
+  Three new improvement actions added (839 delivery photo proof, 840
+  call recording notice, 841 subscription gifting), the three thinnest
+  rows without an open action. 3 new source records (2150 total), opened
+  and verified live. Research: December platform items already recorded,
+  with no new substantive finding.
+
 - E-reader and reading app pattern extended — a page
   slider above the bottom controls moves anywhere in
   the book, with the page number and chapter shown at
