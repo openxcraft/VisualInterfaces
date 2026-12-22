@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Shared shopping list pattern extended — a household
+  list built over days moves selected items, or the whole
+  list, into the cart when ready without emptying the
+  list; price and availability are rechecked at the move
+  with changes stated beside the item, unavailable items
+  stay listed and marked, moved items show as in the cart
+  so nobody buys them twice, and removing from the cart
+  restores the listed state; repeat-purchase shortcuts
+  and search tuned to the kind of shopping speed up list
+  building, and a dedicated department-organised section
+  beside a general shop still feeds one shared cart.
+  1 new source record (2198 total), opened and verified live.
+
 - Hotel self check-in pattern extended — pre-check-in on
   the guest's own phone shows the stay details beside the
   form and names exactly what is still missing; arrival
