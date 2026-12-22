@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Electric vehicle charging session pattern extended — where the
+  price varies by time of day, the start of the session offers a
+  plain choice: charge now at the posted rate, or plug in now and
+  pause through the expensive window, with the exact pause window
+  and resume time shown before committing and full-power charging
+  until the window begins; during the pause a banner states that
+  charging is paused for price, how long remains, and that no
+  energy is billed, charging resumes on its own when the lower
+  rate begins with no return trip, and a one-tap override begins
+  charging at once at the stated rate with no penalty; paused
+  hours never count against a session time limit or an idle fee,
+  and the summary separates charging time from paused time.
+  1 new source record (2193 total), opened and verified live.
+
 - Health record sharing pattern extended — following along and
   adding entries are separate levels: a view-only recipient reads
   and changes nothing, while a log-only helper adds entries for

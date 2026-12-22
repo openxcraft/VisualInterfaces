@@ -17537,6 +17537,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "Release notes dated December 2026, page updated 19 December 2026, opened and verified live: view-only access lets family follow along without editing, log-only access lets a temporary helper record a shift without seeing history, temporary access runs for a day, a week, a month or until a chosen date with automatic removal, private sections stay hidden from view-only recipients unless included and are never shown to log-only helpers, access can be limited to chosen children, and the owner chooses whether a departing caregiver device keeps a copy and sees confirmation when it is deleted."
+    },
+    {
+      "title": "Pause charging through the peak-price window: December 2026 launch",
+      "url": "https://www.wcia.com/business/press-releases/cision/20261203SF11332/ampup-launches-wait-save-to-help-drivers-dodge-peak-charging-surcharges-and-cut-site-host-utility-costs/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "Launch notice dated 3 December 2026, opened and verified live: at an enabled location the driver chooses between charging immediately at the posted rate and a one-tap option that pauses power through the expensive time-of-use window and resumes when lower rates take effect; the exact pause window is shown before the session starts, a vehicle arriving before the window charges at full power until it begins, an in-app banner shows how much pause time remains, charging restarts with no action required, a single tap overrides the pause and starts charging immediately with no penalty, no energy is billed during the pause, and paused peak hours do not count against active session time limits."
     }
   ]
 }
