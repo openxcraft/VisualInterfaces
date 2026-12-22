@@ -7,6 +7,27 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Smart home dashboard pattern extended —
+  where devices follow a weekly schedule
+  of time blocks, each block states the
+  state held for that part of the week,
+  with repeat days and sunrise or sunset
+  offsets; gaps fall back to a configured
+  default state shown beside the schedule,
+  since a block ending does not restore
+  the earlier state; a conditional block
+  can begin partway through its window;
+  a manual change holds only until a
+  block starts or ends or a condition
+  changes and never cancels the week;
+  scheduled blocks and reactive
+  automations sit in one area, labelled
+  as different kinds, with a warning
+  where another automation controls the
+  same device; supported hubs, versions,
+  and surfaces are stated up front.
+  1 new source record (2222 total), opened and verified live.
+
 - Inline copy primitive extended —
   where the copied value is a secret,
   such as a password or a one-time
