@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Language learning lesson pattern extended — where a lesson
+  turns on one small set of categories, each category keeps its
+  own colour everywhere it appears, with the category still
+  written in text; a short round fills the screen with a
+  segmented progress bar, a slot the correct part drops into,
+  and the rule shown on a slip, with no timer pressing and
+  stopping asking first where the round is not saved; results
+  add a mistakes card with a round built from exactly the
+  missed words and a history bar of misses against hits; and a
+  perfect round earns the next level once per level, with
+  cumulative levels weighted to the current level and no
+  re-promotion after stepping back down.
+  1 new source record (2127 total), opened and verified live.
+
 - Route planning pattern extended — journey options sort by
   suggested order, fastest, fewest changes, or lowest carbon
   with the active sort and what a suggested order favours
