@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Hot-desk and co-working booking pattern extended — upcoming
+  desk and room reservations are browsed week by week from one
+  list with the furthest reachable week stated, presence-based
+  automatic release of an empty space can be switched off on its
+  own without losing the other sensing features, long bookings
+  and bookings spanning the midday break are exempt from that
+  release so a temporary absence never cancels a booking still
+  in use, and the confirmation states whether automatic release
+  applies or an exemption covers the booking. 1 new source record
+  (2184 total), opened and verified live.
+
 - Billing overview pattern extended — a document sent before
   payment is headed as a preliminary invoice with a number from a
   separate preliminary series and takes the next sequential final
