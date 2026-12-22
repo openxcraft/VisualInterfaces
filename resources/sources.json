@@ -17753,6 +17753,14 @@
       "type": "article",
       "accessed": "2026-12-23",
       "notes": "Report dated 21 December 2026, opened and verified live: every seat on the fastest bullet trains on one route becomes reservation-only from 25 December 2026 through 5 January 2027, including part journeys; a non-reserved ticket does not allow taking an empty seat in that period, though standing in the space by the doors of an ordinary-class car is allowed and crowding can prevent boarding; slower services on the same route keep usual non-reserved seating; travellers can ask at a major station counter, or use some ticket machines, to switch a non-reserved ticket to a reserved one, some ticket types cannot be changed, and a fully booked train means checking earlier or later departures or another service; the holiday seat availability chart for one section is updated once a day and cannot show whether a seat is still available now, so it narrows departure times before checking in the booking system."
+    },
+    {
+      "title": "Saved-payment switching in mobile banking, December 2026",
+      "url": "https://www.fintechbits.net/regions-payments-switcher-launch",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-23",
+      "notes": "Report on a launch dated 10 December 2026, opened and verified live: a mobile banking app gained a switcher that changes the card or account stored at subscription and utility merchants without visiting each site, reached under the payments area, with merchants picked from a list or a search bar and the account or card for each chosen in the app; the person is prompted for the merchant username and password and a confirmation appears when an update succeeds; the help material warns that bank login details may autofill in the merchant fields and advises ignoring the suggestion or using a password manager; a merchant not on the list is not available and must be updated directly, no merchant count or list was published, the tool changes only the card or account on file and cannot pause, cancel, or manage a subscription, and online banking enrolment is required before the app shows accounts."
     }
   ]
 }

@@ -7,6 +7,28 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Mobile banking app pattern extended —
+  where the card or account stored with
+  recurring-payment merchants can be
+  switched inside the banking app, the
+  switcher sits under payments, merchants
+  are picked from a list or search, the
+  account or card for each is chosen, and
+  each merchant is confirmed separately;
+  coverage is stated before starting, with
+  unlisted merchants updated directly and
+  the list size or contents plain enough
+  to judge likely coverage; merchant
+  sign-in fields are labelled with the
+  merchant name, with a warning that the
+  bank sign-in may autofill there and must
+  not be entered; the switcher changes
+  only the card or account on file and
+  cannot pause, cancel, or manage a
+  subscription; enrolment prerequisites
+  are stated before the switcher opens.
+  1 new source record (2220 total), opened and verified live.
+
 - Train ticket booking pattern extended —
   where a service that usually carries
   unreserved seats switches to reserved
