@@ -7,6 +7,28 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Electric vehicle charging session pattern
+  extended — any idle or overstay fee is stated
+  before the session starts with the event that
+  starts it, and where the fee begins when charging
+  stops rather than when a reservation window ends,
+  that earlier moment is said beside the price; a
+  notice arrives when the vehicle is full and
+  another when the fee period has begun, with the
+  amount accrued in the live session view, so the
+  receipt is never the first sign of the fee; a site
+  access code is asked for when the charger is
+  selected, in the flow that starts the session,
+  and remembered for the next visit with a way to
+  remove it; and the site itself is described —
+  nearby facilities, parking arrangements, vehicle
+  types the bays suit, card payment at the charger,
+  and renewable energy — showing only what the
+  operator supplied. 2 new source records (2156
+  total), opened and verified live. Research:
+  December browser workspace and appointment
+  booking items already covered or below the bar.
+
 - Product variant selection pattern extended — where
   fresh food is picked by someone else, readiness is
   an option group of its own beside the quantity:

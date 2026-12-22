@@ -17233,6 +17233,22 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "An 8 December 2026 report, opened and verified live: a dedicated grocery tab in a general shopping app and website sorts items into aisles such as produce and dairy and eggs, mirroring a physical supermarket, with repeat-purchase shortcuts and search tuned for groceries, while groceries can still share a cart with other same-day items; a ripeness setting lets shoppers choose produce that is ready now, ripe in a few days, or a mix of both; and items can be added to an already placed order until it is on its way."
+    },
+    {
+      "title": "Charging app update with idle fees from charge completion and access code at selection",
+      "url": "https://evmatch.com/news/all-new-evmatch-ev-charging-app-is-here/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "Updated 14 December 2026 and opened and verified live: a rebuilt charging app shows live status and a live display of energy delivered and elapsed time; where a host site needs a four-digit access code, the driver is prompted for it directly when selecting the charger instead of hunting through account settings, and the app remembers it; idle fees now begin when the vehicle stops charging rather than at the end of the reservation period, with notifications when the vehicle is full and when an idle fee period has begun."
+    },
+    {
+      "title": "Charging station amenities shown in driver app",
+      "url": "https://www.virta.global/changelog",
+      "category": "patterns",
+      "type": "changelog",
+      "accessed": "2026-12-22",
+      "notes": "A 14 December 2026 changelog entry, opened and verified live: drivers now see the operator name, nearby facilities, parking and vehicle types for each site, plus card payment and renewable energy for each charger, and the app only shows what operators have added."
     }
   ]
 }
