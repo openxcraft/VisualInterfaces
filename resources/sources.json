@@ -17089,6 +17089,14 @@
       "type": "release-notes",
       "accessed": "2026-12-22",
       "notes": "Release notes dated 14 to 21 December 2026, opened and verified live: within 50 metres of the platform a journey starts with the departure, without a walk leg or a warning that it will be missed, using exact location that is not stored and appears in neither links nor server logs; the home screen starts with a card holding the from and to fields, with transport filters, recent searches and nearby departures below; journey detail shows a transfer warning only when it matters, plus step-free access and onward departures at the destination, and same-name stops are suggested nearest first; passenger reports look the same on the map, in the route, at a stop and on a single service, one tap says whether they still apply, and an alert on the way comes only for something new and serious still ahead; usual punctuality is shown only with at least 10 days of measurements; journey detail alerts are limited to the line, section and time being ridden, grouped under a single mark."
+    },
+    {
+      "title": "Floating navigation bar shrinks on scroll and reply bar expands in place",
+      "url": "https://en.fairusmajid.com/2026/12/x-finally-rolls-out-liquid-glass-on.html",
+      "category": "layouts",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "Article published 22 December 2026, opened and verified live, reporting a rollout announced 21 December 2026: the bottom navigation bar floats above the stream with a translucent surface and, while scrolling, can shrink to show only the home and compose controls, leaving more room for content while keeping those controls reachable; the reply interface can expand when needed and lets a photo be attached without leaving the conversation being viewed; the change is specific to one phone platform and should not be assumed on other platforms or the web; readability over transparent surfaces is noted as a concern, with a preference some people hold for solid separation between controls and content."
     }
   ]
 }

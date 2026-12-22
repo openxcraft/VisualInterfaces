@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Mobile navigation layout extended — a floating
+  bottom bar may sit inset from the edges over a
+  continuous stream and shrink on sustained downward
+  scrolling to the home destination and the primary
+  create action alone, with the full labelled bar
+  restored on the first upward movement, a tap on the
+  shrunk bar, or reaching the top; no destination is
+  removed or left without a spoken label, touch
+  targets stay full size, and the bar never shrinks
+  while a sheet, keyboard, or form is open or a badge
+  needs action. 1 new source record (2137 total),
+  opened and verified live. Research: December trend
+  roundups and component-library updates already
+  covered or below the bar.
+
 - Route planning pattern extended — public transport
   opens with from and to in one card, with filters,
   recent searches, and nearby departures below; a person
