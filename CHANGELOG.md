@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Route planning pattern extended — journey options sort by
+  suggested order, fastest, fewest changes, or lowest carbon
+  with the active sort and what a suggested order favours
+  stated, beside mode switches, longest walk or ride limits,
+  and one-tap step-free, luggage, guide dog, and bicycle
+  parking needs; a full-screen map floats search, results,
+  and panels as cards with named map views and switchable
+  place markers; and each option carries its own live-updates
+  control with its channel and reminder times stated.
+  1 new source record (2126 total), opened and verified live.
+
 - Podcast app playback pattern extended — every heard stretch
   is drawn on the progress bar with skipped and not-yet-heard
   stretches visibly different and bookmarks at exact positions,

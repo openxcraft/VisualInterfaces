@@ -17001,6 +17001,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "18 December 2026 release post, opened and verified live: a rebuilt podcast player keeps whatever is playing on a bar above three tabs, opening a now-playing screen coloured from episode artwork with episode information, bookmarks, chapters, transcript and what is next in one scroll below; its progress bar draws every heard part of an episode so the listener can see where they left off, what was skipped and where bookmarks sit, with chapter starts marked on the bar and dragging snapping to a chapter start or bookmark; subscriptions, listening progress and bookmarks sync across phone, tablet, other mobile devices and a web player; multiple named, coloured playlists replace a single playlist, groups act as saved library filters with new-episode badges, playlists appear in car interfaces with search on one of them, and a show page lists which open-feed extras it offers among chapters, transcripts, people, trailers and creator support."
+    },
+    {
+      "title": "Travel assistant December 2026 full-screen map and option sorting update",
+      "url": "https://yousmartthing.com/blog/product_update_q4_2026",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "15 December 2026 product update, opened and verified live: a travel assistant map now fills the whole screen with search, results and panels floating as cards and no fixed header or footer, with standard, terrain and satellite views and switchable markers for entrances, parking, accommodation and charge points; options sort by suggested, fastest, fewest changes or lowest carbon, with mode switches, longest walk or ride sliders, and one-tap step-free, heavy luggage, guide dog and bicycle parking needs; one floating search card holds from, to, date, time and filters, with an add-stop control; each travel option has its own live-updates control by email or mobile with reminders a month, week, day or hour before, alongside live public transport information."
     }
   ]
 }
