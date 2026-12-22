@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Billing overview pattern extended — a document sent before
+  payment is headed as a preliminary invoice with a number from a
+  separate preliminary series and takes the next sequential final
+  number only when converted after payment, once any part is paid
+  the invoice shows already-paid and outstanding lines under its
+  total summed across a combined invoice, its own payment code
+  asks only for the outstanding amount so a part-paid invoice
+  cannot be paid twice, and one group deposit is entered once and
+  split in proportion to each part's price. 1 new source record
+  (2183 total), opened and verified live.
+
 - Gift option pattern extended — the buyer can share delivery
   updates with the recipient after dispatch from the shipment message
   or tracking page, the recipient follows the parcel in a view of
