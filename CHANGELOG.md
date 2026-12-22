@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- In-app survey, shared presentation control, and file upload patterns
+  extended — survey triggers defined in full before enabling, with
+  format matched to the moment, painless dismissal, and responses
+  recorded with their context and routed to an owner; presentation
+  control split into slide and screen grants with eligibility stated,
+  request-and-release, a scoped remote, and a leaving plan; and uploads
+  treated as separate selection, validation, transfer, processing, and
+  acceptance stages, with the contract beside the control, measured
+  progress, stable queue rows, failure that preserves work, and done
+  defined plainly. Three new improvement actions added (845 kanban
+  board, 846 launch screen, 847 agent run controls), the three thinnest
+  rows without an existing action. 3 new source records (2209 total),
+  opened and verified live. Research: December platform items already
+  recorded, with no new substantive finding.
+
 - Shared shopping list pattern extended — a likely
   typo is asked about with accept and keep choices
   and nothing changes unchosen, the screen stays

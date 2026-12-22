@@ -14877,6 +14877,114 @@ hen
    conversion rule, recorded as a new source record. Done when the
    extended row passes all quality gates.
 
+845. Extend the Kanban board row in `catalog/patterns.md` with the full
+   pattern depth the row now lacks: separate the backlog, everything
+   that might be done someday, from a ready queue of work agreed, clear
+   enough to start, and next in line, so the team always knows what to
+   pull when something finishes, and give waiting its own visible place
+   — review, approval, or waiting on someone — since work sitting
+   between activities hides inside an in-progress column. Set a
+   work-in-progress limit on every active column, starting at roughly
+   one or two cards per person and about half that for review, and treat
+   a full column as a signal to help finish or unblock what is already
+   there rather than start anything new; watch which column fills and
+   stays full for two weeks, then tighten the limit on the column in
+   front of it so work stops piling up at the bottleneck. Write each
+   card so it makes sense to someone who was not in the conversation: a
+   title starting with a verb, one owner who moves the card, a due date
+   only where a real deadline exists, a one-line done rule, links to the
+   files or conversation it depends on, and a blocker note saying what
+   it waits for, from whom, and since when; split any card that would
+   take more than a week, since big cards sit for days and hide whether
+   anything is happening. Review the board together weekly from right to
+   left — clear done, agree who reviews each waiting card and by when,
+   surface blocked and unmoved cards, check the next ready cards are
+   clear and in order, and prune the backlog, deleting cards nobody will
+   ever do — and track how long cards take from ready to done as the one
+   flow number. Change the columns when cards regularly skip one or wait
+   somewhere the board does not show — distinct from the list reorder
+   row, which reorders items inside one list, and from the timeline view
+   row, which lays work along dates rather than stages. Sources so far
+   are a kanban board setup guide, with the backlog-versus-ready rule,
+   the visible-waiting rule, the full-column-signal rule, the
+   card-that-stands-alone rule, and the right-to-left-review rule,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates.
+
+846. Extend the Launch screen row in `catalog/patterns.md` with the full
+   pattern depth the row now lacks: know who draws the screen before
+   designing it — on some platforms the system draws it from the app
+   icon on one solid colour until the first frame appears, on others it
+   is a static layout shown the moment the app starts, and a branded
+   welcome is a separate screen after launch, usually the first
+   onboarding step, where illustration, message, and testing belong.
+   Keep any animated mark to about a second or less, design the motion
+   to be cut short comfortably because the system ends it as soon as the
+   app is ready, and never let information depend on the animation being
+   seen. Treat a launch screen that lingers for several seconds as a
+   startup problem to fix by loading less at launch, not as a design
+   surface to fill, and hand over to skeleton content or honest progress
+   once the first frame is drawn rather than holding the opening screen.
+   Match orientation and appearance as well as layout, with light and
+   dark variants so opening at night never flashes a bright screen
+   before a dark first screen, and keep the same colours, icon, and mark
+   across the opening screen, the app icon, and the store listing so
+   nobody wonders whether they opened the wrong app. Keep text off the
+   screen entirely, since it is static, untranslated, and gone before it
+   can be read; keep contrast strong, with an icon background where the
+   mark would blend into the window colour; never flash; and let
+   screen-reader support start on the first real screen. Test on a real
+   phone in light and dark mode and in every supported orientation and
+   size, since the screen cannot be swapped per person once shipped —
+   distinct from the onboarding row, which teaches the essential path on
+   first use, and from the what's-new announcement row, which reports
+   changes after an update. Sources so far are a launch and splash
+   screen design guide checked against platform documentation in
+   December 2026, with the who-draws-it rule, the cut-short-comfortably
+   rule, the lingering-means-load-less rule, the match-appearance rule,
+   and the no-text rule, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
+847. Extend the Agent run controls row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: make five things visible enough
+   for the risk of the task — the active goal with its success criteria
+   and owner, the evidence being used with its known gaps, the authority
+   available with pending side effects and approval requirements, the
+   current state with its step, wait reason, and progress, and the
+   intervention routes — since a run whose state, decision, and
+   correction cannot be shown is being supervised blind. Expose the same
+   states the run itself uses, each with its own visible evidence and
+   controls: planning shows the route and next step, waiting for
+   approval shows the proposed action, risk, evidence, approver, and
+   expiry, blocked shows the reason, completed work, and recovery
+   options, and cancelled shows what stopped, what was rolled back, and
+   what remains; never show a plain working label while the run is in
+   fact waiting for approval. Show progress at meaningful boundaries —
+   understanding the goal, selecting a route, retrieving evidence,
+   calling tools, waiting on outside systems, evaluating output,
+   requesting approval, completing or stopping — as actions, evidence,
+   and state changes rather than streamed reasoning. Match the controls
+   to the authority: cancel stops the run and prevents further side
+   effects including queued ones, pause stops after the current safe
+   boundary, approve allows one exact action and stops applying if the
+   recipient, amount, file, or payload changes, deny routes to a safer
+   alternative, and edit, retry, inspect, forget, and escalate each have
+   their own route. Scale visibility with risk, so sending, paying,
+   deleting, publishing, or writing memory carries more shown detail
+   than answering a question, and explain with source evidence, policy
+   checks, uncertainty, and alternatives considered rather than vague
+   claims. End a failed run usefully: what completed, what failed, why
+   it stopped, whether anything changed outside, what the person can do
+   next, and a reference for reviewing the record — distinct from the
+   agent checkpoint row, which pauses at decision points before
+   irreversible actions, and from the background-task progress row,
+   which follows work already handed off. Sources so far are an agent
+   interface and human trust guide, with the five-visible-things rule,
+   the real-states rule, the meaningful-boundaries rule, the
+   controls-match-authority rule, and the useful-failure rule, recorded
+   as a new source record. Done when the extended row passes all quality
+   gates.
+
 ## Review notes
 
 - Completed this review (deep editorial 2026-11-18): three new
@@ -20744,6 +20852,35 @@ hen
   600, 601, 605, 606, 607, 615, 616, 630, 631, 645, 646, 660, 661, 762,
   763, 764, 765, 766, 767, 768, 769, 770, 771, 772, 773, 774, 775, 777,
   778, 792, 793, 835, 837, 838, 839, 840, 841, 842, 843, 844.
+
+- Completed this review (deep editorial 2026-12-22, fourth cycle of the
+  day): three row extensions in `catalog/patterns.md` — In-app survey,
+  Shared presentation control, and File upload — completing roadmap
+  actions 835, 837, and 838. Each extension follows the guide recorded
+  with its action when it was written. Three new improvement actions
+  added (845 Kanban board extension, 846 Launch screen extension, and
+  847 Agent run controls extension), the three thinnest pattern rows
+  without an existing action, at 1462, 1466, and 1466 characters against
+  a median of 2270; whitespace-tolerant dedup confirmed no existing
+  action for any of the three. 3 new source records (2209 total); the
+  three guides behind the new actions were opened and verified live this
+  cycle. Coverage matrix checked against reality and unchanged (572
+  pattern rows, Full 584, Gap 64): row extensions add depth, not rows,
+  and no new row has been added since the last matrix update. Research:
+  December platform items already recorded, with no new substantive
+  finding from the platform scan. Open actions after this review: 288,
+  290, 299, 301, 302, 303, 304, 305, 307, 308, 309, 310, 313, 314, 315,
+  318, 329, 331, 332, 336, 343, 344, 349, 350, 352, 355, 356, 357, 358,
+  361, 362, 363, 364, 365, 366, 367, 368, 369, 372, 373, 374, 378, 381,
+  382, 384, 385, 386, 387, 389, 390, 391, 392, 393, 404, 415, 416, 421,
+  422, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436,
+  437, 438, 439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451,
+  452, 462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536,
+  537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616, 630, 631,
+  645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768, 769, 770, 771,
+  772, 773, 774, 775, 777, 778, 792, 793, 839, 840, 841, 842, 843, 844,
+  845, 846, 847.
 
 ## Pre-publish checklist
 
