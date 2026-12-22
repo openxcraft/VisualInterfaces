@@ -14777,6 +14777,106 @@ hen
    planned-end rule, recorded as a new source record. Done when the
    extended row passes all quality gates.
 
+842. Extend the Human verification challenge row in
+   `catalog/patterns.md` with the full pattern depth the row now lacks:
+   start from a low-friction method and add accessible fallbacks rather
+   than relying solely on a difficult puzzle, since every challenge type
+   excludes someone — image grids block screen-reader users, audio
+   challenges burden hearing and noisy rooms, and sliding or dragging
+   tasks burden motor control. Offer several verification pathways so
+   people choose what works for them, such as a simple checkbox that
+   does not automatically trigger further tasks, an audio challenge with
+   clear concise prompts and replay, or a plain-language task with
+   minimal cognitive load, and present an accessible alternative within
+   a few seconds whenever the primary method is skipped or fails. Keep
+   every interactive element reachable and operable by keyboard alone
+   with no traps or unexpected focus loss, label instructions and errors
+   so assistive technology announces them clearly, and explain in plain
+   words how to resolve a failure. Prefer privacy-preserving checks that
+   minimise tracking and cookie use, and layer server-side protections
+   such as rate limiting so less rests on any single challenge. Test
+   with real assistive technology and diverse participants, including
+   keyboard-only and voice input, in real conditions such as noise,
+   small screens, and varied browsers, and monitor completion rate by
+   method, reported difficulty, and time to complete, since claims of
+   accessibility are hard to verify from outside — distinct from the
+   verification-code entry row, which checks a code already sent, and
+   from the passkey sign-in row, which uses a device-held credential
+   instead of a challenge. Sources so far are an accessible
+   human-verification guide updated December 2026, with the
+   low-friction-first rule, the several-pathways rule, the
+   keyboard-and-labels rule, the privacy-preserving rule, and the
+   test-and-monitor rule, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
+843. Extend the Home control map row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: place interactive controls
+   exactly where devices are in the home so the plan replaces scrolling
+   a list of switches and sensors, tapping a room to toggle its lights,
+   a thermostat marker to adjust temperature, and a camera marker to
+   open its feed. Keep the plan simple — clean room outlines with rooms
+   labelled, furniture only where it helps orientation, background
+   matched to the surrounding theme, and orientation matched to the
+   screen it lives on, top-down before any three-dimensional view since
+   perspective makes placement and tapping harder. Show state live on
+   the plan itself: rooms visibly lit when lights are on, temperature
+   readings updating in place, motion and door or window sensors showing
+   triggered, open, or closed at their real positions, with colour never
+   the only signal. Separate tap from hold, tap for the common action
+   such as toggling and hold for the secondary one such as a brightness
+   slider or device detail, and keep one view per floor with plain
+   navigation between floors rather than cramming every level into one
+   image. Pair the plan with ordinary cards or lists beside it, the plan
+   giving the overview and the cards the detail, and grow it gradually —
+   main-room lights first, then sensors, cameras, and door contacts — so
+   each addition is placed thoughtfully. Design for the always-visible
+   wall panel as well as the phone: legible at a glance from across the
+   room, dimmed at night, waking on approach, and understandable to a
+   guest who can see which room is which — distinct from the location
+   selection row, which picks a place, and from the smart home dashboard
+   row, which groups controls by room without a plan. Sources so far are
+   an interactive home floorplan guide, with the
+   controls-where-devices-are rule, the simple-labelled-plan rule, the
+   live-state-on-plan rule, the tap-versus-hold rule, and the
+   overview-plus-detail rule, recorded as a new source record. Done when
+   the extended row passes all quality gates.
+
+844. Extend the School admissions application portal row in
+   `catalog/patterns.md` with the full pattern depth the row now lacks:
+   run the whole journey as defined stages with entry and exit rules —
+   enquiry, application started, submitted, documents verified,
+   assessment scheduled and completed, offered, waitlisted, or declined,
+   accepted, enrolled — so no application sits in limbo because nobody
+   knows whose turn it is, and every step writes to one applicant record
+   so nobody re-types details a parent entered once. Keep the form short
+   and in sections that work on a phone across several sittings, asking
+   only what is needed to decide, such as the child's name, date of
+   birth, and year group applied for, parent or guardian contact and
+   relationship, current school, and sibling link, leaving medical
+   details, transport preferences, and photo consents until after an
+   offer is accepted so sensitive data is not collected for children who
+   may never enrol. Publish the document list by year group before the
+   form opens, track each document separately as received, verified, or
+   rejected with a specific reason such as a blurred photo or a missing
+   page, and restrict access to admissions staff since these are
+   identity documents. Make the confirmation state the reference number,
+   documents still needed, the next stage, and a typical timeframe,
+   publish assessment slots for parents to pick with a reminder the day
+   before, and use consistent templates for offer, waitlist, and
+   missing-document messages, the waitlist one saying plainly whether
+   any action is needed. Convert an accepted application into the
+   enrolled record without re-entry, carrying every field and document
+   across, and keep an assisted route where staff complete the same form
+   with a parent at the desk so the record enters the same pipeline —
+   distinct from the appointment management row, which books a time
+   rather than submitting an application, and from the university
+   admissions entry, which covers a later stage of education. Sources so
+   far are an online school admissions process guide, with the
+   defined-stages rule, the ask-only-to-decide rule, the per-document
+   tracking rule, the clear-next-step rule, and the no-re-entry
+   conversion rule, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
 ## Review notes
 
 - Completed this review (deep editorial 2026-11-18): three new
@@ -20615,6 +20715,35 @@ hen
   605, 606, 607, 615, 616, 630, 631, 645, 646, 660, 661, 762, 763, 764,
   765, 766, 767, 768, 769, 770, 771, 772, 773, 774, 775, 777, 778, 792,
   793, 832, 833, 834, 835, 837, 838, 839, 840, 841.
+
+- Completed this review (deep editorial 2026-12-22, third cycle of the
+  day): three row extensions in `catalog/patterns.md` — Government
+  citizen services portal, Loyalty rewards, and Transcript editing —
+  completing roadmap actions 832, 833, and 834. Each extension follows
+  the guide recorded with its action when it was written. Three new
+  improvement actions added (842 Human verification challenge extension,
+  843 Home control map extension, and 844 School admissions application
+  portal extension), the three thinnest pattern rows without an open
+  action, at 1452, 1457, and 1460 characters against a median of 2203;
+  whitespace-tolerant dedup confirmed no existing action for any of the
+  three. 3 new source records (2180 total); the three guides behind the
+  new actions were opened and verified live this cycle. Coverage matrix
+  checked against reality and unchanged (572 pattern rows, Full 584, Gap
+  64): row extensions add depth, not rows, and no new row has been added
+  since the last matrix update. Research: December platform items
+  already recorded, with no new substantive finding from the platform
+  scan. Open actions after this review: 288, 290, 299, 301, 302, 303,
+  304, 305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364, 365,
+  366, 367, 368, 369, 372, 373, 374, 378, 381, 382, 384, 385, 386, 387,
+  389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424, 425, 426,
+  427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438, 439, 440, 441,
+  442, 443, 445, 446, 447, 448, 449, 450, 451, 452, 462, 467, 468, 469,
+  470, 476, 477, 479, 484, 486, 487, 488, 495, 496, 497, 499, 504, 505,
+  523, 524, 527, 528, 529, 530, 531, 532, 536, 537, 538, 583, 585, 586,
+  600, 601, 605, 606, 607, 615, 616, 630, 631, 645, 646, 660, 661, 762,
+  763, 764, 765, 766, 767, 768, 769, 770, 771, 772, 773, 774, 775, 777,
+  778, 792, 793, 835, 837, 838, 839, 840, 841, 842, 843, 844.
 
 ## Pre-publish checklist
 

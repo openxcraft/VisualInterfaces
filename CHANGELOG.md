@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Government citizen services portal, loyalty rewards, and transcript
+  editing patterns extended — services organised around tasks and life
+  events in plain language, with forgiving forms, visible trust, case
+  tracking, and one shared design system and identity; rewards visible
+  where people decide, earned and confirmed around purchase, redeemed at
+  checkout in one action, with tier progress, expiry reminders, and
+  advance notice of programme changes; and transcripts stating verbatim
+  or cleaned-up style up front, with consistent speaker labels,
+  style-led filler and overlap handling, timestamp density matched to
+  use, visible uncertainty, and a fixed pre-publish check. Three new
+  improvement actions added (842 human verification challenge, 843 home
+  control map, 844 school admissions application portal), the three
+  thinnest rows without an open action. 3 new source records (2180
+  total), opened and verified live. Research: December platform items
+  already recorded, with no new substantive finding.
+
 - Phone-side fitness workout logging pattern extended
   — a camera check started from the exercise card
   counts repetitions and measures tempo, range of
