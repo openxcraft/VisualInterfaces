@@ -17169,6 +17169,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "December 2026 product update notes, opened and verified live: scheduled automatic replies are announced in advance, with a banner above the message list during the ten days before they start saying when they will begin, so the dates and the switch can still be checked in time; the same release also adds setting messages aside to return at a chosen time."
+    },
+    {
+      "title": "Reading app page slider, screen-on span, and place keeping",
+      "url": "https://superbookboy.com/whats-new",
+      "category": "patterns",
+      "type": "release-notes",
+      "accessed": "2026-12-22",
+      "notes": "Release notes dated 18 to 19 December 2026, opened and verified live: a page slider above the bottom buttons takes the reader anywhere in a book, the page following the finger with page number and chapter at the top of the screen where the thumb cannot cover them, holding still zooming first into the chapter and then page by page, ticks marking chapter starts and ribbons marking bookmarks, a back-to-page control returning to where the jump started, a go-to-page field, and the slider switchable off in reading options; round page buttons turn one page, press and hold for the chapter before or after; while a book is open the screen stays on until ten minutes after the last touch or page turn, so a phone put down still sleeps; the saved place survives the app being swiped away and restored from a screen snapshot, following a link from a book's own linked contents page, and turning the phone, and reading progress shows how far into the book the reader is now rather than the furthest point ever reached."
     }
   ]
 }

@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- E-reader and reading app pattern extended — a page
+  slider above the bottom controls moves anywhere in
+  the book, with the page number and chapter shown at
+  the top where the thumb cannot cover them, holding
+  still narrowing the drag to the chapter and then
+  page by page, chapter ticks and bookmark ribbons on
+  the slider, a return to the page the jump started
+  from, and a go-to-page field; page-turn buttons turn
+  one page on a tap and a chapter on press and hold;
+  the screen stays on while a book is open until a
+  stated idle span after the last touch or page turn;
+  and the saved place survives the app being swiped
+  away, links from a book's own contents page, and
+  rotation, with progress showing the current place
+  rather than the furthest point ever reached. 1 new
+  source record (2147 total), opened and verified
+  live. Research: December password-vault and smart-TV
+  items already covered or below the bar.
+
 - Scheduled message send pattern extended —
   where the scheduled item is an automatic
   reply for an absence, a banner above the
