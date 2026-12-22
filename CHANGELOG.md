@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Weather app interface pattern extended — an outfit
+  photo is scored against the weather the person will be
+  out in, with one line on what to change, updated as any
+  piece changes and read more strictly on cold and wet
+  days; tomorrow's outfit appears from the evening; rain
+  advice knows the outfit and names its day; live lock-
+  screen cards state when rain starts or stops and warn
+  of snow, thunderstorms, strong wind, and sharp drops
+  while the app is closed; nearby earthquake notices
+  state their magnitude and distance thresholds and arrive
+  quietly overnight; a stored wardrobe is searchable from
+  the device's own search; and the wrist view carries
+  today's weather and outfit with the same units. 1 new
+  source record (2135 total), opened and verified live.
+  Research: December photo-editor and file-transfer items
+  already covered, niche, or below the bar.
+
 - Document scanner pattern extended — a two-sided card
   mode captures front and then back onto one page at real
   size, ready to print, naming any missing side; glare

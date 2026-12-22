@@ -17073,6 +17073,14 @@
       "type": "release-notes",
       "accessed": "2026-12-22",
       "notes": "Release notes published 18 December 2026, opened and verified live: scanning the front and back of an identity card places both on one page at real size, ready to print, and glare prompts tilting the card while the capture is cleaned up. A collage mode puts up to four pictures, such as receipts, cards, or photos, on one page, with a ready-made layout or free placement, captions, and a choice of paper size. A copy stamp can state the purpose of a copy and details can be blacked out. Exported scans keep their paper size and their text can be searched and copied."
+    },
+    {
+      "title": "Weather app adds outfit scoring and lock-screen rain cards",
+      "url": "http://notjustweather.com/journal/not-just-weather-2-0",
+      "category": "patterns",
+      "type": "release-notes",
+      "accessed": "2026-12-22",
+      "notes": "Release notes published 8 December 2026, opened and verified live: a photo of an outfit is scored from 0 to 100 for the weather the person will be out in, with one line on what to change, updating as any piece changes; rain advice takes the outfit into account and names the day, and tomorrow's outfit is shown from the evening. Lock-screen cards say when rain is about to start or stop and warn of snow, thunderstorms, strong wind, sharp temperature drops, and official warnings while the app is closed. Earthquakes of magnitude 5 and up within 300 km show on the home screen and arrive as a notification, quietly overnight. A stored wardrobe can be found through the device search, and a wrist view shows today's weather and outfit, the next hours, ten days, and a rain map."
     }
   ]
 }
