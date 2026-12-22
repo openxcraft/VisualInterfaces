@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Calendar and scheduling pattern extended — on a narrow screen
+  the search and add-event actions sit in a bottom bar within
+  one-handed reach, in the same place across every view; the
+  current month and year stay prominent at the top centre of
+  every view before the year leaves the back control; and the
+  return-to-present control carries the current date beside its
+  name, kept current across midnight. 1 new source record
+  (2124 total), opened and verified live.
+
 - Photo tone and mask editing pattern extended — a split
   comparison drags a labelled divider across the photo so the
   original and edited versions stay visible together while a
