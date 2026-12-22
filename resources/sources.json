@@ -17297,6 +17297,14 @@
       "type": "release notes",
       "accessed": "2026-12-22",
       "notes": "16 and 21 December 2026 release notes, opened and verified live: planning the week asks which days to plan, every day or only the days the person will actually cook, fills only those days, and remembers the days so the next week starts where the last left off; when nothing is planned, three quick questions cover what the person is in the mood for, which meals and how many days, and anything they are craving, and the suggested week is drawn from their own recipe book with a line on each meal saying why it was picked, such as a favourite made many times or one not made for months, with keep, try again for the rest, and add the whole week in one tap."
+    },
+    {
+      "title": "Podcast advertising-break skipping with progress-bar markers and undo",
+      "url": "https://metapodcast.ai/changelog",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-22",
+      "notes": "18 December 2026 release notes, opened and verified live: automatic skipping of detected advertising breaks is off by default and turned on in profile settings, a break is skipped only when its end is known with confidence, an optional short tone marks the skip, an undo control returns to the break, and skipping can be turned off for individual shows; detected breaks appear on the player progress bar before or during playback; the transcript stays dimmed during a break and highlights the line just before a break when the listener jumps into one, with the same behaviour on the phone and in the car."
     }
   ]
 }

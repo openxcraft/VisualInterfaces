@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Podcast playback pattern extended — detected
+  advertising breaks are drawn on the progress bar
+  before and during playback, automatic skipping stays
+  off until the listener turns it on and can be turned
+  off again for a single show, a break is skipped only
+  where its end is known with confidence, each skip
+  carries an undo control and an optional marking sound
+  set beside the toggle, and the transcript stays
+  dimmed through a break, highlighting the last
+  programme line before it when the listener jumps in,
+  with the same behaviour on the phone and in the car.
+  1 new source record (2163 total), opened and
+  verified live. Research: December meditation and
+  cloud-storage items were niche, single-service, or
+  below the bar.
+
 - Meal planning pattern extended — when the week is
   planned for the person, ask first which days are
   actually cooking days, fill only those days, and
