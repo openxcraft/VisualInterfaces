@@ -17481,6 +17481,22 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "Published 10 December 2026 and opened and verified live: from 19 December 2026 to 4 January 2027 every visitor must reserve a time slot in advance, including people who normally enter free, who book through the online ticket office selecting the free-admission option and still show proof at the door; a short list of exempt groups is published with proof required, some exemptions covering the holder only and others one guest, and the list can be updated; outside the period booking is only recommended, with a warning that only a ticket bought online guarantees entry."
+    },
+    {
+      "title": "Seat selection booking updates including view from seat: December 2026 product update",
+      "url": "https://www.spektrix.com/en-us/blog/product-updates-december-2026/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "Published 8 December 2026 and opened and verified live: a view-from-seat preview is integrated into the seat selection step, showing the view from the selected seat to help booking an unfamiliar space or comparing seating options, using hosted images; separate configurations of the same seat selection component for different event types such as cinema and theatre are described as coming."
+    },
+    {
+      "title": "Seating chart and seat selection update: December 2026 release notes",
+      "url": "https://howto.entase.com/blog/whats-new-december-2026",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "Published 10 December 2026 and opened and verified live: an interactive view brings photos from individual seats and a three-dimensional simulation into booking so audiences can sense a seat before selecting it; online checkout prevents selections that leave isolated empty seats; one shared seating layout can carry multiple versions of its price categories for different event types while seats, rows, and numbering stay shared."
     }
   ]
 }

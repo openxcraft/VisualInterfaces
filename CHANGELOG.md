@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Seat selection pattern extended — a preview of the view from a seat
+  opens from the seat itself inside the selection step so an
+  unfamiliar room or a choice between two seats can be judged without
+  leaving the map or losing the selection, labelled as a photograph
+  from that seat or an illustration that never promises the exact
+  sightline; a selection that would leave a single empty seat stranded
+  between taken seats is flagged at the moment of choosing with the
+  nearest selection that avoids it, never blocking a wheelchair space,
+  a companion seat, or a seat already isolated; one shared room layout
+  keeps rows, seat numbers, and entrances under separate price
+  arrangements for different kinds of event, so a seat keeps its name
+  and place while only its price category changes. 2 new source
+  records (2187 total), opened and verified live.
+
 - Museum timed-entry ticket booking pattern extended — where a busy
   period makes reservation compulsory for a stated span of dates, the
   start and end dates are stated wherever entry is described and the
