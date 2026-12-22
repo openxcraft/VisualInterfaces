@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Concert and festival ticket booking pattern extended — followed
+  performers' dates grouped by tour with on-sale times, a following
+  view showing who is on tour, the next show, and dates announced in
+  the last thirty days, sales starting this week with presales
+  labelled and up to two reminders per sale, alerts for new dates,
+  new sales, and cancelled or moved shows off until switched on,
+  switchable off per performer and batched when three or more have
+  news at once, chosen countries or continents down to state level,
+  and the single-seller coverage limit stated where dates are shown.
+  1 new source record (2181 total), opened and verified live.
+
 - Government citizen services portal, loyalty rewards, and transcript
   editing patterns extended — services organised around tasks and life
   events in plain language, with forgiving forms, visible trust, case
