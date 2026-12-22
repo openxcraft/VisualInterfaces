@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Language learning lesson pattern extended —
+  a stuck learner can ask for a nudge showing
+  only the first few words of a suggested reply,
+  leaving the rest to build, with the full
+  suggestion as a further step; the full verb
+  table sits inside the flashcard or translation
+  window where a verb is checked; conversation
+  practice ends with a clear choice of feedback
+  report, review cards, or keeping going; live
+  transcription can be switched on so spoken
+  words appear as they are said; progress
+  estimates the learner's level from performance
+  over time, labelled as an estimate, with what
+  to work on next; and level-tagged video with an
+  interactive transcript can be discussed while
+  watching. 1 new source record (2159 total),
+  opened and verified live. Research: December
+  photo-editing and property items niche,
+  single-service, or below the bar.
+
 - Parking session payment pattern extended —
   where parking is attached to a place such as a
   station, the flow starts from that place, then
