@@ -7,6 +7,33 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extension: Order cancellation — completing roadmap action 836,
+  added and implemented in this run. Two further improvement actions
+  added — 837 Shared presentation control extension and 838 File
+  upload extension; the three are the thinnest pattern rows without an
+  open action. 3 new source records (2142 total); the three guides
+  behind the new actions were opened and verified live. Research: no
+  new substantive finding from the platform scan; held items (browser
+  release in early stable since 9 December, full stable 5 January
+  2027; next browser release scheduled 12 January 2027).
+
+- Phone-side fitness workout logging pattern extended —
+  one break mode for travel, illness, or time off
+  pauses activity alerts, holds streaks without
+  counting misses, and relaxes nutrition targets
+  together for a span the person sets, stating what
+  is paused, what still records, and when normal
+  targets resume, endable early or extendable in one
+  step, with a coach told only that the break is on
+  and its span; one activity type keeps its tracking,
+  scheduling, and history in one flow; pain logged on
+  the exercise it belongs to shows against session
+  load over time, never as a diagnosis. 1 new source
+  record (2139 total), opened and verified live.
+  Research: banking home-screen personalisation and
+  music year-in-review items already covered or below
+  the bar.
+
 - Saved payment method selection pattern extended —
   where one card carries two payment networks, the
   network choice sits inside the card number field

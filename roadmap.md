@@ -14554,6 +14554,138 @@ hen
    a new source record. Done when the extended row passes all quality
    gates.
 
+836. Extend the Order cancellation row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: put one self-serve entry
+   point where the person already looks — the confirmation message,
+   the account area, and every shipment update — so the honest path is
+   easier than asking for help or disputing the charge. Label the
+   state by its real outcome rather than an internal stage: cancel
+   available, stop request sent, too late to cancel with a return
+   after delivery, or refund in progress, so nobody has to decode what
+   processing means for them. Answer four things before the final
+   action: whether cancellation is still possible, the refund amount,
+   when it lands, and what happens next, with the policy outcome
+   beside the action itself — full refund before fulfilment, delivery
+   charge refunded only while nothing has shipped, made-to-order items
+   closed once production starts — never hidden in a small link or a
+   last-second dialog. Fair alternatives such as changing the address,
+   swapping a size, or delaying shipment may sit below the cancel
+   action, never hiding it or standing in its place. Make the
+   confirmation a receipt, not a speed bump: order number, cancelled
+   items, payment method, refund value, and expected timeline in one
+   view, with one clear next action such as tracking the refund,
+   viewing the updated order, or starting a return if the parcel still
+   ships. Where the stop still needs approval before it is certain,
+   say so before the person leaves the page and set a clock on the
+   answer — trying to stop the order now, with word promised within a
+   stated time — rather than a bare request-submitted message that
+   invites repeat contact. Send the same confirmation by message with
+   the timeline and next step, and keep the order status, the policy,
+   and the cancellation outcome telling the same story everywhere they
+   appear. Distinct from the subscription cancellation row, which ends
+   a recurring plan, from the order tracking row, which follows an
+   order forward, and from the return label and drop-off row, which
+   sends delivered goods back. Sources so far are an order
+   cancellation experience guide, with the one-entry-point rule, the
+   outcome-label rule, the four-answers rule, the policy-beside-the-
+   action rule, the alternatives-below rule, the confirmation-as-
+   receipt rule, and the set-a-clock rule, recorded as a new source
+   record. Done when the extended row passes all quality gates.
+   (Implemented this run.)
+
+837. Extend the Shared presentation control row in
+   `catalog/patterns.md` with the full pattern depth the row now
+   lacks: let two people control at the same time where the task needs
+   it — one speaking to the content while another advances the slides
+   from their own computer — and switch who else holds control from
+   the presentation frame without stopping the share or restarting it.
+   Keep slide control and screen control apart and labelled as what
+   they are: advancing slides for everyone is a narrow grant, while
+   operating the shared screen lets the holder make selections and
+   edits and can send commands beyond the presentation, so the wider
+   grant carries a plain trust warning before it is given and is never
+   the default reading of a slide grant. State eligibility before
+   anyone relies on it: control given only to participants on a
+   suitable device and joining route, only while a presentation is
+   being shared rather than a whole screen where only the sharer can
+   drive, and only in presentation mode, with the reason shown where a
+   participant cannot receive it. Give the holder a request-and-
+   release route of their own: a participant can ask for control, the
+   presenter approves or declines, and the holder can release it
+   without waiting to be revoked, with each change announced. Show the
+   holder count on the control itself so the presenter sees at a
+   glance how many people can advance, and let a phone or tablet act
+   as a scoped remote — current slide, next slide, and speaker notes
+   with large previous and next controls, limited to the holder's own
+   item where the programme is divided, never running on into the next
+   item — with a brief notice naming who changed the slide when a
+   remote does it. Plan for leaving: if the person who shared the
+   presentation and the current controller both leave, the
+   presentation stops, so hand control over or warn before that point
+   rather than letting the share die silently — distinct from the live
+   call controls row, which starts and stops sharing, from the screen
+   sharing in video calls row, which puts content on screen, and from
+   the meeting and event creation row, which arranges the meeting
+   before it starts. Sources so far are a share-control-during-a-
+   presentation guide, with the two-controllers rule, the switch-
+   without-stopping rule, the slide-versus-screen rule, the
+   eligibility-stated rule, the request-and-release rule, the holder-
+   count rule, the scoped-remote rule, and the leaving rule, recorded
+   as a new source record. Done when the extended row passes all
+   quality gates.
+
+838. Extend the File upload row in `catalog/patterns.md` with the full
+   pattern depth the row now lacks: treat selection, validation,
+   transfer, processing, and acceptance as separate stages that are
+   never interchangeable, since a progress bar does not prove
+   completion and each error must say whether to retry, replace the
+   file, change its format, or ask for help. Write the upload contract
+   before the drop zone — allowed types, maximum size, file count,
+   security checks, processing time, retention, and final destination
+   — and keep the core rule beside the control, never in a tooltip
+   that appears only after failure; during a drag, show that the file
+   will be accepted there without claiming its type is valid before
+   inspection, and where a batch breaks a limit, preserve the valid
+   selection and name the rule that blocked the rest. Separate local
+   checks from service decisions: extension, type, size, and queue
+   count checked at once for fast feedback, while the service enforces
+   the authoritative rules, and the interface distinguishes failures
+   the person can fix from failures only the service can resolve,
+   naming the file and the rule in every message and never suggesting
+   a renamed extension as a workaround; a security rejection discloses
+   enough to recover without exposing detection detail. Use progress
+   only for what can be measured — a determinate bar tied to bytes
+   transferred, an indeterminate indicator where duration is unknown,
+   never an animated percentage untied to real progress — and treat
+   transfer complete as bytes arrived, followed by a processing state
+   and then a completion record with name, status, and time as the
+   evidence. Keep queue rows stable in position while states mix, with
+   a summary count that never replaces per-file status, and say
+   whether row order affects the result where reordering is offered.
+   Design failure around data safety: temporary network loss keeps the
+   row and confirmed progress for retry or resume, an expired session
+   keeps non-sensitive queue context and asks for sign-in and
+   reselection where needed, an unsupported type keeps the name and
+   rule for replacement, a full quota keeps completed files while
+   storage is managed, and a processing failure keeps the uploaded
+   record and a reference for retry or help; a retry never silently
+   creates a duplicate record. Name actions with their file where
+   ambiguity is possible, announce meaningful status changes without
+   flooding every percentage update, and preserve a logical focus
+   position when a row is removed or a retry finishes. Define done
+   plainly: state whether uploaded files are attached, staged awaiting
+   a separate submit, or discarded on leaving, and never show the
+   wider task as submitted when only the files have uploaded —
+   distinct from the background-task progress row, which follows work
+   already handed off, from the document scanner row, which captures
+   pages, and from the receipt capture row, which files one proof of
+   purchase. Sources so far are a file upload interface guide, with
+   the separate-stages rule, the contract-first rule, the local-
+   versus-service rule, the measured-progress rule, the stable-queue
+   rule, the failure-preserves rule, the no-duplicate-retry rule, the
+   named-action rule, and the define-done rule, recorded as a new
+   source record. Done when the extended row passes all quality gates.
+
 ## Review notes
 
 - Completed this review (deep editorial 2026-11-18): three new
@@ -20330,6 +20462,39 @@ hen
   606, 607, 615, 616, 630, 631, 645, 646, 660, 661, 762, 763, 764, 765,
   766, 767, 768, 769, 770, 771, 772, 773, 774, 775, 777, 778, 792, 793,
   829, 830, 831, 832, 833, 834, 835.
+
+- Completed this review (daily planning 2026-12-22): one row extension
+  in `catalog/patterns.md` — Order cancellation — completing roadmap
+  action 836, added and implemented in this run as a small self-
+  contained change. Two further improvement actions added (837 Shared
+  presentation control extension and 838 File upload extension), left
+  to the deep cycle; the three are the thinnest pattern rows without
+  an open action, at 1436, 1442, and 1443 characters against a median
+  of 2117 before extension; whitespace-tolerant dedup confirmed no
+  existing action for any of the three. Completed items from the light
+  and deep cycles since the last daily run are already recorded in
+  `CHANGELOG.md` (actions 821 to 835 and the standards outlook notes),
+  so nothing further moves across. 3 new source records (2142 total);
+  the three guides behind the new actions were opened and verified
+  live. Coverage matrix unchanged by this review (572 pattern rows,
+  Full 584, Gap 64; row extensions add depth, not rows). Research:
+  December platform items already recorded or held, with no new
+  substantive finding from the platform scan; held items: the browser
+  release in early stable since 9 December, full stable 5 January
+  2027; the next browser release scheduled 12 January 2027.
+  Open actions after this review: 288, 290, 299, 301, 302, 303, 304,
+  305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331, 332, 336,
+  343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363, 364,
+  365, 366, 367, 368, 372, 373, 374, 378, 381, 382, 384, 385, 386,
+  387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438,
+  439, 440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452,
+  462, 467, 468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495,
+  496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530, 531, 532,
+  536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615, 616,
+  630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
+  769, 770, 771, 772, 773, 774, 775, 777, 778, 792, 793, 829, 830,
+  831, 832, 833, 834, 835, 837, 838.
 
 ## Pre-publish checklist
 
