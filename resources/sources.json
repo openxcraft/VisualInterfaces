@@ -17289,6 +17289,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "21 December 2026 report on a 14 December round-up, opened and verified live: content controls cover machine-made text, narration, images, and translation separately, each allowing everything, allowing only titles where a person is credited alongside, or hiding them; a scope switch can limit the choice to the wider search that covers titles the library does not own, the settings do not sync between devices, and the filter can only act on publisher-declared information; partner libraries let readers borrow with the card they already have, while partner-only titles need the wider search or the partner collection rather than a normal search."
+    },
+    {
+      "title": "Meal planning by chosen cooking days with reasons for each pick",
+      "url": "https://tapas.cooking/changelog/",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-22",
+      "notes": "16 and 21 December 2026 release notes, opened and verified live: planning the week asks which days to plan, every day or only the days the person will actually cook, fills only those days, and remembers the days so the next week starts where the last left off; when nothing is planned, three quick questions cover what the person is in the mood for, which meals and how many days, and anything they are craving, and the suggested week is drawn from their own recipe book with a line on each meal saying why it was picked, such as a favourite made many times or one not made for months, with keep, try again for the rest, and add the whole week in one tap."
     }
   ]
 }

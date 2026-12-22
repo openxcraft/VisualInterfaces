@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Meal planning pattern extended — when the week is
+  planned for the person, ask first which days are
+  actually cooking days, fill only those days, and
+  remember the choice for the next week; keep the
+  questions few and plain — mood, which meals and how
+  many days, and any craving — draw suggestions from
+  the person's own recipe collection first, put one
+  line on each saying why it was picked, and let the
+  person keep the ones they like, ask again only for
+  the rest, and add the whole week in one action with
+  the meal count stated. 1 new source record (2162
+  total), opened and verified live. Research: December
+  weather and transit items were already recorded and
+  covered.
+
 - Public library borrowing pattern extended — inside
   the building, a signed-in reader can borrow physical
   items with the phone itself, holding it against each
