@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "sources": [
     {
       "title": "Design trends overview for 2026",
@@ -17697,6 +17697,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "Page updated 15 December 2026, opened and verified live: a replacement catalogue can be previewed and used from 1 December 2026 before becoming primary on 4 January 2027, with the old catalogue reachable for at least two months; one search groups all formats of a title in a single result; similar titles available now are suggested when the wanted item is checked out; each location shows its own holdings first and states when an item is only available elsewhere; loans, holds, card details, lists, and reading history carry across unchanged; reading history is opt-in, can be turned off or pruned per title, includes digital titles, and tracks an estimated saving from purchase prices."
+    },
+    {
+      "title": "Museum ticket sales paused for maintenance: notice dated 16 December 2026",
+      "url": "https://support.benesse-artsite.jp/hc/en-us/articles/65450520550297-Tickets-Cannot-Be-Reserved-Due-to-System-Maintenance-as-of-December-16-2026",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-23",
+      "notes": "Official notice dated 16 December 2026, opened and verified live: the online ticket purchase service is temporarily unavailable for emergency maintenance, and tickets that have not sold out are also displayed with the unavailable mark, which does not necessarily mean they are sold out; until the service is restored tickets are sold only at the on-site counter on the day of the visit, with no advance reservations by email or other means; the restoration date is not yet determined, entry may involve a wait depending on crowding, individuals cannot be contacted about resumption, and visitors are asked to check the official website for availability and announcements."
     }
   ]
 }

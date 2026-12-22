@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Museum timed-entry ticket booking pattern extended —
+  where online sales are paused while the booking
+  service is being repaired, slots that cannot be
+  booked are labelled booking unavailable in words
+  rather than reusing the sold-out mark, with a notice
+  above the date and time list saying unsold tickets
+  may still remain; the fallback is stated in the same
+  notice — counter sales only on the day, no advance
+  reservation by other means, and a possible wait to
+  enter; where no restoration date is known that is
+  said plainly, with whether anyone will be contacted
+  on resumption or the official announcements must be
+  checked again, and the notice is dated.
+  1 new source record (2213 total), opened and verified live.
+
 - Public library borrowing pattern extended — every
   format of one title grouped into a single search
   result with availability and hold action per format,
