@@ -17329,6 +17329,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "3 December 2026 report, opened and verified live: photos can be selected from a linked photo account during dating profile setup, showing the linked photo grid is a separate setting managed in profile editing, and a new interests step suggests interests from activity on linked accounts which the person can edit, add to, or remove; a matching helper adds lifestyle and relationship-goal quizzes and remembers preferences and context from earlier conversations, reviewable and changeable on its own memory page in settings."
+    },
+    {
+      "title": "Cross-operator train ticket sales with separate contracts per leg",
+      "url": "https://karlobag.eu/en/travel/flixtrain-tickets-through-deutsche-bahn-in-germany-online-booking-connecting-tra-warp3/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "December 2026 report, opened and verified live: from 7 December 2026 one operator's website and app sell a competing operator's train tickets for journeys from 13 December at the same price as the carrier's own channels, one-way only; legs paid for in one transaction still form separate contracts of carriage, so delay and compensation are judged per contract rather than by final arrival, a missed onward departure can require a new ticket, claims go to the affected carrier, and buying through the other seller does not change which passes or local tickets the carrying operator accepts; seat allocation is mandatory, automatic where no seat is chosen."
     }
   ]
 }

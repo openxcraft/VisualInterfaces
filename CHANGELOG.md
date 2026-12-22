@@ -7,6 +7,27 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Train ticket booking pattern extended — where one
+  checkout sells legs run by different operators, the
+  sale states before payment whether it is one
+  contract for the whole journey or a separate
+  contract per leg, and a single payment never reads
+  as through protection where it is not; with
+  separate contracts, delay and compensation are
+  judged leg by leg rather than by final arrival, a
+  missed connection can mean a new onward ticket —
+  above all where it is tied to one named departure —
+  claims go to the operator of the affected leg, and
+  the change time is shown plainly; buying through
+  another seller never widens validity, so passes,
+  discount cards, and local tickets count only where
+  the carrying operator accepts them, stated per leg,
+  with each leg's seat rule named before payment. 1
+  new source record (2167 total), opened and
+  verified live. Research: December secondhand
+  resale and virtual try-on items were niche,
+  single-service, or already covered.
+
 - Dating app profile and matching pattern extended —
   photos from a linked account are picked one by one
   during setup rather than imported whole, showing
