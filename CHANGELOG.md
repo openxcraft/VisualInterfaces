@@ -7,6 +7,28 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Personal budgeting dashboard pattern extended — a
+  single financial health score is built from named
+  parts with their weights stated beside it
+  (spending, buffer, debt, and planning, each an
+  equal share), shows how the score and each part
+  moved over the last twelve months, and offers one
+  good next step that can be acted on from the score
+  itself; copying a budget states what carries
+  across (categories, payees, tags, accounts, and
+  templates) and what does not, such as reminders,
+  and moving in from another budgeting service
+  brings accounts, categories, transactions, and
+  planned months across in one go into a new budget;
+  rapid entry offers a keep-adding switch so each
+  save starts the next entry, and a repeating
+  payment can start part way through its run with
+  earlier payments counted rather than recreated.
+  1 new source record (2170 total), opened and
+  verified live. Research: December veterinary pet
+  care and tax filing items were niche,
+  single-service, or already covered.
+
 - Document signing pattern extended — where several
   documents await one signer, they can be selected
   and worked through in sequence, signing, declining,

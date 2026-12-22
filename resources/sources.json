@@ -17353,6 +17353,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "Void stops signing for everyone and keeps the document, signatures, and activity under Voided, with email to signers and viewers; decline button on the signing page with an optional reason read in the email and document activity; edit and resend tells original recipients the document was stopped."
+    },
+    {
+      "title": "Budgeting release notes: financial health score, copying and moving a budget, faster entry",
+      "url": "https://www.beyondbudgetapp.com/whats-new",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "22 December 2026 release: health score from spending, buffer, debt and planning at 25 points each, movement over 12 months and a tappable next step; copy a budget with categories, payees, tags, accounts and templates while reminders are not copied; move accounts, categories, transactions and planned months from another service in one go; keep-adding entry and a repeating payment starting part way, such as payment 3 of 6."
     }
   ]
 }
