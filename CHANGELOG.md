@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- E-reader and reading app pattern extended — one trash holds
+  everything removable, from books to notes, highlights,
+  bookmarks, saved cards, boards, and writing, each restorable
+  for a stated window with the days left shown, permanent
+  removal always asking first, and the same trash on the web
+  version as in the app; adding a book or saved page already
+  in the trash offers to restore it instead of making a
+  duplicate, so its notes and place return with it; the
+  continue-reading card shows a time-left estimate from the
+  reader's own pace.
+  1 new source record (2195 total), opened and verified live.
+
 - Travel check-in pattern extended — on the day of travel the
   pass, gate, boarding time, seat, and ticket type sit in a
   single view rather than separate tabs, gate and seat changes

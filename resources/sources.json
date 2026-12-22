@@ -17553,6 +17553,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "Update notice dated 2 December 2026, opened and verified live: check-in opens up to 36 hours before departure (24 for one destination group), boarding pass on the phone, notices when the gate is confirmed and boarding begins; pass, gate, boarding time, seat and ticket type gathered in a single day-of-travel view instead of separate tabs; gate or seat changes update without refreshing; pass stays accessible after the flight and past trips stay visible; at the home airport the view shows when bag drop closes for the flight and, once a bag is checked, the number on its tag; several extras such as a seat, added baggage and a meal go in one cart paid in one checkout instead of one transaction per extra; included meals on long-haul premium fares can be chosen in advance including special diets; all added extras and assistance requests are listed in the flight view."
+    },
+    {
+      "title": "Unified reading trash and restore instead of duplicate: December 2026 app update",
+      "url": "https://ebookpro.hycyon.com/changelog/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "Release notes dated 22 December 2026, opened and verified live: one trash for everything — books, notes, highlights, bookmarks, cards, canvases and writing restorable for 30 days, every permanent delete asks first, trash also works in the web app; adding a book or web page already in trash offers to restore it instead of making a duplicate; continue card on home carries a time-left estimate; home, library and explore share one header."
     }
   ]
 }
