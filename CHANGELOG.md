@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Route planning pattern extended — for a long self-powered route, a
+  schedule built from start time, planned pace, breaks, and sleep
+  stops gives an arrival time for every waypoint and stage end in the
+  planner and a printable sheet, with a plain ahead-of-or-behind-plan
+  indicator and eating and drinking guidance to the next stop while
+  travelling; weather is shown for where the person will be at each
+  planned hour along the route, with wind, rain chance, and
+  temperature on the map, playable forward at the planned pace; climbs
+  are listed in the planner and route details with a climb view while
+  travelling, counting only ground that really gains or loses height
+  so rolling ground and small height-data bumps do not inflate totals;
+  points along the route — water, food, rest stops, cautions,
+  viewpoints — show on the map and the height profile, and drawn
+  routes carry an editable, printable turn-by-turn cue list in the
+  exported file. 2 new source records (2190 total), opened and
+  verified live.
+
 - Order substitution choice pattern extended — for fresh produce, a
   ripeness preference is stated per item when choosing (ready to eat
   on arrival, to ripen over the following days, or a split of the

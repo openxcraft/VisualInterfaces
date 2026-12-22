@@ -17505,6 +17505,22 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "Fresh produce ripeness choice (ready to eat now or greener to ripen later in the week), collaborative household shopping lists, dedicated grocery section organised by category, and adding forgotten items to an existing order before it ships."
+    },
+    {
+      "title": "Route schedules and climbs ahead: December 2026 release notes",
+      "url": "https://oratrek.com/en/blog/new-in-oratrek",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "Version dated 1 December 2026, opened and verified live: start, pace, breaks, and sleep stops give an arrival time for every waypoint and stage end, also in the web planner; on the road a schedule page and data fields show whether the rider is ahead of or behind plan, plus fueling guidelines up to the next stop; the schedule exports as a printable document with weather and wind for the planned times on tap; the climbs of a route appear in the planner and route details, with a climb screen while navigating."
+    },
+    {
+      "title": "Weather on the route map, turn cues, and points along the route: December 2026 changelog",
+      "url": "https://rideindex.app/changelog",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "Entries dated 19-20 December 2026, opened and verified live: a weather layer on a route map shows wind, chance of rain, or temperature across the area around the route with moving streaks for wind direction, a forecast on hover at any spot, and playback as a marker moves along the route at the rider pace; drawn routes gain an editable turn-by-turn cue list that can be printed and carried in exported route files; water, food, rest stops, cautions, and viewpoints marked along the route show on the map and the elevation profile; rolling road no longer counts as a climb or descent unless it really gains or loses height, and climbing totals exclude small bumps in elevation data."
     }
   ]
 }
