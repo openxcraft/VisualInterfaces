@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Order editing after placement pattern extended —
+  where a placed delivery can still take more
+  items, an add-to-delivery control sits under each
+  eligible product while browsing, not only on the
+  order, naming the delivery and window it joins;
+  the route stays open until the delivery is on
+  its way with that cutoff stated, so a forgotten
+  item joins the same trip without a second order
+  or delivery charge; ineligible items state why
+  and offer the ordinary cart route; the addition
+  is confirmed with its extra amount and carried
+  into order and tracking views, and an item chosen
+  as the cutoff passes is kept for a new order.
+  1 new source record (2143 total), opened and
+  verified live. Research: video editor and home
+  security camera items niche, single-organisation,
+  or below the bar.
+
 - Row extension: Order cancellation — completing roadmap action 836,
   added and implemented in this run. Two further improvement actions
   added — 837 Shared presentation control extension and 838 File
