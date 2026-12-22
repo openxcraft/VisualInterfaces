@@ -7,6 +7,28 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Inline copy primitive extended —
+  where the copied value is a secret,
+  such as a password or a one-time
+  code, it is cleared from the
+  clipboard after a stated short
+  period, for example sixty seconds,
+  and the copy confirmation says so,
+  so the person pastes promptly;
+  clearing happens only while the
+  clipboard still holds that exact
+  value, so a later copy of something
+  else is never wiped, and copying
+  again restarts the period; where the
+  platform will not let the clearing
+  happen reliably, that is said
+  plainly instead of claiming the
+  clipboard was cleared, and ordinary,
+  non-sensitive values are never
+  cleared silently. 1 new source
+  record (2221 total), opened and
+  verified live.
+
 - Mobile banking app pattern extended —
   where the card or account stored with
   recurring-payment merchants can be
