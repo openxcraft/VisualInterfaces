@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Public library borrowing pattern extended — every
+  format of one title grouped into a single search
+  result with availability and hold action per format,
+  the reader's branch ranked first with items held
+  only elsewhere labelled, similar titles available
+  now offered beside the hold action, a replacement
+  catalogue run as a preview beside the old one with
+  loans, holds, card, lists, and reading history
+  carried across unchanged, and opt-in reading
+  history covering digital loans with any running
+  saving labelled an estimate from list prices.
+  1 new source record (2212 total), opened and verified live.
+
 - Insurance claim submission pattern extended — where
   the first report can be made by voice or chat
   conversation, it is offered outside contact-centre
