@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Saved payment method selection pattern extended —
+  where one card carries two payment networks, the
+  network choice sits inside the card number field
+  itself, as a dropdown or one button per network at
+  the start or end of the field, named in words and
+  changeable until payment is confirmed; any fee
+  that follows from the chosen network shows beside
+  the choice and in the pay amount, and a saved
+  co-badged card keeps the same picker as a newly
+  entered one. 1 new source record (2138 total),
+  opened and verified live. Research: wearable and
+  spatial interface items already covered, conceptual,
+  or below the bar.
+
 - Mobile navigation layout extended — a floating
   bottom bar may sit inset from the edges over a
   continuous stream and shrink on sustained downward

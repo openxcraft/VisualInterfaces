@@ -17097,6 +17097,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "Article published 22 December 2026, opened and verified live, reporting a rollout announced 21 December 2026: the bottom navigation bar floats above the stream with a translucent surface and, while scrolling, can shrink to show only the home and compose controls, leaving more room for content while keeping those controls reachable; the reply interface can expand when needed and lets a photo be attached without leaving the conversation being viewed; the change is specific to one phone platform and should not be assumed on other platforms or the web; readability over transparent surfaces is noted as a concern, with a preference some people hold for solid separation between controls and content."
+    },
+    {
+      "title": "Checkout card form network picker for co-badged cards",
+      "url": "https://primer.io/docs/changelogs/android-checkout-sdk",
+      "category": "patterns",
+      "type": "documentation",
+      "accessed": "2026-12-22",
+      "notes": "Checkout changelog dated 17 December 2026, opened and verified live: a card form option sets how the network picker for a co-badged card looks, as a dropdown by default or one button per network inside the card number field, and a second option sets which side of the card number field the network icon or picker sits on, start or end by default; an earlier December entry groups payment methods by fee in the list and shows the card network fee in the card form, added to the pay button amount."
     }
   ]
 }
