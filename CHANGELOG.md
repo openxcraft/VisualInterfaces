@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Weather app interface pattern extended — where a second
+  forecast source checks the first, their agreement is a
+  plain score with a key for each band, in words and shape
+  as well as colour; scoring covers every detail both
+  sources share, weighted to what matters most, with near
+  misses counted as near; the comparison opens with a
+  sentence saying how the second source differs before
+  hour-by-hour rows; the score sits on the day and hour
+  views, updates as the person moves between them, and
+  does not change with chosen units.
+  1 new source record (2201 total), opened and verified live.
+
 - Music streaming playlist and queue pattern extended — saving
   a track to playlists is a multi-select confirmed together in
   one sheet rather than a one-at-a-time repeat; the sheet marks

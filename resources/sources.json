@@ -17601,6 +17601,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "Report published 17 December 2026, opened and verified live: a track can now be saved to multiple playlists at once instead of one at a time, reached by pressing and holding artwork in a grid or the per-track menu in a list, then choosing several playlists in the save sheet; the sheet marks playlists the track is already in with a bookmark beside the name, and tapping that mark removes the track from that playlist; the change arrives as a server-side switch rather than an app version."
+    },
+    {
+      "title": "Forecast agreement score between two sources: December 2026 update notes",
+      "url": "https://appyweather.userjot.com/updates",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "Update notes for a December 2026 release, opened and verified live: a 0 to 100 scale shows how closely a second forecast source agrees with the chosen one, from matching to differing, with a key explaining each band and rings coloured by score; scoring weighs every detail both sources share, with the most important counting most and near misses such as cloud against rain counted as near; a plain summary opens the sheet saying how the second source differs, such as warmer or rain later; the score appears on day and hour screens, scores what is being viewed, and updates while moving between them; scores no longer change with chosen units."
     }
   ]
 }
