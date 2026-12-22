@@ -17017,6 +17017,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "19 December 2026 release post, opened and verified live: a trainer for choosing between two noun articles gives each article its own colour used on answer blocks, the slot above the word, answer lists, rule tiles, and words to work on; a ten-word round fills the screen with the tab bar hidden, segmented progress marking each answer, points and run, the word with an empty article slot and meaning underneath, and two large answer blocks; a wrong answer shows the right form with the rule behind it; there is no timer, and stopping asks first because a stopped game is not saved; results show score, a ten-mark strip, result/duration/streak tiles, and a mistakes card with a control to train exactly the missed words, while history bars show misses against hits per word; a perfect game moves the learner up one level once per level, levels are cumulative with about six of ten words from the current level from intermediate up, 80 harder words were added, and stepping back down in settings prevents re-promotion for that level."
+    },
+    {
+      "title": "Notes and reminders app December 2026 share-in, voice memo and unified tag update",
+      "url": "https://noteletapp.com/changelog/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "21 December 2026 release notes, opened and verified live: sharing a photo, video, file, link or text into the app on a phone lets the person add it to a note or reminder or create a new one; a voice memo records where the person is writing, plays back in the note with the transcript to follow, and choosing a line in a meeting transcript plays that part of the recording, with a renamed speaker syncing to other devices; photos and files attach to reminders, and date, list, file and flag controls appear as a reminder is typed and under a checklist item in a note; tags cover notes and reminders together, opening a tag shows both and a reminder can be ticked off there; phone search results stay visible between letters as the person types, and search also works when choosing a folder, list or tag."
     }
   ]
 }

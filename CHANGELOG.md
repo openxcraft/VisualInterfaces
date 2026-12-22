@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Note-taking app pattern extended — sharing a photo, video,
+  file, link, or text from elsewhere offers adding it to an
+  existing note or reminder or starting a new one, with the
+  destination searchable and the item shown before filing; a
+  voice memo records where the writing is, plays back in place
+  with its transcript following, and choosing a transcript line
+  jumps the recording there; notes and reminders form one
+  library, with a tag opening both together, files attached to
+  the reminder they belong with, and the same controls under a
+  checklist item as on the reminder; and search results stay
+  visible between letters, including when choosing a folder,
+  list, or tag. 1 new source record (2128 total), opened and
+  verified live.
+
 - Language learning lesson pattern extended — where a lesson
   turns on one small set of categories, each category keeps its
   own colour everywhere it appears, with the category still
