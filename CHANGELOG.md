@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Medication reminder pattern extended —
+  where one reminder covers several medicines,
+  each is confirmed on its own and those still
+  due keep showing; confirming the same dose
+  twice keeps the first time and takes it from
+  the supply only once; part tablets count in
+  the supply as halves and quarters, and a
+  low-supply warning is judged against the days
+  left in the course; a dose confirmed from a
+  notice refreshes an open refill preview while
+  keeping amounts entered; doses confirmed
+  without a connection are shared with chosen
+  companions once back online; where not every
+  reminder could be scheduled the day view says
+  so with a schedule-again action, and update
+  notices stay off forms and the alarm screen.
+  1 new source record (2217 total), opened and verified live.
+
 - Laundry pickup and delivery pattern extended —
   the price list is shown exactly as the laundry
   keeps it and refreshed whenever the service

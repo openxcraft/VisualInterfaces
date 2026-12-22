@@ -17729,6 +17729,14 @@
       "type": "article",
       "accessed": "2026-12-23",
       "notes": "Changelog opened and verified live: on 7 December 2026 customer history gained a view choice between invoices and invoices with items, each invoice showing number, date, status, paid or not paid, every item with service, quantity, rate and amount, and the total with express, discount and tax, plus period totals, the amount not paid and an items-in-this-period summary, printable or exportable with the choice remembered. On 18 November the customer app checks for new or changed laundries every time it opens and sends an order-updated notification with the new total when the laundry changes an order after the first receipt; on 23 November customers are notified whenever reward points are used on an invoice; on 16 November only items ticked to show online appear in the customer app, with the full list shown when none are ticked, and prices come straight from the laundry so they stay current; customers are notified when an order is received, ready, delivered and paid."
+    },
+    {
+      "title": "Medication reminder updates, 20 December 2026",
+      "url": "https://www.nurelio.net/en/new/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-23",
+      "notes": "Changelog opened and verified live, entries dated 20 December 2026: confirming a dose in a notification while the refill form is open updates the refill preview and keeps the amounts entered; where not all reminders could be scheduled a notice appears on the day view with a schedule-again retry; doses confirmed offline are shared with companions once the service is open and back online; confirming the same scheduled dose twice keeps the first time and deducts from supply only once; where a reminder covers several medicines some can be confirmed and the rest still show as due; supply counts half and quarter tablets, shown as a fraction; no low-supply warning where supply lasts to the end of the course; a custom hourly interval can be entered; update notices stay hidden on forms and the alarm screen."
     }
   ]
 }
