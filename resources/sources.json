@@ -17681,6 +17681,14 @@
       "type": "product updates",
       "accessed": "2026-12-22",
       "notes": "11 December 2026: forms gain practice-filled fields for procedure, estimate, and instructions that owners see locked; answers filled in for the owner stay editable; required practice fields block sending; responses label who supplied each answer; shared-link and kiosk forms cannot carry practice fields."
+    },
+    {
+      "title": "Automated insurance claims intake report, December 2026",
+      "url": "https://businessquarter.co.uk/guidewire-introduces-automated-insurance-claims-intake/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "8 December 2026: motor and household claims can be registered by voice or online chat in 35 languages outside contact-centre hours; the conversation identifies the person and policy, verifies details, checks for existing claims, and registers the claim; a repair provider can be chosen in the same conversation; transfer to a person stays available; transcripts and recorded outcomes can be examined afterwards; registering a claim is distinct from deciding entitlement to compensation."
     }
   ]
 }

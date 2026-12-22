@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Insurance claim submission pattern extended — where
+  the first report can be made by voice or chat
+  conversation, it is offered outside contact-centre
+  hours beside the form and phone, in the person's
+  chosen language, saying at the start that it
+  registers the claim rather than deciding
+  compensation; the person and policy are identified
+  and verified inside the conversation, an existing
+  claim for the same loss is checked for first, only
+  the details that claim type needs are asked, a
+  repair provider can be chosen in the same
+  conversation, a route to a person stays open at any
+  point carrying everything already given, and the
+  transcript and recorded outcome stay with the claim
+  for the claimant to check and correct.
+  1 new source record (2211 total), opened and verified live.
+
 - Veterinary appointment booking pattern extended — a form sent for a
   booked procedure separates answers by who owns them: the practice
   fills in the planned procedure, estimated cost, and preparation
