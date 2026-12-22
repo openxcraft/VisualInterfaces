@@ -17369,6 +17369,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "21 December 2026 report, opened and verified live: a help-me-create control in the automation editor opens a conversational route on phone platforms where a plain-language description drafts an automation and back-and-forth messages refine triggers, conditions and actions, with support for more devices and capabilities than the earlier typed-request form; available to paid-tier subscribers after a long preview period."
+    },
+    {
+      "title": "Home camera collection: tap-to-pair setup, privacy lens position, maker controls in the host app",
+      "url": "https://technologybrief.io/i-tried-apple-s-new-indoor-security-camera-21047be2",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "15 December 2026 report, opened and verified live: tapping a phone against an unpowered camera opens setup at once; the indoor camera tilts from the home app and a privacy mode angles the lens down and disables recording and streaming, manually or by who is home; maker settings for speaker volume, 180-degree rotation, distortion correction and tilt sit inside the host app with no companion app; storage inside each camera keeps recording while the home connection is down; hub and paid plan add event history and person, package and animal alerts."
     }
   ]
 }

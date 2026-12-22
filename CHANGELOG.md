@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Smart home security camera pattern extended —
+  setup can start by tapping the phone against the
+  unpowered device, with power, hub, and
+  subscription needs stated before pairing ends;
+  an indoor camera gains a visible privacy
+  position with the lens tilted down and recording
+  and streaming stopped, set by hand or by who is
+  home; maker-only controls such as lens tilt,
+  speaker volume, image rotation, and distortion
+  correction sit in a labelled maker section inside
+  the host home app with no second app needed;
+  recording on storage inside the camera while the
+  home connection is down is stated on the offline
+  tile, and live-view quality plus what a hub and a
+  paid plan each add are named beside the feed.
+  1 new source record (2172 total), opened and
+  verified live. Research: December plant care and
+  music streaming items were already covered,
+  niche, or below the bar.
+
 - Automation routine builder pattern extended — a
   plain-language description can draft a rule and
   follow-up messages refine it one change at a
