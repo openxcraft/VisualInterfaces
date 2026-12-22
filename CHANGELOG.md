@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Laundry pickup and delivery pattern extended —
+  the price list is shown exactly as the laundry
+  keeps it and refreshed whenever the service
+  opens, with only the items marked for online
+  booking shown and the full list shown where
+  none are marked; the customer is notified when
+  an order is received, ready, delivered, and
+  paid, and an order changed after the first
+  receipt sends an order-updated notice carrying
+  the new total; reward points spent on an
+  invoice notify the customer at once with the
+  remaining balance; customer history switches
+  between invoices alone and invoices with their
+  items, each showing number, date, status, and
+  paid or not paid, with period totals and the
+  amount not paid beneath, and the chosen view
+  remembered.
+  1 new source record (2216 total), opened and verified live.
+
 - Car rental and car sharing booking pattern extended —
   where staff book on behalf of a customer, a live
   summary beside the form shows the booking, any
