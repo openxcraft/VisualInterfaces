@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Automation routine builder pattern extended — a
+  plain-language description can draft a rule and
+  follow-up messages refine it one change at a
+  time, with every change shown in the trigger,
+  condition, and action lists and the plain
+  sentence before it is kept; unsupported devices
+  or capabilities are named rather than silently
+  dropped, the manual editor stays one step away
+  with the draft carried across, and a drafted
+  rule lands disabled for the same test run,
+  review, and explicit enable step as a hand-built
+  rule, with a paid-tier gate stated up front where
+  one applies. 1 new source record (2171 total),
+  opened and verified live. Research: December
+  calendar one-handed layout, temporary time-zone
+  view, smart-home cover controls, and note-taking
+  share and voice-memo items were already covered.
+
 - Personal budgeting dashboard pattern extended — a
   single financial health score is built from named
   parts with their weights stated beside it

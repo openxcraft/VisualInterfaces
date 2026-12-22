@@ -17361,6 +17361,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "22 December 2026 release: health score from spending, buffer, debt and planning at 25 points each, movement over 12 months and a tappable next step; copy a budget with categories, payees, tags, accounts and templates while reminders are not copied; move accounts, categories, transactions and planned months from another service in one go; keep-adding entry and a repeating payment starting part way, such as payment 3 of 6."
+    },
+    {
+      "title": "Home automations update: conversational creation and refinement",
+      "url": "https://9to5google.com/2026/12/21/google-home-automations-help-me-create-update/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "21 December 2026 report, opened and verified live: a help-me-create control in the automation editor opens a conversational route on phone platforms where a plain-language description drafts an automation and back-and-forth messages refine triggers, conditions and actions, with support for more devices and capabilities than the earlier typed-request form; available to paid-tier subscribers after a long preview period."
     }
   ]
 }
