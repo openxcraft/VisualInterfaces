@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Veterinary appointment booking pattern extended — a form sent for a
+  booked procedure separates answers by who owns them: the practice
+  fills in the planned procedure, estimated cost, and preparation
+  instructions before sending, marked as practice-filled and locked for
+  the owner, with required practice fields completed before the form
+  can go; answers filled in for the owner stay editable; review labels
+  who supplied each answer, crediting an edited pre-filled answer to
+  the owner; and shared-link or waiting-room forms carry owner fields
+  alone. 1 new source record (2210 total), opened and verified live.
+
 - In-app survey, shared presentation control, and file upload patterns
   extended — survey triggers defined in full before enabling, with
   format matched to the moment, painless dismissal, and responses
