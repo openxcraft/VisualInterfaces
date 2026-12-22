@@ -17313,6 +17313,14 @@
       "type": "release notes",
       "accessed": "2026-12-22",
       "notes": "Weekly product updates for late November to 22 December 2026, opened and verified live: several occupations and municipalities can be searched and selected at once without losing selections, and map location accuracy for suburbs and regional areas was improved; listings without set deadlines received clear expiration limits, artificial rolling deadlines are hidden, stale listings are purged, and distinct roles with identical opening copy are kept separate; listings and alerts can be filtered by contact method and by hiring process, such as an automated interview, no covering letter required, or rolling selection, with badges on job cards; commute calculations distinguish exact street addresses from approximate travel times so a central head office does not distort local estimates; an occupation dropdown shows median pay and current availability across roles."
+    },
+    {
+      "title": "Exam home with days left, per-skill standing, and mistake-built daily practice",
+      "url": "https://www.flexilingo.com/en/whats-new",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-22",
+      "notes": "22 December 2026 release notes, opened and verified live: the home view is now the learner's exam in one place, showing days left to the exam, where they stand in each skill, and today's ten minutes built from their own mistakes; the level test shows one question at a time with shorter reading texts, can be taken again whenever the learner likes, and keeps all past results visible; writing and speaking results correct the learner's own text sentence by sentence with the reason for each change; on right-to-left pages, exam questions, answers, and the learner's own writing keep the exam language's left-to-right direction."
     }
   ]
 }

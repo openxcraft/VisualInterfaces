@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Language learning lesson pattern extended — where
+  the goal is a dated exam, the home view is that exam
+  in one place: days left, where the learner stands
+  in each skill, and a short daily practice built from
+  the learner's own mistakes; the level test stays
+  calm with one question at a time, shorter reading
+  texts, retakes whenever the learner likes, and every
+  past result kept visible; writing and speaking
+  results correct the learner's own text sentence by
+  sentence with the reason for each change; and where
+  the page runs right to left, exam questions, answers,
+  and the learner's own writing keep the exam
+  language's direction. 1 new source record (2165
+  total), opened and verified live. Research: December
+  music-streaming and video-calling items were
+  single-service, already covered, or below the bar.
+
 - Job search discovery pattern extended — several
   occupations and several places can be selected at
   once without earlier selections being lost, map pins
