@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Music streaming playlist and queue pattern extended — saving
+  a track to playlists is a multi-select confirmed together in
+  one sheet rather than a one-at-a-time repeat; the sheet marks
+  which playlists already hold the track and tapping that mark
+  removes it from that playlist alone, so membership is reviewed
+  and corrected where it is set; the grid press-and-hold route
+  and the list per-track menu open the same sheet with the same
+  selections.
+  1 new source record (2200 total), opened and verified live.
+
 - Job application portal pattern extended — where answers
   are filled in on the person's behalf, sending without
   confirmation is a switch the person controls, and with

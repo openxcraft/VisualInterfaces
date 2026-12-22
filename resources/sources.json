@@ -17593,6 +17593,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "Release notes dated 22 December 2026, opened and verified live: a submit-without-confirmation switch can be turned off so each filled application waits for the person to check it; an answer can be edited in place, including while filling is still under way, and the edited answer is used; a stopped or failed application can be fixed and applied again with changes carried over; answers are saved for up to 45 days; several applications can wait for review at once, up to ten; an application is charged when it is filled in whether or not it is sent."
+    },
+    {
+      "title": "Saving one track to several playlists at once: 17 December 2026 report",
+      "url": "https://mobile.androidauthority.com/youtube-music-save-to-multiple-playlists-3747596/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "Report published 17 December 2026, opened and verified live: a track can now be saved to multiple playlists at once instead of one at a time, reached by pressing and holding artwork in a grid or the per-track menu in a list, then choosing several playlists in the save sheet; the sheet marks playlists the track is already in with a bookmark beside the name, and tapping that mark removes the track from that playlist; the change arrives as a server-side switch rather than an app version."
     }
   ]
 }
