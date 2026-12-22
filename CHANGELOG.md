@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Flight search and booking pattern extended —
+  a card on the search form can restore the
+  most recent unfinished search (route, dates,
+  and cabin class) in one action, always
+  re-running the search live so fares and any
+  travel policy are today's; the eligibility
+  window is stated, and the restore is not
+  offered when booking for someone else or for
+  multi-city searches it cannot reproduce. A
+  search matching a route flown before can
+  offer a shortcut from that earlier booking,
+  filtered to the dates just entered, with
+  fares and policy checked live and nothing
+  booked until the traveller chooses. 1 new
+  source record (2145 total), opened and
+  verified live. Research: banking home-screen
+  personalisation, health insights and
+  longevity, and trip planner canvas items
+  already covered.
+
 - Music streaming playlist and queue pattern
   extended — where the person can import their
   own audio, uploading once places it in the
