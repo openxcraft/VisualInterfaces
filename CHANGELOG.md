@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Fare-capped transit payment pattern extended — where the
+  fare is taken in an app, the person swipes at the start
+  and end of the journey with no ticket bought in advance
+  and no reader to find, one phone can carry a whole group
+  with the companion count and each reduced fare stated and
+  shown for inspection, discount cards added once apply on
+  their own with the reduction named beside the fare, and a
+  detected journey end prompts a reminder to close the
+  journey before any penalty fare, with a one-step
+  correction. 1 new source record (2151 total), opened and
+  verified live. Research: December photo-library and
+  language-learning items niche, single-service, or already
+  covered.
+
 - Split shipment display, simplified view, and insurance claim
   submission patterns extended — a split order keeps order, fulfilment,
   and parcel visibly separate, with remaining items beside shipped ones,
