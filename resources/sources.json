@@ -17449,6 +17449,14 @@
    "type": "release notes",
    "accessed": "2026-12-22",
    "notes": "Release notes dated 13 December 2026, opened and verified live: performer pages list upcoming dates grouped by tour with when tickets go on sale; a following view shows who is on tour, each performer's next show, and dates announced in the last 30 days; sales starting this week are shown with presales included and up to two reminders can be set per sale; alerts for new dates, new sales, and cancelled or moved shows are off until switched on, can be switched off for single performers, and arrive as one alert when three or more performers have news at once; countries or whole continents are picked in settings, with states in large countries; dates come from one seller only, so shows sold only through other sellers are not listed."
+  },
+  {
+   "title": "Gift recipient delivery tracking: December 2026 product update",
+   "url": "https://parcellab.com/blog/whats-new-order-status-page-and-gifting-november-2026/",
+   "category": "patterns",
+   "type": "release notes",
+   "accessed": "2026-12-22",
+   "notes": "A product update published 3 December 2026, opened and verified live: gift shipment messages include a control opening a form on the order status page where the buyer enters the gift recipient's email address; the recipient then receives dedicated delivery updates and an order status page view of their own throughout the delivery journey; on the recipient's page the product list is replaced by a gift box, keeping product details and prices hidden so the surprise is not spoiled."
   }
  ]
 }

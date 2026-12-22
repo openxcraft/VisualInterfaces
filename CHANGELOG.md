@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Gift option pattern extended — the buyer can share delivery
+  updates with the recipient after dispatch from the shipment message
+  or tracking page, the recipient follows the parcel in a view of
+  their own with the product list replaced by a plain gift
+  placeholder and product details and prices hidden throughout,
+  stage updates go to the recipient directly rather than forwarding
+  the buyer's messages, what the recipient will see is stated before
+  sharing starts, and the buyer can stop the sharing at any point.
+  1 new source record (2182 total), opened and verified live.
+
 - Concert and festival ticket booking pattern extended — followed
   performers' dates grouped by tour with on-sale times, a following
   view showing who is on tour, the next show, and dates announced in
