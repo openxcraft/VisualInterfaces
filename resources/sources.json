@@ -17625,6 +17625,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "Release notes dated 12 December 2026, opened and verified live: when organising a meeting, invited people and rooms show when they are busy, whether everyone is free, and times that suit, and a person the server cannot answer for is marked as unknown, never as free; drawing a time in the calendar opens a small form beside it with a route to the full editor in its own window; selecting an event shows a short summary with edit and delete, which on a repeating event ask whether this event or all of them is meant."
+    },
+    {
+      "title": "Early reminder nudges and missed-reminder summary: 22 December 2026 release notes",
+      "url": "https://pladay.com/en/changelog/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "Release notes dated 22 December 2026, opened and verified live: up to two early reminders at stated distances before something is due, asking again after a reminder rings in a short while, this evening, or tomorrow morning, snooze choices on the notification itself, reminders missed while the phone was off arriving as one summary, a check that finds what is blocking notifications, an optional morning note of how many are left today, and an option to keep reminders on screen until dismissed."
     }
   ]
 }

@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Notification preferences pattern extended — up to two
+  early nudges at stated distances before a self-set
+  reminder is due, asking again after it rings with
+  snooze choices on the notification itself and no shift
+  to a repeating schedule, reminders missed while the
+  device was off arriving as one summary, an optional
+  morning note of how many are left today, a check that
+  names what is blocking delivery, and reminders that
+  can stay on screen until dismissed.
+  1 new source record (2204 total), opened and verified live.
 - Meeting and event creation pattern extended — a person
   or room whose availability cannot be answered for is
   marked unknown in plain words, never as free, and only
