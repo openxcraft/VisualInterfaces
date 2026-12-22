@@ -17209,6 +17209,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "A December 2026 report on app-based pay-as-you-go rail fares, opened and verified live: travellers swipe in the app at the start and end of a journey with no ticket bought in advance and no reader to tap, a companion mode lets families and groups travel together on one phone, a youth discount card can be added so its reduction applies in the app, and the service detects when a traveller is no longer on public transport and reminds them to swipe out instead of charging a penalty fare for a forgotten close."
+    },
+    {
+      "title": "Video relay calling app and web release with visible call alerts",
+      "url": "https://tivetechnology.com/tive-2-0-is-here/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "A 17 December 2026 release announcement, opened and verified live: calls ring on every signed-in device including a browser session with nothing installed, visible alerts combine a brighter flashing light, vibration, and a glow around the screen while a call rings with a test control to check them before a call arrives, a call to the number while signed out brings a missed-call message, and video mail lets the caller record a signed message, watch it, then send or retake it, with the message sitting on the missed call in recents beside play and call-back."
     }
   ]
 }

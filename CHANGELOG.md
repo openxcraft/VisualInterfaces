@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Incoming call pattern extended — where hearing the ring
+  cannot be assumed, visible alerts run together while a
+  call rings, each switchable on its own, with a test
+  control to check them before a call arrives; every
+  signed-in device rings at once, including a browser
+  session, and stops everywhere once one answers; a call
+  arriving while signed out still leaves word behind; and
+  video mail can be recorded, watched back, sent, or
+  retaken, sitting on the missed-call entry with play and
+  call-back beside it. 1 new source record (2152 total),
+  opened and verified live. Research: December notes-app
+  and recipe-app items niche, single-service, or already
+  covered.
+
 - Fare-capped transit payment pattern extended — where the
   fare is taken in an app, the person swipes at the start
   and end of the journey with no ticket bought in advance
