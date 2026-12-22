@@ -17561,6 +17561,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "Release notes dated 22 December 2026, opened and verified live: one trash for everything — books, notes, highlights, bookmarks, cards, canvases and writing restorable for 30 days, every permanent delete asks first, trash also works in the web app; adding a book or web page already in trash offers to restore it instead of making a duplicate; continue card on home carries a time-left estimate; home, library and explore share one header."
+    },
+    {
+      "title": "Keep files offline in a streamed remote file browser: December 2026 changelog",
+      "url": "https://getclouddisk.com/changelog",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "Changelog entries dated December 2026, opened and verified live: keep offline from the app or the system file browser downloads a file or folder, kept items show an offline tag, a kept folder includes files added later and copies update when remote files change, everything else streams; an offline list shows kept items and space used with removal; a prompt with a button to the system switch appears when the menu entry is missing; services that do not report storage say so instead of showing zero and are left out of totals."
     }
   ]
 }

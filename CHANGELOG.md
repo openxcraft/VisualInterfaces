@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Offline download pattern extended — where remote files
+  normally stream on open, keeping a file or folder offline
+  is an explicit choice from the file itself and from the
+  system file browser, kept items carry a visible offline
+  mark in both places, and keeping a folder covers files
+  added later with copies updating when the remote file
+  changes; one offline list shows everything kept and the
+  space it uses, removal there frees only the local copy,
+  a missing menu entry prompts with a button to the system
+  switch it depends on, and a service that does not report
+  its storage says so instead of showing zero and stays
+  out of storage totals.
+  1 new source record (2196 total), opened and verified live.
+
 - E-reader and reading app pattern extended — one trash holds
   everything removable, from books to notes, highlights,
   bookmarks, saved cards, boards, and writing, each restorable
