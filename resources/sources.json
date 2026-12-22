@@ -17409,6 +17409,14 @@
       "type": "release notes",
       "accessed": "2026-12-22",
       "notes": "10 December 2026 release notes, opened and verified live: a rebuilt progress view puts the measures that matter most to the chosen sleep goal first, whether feeling more rested, falling asleep earlier, waking more easily, or building a steadier routine, with 7-day and 28-day views, period comparison, and sleep, restedness, and habits in one place; the daily check-in centres on one morning question about how rested the person feels, then yesterday's routine and a night summary, earlier restedness ratings can be edited from history, check-in streaks allow an occasional missed morning, the day view shows the next habit and when it starts, widgets show restedness and the next habit, changing the goal reviews recommended habits and updates the routine together, and tapping a night in a chart opens its times, stages, and source."
+    },
+    {
+      "title": "Fitness workout release notes: camera form check, pre-filled sets, plan remembers changes",
+      "url": "https://getflawless.app/changelog.html",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-22",
+      "notes": "December 2026 release notes, opened and verified live: a trial camera check started from the exercise card counts repetitions and measures tempo, range of motion and lifting speed against the best repetition, runs on the phone with the video staying there unless shared and only the numbers entering workout history, gives no score and never calls a repetition wrong, states what one camera cannot see and shows no numbers when unsure, with a report-a-problem action under the result; each set is pre-filled from last time one by one including warm-ups, changing a planned workout asks whether to keep the changes for next time, finishing asks about filled-in but unticked sets instead of dropping them, and rest ends with a sound and vibration even when locked."
     }
   ]
 }

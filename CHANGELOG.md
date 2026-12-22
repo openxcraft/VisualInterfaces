@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Phone-side fitness workout logging pattern extended
+  — a camera check started from the exercise card
+  counts repetitions and measures tempo, range of
+  motion, and lifting speed against the best
+  repetition, keeps the video on the phone unless
+  shared with only the numbers entering history,
+  measures without judging or scoring, states what one
+  camera cannot see, shows no numbers when unsure, and
+  puts a report action under the result; each set is
+  pre-filled from last time including warm-ups,
+  changing a planned workout asks whether to keep the
+  changes for next time, finishing asks about filled-
+  in but unticked sets rather than dropping them, and
+  rest ends with a sound and vibration even when
+  locked. 1 new source record (2177 total), opened and
+  verified live. Research: December photo-editing and
+  messaging items were already covered, niche, or
+  below the bar; this release note set was not yet
+  recorded.
+
 - Sleep and rest data pattern extended — the
   chosen rest goal orders the progress view, with
   the measures that matter most to that goal
