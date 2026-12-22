@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Document scanner pattern extended — a two-sided card
+  mode captures front and then back onto one page at real
+  size, ready to print, naming any missing side; glare
+  prompts a tilt and cleanup rather than keeping an
+  unreadable side; a copy stamp states the purpose and
+  unneeded details can be blacked out before sharing,
+  with the unmarked capture kept separate; a collage mode
+  places up to four pictures on one page in a ready-made
+  or free layout with captions and a chosen paper size;
+  and exported scans keep their paper size with searchable,
+  copyable text. 1 new source record (2134 total), opened
+  and verified live. Research: December live-translation
+  and meditation items already covered, niche, or below
+  the bar.
+
 - Podcast app playback pattern extended — topic channels
   built from the listener's own downloads play the strongest
   segment of each downloaded episode show after show without

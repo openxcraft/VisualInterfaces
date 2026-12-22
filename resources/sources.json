@@ -17065,6 +17065,14 @@
       "type": "release-notes",
       "accessed": "2026-12-22",
       "notes": "Release notes dated 9 December 2026, opened and verified live: topic channels built from the listener's own downloads play the best part of each downloaded episode show after show without building a queue, thin categories are pooled into broader channels, a skip button moves to the next clip while the mini player counts down to it, and one tap carries on with the rest of an episode. Any show found in discovery can be played, downloaded, queued, or added to a playlist without following it; sampled shows stay out of the library and are cleaned up afterwards, subscribing later leaves sampled episodes unplayed, shared episode links play straight away, and the show page lists the full back catalogue with older episodes playable without filling storage. An automatic skip notice offers a go-back control that replays the skipped stretch once, then a quick way to report the jump was wrong; the enabling prompt asks once and remembers the answer. Resuming winds back by a chosen amount, and connecting in the car presents the last episode ready and paused, with a tap never restarting it from the beginning."
+    },
+    {
+      "title": "Document scanner adds two-sided card and collage pages",
+      "url": "https://falconpdf.com/changelog/2026.12",
+      "category": "patterns",
+      "type": "release-notes",
+      "accessed": "2026-12-22",
+      "notes": "Release notes published 18 December 2026, opened and verified live: scanning the front and back of an identity card places both on one page at real size, ready to print, and glare prompts tilting the card while the capture is cleaned up. A collage mode puts up to four pictures, such as receipts, cards, or photos, on one page, with a ready-made layout or free placement, captions, and a choice of paper size. A copy stamp can state the purpose of a copy and details can be blacked out. Exported scans keep their paper size and their text can be searched and copied."
     }
   ]
 }
