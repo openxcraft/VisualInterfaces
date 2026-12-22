@@ -17273,6 +17273,22 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "December 2026 update notes, opened and verified live: a progress page estimates the learner level from performance over time and helps decide what to work on next; full conjugation tables appear inside flashcards and translation windows; suggested replies can show only the first few words as a nudge; a conversation ends with a choice of feedback report, flashcards for covered vocabulary, or continuing; live transcription can be enabled in chat settings; level-tagged videos with interactive transcripts can be discussed while watching."
+    },
+    {
+      "title": "Phone self-service borrowing inside the library",
+      "url": "https://www.stonnington.vic.gov.au/Library/News/Self-service-borrowing",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "10 December 2026 library notice, opened and verified live: readers can borrow items inside the library with the phone app by tapping borrow items and holding the phone against each item tag, usually on or inside the back cover, waiting for a success tick per item, then finishing to see how many items were borrowed; staff help and self-check kiosks remain available, and the app also holds a digital library card and account renewals and reservations."
+    },
+    {
+      "title": "Library content controls and partner-library borrowing",
+      "url": "https://sendtoereader.com/news/libby-filter-ai-generated-books/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "21 December 2026 report on a 14 December round-up, opened and verified live: content controls cover machine-made text, narration, images, and translation separately, each allowing everything, allowing only titles where a person is credited alongside, or hiding them; a scope switch can limit the choice to the wider search that covers titles the library does not own, the settings do not sync between devices, and the filter can only act on publisher-declared information; partner libraries let readers borrow with the card they already have, while partner-only titles need the wider search or the partner collection rather than a normal search."
     }
   ]
 }

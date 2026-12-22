@@ -7,6 +7,29 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Public library borrowing pattern extended — inside
+  the building, a signed-in reader can borrow physical
+  items with the phone itself, holding it against each
+  item's tag with a hint where the tag usually sits, a
+  success mark per item, and a finish step stating how
+  many items were borrowed, with staff help and self-
+  check kiosks still offered; partner libraries lend
+  to each other's readers on the existing card, with
+  the lending library named beside the loan and
+  partner-only titles reached through a wider search
+  or the partner collection rather than missed by a
+  normal search; and content controls for machine-made
+  contributions are set separately for text,
+  narration, images, and translation — allow
+  everything, allow only titles where a person is
+  credited alongside, or hide them — with the scope
+  stated beside the switch, including per-device
+  setting and the declared-only limit. 2 new source
+  records (2161 total), opened and verified live.
+  Research: December parcel-tracking items were
+  comparison roundups and to-do items niche, single-
+  service, or below the bar.
+
 - Language learning lesson pattern extended —
   a stuck learner can ask for a nudge showing
   only the first few words of a suggested reply,
