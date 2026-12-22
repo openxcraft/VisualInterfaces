@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Health record sharing pattern extended — following along and
+  adding entries are separate levels: a view-only recipient reads
+  and changes nothing, while a log-only helper adds entries for
+  their shift without seeing the history before it; temporary
+  shares run for a day, a week, a month, or until a chosen date
+  and remove the recipient automatically when the time is up;
+  sensitive sections stay hidden from view-only recipients unless
+  included by name and are never shown to log-only helpers; where
+  a record covers more than one person, only the people chosen
+  are shared, at the chosen level; and when a recipient leaves,
+  the owner chooses whether their device keeps a copy and sees
+  confirmation when that copy is deleted. 1 new source record
+  (2192 total), opened and verified live.
+
 - Home energy usage dashboard pattern extended — where room sensors
   are present, the dashboard learns how each room gains and loses heat
   and forecasts each room's temperature a short span ahead, two hours

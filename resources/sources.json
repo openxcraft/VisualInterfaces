@@ -17529,6 +17529,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "Launch notice dated 16 December 2026, opened and verified live: a free app feature learns how each room in a home gains and loses heat from indoor monitors and forecasts each room temperature up to two hours ahead, instead of one thermostat reading in one spot; measured and forecast temperatures appear separately so households can see what a change did; rooms that reliably warm in sunlight prompt a suggestion to open blinds, and a forecast of continued warming gives time to pull shades while the room is still comfortable; with monitors in several rooms, households compare which spaces warm quickly and which hold heat longer; the feature works alongside existing heating and cooling equipment and can control it through home-platform integration where supported, at no extra cost for connected monitors."
+    },
+    {
+      "title": "View-only and log-only sharing with temporary access: December 2026 release notes",
+      "url": "https://pebbi.co/roadmap",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "Release notes dated December 2026, page updated 19 December 2026, opened and verified live: view-only access lets family follow along without editing, log-only access lets a temporary helper record a shift without seeing history, temporary access runs for a day, a week, a month or until a chosen date with automatic removal, private sections stay hidden from view-only recipients unless included and are never shown to log-only helpers, access can be limited to chosen children, and the owner chooses whether a departing caregiver device keeps a copy and sees confirmation when it is deleted."
     }
   ]
 }
