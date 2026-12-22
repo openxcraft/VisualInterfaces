@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Photo tone and mask editing pattern extended — a split
+  comparison drags a labelled divider across the photo so the
+  original and edited versions stay visible together while a
+  control moves, with a keyboard route for the divider and a
+  full side-by-side form at matched zoom on wider screens; a
+  one-action save shortcut can replace the export control on a
+  narrow screen or sit beside it on a wider one, with its chosen
+  action named on the control and changeable in settings; and a
+  preset can be sent privately to one chosen person without
+  publishing it to a shared library, stating whether it carries
+  only adjustment values or also photo content. 1 new source
+  record (2123 total), opened and verified live.
+
 - Passkey sign-in pattern extended — an account with only a
   password can register a passkey as the first added sign-in check
   directly, without first setting up a weaker texted or spoken code,
