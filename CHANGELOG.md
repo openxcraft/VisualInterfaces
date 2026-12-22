@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Follow pattern extended — each followed source can
+  carry its own topic filters instead of an
+  all-or-nothing follow, with a preview of which items
+  get through before saving, filtered-out items staying
+  recoverable in a named dismissed list for a stated
+  window, and the full back-catalogue, playlists, and
+  series import still reachable from the source page.
+  1 new source record (2205 total), opened and verified live.
 - Notification preferences pattern extended — up to two
   early nudges at stated distances before a self-set
   reminder is due, asking again after it rings with

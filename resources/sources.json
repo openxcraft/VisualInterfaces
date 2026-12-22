@@ -17633,6 +17633,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "Release notes dated 22 December 2026, opened and verified live: up to two early reminders at stated distances before something is due, asking again after a reminder rings in a short while, this evening, or tomorrow morning, snooze choices on the notification itself, reminders missed while the phone was off arriving as one summary, a check that finds what is blocking notifications, an optional morning note of how many are left today, and an option to keep reminders on screen until dismissed."
+    },
+    {
+      "title": "Per-channel topic filters and dismissed recovery: 17 December 2026 update notes",
+      "url": "https://wellscode.com/news/watchlist-1-3/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "Update notes dated 17 December 2026, opened and verified live: each followed channel has a rules screen where topic filters are set for a channel covering several topics when only some are wanted, with a preview of which uploads get through before saving; anything filtered out stays recoverable in a dismissed list for 14 days so nothing is missed by accident; a channel page can switch to all videos to look past the latest uploads, browse its playlists in place, or import an entire series into a collection; search looks across channels and videos together with date and length filters and instant channel previews before following."
     }
   ]
 }
