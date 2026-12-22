@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Job application portal pattern extended — where answers
+  are filled in on the person's behalf, sending without
+  confirmation is a switch the person controls, and with
+  it off every filled application waits for review before
+  sending; each answer can be changed in place, including
+  while filling is still under way, and the edited answer
+  is the one used; a stopped or failed application can be
+  corrected and sent again with corrections carried over;
+  filled answers are kept for a stated window with the
+  expiry shown; several applications can wait for review
+  together up to a stated number, each sendable on its
+  own; and where a charge applies, whether it is taken
+  when the application is filled in or only when sent is
+  stated before filling starts.
+  1 new source record (2199 total), opened and verified live.
+
 - Shared shopping list pattern extended — a household
   list built over days moves selected items, or the whole
   list, into the cart when ready without emptying the

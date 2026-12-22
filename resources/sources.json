@@ -17585,6 +17585,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "Report published 9 December 2026, opened and verified live: a dedicated grocery tab in the shopping app and website organises aisles and product categories mirroring a physical supermarket while groceries can still be bought alongside other items in the same cart for same-day delivery; repeat-purchase shortcuts highlight favourites with search tuned specifically for grocery; household grocery lists can be built and shared with household members, items moved from a list to the cart for checkout when ready, and lists built faster with for-you and buy-again features in the grocery tab; items can be added to an already placed order up until it is en route; daily three-hour delivery windows and text message delivery-status updates were also introduced."
+    },
+    {
+      "title": "Job application review and edit before sending: 22 December 2026 release notes",
+      "url": "https://docs.worklittle.com/resources/release-notes",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "Release notes dated 22 December 2026, opened and verified live: a submit-without-confirmation switch can be turned off so each filled application waits for the person to check it; an answer can be edited in place, including while filling is still under way, and the edited answer is used; a stopped or failed application can be fixed and applied again with changes carried over; answers are saved for up to 45 days; several applications can wait for review at once, up to ten; an application is charged when it is filled in whether or not it is sent."
     }
   ]
 }
