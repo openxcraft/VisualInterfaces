@@ -17385,6 +17385,14 @@
       "type": "release notes",
       "accessed": "2026-12-22",
       "notes": "8 to 10 December 2026 release notes, opened and verified live: what the learner writes in the two-minute level check fills in the course and verb tables from the start, and a learner who has not taken it is asked in a quick popup when opening something that needs it, such as a speaking or writing session, instead of being sent straight there; a flashcard session asks 15 cards at most so it is never endless, changeable in profile, and daily goals start exactly what they name; each word has two stages, first recognising it and then typing it from its meaning once recognition is solid, the learner chooses how many new cards start each day with a note on whether that is a good idea, saved extras wait their turn, and new cards pause if reviews pile up."
+    },
+    {
+      "title": "Cycle companion release notes: garage for powered and unpowered cycles, automatic registration",
+      "url": "https://trek.helpjuice.com/en_US/trek-ride-club-app-release-notes-global",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-22",
+      "notes": "8 December 2026 release notes, opened and verified live: selected powered cycles connect for battery information and drive configuration; a new garage holds unpowered and powered cycles together, registers the product automatically and shows what matters at a glance; the home screen is customisable to how the person rides and the ride screen has customisable data fields; a rear radar pairs and is managed from the same place, in supported markets only."
     }
   ]
 }

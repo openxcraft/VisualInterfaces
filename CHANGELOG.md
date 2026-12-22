@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Device pairing pattern extended — a powered
+  cycle or similar vehicle sits in one garage list
+  beside unpowered machines, connecting registers
+  it automatically without asking again for details
+  already read from the device, and which versions
+  can connect plus what the connection adds, such
+  as charge level and drive settings, is stated
+  before pairing starts; the home and in-use
+  screens rearrange around what the person rides
+  and watches with chosen data fields kept per
+  machine, and an accessory such as a rear radar
+  pairs from the same garage entry with any market
+  limit stated first. 1 new source record (2174
+  total), opened and verified live. Research:
+  December telehealth and smart-glasses items were
+  niche, single-service, or already covered; this
+  release note set was not yet recorded.
+
 - Language learning lesson pattern extended — the
   placement check is asked for in a short prompt only
   when the learner first opens something that needs a
