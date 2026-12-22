@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Museum timed-entry ticket booking pattern extended — where a busy
+  period makes reservation compulsory for a stated span of dates, the
+  start and end dates are stated wherever entry is described and the
+  rule overrides the usual walk-in route; free admission does not
+  remove the booking step in such a period, so people who normally
+  enter free still reserve a slot through a plainly labelled free-
+  admission option in the same flow and still show proof at the door,
+  with reservation and proof stated as two separate requirements;
+  exempt groups are listed with the proof each must present and
+  whether a guest is covered, with a warning that the list can change;
+  outside the period, recommended booking is worded honestly with only
+  an advance ticket guaranteeing entry. 1 new source record (2185
+  total), opened and verified live.
+
 - Hot-desk and co-working booking pattern extended — upcoming
   desk and room reservations are browsed week by week from one
   list with the furthest reachable week stated, presence-based
