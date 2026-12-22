@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Podcast app playback pattern extended — topic channels
+  built from the listener's own downloads play the strongest
+  segment of each downloaded episode show after show without
+  building a queue, thin topics pooled into broader channels,
+  with a skip to the next segment, a countdown in the mini
+  player, and one tap to carry on with the rest of an episode;
+  any show can be sampled without following it, sampled shows
+  staying out of the library and cleaned up afterwards, with
+  the full back catalogue playable without filling storage;
+  an automatic skip notice offers go-back to replay the
+  skipped stretch once and report a wrong jump; resuming
+  winds back by a chosen amount, and connecting in the car
+  presents the last episode ready and paused. 1 new source
+  record (2133 total), opened and verified live. Research:
+  December calendar time-zone preview already covered;
+  e-reader items niche or below the bar.
+
 - Meal planning pattern extended — each planned meal is sized
   for the people eating it, whether the usual household, a day
   with guests, or one meal made larger, with extras left as
