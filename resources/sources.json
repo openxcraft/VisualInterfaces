@@ -17145,6 +17145,14 @@
    "type": "article",
    "accessed": "2026-12-22",
    "notes": "An 8 December 2026 same-day grocery announcement, opened and verified live: a dedicated grocery tab with aisles and categories mirroring a physical store, repeat-purchase shortcuts and grocery-tuned search; daily three-hour delivery windows with faster windows in select areas and text updates when an order is on its way and delivered; a shared household grocery list that moves items to the cart when ready, with favourites and buy-again shortcuts; a produce ripeness choice between ready today and ready later in the week; and an add-to-delivery button under eligible products that adds an item to an already placed order right up until it is on its way, without starting over or paying for a second trip."
+  },
+  {
+   "title": "Imported audio streaming across devices announcement",
+   "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/?utm_campaign=etb&utm_source=morning_brew&utm_medium=newsletter",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-22",
+   "notes": "A 17 December 2026 announcement, opened and verified live: listeners can import their own audio, such as personal recordings, voice notes, and class notes, and stream it across devices from their library instead of only on the device it was added from; imported audio is for personal listening rather than release, earns nothing, and does not appear in search, recommendations, or charts; a file can be shared with up to 10 people and added to any playlist, including public or collaborative ones, but only the people it was shared with can see it; upload limits are 10 hours on the free tier and 100 hours on the paid tier, existing local files keep playing where they were added without counting toward the limit, and the route rolls out to listeners aged 18 and over in select markets."
   }
  ]
 }

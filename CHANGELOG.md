@@ -7,6 +7,29 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Music streaming playlist and queue pattern
+  extended — where the person can import their
+  own audio, uploading once places it in the
+  library for streaming across their devices,
+  stated plainly against device-only local
+  files; imported audio is for personal
+  listening, stays out of search,
+  recommendations, and charts, and is labelled
+  as imported beside catalogue tracks; sharing
+  is capped and named, and adding a shared file
+  to a public or collaborative playlist never
+  widens its audience, with the playlist stating
+  that others will not see the track; upload
+  limits by tier and allowance used sit beside
+  the upload control, earlier local files keep
+  playing without counting against the limit,
+  and age or market eligibility is stated before
+  upload begins. 1 new source record (2144
+  total), opened and verified live. Research:
+  banking home-screen personalisation and
+  personal weather history items already
+  covered.
+
 - Order editing after placement pattern extended —
   where a placed delivery can still take more
   items, an add-to-delivery control sits under each
