@@ -7,6 +7,28 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Job search discovery pattern extended — several
+  occupations and several places can be selected at
+  once without earlier selections being lost, map pins
+  sit at the actual workplace with suburb and regional
+  locations placed as accurately as city ones, a
+  listing with no deadline still carries an expiry
+  limit while artificial rolling deadlines are hidden
+  and stale listings removed, distinct roles stay
+  separate even where their opening text is identical,
+  contact method and hiring process — an automated
+  interview, no covering letter required, or rolling
+  selection — work as filters with the same facts as
+  badges on the listing card, commute estimates state
+  whether they rest on an exact street address or an
+  approximate location and never let a central head
+  office stand in for the workplace, and an occupation
+  lookup shows median pay and current openings
+  together. 1 new source record (2164 total), opened
+  and verified live. Research: December plant-care and
+  home-appliance items were niche, single-service, or
+  below the bar.
+
 - Podcast playback pattern extended — detected
   advertising breaks are drawn on the progress bar
   before and during playback, automatic skipping stays

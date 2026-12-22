@@ -17305,6 +17305,14 @@
       "type": "release notes",
       "accessed": "2026-12-22",
       "notes": "18 December 2026 release notes, opened and verified live: automatic skipping of detected advertising breaks is off by default and turned on in profile settings, a break is skipped only when its end is known with confidence, an optional short tone marks the skip, an undo control returns to the break, and skipping can be turned off for individual shows; detected breaks appear on the player progress bar before or during playback; the transcript stays dimmed during a break and highlights the line just before a break when the listener jumps into one, with the same behaviour on the phone and in the car."
+    },
+    {
+      "title": "Job search freshness limits, hiring-process filters, and commute accuracy",
+      "url": "https://bytajobb.se/en/changelog",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-22",
+      "notes": "Weekly product updates for late November to 22 December 2026, opened and verified live: several occupations and municipalities can be searched and selected at once without losing selections, and map location accuracy for suburbs and regional areas was improved; listings without set deadlines received clear expiration limits, artificial rolling deadlines are hidden, stale listings are purged, and distinct roles with identical opening copy are kept separate; listings and alerts can be filtered by contact method and by hiring process, such as an automated interview, no covering letter required, or rolling selection, with badges on job cards; commute calculations distinguish exact street addresses from approximate travel times so a central head office does not distort local estimates; an occupation dropdown shows median pay and current availability across roles."
     }
   ]
 }
