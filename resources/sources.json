@@ -17713,6 +17713,14 @@
       "type": "article",
       "accessed": "2026-12-23",
       "notes": "Listing opened and verified live, released 11 December 2026: a live file started as soon as something goes wrong records every announcement, new departure time, gate change and meal voucher with its time stamp, photographs of the departure board and receipts, a running delay display, and a rights-right-now panel for meals, refund or rerouting; the eligibility calculator explains every step in plain words and names missing facts rather than guessing; baggage notice deadlines show as a clear track; claim letters can be copied, shared or printed and marked as sent, which notes the reply deadline and moves the claim on; filing, baggage notice, reply, arbitration and limitation deadlines are suggested with on-device reminders, and one document per claim gathers facts, check, log, photos, expenses, baggage and letters."
+    },
+    {
+      "title": "Vehicle rental booking updates, 15 to 22 December 2026",
+      "url": "https://carrentsaas.com/changelog",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-23",
+      "notes": "Changelog opened and verified live: on 22 December 2026 a booking price can be raised or lowered in any status, showing the new total, tax part, balance or refund due, a price-change line on booking and invoice, optional customer notification, a change history with who and why, undo for the latest change, and a disabled state with reason while a price awaits the customer; the new-booking page for staff shows a live summary beside the form, a confirm-now or send-quote switch that relabels the finishing button, draft and discard in a secondary menu, and a driver picker showing who is free for the dates. On 21 December pickup-and-drop-off trips are judged overdue from estimated drop-off rather than start, drivers are reminded to complete, an unclosed trip completes automatically after a stated wait and is marked as such, rentals never complete automatically, and customers with a driver no longer see an overdue mark; on 15 December messages are worded per hire type so customers with a driver are not asked to return the vehicle."
     }
   ]
 }

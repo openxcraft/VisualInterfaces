@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Car rental and car sharing booking pattern extended —
+  where staff book on behalf of a customer, a live
+  summary beside the form shows the booking, any
+  assigned driver, and the full price breakdown as
+  fields change; a confirm-now or send-quote choice
+  relabels the one finishing button to match, with
+  draft and discard in a secondary menu, and the
+  driver picker shows only who is free for the dates;
+  a pickup-and-drop-off trip is judged overdue from
+  its estimated drop-off, never its start, and any
+  automatic closure after a stated wait is marked as
+  such while a self-drive rental is never closed that
+  way; messages are worded for the kind of hire, so a
+  customer travelling with a driver is never asked to
+  return the vehicle; a later price change shows the
+  new total and balance or refund due as its own line,
+  records who changed it and why, and can be undone.
+  1 new source record (2215 total), opened and verified live.
+
 - Flight disruption compensation claim pattern extended —
   the claim file can start while the disruption is
   still happening, with each announcement, new
