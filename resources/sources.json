@@ -17257,6 +17257,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "16 December 2026 report, opened and verified live: flights expected to have the faster onboard connectivity are now marked during booking on the website and in the app, before a fare is chosen, rather than only in a tracker checked after booking; the word expected matters because aircraft can be swapped before departure, so the marking is not a guarantee and checking again nearer takeoff is advised; on equipped aircraft the connectivity is offered at no charge to loyalty members, with no separate pass to buy."
+    },
+    {
+      "title": "Station-first parking payment in a transit app redesign",
+      "url": "https://sfwall.com/news/bart-launches-official-app-redesign-featuring-voice-and-text-ai-chatbot-and-station-first-parking-payments",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "1 December 2026 report, opened and verified live: parking payments were overhauled around a station-first selection flow rather than geolocation or parking-product menus, aiming to cut payment errors; a separate travel card is no longer required to pay for parking and payment is by card or wallet after entering a licence plate; riders also gain one-tap parking rebooking, and retired parking schemes route their users to the daily or reserved options that replace them."
     }
   ]
 }

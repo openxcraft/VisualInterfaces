@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Parking session payment pattern extended —
+  where parking is attached to a place such as a
+  station, the flow starts from that place, then
+  the parking kind and duration, rather than a
+  product menu or a position guess that could pay
+  for parking somewhere else; no stall number or
+  separate travel card is required where the
+  vehicle registration identifies the stay, with
+  payment methods stated plainly; a one-step
+  book-again shows place, kind, duration, and
+  price for confirmation; payment history can be
+  viewed and downloaded; and a retired scheme
+  names its replacement beside the old name. 1 new
+  source record (2158 total), opened and verified
+  live. Research: December ticketing and news
+  items niche, single-service, or below the bar.
+
 - Flight search and booking pattern extended —
   expected onboard connectivity is shown on each
   flight result before a fare is chosen, so similar
