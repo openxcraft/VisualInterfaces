@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Shared shopping list pattern extended — a likely
+  typo is asked about with accept and keep choices
+  and nothing changes unchosen, the screen stays
+  awake while the list is open, sending to another
+  device shows its code in a pop-up with three close
+  routes back to the same place, mixed-unit amounts
+  merge into the unit sold, unmeasured amounts sit
+  with their item, home-kept staples stay off the
+  list, and less common items file in their proper
+  department. 1 new source record (2206 total),
+  opened and verified live.
 - Follow pattern extended — each followed source can
   carry its own topic filters instead of an
   all-or-nothing follow, with a preview of which items

@@ -17641,6 +17641,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "Update notes dated 17 December 2026, opened and verified live: each followed channel has a rules screen where topic filters are set for a channel covering several topics when only some are wanted, with a preview of which uploads get through before saving; anything filtered out stays recoverable in a dismissed list for 14 days so nothing is missed by accident; a channel page can switch to all videos to look past the latest uploads, browse its playlists in place, or import an entire series into a collection; search looks across channels and videos together with date and length filters and instant channel previews before following."
+    },
+    {
+      "title": "Shopping list typo check and screen-on rules: 21 December 2026 release notes",
+      "url": "https://pinchwise.com/whats-new",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "Release notes dated 19 to 21 December 2026, opened and verified live: the shopping list asks about a likely typo with a button to change it and one to say it is right, changing nothing unless the person says so; the screen stays on while the shopping list is open on a phone or tablet, as in cook mode; sending to another device opens its code in a pop-up closed by its corner control, Escape, or tapping outside; amounts in mixed units are added together in the unit sold, unmeasured seasoning sits with the rest of that item, home-kept starter is left off, and less common items are filed in their proper aisle."
     }
   ]
 }
