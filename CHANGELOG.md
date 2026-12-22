@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Meeting and event creation pattern extended — a person
+  or room whose availability cannot be answered for is
+  marked unknown in plain words, never as free, and only
+  times where every required person and room is known
+  free are called suitable; drawing a time opens a small
+  form beside it with a labelled route to the full
+  editor, keeping what was typed; selecting an event
+  shows a short summary with edit and delete, which on a
+  repeating event ask whether this occurrence or the
+  whole series is meant.
+  1 new source record (2203 total), opened and verified live.
+
 - Real-time departure board pattern extended — where
   several routes are shown together and only some have
   live vehicles reporting, each route with none is named

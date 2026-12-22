@@ -17617,6 +17617,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "Release notes dated 17 December 2026, opened and verified live: when a viewed route has no buses sending their location, the map names that route and says its arrival times are scheduled, including when other selected routes do have live buses, where previously it said so only when none had a live bus; guides for text arrivals and rider alerts explain that live times come from vehicle position and scheduled times from the timetable, and alerts state when there is no live data; an optional traffic layer under the routes shows slow, heavy and stopped roads, each level named in a small key with stopped also dashed, off until turned on and remembered."
+    },
+    {
+      "title": "Unknown availability and small event form: 12 December 2026 release notes",
+      "url": "https://support.allodia.eu/t/mail-calendar-0-23-0-release/41",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "Release notes dated 12 December 2026, opened and verified live: when organising a meeting, invited people and rooms show when they are busy, whether everyone is free, and times that suit, and a person the server cannot answer for is marked as unknown, never as free; drawing a time in the calendar opens a small form beside it with a route to the full editor in its own window; selecting an event shows a short summary with edit and delete, which on a repeating event ask whether this event or all of them is meant."
     }
   ]
 }
