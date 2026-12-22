@@ -17545,6 +17545,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "Launch notice dated 3 December 2026, opened and verified live: at an enabled location the driver chooses between charging immediately at the posted rate and a one-tap option that pauses power through the expensive time-of-use window and resumes when lower rates take effect; the exact pause window is shown before the session starts, a vehicle arriving before the window charges at full power until it begins, an in-app banner shows how much pause time remains, charging restarts with no action required, a single tap overrides the pause and starts charging immediately with no penalty, no energy is billed during the pause, and paused peak hours do not count against active session time limits."
+    },
+    {
+      "title": "Day-of-travel single flight view and extras cart: December 2026 app update",
+      "url": "https://www.finnair.com/en/bluewings/travel-experience/finnair-app-update--what-s-new-and-how-it-helps-you-travel-3578110",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "Update notice dated 2 December 2026, opened and verified live: check-in opens up to 36 hours before departure (24 for one destination group), boarding pass on the phone, notices when the gate is confirmed and boarding begins; pass, gate, boarding time, seat and ticket type gathered in a single day-of-travel view instead of separate tabs; gate or seat changes update without refreshing; pass stays accessible after the flight and past trips stay visible; at the home airport the view shows when bag drop closes for the flight and, once a bag is checked, the number on its tag; several extras such as a seat, added baggage and a meal go in one cart paid in one checkout instead of one transaction per extra; included meals on long-haul premium fares can be chosen in advance including special diets; all added extras and assistance requests are listed in the flight view."
     }
   ]
 }

@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Travel check-in pattern extended — on the day of travel the
+  pass, gate, boarding time, seat, and ticket type sit in a
+  single view rather than separate tabs, gate and seat changes
+  update it without a refresh, and notices mark the gate being
+  confirmed and boarding beginning; the view shows when bag
+  drop closes for the flight and, once a bag is checked, the
+  number on its tag; several extras sit in one cart paid in a
+  single checkout, every added extra and assistance request is
+  listed in the flight view, included meals can be chosen in
+  advance including special diets, and the pass stays reachable
+  after the flight with past trips visible.
+  1 new source record (2194 total), opened and verified live.
+
 - Electric vehicle charging session pattern extended — where the
   price varies by time of day, the start of the session offers a
   plain choice: charge now at the posted rate, or plug in now and
