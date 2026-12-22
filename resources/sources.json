@@ -17225,6 +17225,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "An 18 December 2026 release announcement, opened and verified live: a ride can be booked for someone else from the booker's account with a shared link for the rider to follow and manage it, rides can be scheduled up to 90 days ahead and edited or rescheduled in place, named venue points give designated pickup and drop-off locations at busy places, another ride can be booked during a trip with up to five rides for other people active at once, stops and destination can change mid-trip and the pickup nudged before arrival, the payment method can be switched until the payment step, the fare can be split with up to three companions equally or in custom amounts via link or one-time code, and a household group of up to nine members has a payment order with fallback and optional monthly per-member spending limits."
+    },
+    {
+      "title": "Same-day grocery storefront with aisles and a produce ripeness setting",
+      "url": "https://www.geekwire.com/2026/is-amazons-grocery-business-finally-ripe-same-day-delivery-reaches-more-than-3000-cities/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "An 8 December 2026 report, opened and verified live: a dedicated grocery tab in a general shopping app and website sorts items into aisles such as produce and dairy and eggs, mirroring a physical supermarket, with repeat-purchase shortcuts and search tuned for groceries, while groceries can still share a cart with other same-day items; a ripeness setting lets shoppers choose produce that is ready now, ripe in a few days, or a mix of both; and items can be added to an already placed order until it is on its way."
     }
   ]
 }

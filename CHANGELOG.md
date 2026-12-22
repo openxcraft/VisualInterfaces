@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Product variant selection pattern extended — where
+  fresh food is picked by someone else, readiness is
+  an option group of its own beside the quantity:
+  ready now, ready in a few days, or a mix of both.
+  The chosen readiness stays on the cart line and the
+  placed order and reaches whoever picks the order as
+  an instruction on that line; it is remembered per
+  item and shown preselected next time, changeable in
+  place; where it cannot be met, the nearest readiness
+  that can be sent is stated for acceptance or removal
+  of the line, never sent silently; and readiness
+  stays apart from substitution, so an unmet readiness
+  is not permission to swap in a different item. 1 new
+  source record (2154 total), opened and verified
+  live. Research: December smart-home and wearable
+  items already covered or below the bar.
+
 - Ride booking pattern extended — a ride booked for
   someone else sends that person a shared link to follow
   and manage it while the booker keeps payment and
