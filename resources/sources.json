@@ -17777,6 +17777,14 @@
       "type": "article",
       "accessed": "2026-12-23",
       "notes": "Report dated 16 December 2026, opened and verified live: weekly device schedules became generally available on 14 December in mobile app version 11.0.0 for listed hubs with software 13.6.0 or later, with the web app to follow; a schedule block specifies the state a device should take for part of the week and, when no block applies, falls back to a configured default rather than necessarily restoring the state before the block, so a hallway light at 30 percent from sunset to 23:00 can switch off at 23:00 even if it was at full brightness before sunset; an event can depend on someone being home or another condition and begin halfway through its block once the condition becomes true; a manual adjustment holds until a block starts or ends or a condition changes and does not cancel the rest of the week; the automation tab now houses both reactive flows and schedules, a block may start at a fixed time or follow sunset, and another automation controlling the same device should be reviewed separately."
+    },
+    {
+      "title": "Rescheduling a delivery from the tracking page, December 2026",
+      "url": "https://grasshopperlabs.io/help/release-notes/14-december-2026/",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-23",
+      "notes": "Release notes dated 14 December 2026 (version 3.26.10), opened and verified live: customers previously had to call support to change a delivery date, and a new self-service option lets them reschedule directly from the online tracking page; the request option appears only on eligible orders that are already scheduled, on standard delivery, outside the configured minimum-notice window, and not already in transit or delivered; identity is confirmed with a one-time code sent by email and text message before picking a new date from the normal list of available dates; the order moves to the new date automatically and the customer receives an email and text message confirming it; each account can turn the option on or off and set the required notice, defaulting to five days and configurable between two and ten."
     }
   ]
 }

@@ -7,6 +7,31 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Order tracking pattern extended —
+  where a scheduled delivery can be
+  moved, the reschedule control sits
+  on the tracking view beside the
+  current date and window; it appears
+  only for eligible orders — already
+  scheduled, standard delivery, outside
+  the stated minimum-notice period,
+  not in transit or delivered — with
+  the reason stated in plain words
+  where it does not apply; identity
+  is confirmed with a one-time code
+  sent to a contact on the order, so
+  a tracking link alone never moves a
+  delivery; the new date comes from
+  the same available-dates list used
+  at booking, with the current date
+  marked; on confirmation the order
+  moves at once, the tracking view
+  shows the new date, and a message
+  names both old and new dates, with
+  the original date kept in force
+  until confirmation appears.
+  1 new source record (2223 total), opened and verified live.
+
 - Smart home dashboard pattern extended —
   where devices follow a weekly schedule
   of time blocks, each block states the
