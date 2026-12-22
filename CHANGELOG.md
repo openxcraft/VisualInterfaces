@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Real-time departure board pattern extended — where
+  several routes are shown together and only some have
+  live vehicles reporting, each route with none is named
+  and its times called scheduled, rather than warning
+  only when no route is live; the live and scheduled
+  labels are explained where first met and carried into
+  text-message and alert versions; an optional traffic
+  layer under the routes stays off until asked for,
+  remembers the choice, names each level in a key, and
+  draws the worst level dashed as well as coloured.
+  1 new source record (2202 total), opened and verified live.
+
 - Weather app interface pattern extended — where a second
   forecast source checks the first, their agreement is a
   plain score with a key for each band, in words and shape

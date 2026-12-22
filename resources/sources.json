@@ -17609,6 +17609,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "Update notes for a December 2026 release, opened and verified live: a 0 to 100 scale shows how closely a second forecast source agrees with the chosen one, from matching to differing, with a key explaining each band and rings coloured by score; scoring weighs every detail both sources share, with the most important counting most and near misses such as cloud against rain counted as near; a plain summary opens the sheet saying how the second source differs, such as warmer or rain later; the score appears on day and hour screens, scores what is being viewed, and updates while moving between them; scores no longer change with chosen units."
+    },
+    {
+      "title": "Mixed live and scheduled route labelling: 17 December 2026 release notes",
+      "url": "https://now.sjrtd.com/changelog",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "Release notes dated 17 December 2026, opened and verified live: when a viewed route has no buses sending their location, the map names that route and says its arrival times are scheduled, including when other selected routes do have live buses, where previously it said so only when none had a live bus; guides for text arrivals and rider alerts explain that live times come from vehicle position and scheduled times from the timetable, and alerts state when there is no live data; an optional traffic layer under the routes shows slow, heavy and stopped roads, each level named in a small key with stopped also dashed, off until turned on and remembered."
     }
   ]
 }
