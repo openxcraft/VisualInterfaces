@@ -17337,6 +17337,22 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "December 2026 report, opened and verified live: from 7 December 2026 one operator's website and app sell a competing operator's train tickets for journeys from 13 December at the same price as the carrier's own channels, one-way only; legs paid for in one transaction still form separate contracts of carriage, so delay and compensation are judged per contract rather than by final arrival, a missed onward departure can require a new ticket, claims go to the affected carrier, and buying through the other seller does not change which passes or local tickets the carrying operator accepts; seat allocation is mandatory, automatic where no seat is chosen."
+    },
+    {
+      "title": "Winter 2026 document workflow release: sequential signing queue and verified signing links",
+      "url": "https://menafn.com/1112063862/Circularos-Winter-2026-Platform-Release-Advances-Digital-Trust-Through-More-Connected-Document-Workflows",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "Select several pending documents and sign, reject, or skip in sequence with an end-of-session review; direct signing links shareable through messaging only where recipient verification is configured, so the link alone does not grant access."
+    },
+    {
+      "title": "Document signing changelog: void a document and decline with a reason",
+      "url": "https://help.signaturely.com/changelog",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "Void stops signing for everyone and keeps the document, signatures, and activity under Voided, with email to signers and viewers; decline button on the signing page with an optional reason read in the email and document activity; edit and resend tells original recipients the document was stopped."
     }
   ]
 }

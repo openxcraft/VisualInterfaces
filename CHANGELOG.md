@@ -7,6 +7,29 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Document signing pattern extended — where several
+  documents await one signer, they can be selected
+  and worked through in sequence, signing, declining,
+  or skipping without returning to the inbox between
+  documents, ending with a plain review of which
+  were signed, declined, or skipped; a direct signing
+  link shared through a messaging channel is offered
+  only where recipient verification is set, so holding
+  the link alone never opens the document; the sender
+  can stop a document still awaiting signatures,
+  ending signing for everyone while keeping the
+  document, its signatures, and its activity under a
+  stopped state, showing who will be told before
+  confirming and notifying every recipient, with
+  editing and resending likewise telling the original
+  recipients the earlier copy was stopped; the signing
+  page carries a plain decline action with an optional
+  reason recorded in the notification and the
+  document's activity. 2 new source records (2169
+  total), opened and verified live. Research:
+  December home security camera and car rental items
+  were niche, single-service, or already covered.
+
 - Train ticket booking pattern extended — where one
   checkout sells legs run by different operators, the
   sale states before payment whether it is one
