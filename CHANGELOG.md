@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Scheduled message send pattern extended —
+  where the scheduled item is an automatic
+  reply for an absence, a banner above the
+  message list in a stated run-up window
+  before the start says when replies will
+  begin and end and whether the switch is
+  on, with a direct route to check dates,
+  reply text, and scope while correction is
+  still possible; dismissing the banner never
+  cancels the replies, the active state and
+  early-stop route stay in the same place,
+  and the notice carries no message content.
+  1 new source record (2146 total), opened
+  and verified live. Research: calendar
+  meeting-buffer and maps routing items
+  already covered or below the bar.
+
 - Flight search and booking pattern extended —
   a card on the search form can restore the
   most recent unfinished search (route, dates,

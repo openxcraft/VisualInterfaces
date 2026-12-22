@@ -17161,6 +17161,14 @@
       "type": "article",
       "accessed": "2026-12-22",
       "notes": "A December 2026 product update page, opened and verified live: a card on the flight search form restores the most recent unfinished search from the last seven days in one action, filling route, dates, and cabin class and running the search again live for current fares and travel policy, offered only where departure is at least a day away and the trip is not booked, and not when booking for someone else or for multi-city searches; and where a search matches a route booked before, a shortcut based on that booking opens a search filtered to the entered dates and matching the earlier details, with fares and policy checked live and nothing booked automatically."
+    },
+    {
+      "title": "Mail suite December 2026 update notes",
+      "url": "https://ox.io/en/resources/ox-product-updates/whats-new/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-22",
+      "notes": "December 2026 product update notes, opened and verified live: scheduled automatic replies are announced in advance, with a banner above the message list during the ten days before they start saying when they will begin, so the dates and the switch can still be checked in time; the same release also adds setting messages aside to return at a chosen time."
     }
   ]
 }
