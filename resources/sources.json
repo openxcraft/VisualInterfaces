@@ -17801,6 +17801,14 @@
       "type": "release notes",
       "accessed": "2026-12-23",
       "notes": "Release notes dated 14 December 2026 (version 2.3.1), opened and verified live: importing a library from another photo product rebuilds it with folders and collection sets becoming projects and albums and collections becoming albums, star ratings and picks come with them and keywords too, while edits made in the other product do not come over; the source library is only read and never changed; originals can be copied to a new place or left where they are; an interrupted import can be run again and picks up where it stopped; and where photos were moved off a drive that is no longer connected, the product offers to locate the original or search a folder for everything that moved instead of stopping at a message."
+    },
+    {
+      "title": "Reading app shelves, footnote popups and progress display choice, December 2026",
+      "url": "https://publishingtimes-house-preview-production.up.railway.app/blog/readwise-books-opens-to-the-public",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-23",
+      "notes": "Report dated 16-17 December 2026, opened and verified live, with the underlying launch post opened and verified live as well: default shelves are want to read, currently reading, finished and did not finish, with two optional shelves that can be turned on, interested for a book the reader is not ready to commit to and paused for a book set aside that is not a did-not-finish; custom lists are separate from shelves and not mutually exclusive, so one book can sit on several lists; footnotes open as a popup so the reader does not leave the current page, and the note can be highlighted from there; and the progress control can show percent of the book, page number, time left in the chapter, time left in the book, or pages left in the chapter, chosen by tapping the percentage display."
     }
   ]
 }

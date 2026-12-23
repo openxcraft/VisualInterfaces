@@ -7,6 +7,30 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- E-reader and reading app pattern extended —
+  a footnote opens as a popup over
+  the current page rather than
+  jumping to where the notes are
+  gathered, the note itself can be
+  highlighted from that popup, and
+  closing returns to the same line;
+  the reader chooses what the
+  progress display shows — percent
+  of the book, page number, time
+  left in the chapter, time left in
+  the book, or pages left in the
+  chapter — by tapping the display;
+  beside the core shelves, optional
+  interested and paused shelves can
+  be turned on, for a book not yet
+  committed to and a book set aside
+  without being abandoned; and
+  custom lists stay separate from
+  shelves and not mutually
+  exclusive, so one book can sit on
+  several lists at once.
+  1 new source record (2226 total), opened and verified live.
+
 - Data import pattern extended —
   where a whole library moves from
   another product, the mapping is
