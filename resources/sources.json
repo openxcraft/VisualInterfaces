@@ -18089,6 +18089,14 @@
       "type": "article",
       "accessed": "2026-12-23",
       "notes": "Post dated 17 December 2026, opened and verified live: a weather app release reworks its layout for a foldable phone, adding a compact fourteen-day forecast readable on the small outer screen that follows the selected focus measure, with precipitation as bars, wind as an area, or hours shaded, as a third density beside a matrix view and a detailed classic view, switchable on the forecast card and also available on other phones and tablets; in wide views saved places sit in a sidebar showing time, temperature, precipitation and a weather symbol, with places carrying events marked, permanent in landscape and an edge-swipe overlay in portrait; and a favourites widget can switch between saved places from the home screen, with every widget following the selected favourite switching along with it."
+    },
+    {
+      "title": "Automatic service alerts and printable timetables: December 2026",
+      "url": "https://tramvis.com/en/news/early-december-updates-automatic-service-alerts-detailed-filtering-and-more-accurate-data",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-23",
+      "notes": "Post dated 6 December 2026, opened and verified live: experimental service alerts are generated automatically by analysing live vehicle position and timetable data, detecting cancelled trips, skipped stops, severe route delays, uneven headways, blocked corridors or possible detours before an official operator alert is published, with a filter for all entries, official only, or automatic only, and a note that the feature is experimental and official information should also be checked; the alerts panel groups entries by category and route with directions and active days, collapses long trip lists, dims ended trips, and shows a warning icon on the stop departure board and nearby-stops list where an alert applies; printable timetables produce a clean sheet without live-data clutter, all days side by side or one selected day, with a code that opens the exact same view live when scanned."
     }
   ]
 }

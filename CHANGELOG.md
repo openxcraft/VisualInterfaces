@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Real-time departure board pattern extended — disruptions detected
+  from live vehicle positions and timetable data before any official
+  notice exists are labelled as automatically detected and kept
+  separate from official operator alerts, with a filter for all,
+  official only, or detected only, an experimental mark while
+  detection is refined, and a plain prompt to check official
+  information too; alerts group by category and route with
+  directions and active days, long affected-trip lists collapse,
+  ended trips dim, and a warning mark appears on the stop board and
+  nearby-stops list where an alert applies; a printed timetable is a
+  clean sheet without live-data clutter carrying a code that opens
+  the same view live. 1 new source record (2262 total).
+
 - Weather app interface pattern extended — on a foldable device the
   small outer screen gets its own compact density for the multi-day
   forecast, between a dense matrix and the detailed daily view and
