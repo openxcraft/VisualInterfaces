@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- E-reader and reading app pattern extended — the bookshelf
+  changes density with its size, showing front covers for a
+  handful of books and rows of spines once it holds six or more,
+  with covers and spines adapting to dark mode and the switch
+  stated plainly; a monthly reading log at the top of the
+  bookshelf shows days read, reading time, total finished books,
+  a row of dots for days read, and a monthly finished list, with
+  earlier finishes grouped as date not recorded and finished
+  dates following the reader between phone and tablet; an unread
+  filter, touch-and-hold favourite and mark-as-read actions, and
+  bookshelf search reachable without scrolling back to the top.
+  1 new source record (2264 total).
+
 - Note-taking app pattern extended — on a phone the platform's own
   buttons, menus, alerts, sheets, notices, and search fields are
   used by default, with one interface setting that turns the native

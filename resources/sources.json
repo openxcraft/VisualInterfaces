@@ -18105,6 +18105,14 @@
       "type": "article",
       "accessed": "2026-12-23",
       "notes": "Article dated 23 December 2026, opened and verified live: a note-taking app release announced 23 December 2026 makes the phone interface native by default on current systems, using native buttons, menus, alerts, sheets, notices, and search fields, with one interface setting to turn it off; a formatting keyboard puts headings, inline formatting, links, footnotes, and lists one tap away, and a directional pad moves the cursor, selects text, moves and indents lines, and inserts callouts, code blocks, formulae, embeds, and tables, switching to row and column controls inside a table; quick capture arrives through a home-screen widget and quick-settings tiles, voice capture transcribes as it is spoken with added languages, and scanning, drawing, and photos are built into the attachment menu."
+    },
+    {
+      "title": "Reading app bookshelf spines and monthly reading log: December 2026",
+      "url": "https://www.kotori-aozora.app/en/changelog/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-23",
+      "notes": "Release notes dated 21 December 2026, opened and verified live: the bookshelf lines books up as rows of spines once there are six or more and shows front covers for up to five, with covers and spines adapting to dark mode; a log at the top of the bookshelf shows days read and reading time this month, total finished books, a row of dots marking days read, and a monthly list of finished books, with earlier finishes grouped as date not recorded and finished dates syncing between phone and tablet; an unread filter was added, touch and hold adds a book to favourites or marks it as read, and bookshelf search opens without scrolling back to the top."
     }
   ]
 }
