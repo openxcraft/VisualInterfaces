@@ -117,6 +117,27 @@ type minimums, safe margins, and focus drawing — see `layouts/tv.md`.
 - Keep remote fatigue low: predictable focus order, short paths to the
   most-used content, no focus traps, and focus memory that survives
   back-and-forth navigation.
+- A television home screen may put content ahead of applications:
+  titles, applications, and categories sit in one continuous home
+  surface, so checking what is available never means opening each
+  application in turn. Selecting a recommended title opens its
+  details in place — summary, ratings, cast, related titles, and
+  which providers carry it — and the choice of where to watch is
+  made there, with any sign-in, subscription, or application launch
+  that a provider requires stated before the title is chosen, never
+  discovered afterwards.
+- Keep dedicated destinations for kinds of viewing that do not fit
+  the title rails, such as games and sport, beside the main home
+  surface rather than buried inside applications, and mark seasonal
+  or locally relevant rows as such so a recommendation can be told
+  apart from a saved or in-progress item.
+- A personal page on the home screen holds the features, widgets,
+  and information the viewer chose, and states plainly where a
+  widget or feature depends on the country, the set, sign-in, or a
+  separate service, so a missing widget reads as a stated limit
+  rather than a fault. Personalisation that needs sign-in says so
+  before sign-in is asked for, and the signed-out home still reaches
+  live and in-progress viewing in the same places.
 
 ## Spatial interfaces
 

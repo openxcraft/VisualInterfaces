@@ -7,6 +7,34 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Remote-control input interface
+  section extended — a television home
+  screen may put content ahead of
+  applications, with titles,
+  applications, and categories in one
+  continuous home surface so checking
+  what is available never means
+  opening each application in turn;
+  selecting a recommended title opens
+  its details in place, including
+  which providers carry it, with any
+  sign-in, subscription, or
+  application launch stated before the
+  title is chosen. Dedicated
+  destinations for games and sport sit
+  beside the main home surface, and
+  seasonal or locally relevant rows
+  are marked as such. A personal page
+  holds the features, widgets, and
+  information the viewer chose,
+  stating plainly where a widget
+  depends on the country, the set,
+  sign-in, or a separate service, and
+  the signed-out home still reaches
+  live and in-progress viewing in the
+  same places. 1 new source record
+  (2250 total).
+
 - Automotive HMI interface section
   extended — on a phone-projected
   car display the navigation map may
