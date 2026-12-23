@@ -7,6 +7,27 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Music streaming playlist and
+  queue pattern extended — where a
+  track is divided into named
+  sections such as chorus, bridge,
+  or solo, each confirmed section
+  has its own repeat toggle so
+  that part can loop without
+  leaving the player, with the
+  looping section named in words
+  and a plain way to stop and play
+  through; sharing can start at a
+  chosen section, stating the
+  starting section and time before
+  the link is copied; and an
+  expired or renewed share link
+  still lands on the same track at
+  the same section instead of an
+  error page. 1 new source record
+  (2231 total), opened and
+  verified live.
+
 - Weather app interface pattern
   extended — the person can set
   their own heat and cold points

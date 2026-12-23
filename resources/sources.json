@@ -17841,6 +17841,14 @@
       "type": "release notes",
       "accessed": "2026-12-23",
       "notes": "Release notes opened and verified live. The 1 December 2026 entry states that the person can pick their own extreme-temperature heat and cold points in their units with defaults staying put, and that the freeze heads-up now says when and where and gives the low, once per freeze."
+    },
+    {
+      "title": "Music service changelog, December 2026",
+      "url": "https://alpha.delistening.app/changelog",
+      "category": "patterns",
+      "type": "changelog",
+      "accessed": "2026-12-23",
+      "notes": "Changelog opened and verified live. The 5 December 2026 entry states that every confirmed section card on a song has a repeat toggle to loop a chorus, bridge, or solo without leaving the player, and that the share bar lets a shared link start right at any section; the 10 December 2026 entry states that expired share links still take listeners to the song or artist keeping section timestamps instead of an error page."
     }
   ]
 }
