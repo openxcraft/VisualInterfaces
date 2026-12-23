@@ -7,6 +7,30 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Photo tone and mask editing
+  pattern extended — one switch
+  hides every synthetic fill and
+  removal tool, present and
+  future, leaving existing edits
+  untouched and findable by a
+  metadata filter; dragging a
+  photo from the grid into
+  another application exports a
+  small ready-to-use copy on the
+  drop; device photos can be
+  searched by description with
+  permission asked first and
+  indexing on the device; a
+  collage builder combines up to
+  a stated number of photos from
+  a template with save and share
+  side by side; and noise
+  reduction beyond raw files
+  names its formats and warns it
+  runs slower with differing
+  results.
+  1 new source record (2233 total), opened and verified live.
+
 - Podcast app playback interface
   pattern extended — the skip
   distance can belong to the show,

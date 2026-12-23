@@ -17857,6 +17857,14 @@
       "type": "release notes",
       "accessed": "2026-12-23",
       "notes": "December 2026 release notes, opened and verified live: skip forward and back distances can be set per show from 1 to 300 seconds and the same distance is used by the player, lock screen, car display, headphones, widgets, voice control, and desktop shortcuts; an episode title, show notes, and chapters can be translated on the device into a chosen language with a switch back to the original at any time; an episode can be exported as one plain-text note holding the listener notes, chapters, show notes, and transcript, with every timestamp opening the episode at that moment, and lines quoted in a note are highlighted in the transcript in the note colour."
+    },
+    {
+      "title": "Photo editing December 2026: synthetic-tool switch, drag-out export, device search, and collage",
+      "url": "https://www.lightroomqueen.com/whats-new-in-lightroom-2026-12/",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-23",
+      "notes": "December 2026 release summary, opened and verified live: a preference switch hides the synthetic remove and people-removal tools including future ones without removing existing edits, and metadata filters find photos carrying such edits; dragging a photo from the grid into another application automatically exports a small JPEG ready to use there; device and gallery photos can be searched by description with analysis on the device, permission asked first, and indexing time on first use; up to six photos combine into one collage image from a template with changeable background colour, then save or share; noise reduction extends beyond raw files to JPEG, HEIC, PSD and TIFF, slower and with differing results."
     }
   ]
 }
