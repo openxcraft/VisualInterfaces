@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Public library borrowing pattern extended — when the software for
+  downloading protected ebooks to a computer or transferring them to a
+  supported reader is replaced, the notice says who is affected and
+  which reading routes carry on unchanged; the date after which the
+  old software stops supporting new protected loans is stated as a
+  timetable that may move, with the replacement usable straight away;
+  format labels in download choices are renamed and download actions
+  and help pages point at the replacement before the deadline; and
+  readers are warned that some readers and third-party reading apps
+  may need an update from their maker. 1 new source record (2258
+  total).
+
 - Weather app interface pattern extended — alerts clear as soon as
   they end, are cancelled, or expire, from banner, list, and
   notification alike; where one message covers several areas, the
