@@ -17929,6 +17929,14 @@
    "type": "release-notes",
    "accessed": "2026-12-23",
    "notes": "Release notes dated 3 December 2026, opened and verified live: participants who join a call in companion mode on a personal laptop will be able to control the conference room hardware directly from the laptop once checked in to the room by automatic proximity check-in or a short connect code — muting or unmuting the room microphone, turning the room camera on or off, adjusting camera framing, raising the room hand, and managing room audio and video settings, with the controls appearing in the call controls bar and no end-user setting. The administrator setting launched first, on by default on supported room hardware, configurable per device or in bulk by spreadsheet with a fleet-wide filterable column, with a stated date to turn it off before the end-user rollout; where both check-in methods are off, the setting shows a reminder banner with quick links to enable one, and one hardware line is named unsupported."
+  },
+  {
+   "title": "Outbound parcel drop-off at a locker kiosk and per-locker welcome-screen pickup instructions: December 2026 release notes",
+   "url": "https://www.pitneybowes.com/ca/en/support/article/000101344/parcelpoint-smart-lockers-release-notes-version-1-134-0-december.html",
+   "category": "patterns",
+   "type": "release-notes",
+   "accessed": "2026-12-23",
+   "notes": "Release notes dated 9 December 2026, opened and verified live: an outbound drop-off option lets authorised users leave shipments in a locker without a shipment request or a package management account — at the kiosk they choose drop-off, scan identification, scan the tracking number, and place the parcel in the assigned locker; staff are notified and collect through a dedicated pickup workflow, and drop-offs and pickups appear in audit logs and reports. The kiosk welcome-screen pickup message can be customised per locker with a character limit and remaining count, replacing a fixed scanning prompt so instructions match the sign-in methods that location uses; clearing it restores the default. Support and contact information can be set once for a whole locker bank, with a note that a kiosk software update may be required before it appears."
   }
  ]
 }

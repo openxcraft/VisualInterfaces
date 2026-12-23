@@ -7,6 +7,43 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Parcel locker pickup pattern
+  extended — where the same locker
+  also accepts outbound parcels,
+  drop-off is its own welcome-
+  screen choice beside pickup,
+  completable without a prior
+  shipment request or a parcel
+  account: scan personal
+  identification, scan the
+  tracking number, then place the
+  parcel in the assigned
+  compartment, with a reachable-
+  height compartment requestable
+  before assignment, the deposit
+  confirmed at once, the
+  collecting team notified, and
+  deposit, compartment,
+  notification, and staff
+  collection kept in one auditable
+  record through a separate staff
+  workflow; each locker can carry
+  its own welcome-screen pickup
+  instruction matching the sign-in
+  methods that location actually
+  uses, with a character limit and
+  remaining count while editing
+  and clearing the text restoring
+  the default rather than leaving
+  the screen blank, and support
+  and contact details can be set
+  once for a whole locker bank
+  with any required kiosk update
+  stated before a saved setting is
+  mistaken for a live one. 1 new
+  source record (2242 total),
+  opened and verified live.
+
 - Live call controls pattern
   extended — where a participant
   joins from their own laptop in
