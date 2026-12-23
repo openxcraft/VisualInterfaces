@@ -18065,6 +18065,14 @@
       "type": "article",
       "accessed": "2026-12-23",
       "notes": "Developer notice dated 19 November 2026, opened and verified live: only readers who download ebooks to a computer to read there or transfer them to a supported reader are affected, while reading in the app, in the browser, or on a supported reader with its own borrowing route is unchanged; the replacement software is free, works much the same way, and can be started with now; after December 2026 the old software will no longer support new protected ebook loans, on a timetable that may change; some readers and third-party reading apps may need updates from their makers; preparation renames the format labels in download choices, points apps and websites at the replacement, and updates help materials before the end-of-December deadline."
+    },
+    {
+      "title": "Bundled visitor card sold in the journey-planner app: December 2026",
+      "url": "https://bkk.hu/en/news/2026/12/new-product-added-to-budapestgo.17705/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-23",
+      "notes": "Notice dated 10 December 2026, opened and verified live: a digital visitor card combining access to the public transport network with free and discounted programmes and attractions became available for purchase in the journey-planner app, reaching all users gradually over the following days and requiring an update to the latest app version to appear; it is offered in versions of different durations, at an introductory discount valid until withdrawn and no later than 15 April 2027; in the app it is used like any other pass, scanning the code at metro entry or front-door boarding to display the animated validity icon, showing the inspection code by tapping the inspector icon, and displaying a discount code in the app when entering or buying a ticket to claim a benefit."
     }
   ]
 }

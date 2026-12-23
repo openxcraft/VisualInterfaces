@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Public transport season ticket purchase pattern extended — where a
+  period pass is bundled with visitor benefits beyond transport, what
+  is included and what is only discounted is listed beside the
+  duration choices with participating places reachable before
+  purchase; a bundled card bought in the journey-planner app is
+  presented like any other pass, with the animated validity mark on
+  scan, the inspector code behind its own labelled control, and a
+  separate discount code shown where a benefit is claimed, each code
+  labelled for where it is used; and a gradual rollout or a required
+  app update is stated where tickets and passes are sold, with any
+  introductory discount and its end condition beside the price. 1 new
+  source record (2259 total).
+
 - Public library borrowing pattern extended — when the software for
   downloading protected ebooks to a computer or transferring them to a
   supported reader is replaced, the notice says who is affected and
