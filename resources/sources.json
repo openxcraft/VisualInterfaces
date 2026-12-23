@@ -18145,6 +18145,14 @@
    "type": "article",
    "accessed": "2026-12-23",
    "notes": "Change notes dated 18 December 2026, opened and verified live: inviting someone to an event with a ticket price no longer means asking the front desk, since the inviter can now invite them directly and the guest buys their own ticket when they accept. The same release cleaned up system messages after an audit found a full event could look empty and offer joining, a cancelled membership could be told nothing had changed, and a booking could say everyone had been added when someone was left off; those messages now state what actually happened."
+  },
+  {
+   "title": "Shared budget changes from a later month and a member leaving: 23 December 2026",
+   "url": "https://jointwise.io/changelog",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-23",
+   "notes": "Change notes dated 23 December 2026, opened and verified live: changing who pays a bill, its amount, due date or frequency from a later month's budget page starts the change in that month and leaves the current month unchanged across budget, calendar and reminders, and a category added on a later month's page starts then so this month's pay-ins do not change; moving a category between shared and personal budgets carries amount, schedule and notes, from next month if already spent on this month. A left-to-spend figure opens to its shared categories and own money with a weekly equivalent, leaves own money out with a stated reason when nothing came in this month, and warns it may be too high when an account is over a week behind; shared-money activity since last checked shows once, markable as read across devices, never showing the other person's own account. When a partner leaves, money owed with them does not pass to someone new and stays visible only to the remaining person, messages and private tags stay private, a pending budget-clear request is cancelled, old entries keep their maker's name, and an agreed plan moves to earlier versions when someone new joins."
   }
  ]
 }

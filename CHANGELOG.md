@@ -7,6 +7,27 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Shared expense splitting pattern extended — in a shared monthly
+  budget, changing who pays a bill, its amount, due date, or
+  frequency from a later month's page starts in that month and
+  leaves the current month unchanged across budget, calendar, and
+  reminders, a category added on a later month's page starts then
+  so this month's pay-ins do not change, and moving a category
+  between shared and personal budgets carries its amount,
+  schedule, and notes, from next month where money was already
+  spent on it so nothing counts twice. A left-to-spend figure
+  opens to show each shared category and own money separately
+  with a weekly equivalent, and states when part is left out or
+  may be too high because an account is empty this month or over
+  a week behind. Shared-money activity since last checked shows
+  once and can be marked read on every device, never showing the
+  other person's own account. When a member leaves, money owed
+  with them never passes to whoever joins next and stays visible
+  only to the remaining person, their messages and private labels
+  stay private, a pending budget-clear request is cancelled, old
+  entries keep their maker's name, and a new member starts
+  square. 1 new source record (2269 total).
+
 - Invitation response pattern extended — where the invitation is to a
   paid event, the invited person accepts and buys their own ticket in
   the same flow rather than the inviter asking a front desk or paying
