@@ -7,6 +7,41 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Live call controls pattern
+  extended — where a participant
+  joins from their own laptop in
+  the same room as shared room
+  hardware, room controls can
+  appear in that person's own
+  call bar: mute or unmute the
+  room microphone, turn the room
+  camera on or off, adjust
+  camera framing, raise the
+  room's hand, and manage room
+  audio and video settings, so
+  nobody has to reach a tabletop
+  controller across a large
+  room; room control is gated on
+  physical presence through a
+  room check-in by proximity
+  detection or a short pairing
+  code, room controls are
+  labelled as the room's beside
+  the person's own toggles, and
+  administrators get advance
+  per-room control, visible and
+  filterable across the fleet
+  with a bulk update route and a
+  stated date to turn it off
+  before people see it, with a
+  warning beside the setting
+  where both check-in methods it
+  depends on are off and
+  unsupported hardware named in
+  the same place. 1 new source
+  record (2241 total), opened
+  and verified live.
+
 - Focus mode schedule pattern extended
   — a sleep mode can start from
   detected sleep rather than the
