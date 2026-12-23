@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Habit streak pattern extended
+  — time-of-day achievements are
+  judged by the local time where
+  the activity happened, not the
+  home time zone or the viewing
+  device; the display time zone
+  for lists, exports, and date
+  filters stays separate from
+  the judging rule; and a
+  retroactive correction that
+  adds or removes an achievement
+  is stated plainly and never
+  breaks a current streak.
+  1 new source record (2237 total), opened and verified live.
+
 - Kanban board, launch screen, and agent run controls patterns extended
   — backlog separated from a ready queue with waiting given its own
   visible place, work-in-progress limits treated as a help-to-finish

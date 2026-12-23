@@ -17889,6 +17889,14 @@
    "type": "article",
    "accessed": "2026-12-23",
    "notes": "A loyalty card template guide updated 2 October 2026, opened and verified live: both wallets share one structure rendered from the same data, the front carries only what someone checks in two seconds — balance, tier, and holder — with everything else on the back and three front fields plenty; the balance stays primary and live with a notification on change, each tier gets its own colours or art, the barcode encodes only the member identifier and never personal details with a clear quiet zone around it, expiry shows only where membership lapses, labels stay short against truncation, and rewards, progress, terms, and help live on the back."
+  },
+  {
+   "title": "Time-of-day achievements judged by event-local time: December 2026 release notes",
+   "url": "https://www.chargestreak.com/release-notes",
+   "category": "patterns",
+   "type": "release notes",
+   "accessed": "2026-12-23",
+   "notes": "Release notes dated 19 December 2026, opened and verified live: time-of-day badges are now judged by the local time where the person charged, not the home time zone, and a badge may be added or removed for past activity far from home; cost totals leave out charges in a currency with no exchange rate instead of guessing; exports and date filters follow the display time zone; old vehicle data is dimmed and no longer shown as live; closed chargers disappear from the map right away."
   }
  ]
 }
