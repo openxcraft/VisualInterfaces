@@ -17793,6 +17793,14 @@
       "type": "release notes",
       "accessed": "2026-12-23",
       "notes": "Release notes dated 22 December 2026, opened and verified live: dedicated widgets for the current day, hourly, three-day, weekly and alert status, including a large tablet size and a watch corner complication, with sky-reactive gradients, day and night artwork and temperature range bars; widget refresh on app sync, alert arrival and tap, with a stale-station forecast fallback; closed-app alert severity filtering, a recent closed-app delivery history, live alert countdowns, muted-place badges, a forecast refresh control, and escalation with an overlay badge for an observed tornado."
+    },
+    {
+      "title": "Library import from another product and relinking moved files, December 2026",
+      "url": "https://elementphoto.app/releases",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-23",
+      "notes": "Release notes dated 14 December 2026 (version 2.3.1), opened and verified live: importing a library from another photo product rebuilds it with folders and collection sets becoming projects and albums and collections becoming albums, star ratings and picks come with them and keywords too, while edits made in the other product do not come over; the source library is only read and never changed; originals can be copied to a new place or left where they are; an interrupted import can be run again and picks up where it stopped; and where photos were moved off a drive that is no longer connected, the product offers to locate the original or search a folder for everything that moved instead of stopping at a message."
     }
   ]
 }

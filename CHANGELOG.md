@@ -7,6 +7,31 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Data import pattern extended —
+  where a whole library moves from
+  another product, the mapping is
+  stated before it starts — which
+  containers become which, which
+  marks such as ratings, picks, and
+  keywords travel — and what does
+  not come over, such as edits made
+  elsewhere, is stated just as
+  plainly; the source library is
+  read without being changed;
+  originals can be copied to a new
+  place or left where they are,
+  with the consequence of each
+  stated; an interrupted move run
+  again picks up where it stopped
+  without duplicating what arrived;
+  and items pointing at a drive no
+  longer connected offer a route to
+  locate one original or search a
+  folder for everything that moved,
+  with found and still-missing
+  counts, never a bare message.
+  1 new source record (2225 total), opened and verified live.
+
 - Weather app interface pattern extended —
   widgets are offered by horizon —
   current day, coming hours, next few
