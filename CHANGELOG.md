@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Cinema ticket booking pattern extended — showtimes can be moved
+  between inside the open seat map, by strip, header swipe, or arrow
+  keys, with the auditorium anchored while seats change and sold-out and
+  not-yet-on-sale times kept in the strip and labelled; a swipe across
+  seats paints a run with a live callout naming the row and seats,
+  beside zoom buttons and double-tap zoom; availability refreshes
+  automatically on reopening with its last-checked time shown; a paused
+  live seat map says so in place and links straight to the venue box
+  office rather than reading as sold out; and clearing saved seats or
+  unsubscribing offers a brief undo. 1 new source record (2255 total).
+
 - Emoji picker, telehealth video consultation, and digital loyalty card
   wallet pass patterns extended — the picker treated as a retrieval
   problem where search-first and browse-first both work, recents as the

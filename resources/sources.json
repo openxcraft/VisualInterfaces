@@ -18033,6 +18033,14 @@
    "type": "article",
    "accessed": "2026-12-23",
    "notes": "A shoppable video guide published 11 August 2026, opened and verified live: a video has a content layer and a commerce layer and becomes shoppable only when a destination system connects it to product binding, tags, price, stock, cart, and checkout; three platform patterns — marketplace product media, creator or social shopping, and merchant storefront — set what the content must show; every scene maps to a product decision from early identification through complete view, useful action, and evidence to a final frame on the exact tagged product; the product stays inside a central safe zone clear of platform controls, with a poster matching the tagged variant; handover includes exact product, variant, destination, timestamps, captions, approved claims, and a tagging fallback; and measurement follows only the path the platform exposes, with returns as a guardrail."
+  },
+  {
+   "title": "Cinema seat map and showtime update notes: December 2026",
+   "url": "https://drop70mm.com/whats-new",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-23",
+   "notes": "Update notes dated 11, 15, and 19 December 2026, opened and verified live: zoomed seat maps glide with momentum and soft edge bounce, with zoom buttons and double-tap zoom, and a swipe across seats paints them on touch screens with a live range callout above the finger; showtimes at a venue can be moved between inside the open seat map using a showtime strip, a horizontal swipe across the header, or the left and right arrow keys, with the auditorium anchored in place as seats shift across the day, including sold-out and available-soon showtimes; unsubscribing or clearing saved seats shows a brief undo; last-checked times and showtimes stay current automatically on reopening or opening a film, without pull-to-refresh; and where live seat maps and seat alerts are paused for two venues, those venues link directly to their own box office with live showtime availability and new-showtime alerts while seats are picked on the venue site."
   }
  ]
 }
