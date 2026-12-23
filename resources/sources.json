@@ -18129,6 +18129,14 @@
       "type": "article",
       "accessed": "2026-12-23",
       "notes": "Release notes dated 9 December 2026, opened and verified live: riders travelling together can ride under one account, with a group leader adding vehicles by scanning their codes before or during the ride and starting, parking and ending each one on their own phone; each vehicle is a separate rental with its own end steps, summary and payment choice, so one vehicle that fails to start does not block the others. A group ride button sits above the scan control on the map and on the vehicle sheet, the leader confirms group leader terms before every group ride, vehicles are added by scan or typed code up to the limit set for the vehicle category, and a vehicle reserved before the group ride becomes vehicle 1; each added vehicle waits with its number and standard rate until start, which asks for personal or business use and offers the insurance option as for a single rental, and a waiting vehicle can be removed. Running vehicles show number, riding or parked state and their own park and end buttons, each vehicle ends on its own, and ride passes apply to every vehicle in the group. A banner on the vehicle sheet and group ride sheet lets riders add a voucher code in one tap before starting a rental instead of starting a paid ride first."
+    },
+    {
+      "title": "Photo proof of delivery sent to whoever ordered: 14 December 2026",
+      "url": "https://kedaify.com/en/new/proof-of-delivery",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-23",
+      "notes": "Feature note dated 14 December 2026, opened and verified live: on a delivery order the seller taps a delivered-with-photo control, takes one to three photographs of the goods where they were delivered under a standing reminder to photograph the goods only, with no identity documents or children and asking first where a person would appear, adds who received it and an optional note, and sends a link by messaging app or copied link to whoever ordered where that differs from the recipient. The proof page shows the day and time in the viewer's own time zone, who received it, enlargeable photographs, the note, and what was in the order, with no prices, address, or phone number; it stays out of search listings, opens only for link holders, never uses a delivery photograph as the link preview, and closes by itself ninety days after opening, closable sooner or reopenable on a new link, while the seller keeps the photographs in the dashboard. On the order card the proof shows its photograph, time, and whether the buyer opened it, and can be corrected afterwards; a cancelled order's page says only that it was cancelled. Photo proof is only for orders delivered to an address, not pickup or dine-in, and the buyer can message the seller from the proof page."
     }
   ]
 }

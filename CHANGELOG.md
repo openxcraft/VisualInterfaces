@@ -7,6 +7,27 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Parcel sending and courier booking pattern extended — where
+  the person who ordered is not the person who receives the
+  delivery, the seller or courier can attach up to a few
+  photographs of the goods where they were delivered, under a
+  standing reminder to photograph the goods only, with no
+  identity documents or children and asking first where a
+  person would appear, plus who received it and an optional
+  note, and send the proof as a link to whoever ordered. The
+  proof page shows the delivery time in the viewer's own time
+  zone, who received it, enlargeable photographs, and what
+  was in the order, but no prices, address, or phone number;
+  it stays out of search listings, opens only for link
+  holders, never uses a delivery photograph as the link
+  preview, and closes by itself after a stated period, with
+  the seller able to close or reopen it while keeping the
+  photographs. The order card shows the proof photograph, its
+  time, and whether the buyer opened it, corrections stay
+  possible afterwards, and photo proof is offered only for
+  orders delivered to an address.
+  1 new source record (2267 total).
+
 - Shared bike and scooter rental pattern extended — where
   several people ride together under one account, one leader
   confirms the safety and responsibility terms, then adds each
