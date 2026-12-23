@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Smart garden and plant care pattern extended — plants due at
+  the same time group into one care round to tick off, a reminder
+  can be answered done, still moist, or snoozed for an hour with
+  still moist logging no watering and asking again after a stated
+  short interval, quiet hours hold night reminders until they
+  end, a timed care task rings at the end and marks itself done,
+  a longer dormant-season interval asks before switching, and a
+  retired plant keeps its photos and history in a restorable
+  archive with reminders stopped. 1 new source record (2270
+  total).
+
 - Shared expense splitting pattern extended — in a shared monthly
   budget, changing who pays a bill, its amount, due date, or
   frequency from a later month's page starts in that month and
