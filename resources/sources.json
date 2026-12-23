@@ -17785,6 +17785,14 @@
       "type": "release notes",
       "accessed": "2026-12-23",
       "notes": "Release notes dated 14 December 2026 (version 3.26.10), opened and verified live: customers previously had to call support to change a delivery date, and a new self-service option lets them reschedule directly from the online tracking page; the request option appears only on eligible orders that are already scheduled, on standard delivery, outside the configured minimum-notice window, and not already in transit or delivered; identity is confirmed with a one-time code sent by email and text message before picking a new date from the normal list of available dates; the order moves to the new date automatically and the customer receives an email and text message confirming it; each account can turn the option on or off and set the required notice, defaulting to five days and configurable between two and ten."
+    },
+    {
+      "title": "Weather widgets by horizon and closed-app alert rules, December 2026",
+      "url": "https://www.frankweather.com/changelog.html",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-23",
+      "notes": "Release notes dated 22 December 2026, opened and verified live: dedicated widgets for the current day, hourly, three-day, weekly and alert status, including a large tablet size and a watch corner complication, with sky-reactive gradients, day and night artwork and temperature range bars; widget refresh on app sync, alert arrival and tap, with a stale-station forecast fallback; closed-app alert severity filtering, a recent closed-app delivery history, live alert countdowns, muted-place badges, a forecast refresh control, and escalation with an overlay badge for an observed tornado."
     }
   ]
 }

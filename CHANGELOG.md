@@ -7,6 +7,27 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Weather app interface pattern extended —
+  widgets are offered by horizon —
+  current day, coming hours, next few
+  days, week, and alert status alone —
+  sized down to a watch corner, with
+  day and night artwork and a
+  temperature range bar; a widget
+  refreshes on app sync, on alert
+  arrival, and on tap where allowed,
+  and a stale station falls back to
+  the forecast marked as stale rather
+  than leaving old figures looking
+  current; closed-app alerts filter
+  by severity, delivered alerts keep
+  a short history, an alert in force
+  shows a live countdown, a muted
+  place is badged as muted, and a
+  plain refresh control sits beside
+  the figures with their update time.
+  1 new source record (2224 total), opened and verified live.
+
 - Order tracking pattern extended —
   where a scheduled delivery can be
   moved, the reschedule control sits
