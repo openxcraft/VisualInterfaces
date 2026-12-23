@@ -15215,6 +15215,144 @@ hen
    rule, recorded as a new source record. Done when the extended row
    passes all quality gates.
 
+854. Extend the Lightweight app entry row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: design for a short,
+   specific task tied to a place or a moment — parking payment, ordering
+   at a table, unlocking a bike, checking in to an event, collecting a
+   loyalty stamp, registering a warranty — where the person has a single
+   job and the job ends quickly, and refuse the format where the task
+   needs full account setup, long onboarding, heavy media, or constant
+   background activity, since a service that only makes sense after a
+   profile is built will feel incomplete in light form; there, offer the
+   full app first and keep the light version for returning visitors.
+   Entry is a scanned code, a tapped tag, or a link, so keep that code
+   or link stable once it is printed, because a printed sticker is hard
+   to replace, and follow each platform's current registration rules
+   rather than assuming the two platforms match. Design inside hard
+   limits on size, permissions, and background running: keep the
+   download small enough to feel instant on a poor mobile connection,
+   ask only for the permissions the single task needs at the moment they
+   are needed, store only what the task needs and keep account data in
+   the full app, and check the current limits on sensors and background
+   location before promising a feature. Payments go through the
+   platform's own payment method, not a custom card form, and the whole
+   flow is tested on the slowest phone and weakest network expected in
+   the venue, because the simulator does not always show what the person
+   at the counter will see. Share one identity with the full app so
+   order history and loyalty stamps are already there if the person
+   installs later, without a second password, and decide early which
+   data stays on the device, which goes to the server, and which is
+   removed when the session ends, describing it the same way in both
+   places. Measure the experience by its task, not by installs — how
+   many start, how many finish, and where they drop out, compared with
+   the same task in the full app — and give the venue a simple way to
+   update menu, price, or opening hours so the light experience does not
+   go stale — distinct from the install prompt row, which offers
+   installing a web app, and from the code scanner row, which captures a
+   code. Sources so far are a light app experiences guide published in
+   November 2026, with the single-task rule, the stable-printed-code
+   rule, the hard-limits rule, the platform-payment rule, the
+   shared-identity rule, and the measure-by-task rule, recorded as a new
+   source record. Done when the extended row passes all quality gates.
+
+855. Extend the Size guide and fit recommendation row in
+   `catalog/patterns.md` with the full pattern depth the row now lacks:
+   treat every unanswered size question as one of three outcomes — the
+   shopper leaves, orders two sizes and returns one, or guesses wrong
+   and returns everything — so the guide exists to prevent the return,
+   not to document the chart. Put the guide link directly beside or just
+   above the size selector, in the same row as the size label, and open
+   it without leaving the product page, in a side panel or bottom sheet
+   that keeps the product and selected colour visible, with a clear
+   close control that returns focus to the size selector; preselect the
+   chart for this product rather than opening a menu of every chart in
+   the store, tucking the rest behind an other-charts control. Use
+   buttons for sizes, not a dropdown, since a dropdown hides which sizes
+   exist and which are sold out, and keep sold-out sizes visible but
+   marked unavailable. Map each size to real measurements in both inches
+   and centimetres with a remembered units toggle, include international
+   conversions only for the markets served, and label plainly whether
+   the numbers are body measurements or garment measurements, since the
+   two answer different questions; invite the shopper to measure a
+   similar item they already own and love and compare it with the
+   garment measurements. Explain how to measure with one-line
+   instructions per point, and state the between-sizes advice plainly.
+   Put a fit block near the selector — a fit summary, the cut with a
+   one-line meaning, the height and size worn by the person pictured,
+   fabric stretch, and key lengths — because the chart cannot say how
+   this item compares with normal sizing. Aggregate fit feedback from
+   reviews into one signal near the selector, on a
+   too-small-to-too-large scale, with optional reviewer height, usual
+   size, and size purchased, filtering by similar shoppers, and hide the
+   summary until enough responses exist for it to mean something; when
+   the aggregate disagrees with the fit note, update the fit note. Add a
+   fit finder or try-on only after charts, fit notes, and review data
+   are solid, keep the chart visible as a fallback for shoppers who will
+   not complete a quiz, and never promise that a try-on picture
+   guarantees fit. Build charts as real accessible tables with header
+   cells and a caption, never as an image, keep the size column sticky
+   while measurements scroll sideways on a phone, highlight the
+   already-selected size when the guide opens, describe sizes neutrally
+   by their actual range, and feed return reasons back into the content
+   on a regular cycle — distinct from the product variant selection row,
+   which chooses among option groups, and from the return and exchange
+   request row, which handles a return after purchase. Sources so far
+   are an ecommerce size guide design guide, with the prevent-the-return
+   rule, the beside-the-selector rule, the product-specific-chart rule,
+   the body-versus-garment rule, the fit-block rule, the
+   aggregate-fit-signal rule, and the real-table rule, recorded as a new
+   source record. Done when the extended row passes all quality gates.
+
+856. Extend the Shoppable video row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: a video has a content layer and
+   a commerce layer, and it only becomes shoppable when a destination
+   system connects it to a product action — product binding, tags,
+   title, price, stock, eligibility, cart, and checkout — so keep the
+   product visible and leave room for platform controls without drawing
+   those controls into the video. Recognise which platform pattern
+   applies before designing: marketplace product media, where the
+   product page already owns the item context and the video shows setup,
+   parts, scale, and operation; creator or social shopping, where an
+   eligible account tags through platform tools and the tagged product
+   stays prominent and meaningfully used; or a merchant storefront,
+   where the store controls page, media, links, and checkout and the
+   promise, variant, crop, and poster match the real page. Map every
+   scene to a product decision — opening shows the hero product early
+   enough to identify it, a complete view establishes shape, variant,
+   colour, and scale, a useful action demonstrates one operation,
+   texture, fit, or result, evidence holds on the detail that supports
+   the decision, and the final frame returns to the exact product the
+   control will reference — answering the decision blocker closest to
+   purchase rather than broad lifestyle footage that creates interest
+   without resolving uncertainty. Keep the hero product, result, and
+   essential text inside a conservative central safe zone, away from the
+   top, bottom, and side zones where platforms place captions, mute
+   controls, product chips, and calls to action, preview every target
+   ratio with representative overlays, make separate compositions where
+   controls occupy different areas, and use a clean poster that matches
+   the tagged product and variant. Hand over a complete package: the
+   approved master and poster, the exact product, variant, and
+   destination, appearance timestamps, safe area, caption file, approved
+   title, claim, disclosure, and usage rights, and a tagging fallback.
+   Fix the failures that break the path at their source — a briefly
+   shown product is re-edited until it is prominent and identifiable, a
+   tag showing a different variant is aligned in colour, size, poster,
+   and destination, a claim that exceeds the product page is removed or
+   approved before publishing, and stale price or stock is fixed in the
+   commerce layer rather than hidden in a new video. Measure only the
+   path the platform can actually expose, from eligible impressions
+   through meaningful view, product control opens, product-page visits,
+   and cart and purchase, with returns and cancellations as quality
+   guardrails — distinct from the product variant selection row, which
+   chooses a combination on a product page, from the live broadcast chat
+   overlay row, which shows messages over a live picture, and from the
+   carousel row, which rotates peer slides. Sources so far are a
+   shoppable video guide published in August 2026, with the two-layers
+   rule, the three-platform-patterns rule, the scene-to-decision rule,
+   the safe-zone rule, the complete-handover rule, and the
+   measure-the-exposed-path rule, recorded as a new source record. Done
+   when the extended row passes all quality gates.
+
 ## Review notes
 
 - Completed this review (deep editorial 2026-11-18): three new
@@ -21173,6 +21311,35 @@ hen
   616, 630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767,
   768, 769, 770, 771, 772, 773, 774, 775, 777, 778, 792, 793, 839,
   840, 841, 842, 843, 844, 848, 849, 850, 852, 853.
+
+- Completed this review (deep editorial 2026-12-23, second cycle of the
+  day): three row extensions in `catalog/patterns.md` — Emoji picker,
+  Telehealth video consultation, and Digital loyalty card wallet pass —
+  completing roadmap actions 848, 849, and 850. Each extension follows
+  the guide recorded with its action when it was written. Three new
+  improvement actions added (854 Lightweight app entry extension, 855
+  Size guide and fit recommendation extension, and 856 Shoppable video
+  extension), the three thinnest pattern rows without an existing
+  action, at 1481, 1481, and 1491 characters against a median of 2359;
+  whitespace-tolerant dedup confirmed no existing action for any of the
+  three. 3 new source records (2254 total); the three guides behind the
+  new actions were opened and verified live this cycle. Coverage matrix
+  checked against reality and unchanged (573 pattern rows, Full 585, Gap
+  64): row extensions add depth, not rows, and no new row has been added
+  since the last matrix update. Research: light app entry, size guide,
+  and shoppable video guides assessed for the new actions. Open actions
+  after this review: 288, 290, 299, 301, 302, 303, 304, 305, 307, 308,
+  309, 310, 313, 314, 315, 318, 329, 331, 332, 336, 343, 344, 349, 350,
+  352, 355, 356, 357, 358, 361, 362, 363, 364, 365, 366, 367, 368, 369,
+  372, 373, 374, 378, 381, 382, 384, 385, 386, 387, 389, 390, 391, 392,
+  393, 404, 415, 416, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430,
+  431, 432, 433, 434, 436, 437, 438, 439, 440, 441, 442, 443, 445, 446,
+  447, 448, 449, 450, 451, 452, 462, 467, 468, 469, 470, 476, 477, 479,
+  484, 486, 487, 488, 495, 496, 497, 499, 504, 505, 523, 524, 527, 528,
+  529, 530, 531, 532, 536, 537, 538, 583, 585, 586, 600, 601, 605, 606,
+  607, 615, 616, 630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766,
+  767, 768, 769, 770, 771, 772, 773, 774, 775, 777, 778, 792, 793, 839,
+  840, 841, 842, 843, 844, 852, 853, 854, 855, 856.
 
 ## Pre-publish checklist
 

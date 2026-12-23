@@ -18001,6 +18001,38 @@
    "type": "article",
    "accessed": "2026-12-23",
    "notes": "An announcement dated 23 December 2026, opened and verified live: a redesigned television home screen for sets arriving the following year puts entertainment discovery at the centre from switch-on, bringing streaming, gaming, sports, news, and other video together in one destination. A content-forward approach lets viewers move across content, applications, and categories in one continuous surface instead of opening individual applications to see what is available; selecting a recommended title shows its synopsis, ratings, cast and directors, related content, and the available providers, so where to watch is chosen without entering several applications. Recommendations include seasonal programming and locally relevant content, with dedicated destinations for gaming and sports. Signing in gives a personalised home and a personal page customised around the features and information used most, including split-screen viewing options; widget, feature, and content availability varies by country, compatible set, and service, and some content requires launching the relevant application, signing in, or subscribing."
+  },
+  {
+   "title": "Ferry mobile application booking suspension notice: December 2026",
+   "url": "https://www.bcferries.com/app",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-23",
+   "notes": "A notice current on 23 December 2026, opened and verified live through the application page: a security vulnerability was identified in the mobile application and, out of caution, the booking and booking-management functions were temporarily disabled while it is addressed. Customers can continue to make and manage bookings on the website, while sailing schedules and current conditions remain available through the application. Credit card information is stated not to be stored within the mobile application, no return date is given, and customers are told they will be kept updated as the work progresses, at a busy holiday travel time."
+  },
+  {
+   "title": "App Clips and Instant Apps: Light App Experiences",
+   "url": "https://hundredseas.com/en/insights/app-clips-and-instant-apps",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-23",
+   "notes": "A light app experiences guide published 24 November 2026, opened and verified live: the best fits are short tasks tied to a place or moment — parking payment, table ordering, event check-in, loyalty stamps — while full account setup, long onboarding, heavy media, and constant background activity are poor fits; entry is a scanned code, tapped tag, or link, kept stable once printed; hard limits on size, permissions, and background running mean designing the smallest useful version, asking only for task permissions when needed, and storing only what the task needs; payments use the platform's own method and are tested on a real device; one shared identity carries history into the full app; and success is measured by task completion, not installs."
+  },
+  {
+   "title": "Ecommerce Size Guide Design: Charts That Cut Returns",
+   "url": "https://webdesignuiux.com/ecommerce-size-guide-design/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-23",
+   "notes": "An ecommerce size guide design guide, opened and verified live: the guide link sits beside the size selector and opens the product-specific chart without leaving the product page, in a side panel or bottom sheet returning focus on close, with size buttons rather than a dropdown; measurements appear in inches and centimetres, labelled as body or garment measurements, with how-to-measure instructions and plain between-sizes advice; a fit block near the selector gives the fit summary, cut, pictured height and size worn, and stretch; review fit ratings aggregate into one too-small-to-too-large signal near the selector, hidden until enough responses exist; fit finders come only after the basics, with the chart kept as fallback; and charts are real accessible tables, never images, updated from return reasons."
+  },
+  {
+   "title": "Shoppable Video Guide for Product-Led Commerce Content",
+   "url": "https://make-ad.com/resources/shoppable-video-guide",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-23",
+   "notes": "A shoppable video guide published 11 August 2026, opened and verified live: a video has a content layer and a commerce layer and becomes shoppable only when a destination system connects it to product binding, tags, price, stock, cart, and checkout; three platform patterns — marketplace product media, creator or social shopping, and merchant storefront — set what the content must show; every scene maps to a product decision from early identification through complete view, useful action, and evidence to a final frame on the exact tagged product; the product stays inside a central safe zone clear of platform controls, with a poster matching the tagged variant; handover includes exact product, variant, destination, timestamps, captions, approved claims, and a tagging fallback; and measurement follows only the path the platform exposes, with returns as a guardrail."
   }
  ]
 }

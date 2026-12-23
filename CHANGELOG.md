@@ -7,6 +7,43 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Emoji picker, telehealth video consultation, and digital loyalty card
+  wallet pass patterns extended — the picker treated as a retrieval
+  problem where search-first and browse-first both work, recents as the
+  highest-value space, skin tone as one preference, and choosing never
+  closing the panel; telehealth designed around one journey with
+  emergency guidance up front, cost before confirmation, permission at
+  the device check, an honest waiting room, and confirmation before
+  ending a visit; and the wallet pass front carrying only what is
+  checked in two seconds, a live balance, tier art, and a barcode
+  encoding only the member identifier with a clear quiet zone. Three new
+  improvement actions added (854 lightweight app entry, 855 size guide
+  and fit recommendation, 856 shoppable video), the three thinnest rows
+  without an existing action. 3 new source records (2254 total), opened
+  and verified live.
+
+- Ferry booking pattern extended —
+  when booking or booking management
+  is switched off in the application
+  for a security reason, the notice
+  sits where those actions were and
+  stays visible, naming what is
+  paused, what still works such as
+  schedules and current conditions,
+  and the other route that can still
+  make and manage bookings. A missing
+  booking screen is stated not to be a
+  cancellation: existing bookings
+  stand, the booking reference is the
+  key on the other route, and no
+  second ticket should be bought for
+  the same sailing. What payment
+  details the application holds is
+  stated, no unset return date is
+  promised, and the update channel is
+  named. 1 new source record (2251
+  total).
+
 - Remote-control input interface
   section extended — a television home
   screen may put content ahead of
