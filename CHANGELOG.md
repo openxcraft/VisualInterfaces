@@ -7,6 +7,33 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Smartwatch workout tracking pattern
+  extended — media controls sit one
+  horizontal swipe away during the
+  workout, with the session still
+  recording; one press of the
+  physical button pauses and a
+  double press finishes the current
+  interval and starts the next;
+  intervals can be tracked and
+  added mid-session rather than
+  fixed before starting; the
+  pre-workout countdown can be
+  switched off or skipped with a
+  tap; brief alerts cover heart-rate
+  zone changes, pace and heart-rate
+  targets, and completed splits,
+  returning to the live figures on
+  their own; and pool swimming
+  shows the lap count in the key
+  metrics and the summary, takes
+  the pool length from the workout
+  settings, locks touch in the
+  water automatically, and keeps
+  open-water swimming as its own
+  mode.
+  1 new source record (2228 total), opened and verified live.
+
 - Calendar and scheduling pattern extended —
   a free gap between events is
   shown as a labelled interval

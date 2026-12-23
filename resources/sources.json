@@ -17817,6 +17817,14 @@
       "type": "changelog",
       "accessed": "2026-12-23",
       "notes": "Changelog entry dated 14 December 2026, opened and verified live: in the desktop agenda a free interval between calls is labelled with its length and can be opened to plan a task into it, choosing one from the task list; the join control for the next call stays in view while scrolling; and in week planning a task can be dragged into the week and dropped onto another task to stack them so they move together."
+    },
+    {
+      "title": "Watch workout controls, intervals, alerts and pool swimming update, December 2026",
+      "url": "https://gadgetbond.com/google-fitbit-edge-december-update-2026/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-23",
+      "notes": "Report published 8 December 2026 about a December software update announced 7 December 2026, opened and verified live: during an active workout a horizontal swipe reaches media controls for play, pause, skip and volume without leaving the session; a single press of the side button pauses and a double press finishes an interval and begins the next; a dedicated intervals view lets intervals be tracked and added while exercising instead of following a structure fixed in advance; a start setting turns the pre-workout countdown on or off and a tap skips it; alerts cover heart-rate zone changes, pace and heart-rate targets and mile or kilometre splits with a brief three-second recap, plus low battery and disconnected phone indicators; pool swimmers see laps in the key metrics view and the post-workout summary, can set the pool length in workout settings, and get automatic water lock, with a separate open swim mode."
     }
   ]
 }
