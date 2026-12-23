@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Email list unsubscribe pattern
+  extended — lists that ask for a
+  message to be sent in order to
+  leave get the same one-click
+  control as lists with a link;
+  confirming states that the
+  leaving message will be sent
+  from the subscribed address and
+  sends it for the person, so
+  leaving never means composing a
+  message to an unfamiliar
+  address; a failed sending is
+  stated in place with the manual
+  route offered rather than the
+  person being reported as
+  removed; and the confirmation
+  and suppression record are the
+  same whichever route was taken.
+  1 new source record (2229 total), opened and verified live.
+
 - Smartwatch workout tracking pattern
   extended — media controls sit one
   horizontal swipe away during the

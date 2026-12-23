@@ -17825,6 +17825,14 @@
       "type": "article",
       "accessed": "2026-12-23",
       "notes": "Report published 8 December 2026 about a December software update announced 7 December 2026, opened and verified live: during an active workout a horizontal swipe reaches media controls for play, pause, skip and volume without leaving the session; a single press of the side button pauses and a double press finishes an interval and begins the next; a dedicated intervals view lets intervals be tracked and added while exercising instead of following a structure fixed in advance; a start setting turns the pre-workout countdown on or off and a tap skips it; alerts cover heart-rate zone changes, pace and heart-rate targets and mile or kilometre splits with a brief three-second recap, plus low battery and disconnected phone indicators; pool swimmers see laps in the key metrics view and the post-workout summary, can set the pool length in workout settings, and get automatic water lock, with a separate open swim mode."
+    },
+    {
+      "title": "Email release notes, December 2026",
+      "url": "https://email.eu/releases",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-23",
+      "notes": "Release notes opened and verified live. The 18 December 2026 entry states that unsubscribe now also works for mailing lists that ask for an email to leave, and that the service sends that email for the person once they confirm, instead of leaving them to compose and send it themselves."
     }
   ]
 }
