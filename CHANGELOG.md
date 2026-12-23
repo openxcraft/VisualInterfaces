@@ -7,6 +7,27 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Calendar and scheduling pattern extended —
+  a free gap between events is
+  shown as a labelled interval
+  with its length stated, and can
+  be opened to plan a task into it
+  by choosing from the task list,
+  so spare time is usable without
+  first creating a blank event;
+  the join control for the next
+  call stays in view while the
+  agenda scrolls; and a task
+  dragged into the week can be
+  dropped onto another task to
+  stack them, so the pair moves
+  together as one block, with the
+  stacking stated before the drop
+  is committed and a stack
+  splittable again without moving
+  either task.
+  1 new source record (2227 total), opened and verified live.
+
 - E-reader and reading app pattern extended —
   a footnote opens as a popup over
   the current page rather than

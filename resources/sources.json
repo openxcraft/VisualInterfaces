@@ -17809,6 +17809,14 @@
       "type": "article",
       "accessed": "2026-12-23",
       "notes": "Report dated 16-17 December 2026, opened and verified live, with the underlying launch post opened and verified live as well: default shelves are want to read, currently reading, finished and did not finish, with two optional shelves that can be turned on, interested for a book the reader is not ready to commit to and paused for a book set aside that is not a did-not-finish; custom lists are separate from shelves and not mutually exclusive, so one book can sit on several lists; footnotes open as a popup so the reader does not leave the current page, and the note can be highlighted from there; and the progress control can show percent of the book, page number, time left in the chapter, time left in the book, or pages left in the chapter, chosen by tapping the percentage display."
+    },
+    {
+      "title": "Calendar free-gap task planning and task stacking, December 2026",
+      "url": "https://www.calendar0.app/changelog",
+      "category": "patterns",
+      "type": "changelog",
+      "accessed": "2026-12-23",
+      "notes": "Changelog entry dated 14 December 2026, opened and verified live: in the desktop agenda a free interval between calls is labelled with its length and can be opened to plan a task into it, choosing one from the task list; the join control for the next call stays in view while scrolling; and in week planning a task can be dragged into the week and dropped onto another task to stack them so they move together."
     }
   ]
 }
