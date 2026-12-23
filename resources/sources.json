@@ -17849,6 +17849,14 @@
       "type": "changelog",
       "accessed": "2026-12-23",
       "notes": "Changelog opened and verified live. The 5 December 2026 entry states that every confirmed section card on a song has a repeat toggle to loop a chorus, bridge, or solo without leaving the player, and that the share bar lets a shared link start right at any section; the 10 December 2026 entry states that expired share links still take listeners to the song or artist keeping section timestamps instead of an error page."
+    },
+    {
+      "title": "Podcast per-show skip distances, episode text translation, and episode note export, December 2026",
+      "url": "https://yourpods.app/whats-new/",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-23",
+      "notes": "December 2026 release notes, opened and verified live: skip forward and back distances can be set per show from 1 to 300 seconds and the same distance is used by the player, lock screen, car display, headphones, widgets, voice control, and desktop shortcuts; an episode title, show notes, and chapters can be translated on the device into a chosen language with a switch back to the original at any time; an episode can be exported as one plain-text note holding the listener notes, chapters, show notes, and transcript, with every timestamp opening the episode at that moment, and lines quoted in a note are highlighted in the transcript in the note colour."
     }
   ]
 }

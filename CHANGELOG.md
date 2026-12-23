@@ -7,6 +7,34 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Podcast app playback interface
+  pattern extended — the skip
+  distance can belong to the show,
+  with its own forward and back
+  distances within a stated range,
+  the general default applying
+  where a show has none, and the
+  same distance used by the
+  player, lock screen, car
+  display, headphones, widgets,
+  voice control, and keyboard
+  shortcuts; episode text can be
+  translated on the device — title,
+  show notes, and chapter names
+  together — with the translation
+  stated, the audio left as
+  recorded, and a one-action
+  return to the original wording;
+  and the whole episode can be
+  exported as one plain-text note
+  holding the listener's own notes,
+  chapters, show notes, and
+  transcript, with every timestamp
+  linking back to that moment and
+  quoted lines marked in the
+  transcript.
+  1 new source record (2232 total), opened and verified live.
+
 - Music streaming playlist and
   queue pattern extended — where a
   track is divided into named
