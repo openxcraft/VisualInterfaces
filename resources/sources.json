@@ -18113,6 +18113,14 @@
       "type": "article",
       "accessed": "2026-12-23",
       "notes": "Release notes dated 21 December 2026, opened and verified live: the bookshelf lines books up as rows of spines once there are six or more and shows front covers for up to five, with covers and spines adapting to dark mode; a log at the top of the bookshelf shows days read and reading time this month, total finished books, a row of dots marking days read, and a monthly list of finished books, with earlier finishes grouped as date not recorded and finished dates syncing between phone and tablet; an unread filter was added, touch and hold adds a book to favourites or marks it as read, and bookshelf search opens without scrolling back to the top."
+    },
+    {
+      "title": "Doorbell monitors that show who is at the door: December 2026",
+      "url": "https://a7reports.com/blog/whats-new-2026-12-21/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-23",
+      "notes": "Release notes dated 21 December 2026, opened and verified live: a screen shows the doorbell cameras by itself when somebody presses the doorbell or is seen at the door, then goes back to what it was showing; it only shows and never answers, talks, or records, and a television monitor keeps nothing of the pictures and returns the set to what it was showing or to sleep. Owners and admins add a monitor with a one-time token, choose which doorbells show on it, and set screen on, inputs, how long, quiet hours, and sound; the monitor settings show whether the screen answers the turn-on and input-switch signals; a monitor shows a visitor to whoever is in the room and can be revoked at any time."
     }
   ]
 }

@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Smart home security camera pattern extended — a show-only
+  doorbell monitor for a shared screen shows the door camera by
+  itself when the doorbell is pressed or a person is seen, for a
+  stated time, then returns to what it was showing or goes back
+  to sleep, and never answers, talks, or records and keeps none
+  of the pictures; each monitor is set up with a one-time token,
+  choosing which doorbells may appear and what it does on a ring
+  (turn the screen on, switch inputs, how long it stays, quiet
+  hours, sound), with whether the screen answers the turn-on and
+  input-switch signals stated before relying on them and the
+  monitor revocable at any time; set-up warns plainly that the
+  monitor shows the visitor to whoever is in the room.
+  1 new source record (2265 total).
+
 - E-reader and reading app pattern extended — the bookshelf
   changes density with its size, showing front covers for a
   handful of books and rows of spines once it holds six or more,
