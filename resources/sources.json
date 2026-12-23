@@ -17937,6 +17937,14 @@
    "type": "release-notes",
    "accessed": "2026-12-23",
    "notes": "Release notes dated 9 December 2026, opened and verified live: an outbound drop-off option lets authorised users leave shipments in a locker without a shipment request or a package management account — at the kiosk they choose drop-off, scan identification, scan the tracking number, and place the parcel in the assigned locker; staff are notified and collect through a dedicated pickup workflow, and drop-offs and pickups appear in audit logs and reports. The kiosk welcome-screen pickup message can be customised per locker with a character limit and remaining count, replacing a fixed scanning prompt so instructions match the sign-in methods that location uses; clearing it restores the default. Support and contact information can be set once for a whole locker bank, with a note that a kiosk software update may be required before it appears."
+  },
+  {
+   "title": "Photo timeline folder scope, album sharing indicators, and album sorting: December 2026 release notes",
+   "url": "https://apps.nextcloud.com/apps/nextsync/releases",
+   "category": "patterns",
+   "type": "release-notes",
+   "accessed": "2026-12-23",
+   "notes": "Release notes updated 22 December 2026, opened and verified live, covering a beta series: timeline folders let each person choose which folders the timeline shows from a control at the top of the timeline — pick folders to show or keep all files, plus folders to leave out such as screenshots — and memories, places, the map, videos, and search follow the same choice while favourites, albums, people, and the folder list still show everything; the setting is per person, files are unchanged, folders can be hidden or shown from the folder view, and the first visit asks once, with closing keeping all files. A day-or-month switch on the filter bar groups photos and is remembered. Albums show who they are shared with through profile pictures under the title and on album cards — owner first, then everyone shared with, a group icon for groups, a counted overflow beyond six, and a link icon for a public link — with a share button on the person's own albums. Albums sort by newest or oldest photos, title, or number of items, and group by year. Deleting shows counted progress, and the duplicates view updates in place without reloading."
   }
  ]
 }

@@ -7,6 +7,42 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Photo library timeline and
+  albums pattern added — the
+  timeline carries its own scope
+  control: pick the folders it
+  shows, or keep all files, and
+  name folders to leave out such
+  as screenshots, with memories,
+  places, the map, videos, and
+  search following the same scope
+  while favourites, albums,
+  people, and the folder list
+  still show everything, so a
+  hidden photo is never mistaken
+  for a deleted one. The scope is
+  a per-person view choice that
+  changes no file, reachable from
+  the folder itself, asked once on
+  the first visit with closing
+  keeping all files. Day-or-month
+  grouping sits on the filter bar,
+  stays on the same photos, and is
+  remembered. Albums show who they
+  are shared with — owner first,
+  then each person, a group
+  marker, a counted overflow, and
+  a public-link marker — on the
+  card and under the title, and
+  sort by newest or oldest photos,
+  title, or item count, grouped by
+  year or not at all. Deleting
+  shows counted progress, and
+  duplicates update in place
+  without a reload. 1 new source
+  record (2243 total), opened and
+  verified live.
+
 - Parcel locker pickup pattern
   extended — where the same locker
   also accepts outbound parcels,
