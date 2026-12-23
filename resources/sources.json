@@ -17913,6 +17913,14 @@
    "type": "release notes",
    "accessed": "2026-12-23",
    "notes": "Release notes dated 22 December 2026, opened and verified live: connecting a grid flexibility scheme shows the next event at the top of the dashboard with a countdown; notices can be chosen for when an event is announced, before it starts, when it starts, and when it ends, on all devices or only some; every event is listed month by month; earnings for the period being viewed are estimated from meter readings and payment rates; events from before connecting can be added with the amount actually paid; changes made offline are kept and sent when back online."
+  },
+  {
+   "title": "Automatic bedtime mode from detected sleep with alarms kept active: December 2026 update report",
+   "url": "https://9to5google.com/2026/12/07/fitbit-edge-december-update/",
+   "category": "patterns",
+   "type": "news report",
+   "accessed": "2026-12-23",
+   "notes": "Report dated 7 December 2026, opened and verified live: a wrist tracker update adds an automatic bedtime mode that detects when the wearer falls asleep, turning off the display, disabling tilt-to-wake, and silencing calls and notifications while keeping alarms active; the mode turns itself off when the wearer wakes or dismisses the morning alarm, with companion settings in the phone health app on both major phone platforms."
   }
  ]
 }

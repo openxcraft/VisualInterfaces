@@ -7,6 +7,28 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Focus mode schedule pattern extended
+  — a sleep mode can start from
+  detected sleep rather than the
+  clock: when the worn device
+  judges the person has fallen
+  asleep, the display turns off,
+  raise-to-wake is disabled, and
+  calls and notifications are
+  silenced while alarms stay
+  active; the mode ends on its
+  own on waking or when the
+  morning alarm is dismissed;
+  detection is stated as an
+  estimate that can start late
+  or end early, with a manual
+  start and end kept, and the
+  companion settings sit with
+  the rest of the sleep settings,
+  naming the devices detection
+  runs on.
+  1 new source record (2240 total), opened and verified live.
+
 - Home energy usage dashboard pattern extended
   — grid flexibility events that
   pay for using less at a stated
