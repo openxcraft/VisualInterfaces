@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Invitation response pattern extended — where the invitation is to a
+  paid event, the invited person accepts and buys their own ticket in
+  the same flow rather than the inviter asking a front desk or paying
+  for everyone, with the ticket price and what acceptance commits the
+  invitee to stated before they accept, the inviter's own place kept
+  separate from each guest's payment, and the inviter shown who has
+  accepted, who has paid, and who is still only invited, so a reply is
+  never read as a paid place. An incomplete guest payment states plainly
+  whether the place is held, for how long, and when it is released, and
+  a guest left off a booking is reported as left off rather than as
+  added. 1 new source record (2268 total).
+
 - Parcel sending and courier booking pattern extended — where
   the person who ordered is not the person who receives the
   delivery, the seller or courier can attach up to a few
