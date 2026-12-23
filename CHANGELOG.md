@@ -7,6 +7,37 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Blood donation appointment booking
+  rules extended — where urgent
+  requests for a named patient are
+  carried, each request has one page
+  with one shareable link anyone can
+  open, contact details appear only
+  once a donor says they can go, and
+  asking takes a few short steps
+  with sign-in at the end rather
+  than the start. A donor is told
+  before acting where a request
+  needs a group they cannot give or
+  their rest period is still
+  running, and can still share it
+  with someone who can give. A
+  second area such as a work area
+  sits beside the home area, a test
+  alert proves alerts can reach the
+  donor, and registration is allowed
+  before the donor knows their own
+  group. Pause and resume for
+  availability sit in a status
+  control at the top of the home
+  view, one activity timeline holds
+  requests answered and raised, and
+  when a rest period ends the donor
+  is told requests will start
+  arriving again while the centre
+  still checks eligibility on the
+  day.
+
 - Photo library timeline and
   albums pattern added — the
   timeline carries its own scope
