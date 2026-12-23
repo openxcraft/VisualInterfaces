@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Note-taking app pattern extended — on a phone the platform's own
+  buttons, menus, alerts, sheets, notices, and search fields are
+  used by default, with one interface setting that turns the native
+  presentation off without moving notes or settings and the oldest
+  system version it needs stated beside it; a formatting keyboard
+  above the typing keys puts headings, inline formatting, links,
+  footnotes, and lists one tap away, and a directional pad moves the
+  cursor, selects text, moves and indents lines, and inserts
+  callouts, code blocks, formulae, embeds, and tables, switching to
+  row and column controls inside a table and back on leaving it;
+  capture starts without opening the app from a home-screen widget,
+  quick-settings tile, lock-screen or control-centre entry, or
+  shortcut, into a new note or a voice capture that transcribes as
+  it is spoken with its languages stated at set-up, and scanning,
+  drawing, and photos sit in the attachment menu. 1 new source
+  record (2263 total).
+
 - Real-time departure board pattern extended — disruptions detected
   from live vehicle positions and timetable data before any official
   notice exists are labelled as automatically detected and kept

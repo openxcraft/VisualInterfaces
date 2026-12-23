@@ -18097,6 +18097,14 @@
       "type": "article",
       "accessed": "2026-12-23",
       "notes": "Post dated 6 December 2026, opened and verified live: experimental service alerts are generated automatically by analysing live vehicle position and timetable data, detecting cancelled trips, skipped stops, severe route delays, uneven headways, blocked corridors or possible detours before an official operator alert is published, with a filter for all entries, official only, or automatic only, and a note that the feature is experimental and official information should also be checked; the alerts panel groups entries by category and route with directions and active days, collapses long trip lists, dims ended trips, and shows a warning icon on the stop departure board and nearby-stops list where an alert applies; printable timetables produce a clean sheet without live-data clutter, all days side by side or one selected day, with a code that opens the exact same view live when scanned."
+    },
+    {
+      "title": "Native mobile note-taking interface with formatting keyboard: December 2026",
+      "url": "https://alternativekits.com/news/obsidian-1-16-mobile-native-voice-capture-free/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-23",
+      "notes": "Article dated 23 December 2026, opened and verified live: a note-taking app release announced 23 December 2026 makes the phone interface native by default on current systems, using native buttons, menus, alerts, sheets, notices, and search fields, with one interface setting to turn it off; a formatting keyboard puts headings, inline formatting, links, footnotes, and lists one tap away, and a directional pad moves the cursor, selects text, moves and indents lines, and inserts callouts, code blocks, formulae, embeds, and tables, switching to row and column controls inside a table; quick capture arrives through a home-screen widget and quick-settings tiles, voice capture transcribes as it is spoken with added languages, and scanning, drawing, and photos are built into the attachment menu."
     }
   ]
 }
