@@ -18049,6 +18049,14 @@
    "type": "article",
    "accessed": "2026-12-23",
    "notes": "Review dated 8 December 2026 of a 6 December 2026 release, opened and verified live: a home view with pinned folders, drives, and tags, a sidebar, and one bar for address, search, and commands; dual pane, colour tags, side-by-side columns, and real folder sizes; any file property can become a details column through a categorised, searchable column chooser, with draggable headers and layout-level defaults; sorting and grouping by any column, dates grouped by day, month, or year, and items without a value grouped separately; column and sort options follow the folder kind; typed folder aliases jump from the address bar; a plain-words search becomes type, date, and size filters with a hardware limit and an off switch; hold-to-preview, separate file and folder counts, and background preparation of drives and libraries at startup."
+  },
+  {
+   "title": "Weather alert expiry, per-area severity, and quiet updates: December 2026",
+   "url": "https://www.weatherapplibre.ca/changelog.html",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-23",
+   "notes": "Release notes dated 15 December 2026, with earlier notes dated 3 November 2026, opened and verified live: alerts that have ended clear right away instead of staying on screen or showing as still in effect when one message covers several areas; alerts show the severity and end time for the person's own area; two saved locations in the same region no longer miss an alert or show each other's; alerts issued earlier in the day are found when a location is added in the evening or the phone has been offline; alert checks continue when a download is cut off or one alert service is unavailable; updated alerts replace the existing notification quietly and alert again only if severity increases; cancelled and expired alerts clear their notification and banner; and an alert history records each alert once instead of once per update."
   }
  ]
 }

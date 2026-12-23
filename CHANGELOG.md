@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Weather app interface pattern extended — alerts clear as soon as
+  they end, are cancelled, or expire, from banner, list, and
+  notification alike; where one message covers several areas, the
+  severity and end time shown are those for the person's own area, and
+  two saved places in one region neither show each other's alerts nor
+  miss one covering both; adding a place or returning from offline
+  looks back for earlier alerts still in effect; an updated alert
+  replaces the existing notice quietly and alerts again only if
+  severity increases, recorded once in any alert history; and one
+  unavailable alert source never stops checks of the others. 1 new
+  source record (2257 total).
+
 - File manager pattern added — a home view of pinned folders, drives,
   and tags with one bar for address, search, and commands; any file
   property can become a details column through a categorised,
