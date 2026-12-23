@@ -7,6 +7,30 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Smart TV programme guide pattern extended
+  — recordings held away from a
+  set with no storage of its own,
+  with total hours of room stated
+  before the first recording; one
+  options control offering
+  bookmark, reminder, one episode,
+  or the whole series, with the
+  choice stated before confirming;
+  recordings beside the watchlist
+  in the library, told apart by
+  label, with saved items and
+  scheduled recordings managed in
+  one dedicated area; unrecordable
+  programmes saying so up front
+  with a reminder or watchlist
+  offered instead; a mini guide
+  during playback for subtitles
+  and programme information
+  without pausing; and search by
+  partial memory with follow-up
+  questions narrowing results.
+  1 new source record (2238 total), opened and verified live.
+
 - Habit streak pattern extended
   — time-of-day achievements are
   judged by the local time where
