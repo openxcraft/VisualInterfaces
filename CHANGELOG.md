@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- File manager pattern added — a home view of pinned folders, drives,
+  and tags with one bar for address, search, and commands; any file
+  property can become a details column through a categorised,
+  searchable chooser, with sorting and grouping by any column and
+  items without a value grouped rather than hidden; column and sort
+  options follow the folder kind; typed folder aliases jump from the
+  address bar; a plain-words search shows the filters it produced,
+  with its hardware limit stated and a switch to turn it off; and
+  hold-to-preview with separate file and folder counts. 1 new source
+  record (2256 total).
+
 - Cinema ticket booking pattern extended — showtimes can be moved
   between inside the open seat map, by strip, header swipe, or arrow
   keys, with the auditorium anchored while seats change and sold-out and

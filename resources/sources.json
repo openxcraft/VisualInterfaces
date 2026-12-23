@@ -18041,6 +18041,14 @@
    "type": "article",
    "accessed": "2026-12-23",
    "notes": "Update notes dated 11, 15, and 19 December 2026, opened and verified live: zoomed seat maps glide with momentum and soft edge bounce, with zoom buttons and double-tap zoom, and a swipe across seats paints them on touch screens with a live range callout above the finger; showtimes at a venue can be moved between inside the open seat map using a showtime strip, a horizontal swipe across the header, or the left and right arrow keys, with the auditorium anchored in place as seats shift across the day, including sold-out and available-soon showtimes; unsubscribing or clearing saved seats shows a brief undo; last-checked times and showtimes stay current automatically on reopening or opening a film, without pull-to-refresh; and where live seat maps and seat alerts are paused for two venues, those venues link directly to their own box office with live showtime availability and new-showtime alerts while seats are picked on the venue site."
+  },
+  {
+   "title": "File manager property columns and folder aliases: December 2026",
+   "url": "https://news.updatestar.com/amp/post/files-4-4-review-the-explorer-replacement-grows-up",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-23",
+   "notes": "Review dated 8 December 2026 of a 6 December 2026 release, opened and verified live: a home view with pinned folders, drives, and tags, a sidebar, and one bar for address, search, and commands; dual pane, colour tags, side-by-side columns, and real folder sizes; any file property can become a details column through a categorised, searchable column chooser, with draggable headers and layout-level defaults; sorting and grouping by any column, dates grouped by day, month, or year, and items without a value grouped separately; column and sort options follow the folder kind; typed folder aliases jump from the address bar; a plain-words search becomes type, date, and size filters with a hardware limit and an off switch; hold-to-preview, separate file and folder counts, and background preparation of drives and libraries at startup."
   }
  ]
 }
