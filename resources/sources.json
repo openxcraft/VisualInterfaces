@@ -17953,6 +17953,38 @@
    "type": "release-notes",
    "accessed": "2026-12-23",
    "notes": "December 2026 release notes, opened and verified live: the app is four tabs with home showing where the donor stands first and one activity timeline of requests answered and raised; pause and resume for availability live in a status chip at the top. Every urgent request has one page with one link anyone can open and share, and contact details appear once a donor says they can go. Asking for blood takes four short steps with sign-in at the end, not the start. A request needing a group the donor cannot give, or arriving during a rest period, says so before the donor acts, and can still be shared with someone who can give. A second area such as a work area can be added, a test alert can be sent to check reachability, and registration is allowed before the donor knows their blood group. When the 90-day rest ends, the donor is told requests will start again, with the blood bank still checking on the day."
+  },
+  {
+   "title": "Prescription ordering with repeats tracking, nominated pharmacy, and carer mode: December 2026 launch notes",
+   "url": "https://www.chemsave.com.au/blog/chemsave-medadvisor-app/",
+   "category": "patterns",
+   "type": "release-notes",
+   "accessed": "2026-12-23",
+   "notes": "Launch notes published 17 December 2026, opened and verified live: a pharmacy app due by the end of December 2026 brings prescription ordering, medication reminders, and the person's local participating pharmacy together. Orders can be sent at any time, even after closing, with a notice when ready to collect, and in-app payment or home delivery shown where that pharmacy offers them. Electronic prescriptions can be added to the app so they are findable at order time, repeats remaining can be checked, and reminders chosen for taking a medicine or ordering a refill. A carer mode, arranged by asking the pharmacist and with the person's permission, lets a family member keep track of that person's prescriptions and reminders alongside their own from the same account. The nominated pharmacy can be messaged about an order, bookable services such as vaccinations are shown, and switching pharmacy is done by searching by suburb or postcode, unticking a branded-pharmacy filter to see more pharmacies, and setting the chosen one as favourite. Existing users switch to the new look automatically during the rollout and keep their usual login."
+  },
+  {
+   "title": "Skip links and bypass blocks guide",
+   "url": "https://accessibility.build/guides/skip-links",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-23",
+   "notes": "A skip links and bypass blocks guide, opened and verified live: the three-mechanisms rule that the skip link serves sighted keyboard users while landmarks and headings serve screen reader users, so all three are owed; the one-main rule keeping exactly one main landmark as the usual target; the named-landmarks rule giving repeated navigation regions distinct names without the word the role already supplies; the never-permanently-hidden rule that a link invisible on focus fails the person it exists for; the first-focusable rule that anything focusable ahead of the link defeats it; the sticky-header clearance rule reserving scroll space above the target; the second-destination rule adding another bypass only where it earns its place, including over one long table; the leave-the-jump rule that a handler cancelling the jump moves the view while focus stays behind; and the prove-by-keyboard rule testing by keyboard and landmark and heading lists rather than an automated scan alone."
+  },
+  {
+   "title": "Mailbox configuration and greeting guide",
+   "url": "https://doc.vodia.com/docs/apps/mailbox-configuration",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-23",
+   "notes": "A mailbox configuration guide, opened and verified live: the greeting-by-condition rule with separate greetings for busy, do-not-disturb, and out-of-office-hours, each falling back to the default where nothing special is set; the name-greeting rule keeping the recorded name separate from message greetings; the record-upload-or-type rule offering recorded audio or typed text spoken by the system, with playback beside each greeting; the leave-a-message toggle rule stating per greeting whether callers may leave a message; the escape-key rule transferring a caller who presses a designated key during the greeting; the disabled-mailbox rule hiding settings that no longer apply when the mailbox is off; and the why-it-did-not-play rule checking the greeting selected per condition, whether it was recorded, and whether the mailbox is enabled, proved by a test call to the person's own number."
+  },
+  {
+   "title": "Presence and live cursors guide",
+   "url": "https://completefrontend.com/system-design/learn/presence-and-cursors",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-23",
+   "notes": "A presence and live cursors guide, opened and verified live: the four-questions rule covering who is here, where they point, what they are doing, and what they are looking at; the stream-of-now rule that only the latest position matters and presence is never stored or replayed; the document-coordinates rule placing cursors on the document and anchoring selections to stable points that survive edits; the one-avatar-per-person rule grouping one person's tabs into a single roster entry with their most active status; the active-idle-away-gone rule removing departed people promptly so no frozen ghost cursor remains; the smooth-motion rule gliding remote cursors between updates, sending nothing while still, and clearing the cursor when the pointer leaves; and the follow-and-jump rule following another person's view for a walkthrough."
   }
  ]
 }

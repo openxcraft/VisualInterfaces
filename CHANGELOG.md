@@ -7,6 +7,53 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Row extension: Bypass link — completing roadmap action 851, added
+  and implemented in this run. Two further improvement actions added —
+  852 Voicemail greeting extension and 853 Collaborative editing
+  presence extension; the three are the thinnest pattern rows without
+  an open action. 3 new source records (2248 total); the three guides
+  behind the new actions were opened and verified live. Coverage
+  matrix updated to reality (photo library timeline and albums row to
+  Full; 573 pattern rows, Full 585, Gap 64). Research: no new
+  substantive finding from the platform scan; December platform items
+  already recorded or held.
+
+- Medication refill request pattern
+  extended — how many repeats remain
+  is stated beside each prescription,
+  electronic prescriptions are kept in
+  one place so they can be found when
+  it is time to order, and an order
+  can be sent at any hour, including
+  after the pharmacy has closed, with
+  a plain statement that it will be
+  picked up when the pharmacy next
+  opens and a notice when it is ready
+  to collect; payment in the app or
+  home delivery is shown only where
+  that pharmacy actually offers it.
+  One nominated pharmacy is named as
+  the usual pharmacy and can be
+  changed by searching by suburb or
+  postcode and setting the chosen one
+  as the favourite, with any filter
+  narrowing the list to one chain
+  shown as a switch that can be turned
+  off. A carer mode, set up with the
+  other person's permission, keeps
+  their prescriptions and reminders
+  alongside the carer's own in the
+  same account, each labelled with
+  whose it is, and the nominated
+  pharmacy can be messaged about an
+  order from the same place. Where an
+  existing app changes its name or
+  look during a rollout, that is
+  stated in advance with the usual
+  sign-in confirmed as still working.
+  1 new source record (2245 total),
+  opened and verified live.
+
 - Blood donation appointment booking
   rules extended — where urgent
   requests for a named patient are
