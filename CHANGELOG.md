@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Shared bike and scooter rental pattern extended — where
+  several people ride together under one account, one leader
+  confirms the safety and responsibility terms, then adds each
+  vehicle by scanning or typing its code, before or during the
+  ride, up to a stated limit for that kind of vehicle, with a
+  vehicle reserved beforehand becoming the first vehicle; each
+  waiting vehicle is numbered, shows its standard rate, can be
+  removed before it starts, and asks the same personal-or-
+  business and insurance choices at its own start as a single
+  rental; running vehicles stay in one list with number, riding
+  or parked state, and their own park and end controls; each
+  vehicle remains a separate rental with its own end steps,
+  summary, and payment choice, so one that fails to start never
+  blocks the others, and a group ride pass is stated as applying
+  to every vehicle; a voucher code can be added before a ride
+  starts from the vehicle sheet and the group sheet.
+  1 new source record (2266 total).
+
 - Smart home security camera pattern extended — a show-only
   doorbell monitor for a shared screen shows the door camera by
   itself when the doorbell is pressed or a person is seen, for a

@@ -18121,6 +18121,14 @@
       "type": "article",
       "accessed": "2026-12-23",
       "notes": "Release notes dated 21 December 2026, opened and verified live: a screen shows the doorbell cameras by itself when somebody presses the doorbell or is seen at the door, then goes back to what it was showing; it only shows and never answers, talks, or records, and a television monitor keeps nothing of the pictures and returns the set to what it was showing or to sleep. Owners and admins add a monitor with a one-time token, choose which doorbells show on it, and set screen on, inputs, how long, quiet hours, and sound; the monitor settings show whether the screen answers the turn-on and input-switch signals; a monitor shows a visitor to whoever is in the room and can be revoked at any time."
+    },
+    {
+      "title": "Group rides and voucher entry before a shared vehicle rental starts: December 2026",
+      "url": "https://portal.wundermobility.com/changelog/2026-12-09-release-50-2026-app-settings-in-the-dashboard-faster-invoice-work",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-23",
+      "notes": "Release notes dated 9 December 2026, opened and verified live: riders travelling together can ride under one account, with a group leader adding vehicles by scanning their codes before or during the ride and starting, parking and ending each one on their own phone; each vehicle is a separate rental with its own end steps, summary and payment choice, so one vehicle that fails to start does not block the others. A group ride button sits above the scan control on the map and on the vehicle sheet, the leader confirms group leader terms before every group ride, vehicles are added by scan or typed code up to the limit set for the vehicle category, and a vehicle reserved before the group ride becomes vehicle 1; each added vehicle waits with its number and standard rate until start, which asks for personal or business use and offers the insurance option as for a single rental, and a waiting vehicle can be removed. Running vehicles show number, riding or parked state and their own park and end buttons, each vehicle ends on its own, and ride passes apply to every vehicle in the group. A banner on the vehicle sheet and group ride sheet lets riders add a voucher code in one tap before starting a rental instead of starting a paid ride first."
     }
   ]
 }
