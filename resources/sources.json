@@ -17833,6 +17833,14 @@
       "type": "release notes",
       "accessed": "2026-12-23",
       "notes": "Release notes opened and verified live. The 18 December 2026 entry states that unsubscribe now also works for mailing lists that ask for an email to leave, and that the service sends that email for the person once they confirm, instead of leaving them to compose and send it themselves."
+    },
+    {
+      "title": "Weather app changelog, December 2026",
+      "url": "https://indieappcatalog.com/app/3046/changelog",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-23",
+      "notes": "Release notes opened and verified live. The 1 December 2026 entry states that the person can pick their own extreme-temperature heat and cold points in their units with defaults staying put, and that the freeze heads-up now says when and where and gives the low, once per freeze."
     }
   ]
 }

@@ -7,6 +7,28 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Weather app interface pattern
+  extended — the person can set
+  their own heat and cold points
+  for what counts as extreme, in
+  their chosen units, with the
+  defaults left in place until
+  changed and a plain way back to
+  them; those points are shown
+  where extreme conditions are
+  marked, with the point a reading
+  has crossed stated; and a freeze
+  gets its own heads-up saying
+  when it starts, which saved
+  place it covers, and how low it
+  is expected to go, sent once
+  per freeze, with a further
+  notice only if the timing,
+  place, or expected low changes
+  materially, stating what
+  changed.
+  1 new source record (2230 total), opened and verified live.
+
 - Email list unsubscribe pattern
   extended — lists that ask for a
   message to be sent in order to
