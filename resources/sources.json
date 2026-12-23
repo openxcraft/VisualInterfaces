@@ -18081,6 +18081,14 @@
       "type": "article",
       "accessed": "2026-12-23",
       "notes": "Listing opened and verified live 23 December 2026, showing updates dated 12, 13 and 18 December 2026: refills can be requested in a few taps day or night without the pharmacy being open, and a quick refill route works without an account when only one item needs reordering; the 13 December update added step-by-step sign-in help for a forgotten password or a locked account, with a sign-in code that can be emailed instead of texted; the 18 December update made messaging with the pharmacy more reliable and added a notice when a newer version of the app is available."
+    },
+    {
+      "title": "Foldable weather layout and compact forecast: December 2026",
+      "url": "https://www.weatherguide.app/en/blog/weatherguide-mit-iphone-duo-support/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-23",
+      "notes": "Post dated 17 December 2026, opened and verified live: a weather app release reworks its layout for a foldable phone, adding a compact fourteen-day forecast readable on the small outer screen that follows the selected focus measure, with precipitation as bars, wind as an area, or hours shaded, as a third density beside a matrix view and a detailed classic view, switchable on the forecast card and also available on other phones and tablets; in wide views saved places sit in a sidebar showing time, temperature, precipitation and a weather symbol, with places carrying events marked, permanent in landscape and an edge-swipe overlay in portrait; and a favourites widget can switch between saved places from the home screen, with every widget following the selected favourite switching along with it."
     }
   ]
 }

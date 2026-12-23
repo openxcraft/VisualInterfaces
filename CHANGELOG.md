@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Weather app interface pattern extended — on a foldable device the
+  small outer screen gets its own compact density for the multi-day
+  forecast, between a dense matrix and the detailed daily view and
+  switchable on the forecast card itself, following the one measure
+  chosen as the focus with values also in text; in a wide view saved
+  places sit in a sidebar beside the forecast, permanent in landscape
+  and an edge-swipe overlay in portrait, each with its local time,
+  temperature, precipitation, and condition; and switching the saved
+  place on a home-screen widget switches every following widget with
+  it, with the place shown named on each. 1 new source record (2261
+  total).
+
 - Medication refill request pattern extended — a no-account route
   for reordering a single prescription sits beside the signed-in
   list, showing only what is needed to confirm that one request and
