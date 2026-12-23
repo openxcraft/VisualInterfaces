@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Ski pass purchase pattern extended — where the pass lives on
+  a phone instead of a card, the whole activation chain is stated
+  before payment: buy online, load the ticket into the resort app
+  with the code from the purchase confirmation, complete
+  activation, and grant the short-range wireless permission the
+  gates use to detect it, so the code is needed once and never
+  shown at a gate. Device and system-version compatibility is
+  stated before purchase with a check in the app, the phone must
+  stay switched on with enough charge for the day and be carried
+  where detection is reliable, and gates and areas that do not
+  yet accept the phone pass are marked, with a replacement day
+  pass issued at the ticket office where a multi-day or season
+  phone pass covers such an area. 1 new source record (2275
+  total).
+
 - Language learning lesson pattern extended — where a streak
   runs to a deadline, each finished session moves it a stated
   number of days further and it sits at most a stated number of

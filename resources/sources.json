@@ -18193,6 +18193,14 @@
    "type": "article",
    "accessed": "2026-12-23",
    "notes": "Change notes published 16 December 2026, opened and verified live: each finished session moves the streak deadline 2 days further, and from 18 December the deadline can sit at most 7 days ahead, so banked buffer no longer makes a streak unbreakable; no streak breaks from the change, deadlines further away simply come down to 7 days from that day, and the streak leaderboard shows every site in one list with each learner once at their best streak. Word and sentence reviews and picture flashcards use the same two buttons as the language courses, Again Soon or Good, and Good states when the card will be seen next, one decision per card instead of four."
+  },
+  {
+   "title": "Mobile ski pass on a phone: winter 2026/27",
+   "url": "https://www.cervinia.it/en/promo/mobile-skipass",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-23",
+   "notes": "Resort page for winter 2026/27, opened and verified live: buy online, load the ticket into the resort app by scanning the code from the purchase, complete activation with short-range wireless and the required permissions enabled, and enabled lift gates then detect the pass automatically with no code shown and the phone kept in a chest pocket. The phone must be switched on and working with enough charge for the visit; compatibility is stated by device and system version, with some phone families excluded, and buyers are told to check compatibility in the app before purchasing. Phone access works only at enabled gates and is not yet available in two named areas, where holders of mobile multi-day and season passes first visit the ticket office for a replacement day pass."
   }
  ]
 }
