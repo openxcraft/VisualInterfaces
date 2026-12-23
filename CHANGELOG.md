@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Kanban board, launch screen, and agent run controls patterns extended
+  — backlog separated from a ready queue with waiting given its own
+  visible place, work-in-progress limits treated as a help-to-finish
+  signal, cards written to stand alone, and a weekly right-to-left
+  review; launch screens designed around who draws them, animated marks
+  cut short comfortably, lingering treated as a load-less problem,
+  appearance matched, and text kept off; and agent runs showing goal,
+  evidence, authority, state, and intervention routes, with real states,
+  progress at meaningful boundaries, controls matched to authority, and
+  a useful failure report. Three new improvement actions added (848
+  emoji picker, 849 telehealth video consultation, 850 digital loyalty
+  card wallet pass), the three thinnest rows without an existing action.
+  3 new source records (2236 total), opened and verified live.
+
 - Photo tone and mask editing
   pattern extended — one switch
   hides every synthetic fill and

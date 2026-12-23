@@ -14985,6 +14985,115 @@ hen
    as a new source record. Done when the extended row passes all quality
    gates.
 
+848. Extend the Emoji picker row in `catalog/patterns.md` with the full
+   pattern depth the row now lacks: treat the panel as a retrieval
+   problem across roughly three and a half thousand symbols, where two
+   habits share it and both have to work — search first, where two or
+   three letters should reach a known symbol, and browse first, where
+   the category row is the only way in for someone who knows the mood
+   but not the name. Give the search field the panel's most prominent
+   position, keep the categories permanently visible rather than behind
+   a menu, and match on more than the official symbol name, since nobody
+   searches for the full formal name of a face. Treat the recently used
+   row as the highest-value space in the panel, because symbol use is
+   extremely repetitive and a handful of glyphs cover most of what any
+   one person sends: sort it by recency, keep it short enough to scan
+   without reading, and let a frequency signal creep in so a daily glyph
+   is not pushed out by yesterday's one-off. Keep skin tone a single
+   preference, set once from a swatch row and applied to every glyph
+   that supports a modifier rather than asked at each pick, stored per
+   person and not per message. Choosing does not close the panel,
+   because people send several symbols at a time and dismissing after
+   one pick forces a reopen for every glyph after the first; dismissal
+   is therefore explicit — a close control, the trigger again, Escape,
+   or a click outside. Make the whole panel workable by keyboard as one
+   list: arrow keys across the grid, type to filter without leaving the
+   field, Enter to insert, Escape to leave, and remember that a symbol
+   inserted into a message is content a screen reader reads by its
+   formal name, while a symbol used as a button's only label is a
+   mistake — distinct from the message reaction row, which answers a
+   message without sending a new one, and from the sticker and GIF
+   picker row, which inserts a larger image rather than a text symbol.
+   Sources so far are an emoji picker component guide, with the
+   retrieval rule, the search-and-browse rule, the recents rule, the
+   single-preference rule, and the choosing-does-not-close rule,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates.
+
+849. Extend the Telehealth video consultation row in
+   `catalog/patterns.md` with the full pattern depth the row now lacks:
+   design around one journey — say what is wrong, see someone, get a
+   plan — where every step answers what happens next, how long it will
+   take, and what it costs, and where privacy, accessibility, and clear
+   costs are what make patients trust the service rather than extras.
+   State what the service can and cannot treat up front, with emergency
+   guidance on the first screens rather than hidden in terms, collect
+   only the minimum to book, and screen intake answers so certain
+   responses stop the flow and direct the patient to emergency care.
+   Show the price or estimated cost before confirmation, including how
+   cover applies where it can be determined and when the card will be
+   charged, so a surprise bill is never the first time the patient sees
+   a price. Ask for camera and microphone permission at the device
+   check, with a one-line explanation, not at app launch, and include a
+   camera preview, a microphone level meter, a speaker test, and a
+   connection quality indicator there. Give the waiting room an honest
+   status — who will join shortly, or a queue position with an estimated
+   wait — keep the camera preview visible, let the patient finish intake
+   or message the clinic while waiting, and say what happens if the
+   clinician is running late and that the screen can safely be left with
+   a notification to return. In the visit, keep controls large,
+   labelled, and within thumb reach, never hide the end control but
+   confirm before ending so a mis-tap does not end a consultation, offer
+   captions and a chat panel for spelling out medicine names, show
+   connection quality, degrade gracefully to audio, and rejoin
+   automatically through brief drops while saying what is happening.
+   Keep sensitive details out of notification previews, lock records
+   behind a device check, and close with a plain-language summary, next
+   steps, where prescriptions were sent, and buttons for the next action
+   — distinct from the appointment management row, which books the time,
+   from the video-call waiting room row, which holds people before
+   admission to a general call, and from the online therapy booking row,
+   which matches and books recurring sessions. Sources so far are a
+   telehealth app design guide, with the one-journey rule, the
+   emergency-guidance rule, the cost-before-confirmation rule, the
+   permission-at-device-check rule, the honest-waiting-room rule, and
+   the confirm-before-ending rule, recorded as a new source record. Done
+   when the extended row passes all quality gates.
+
+850. Extend the Digital loyalty card wallet pass row in
+   `catalog/patterns.md` with the full pattern depth the row now lacks:
+   give both wallets the same basic structure — a logo, a strip or hero
+   image, a few fields on the front, a barcode, and space on the back —
+   and render both from the same data so the card is not designed twice.
+   Let the front carry only what someone checks in two seconds — the
+   points balance, the tier, and who the card belongs to — with
+   everything else on the back, since three front fields are plenty and
+   every extra one shrinks the others. Keep the balance primary and
+   live, read from the record that holds it, and notify the holder when
+   it changes with what happened; give each tier its own colours or card
+   art so an upgrade is visible the moment it happens, rather than one
+   design for every tier. Show the member name for reassurance and the
+   member identifier staff can key in when a barcode will not scan,
+   encode only that identifier in the barcode and never personal
+   details, since whatever is encoded appears in every scan log, and
+   leave a clear quiet zone around the code, crowding being the
+   commonest reason a card fails at the till. Show an expiry date only
+   where membership actually lapses, keep labels short because fields
+   truncate on small screens and list views show even less, keep text on
+   the strip and background legible in sunlight, and supply logos larger
+   than display size so the wallet scales them down. Put current
+   rewards, progress to the next tier, terms, a link to the member area,
+   and how to get help on the back, so members do not write in to ask —
+   distinct from the loyalty rewards row, which explains earning and
+   redeeming inside the service, from the loyalty tier progress row,
+   which shows progress toward the next tier, and from the pass and
+   ticket display row, which shows a one-off entry credential. Sources
+   so far are a loyalty card template guide updated in October 2026,
+   with the front-in-two-seconds rule, the live-balance rule, the
+   tier-art rule, the encode-only-the-identifier rule, and the
+   quiet-zone rule, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
 ## Review notes
 
 - Completed this review (deep editorial 2026-11-18): three new
@@ -20881,6 +20990,35 @@ hen
   645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768, 769, 770, 771,
   772, 773, 774, 775, 777, 778, 792, 793, 839, 840, 841, 842, 843, 844,
   845, 846, 847.
+
+- Completed this review (deep editorial 2026-12-23, first cycle of the
+  day): three row extensions in `catalog/patterns.md` — Kanban board,
+  Launch screen, and Agent run controls — completing roadmap actions
+  845, 846, and 847. Each extension follows the guide recorded with its
+  action when it was written. Three new improvement actions added (848
+  Emoji picker extension, 849 Telehealth video consultation extension,
+  and 850 Digital loyalty card wallet pass extension), the three
+  thinnest pattern rows without an existing action, at 1471, 1475, and
+  1477 characters against a median of 2334; whitespace-tolerant dedup
+  confirmed no existing action for any of the three. 3 new source
+  records (2236 total); the three guides behind the new actions were
+  opened and verified live this cycle. Coverage matrix checked against
+  reality and unchanged (572 pattern rows, Full 584, Gap 64): row
+  extensions add depth, not rows, and no new row has been added since
+  the last matrix update. Research: emoji picker, telehealth, and
+  loyalty wallet pass guides assessed for the new actions. Open actions
+  after this review: 288, 290, 299, 301, 302, 303, 304, 305, 307, 308,
+  309, 310, 313, 314, 315, 318, 329, 331, 332, 336, 343, 344, 349, 350,
+  352, 355, 356, 357, 358, 361, 362, 363, 364, 365, 366, 367, 368, 369,
+  372, 373, 374, 378, 381, 382, 384, 385, 386, 387, 389, 390, 391, 392,
+  393, 404, 415, 416, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430,
+  431, 432, 433, 434, 436, 437, 438, 439, 440, 441, 442, 443, 445, 446,
+  447, 448, 449, 450, 451, 452, 462, 467, 468, 469, 470, 476, 477, 479,
+  484, 486, 487, 488, 495, 496, 497, 499, 504, 505, 523, 524, 527, 528,
+  529, 530, 531, 532, 536, 537, 538, 583, 585, 586, 600, 601, 605, 606,
+  607, 615, 616, 630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766,
+  767, 768, 769, 770, 771, 772, 773, 774, 775, 777, 778, 792, 793, 839,
+  840, 841, 842, 843, 844, 848, 849, 850.
 
 ## Pre-publish checklist
 
