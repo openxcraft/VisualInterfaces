@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Voicemail greeting, collaborative editing presence, and lightweight
+  app entry patterns extended — greetings organised by triggering
+  condition with a temporary override, a separate name greeting, record,
+  upload, or typed options with playback, a per-greeting leave-a-message
+  choice, an escape key, and in-place answers when a greeting does not
+  play; presence answering who, where, what, and looking at, as a stream
+  of now with document-coordinate cursors, one avatar per person, active
+  to gone states, smooth motion, and follow-and-jump; and light entry
+  reserved for short place-or-moment tasks inside hard size and
+  permission limits, with a stable printed code, platform payment,
+  shared identity with the full app, and success measured by task
+  completion rather than installs. Three new improvement actions added
+  (857 subscription price increase notice, 858 content moderation
+  appeal, 859 feature deprecation notice), three gaps with no existing
+  row. Coverage matrix updated (Gap 67). 3 new source records (2273
+  total), opened and verified live.
+
 - Smart garden and plant care pattern extended — plants due at
   the same time group into one care round to tick off, a reminder
   can be answered done, still moist, or snoozed for an hour with
