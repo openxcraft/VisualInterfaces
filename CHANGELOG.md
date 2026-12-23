@@ -7,6 +7,28 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Home energy usage dashboard pattern extended
+  — grid flexibility events that
+  pay for using less at a stated
+  time show the next event at the
+  top of the dashboard with a
+  countdown; notices are chosen
+  by moment — announced, before
+  the start, at the start, and at
+  the end — and by device; past
+  events list month by month;
+  earnings for the period viewed
+  sit beside its use, marked as
+  estimates from meter readings
+  and the payment rate until the
+  amount actually paid is
+  entered; events from before
+  connecting can be added by
+  hand; and changes made without
+  a connection are kept and sent
+  when it returns.
+  1 new source record (2239 total), opened and verified live.
+
 - Smart TV programme guide pattern extended
   — recordings held away from a
   set with no storage of its own,
