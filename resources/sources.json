@@ -17985,6 +17985,14 @@
    "type": "guide",
    "accessed": "2026-12-23",
    "notes": "A presence and live cursors guide, opened and verified live: the four-questions rule covering who is here, where they point, what they are doing, and what they are looking at; the stream-of-now rule that only the latest position matters and presence is never stored or replayed; the document-coordinates rule placing cursors on the document and anchoring selections to stable points that survive edits; the one-avatar-per-person rule grouping one person's tabs into a single roster entry with their most active status; the active-idle-away-gone rule removing departed people promptly so no frozen ghost cursor remains; the smooth-motion rule gliding remote cursors between updates, sending nothing while still, and clearing the cursor when the pointer leaves; and the follow-and-jump rule following another person's view for a walkthrough."
+  },
+  {
+   "title": "In-car phone projection redesign report: December 2026",
+   "url": "https://www.xda-developers.com/i-unlocked-android-auto-biggest-redesign-in-years-ahead-of-its-official-rollout/",
+   "category": "interfaces",
+   "type": "article",
+   "accessed": "2026-12-23",
+   "notes": "A report dated 22 December 2026, opened and verified live: a redesigned phone-projected car display in trial, with navigation applications extending edge to edge and floating media controls over the navigation view instead of separate split-screen cards; a light appearance that adjusts automatically to the car's light sensor; a quick settings panel opened by tapping the clock in the status bar; rollout first to touchscreen cars including cars with both touch and a rotary dial, with rotary-only cars following in a later trial update; set minimum versions of the phone-side and navigation applications required; third-party applications not yet matching the new look, creating an inconsistent design language; and video playback support for when the vehicle is parked, arriving separately from the redesign."
   }
  ]
 }

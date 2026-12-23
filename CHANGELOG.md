@@ -7,6 +7,37 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Automotive HMI interface section
+  extended — on a phone-projected
+  car display the navigation map may
+  run edge to edge with media
+  controls and the task bar floating
+  over it instead of split cards,
+  provided the floating layer never
+  covers the next-turn instruction
+  and moves aside as a manoeuvre
+  approaches; light and dark
+  appearance follow the car's light
+  sensor automatically with a stated
+  manual choice that never resets
+  the task; quick settings open in
+  one tap from the status bar and
+  return to the same screen, holding
+  only glanceable toggles while
+  moving; a redesign rolls out by
+  input type, touchscreen cars
+  before rotary-only cars, with
+  supported inputs, the fallback for
+  unsupported cars, and required
+  application versions stated in
+  advance, and applications not yet
+  in the new look keep essential
+  controls in the same places; video
+  playback is offered only while
+  parked, with that limit stated
+  before playback starts. 1 new
+  source record (2249 total).
+
 - Row extension: Bypass link — completing roadmap action 851, added
   and implemented in this run. Two further improvement actions added —
   852 Voicemail greeting extension and 853 Collaborative editing

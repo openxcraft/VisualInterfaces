@@ -305,6 +305,34 @@ tasks only, and essential functions never touchscreen-only.
   read, fall back to asking for a street, side of the road, or nearby
   named place rather than guessing.
 
+- On a phone-projected car display, the navigation map may run edge to
+  edge with media controls and the task bar floating over it, rather
+  than splitting the screen into separate cards. The floating layer
+  never covers the next-turn instruction, the current road, or the
+  arrival estimate, and it shrinks or moves aside as a manoeuvre
+  approaches, so the fuller map never costs the driver the next action.
+- Light and dark appearance follow the car's own light sensor
+  automatically, so the display matches the cabin without a setting
+  hunt while driving. A manual choice stays available, is stated in
+  plain words, and changing appearance never resets the task in
+  progress or moves a control.
+- Quick settings open in one tap from the status bar and return to
+  exactly the screen underneath on closing. While the vehicle moves,
+  the panel holds only glanceable toggles with large targets; anything
+  needing reading or typing waits until the vehicle is parked.
+- A redesigned car interface rolls out by input type, not all at once:
+  touchscreen cars, including cars with both touch and a rotary dial,
+  may receive it before rotary-only cars. State which input types are
+  supported and what an unsupported car keeps, so no driver is left
+  with a half-updated display; applications that have not adopted the
+  new look keep working, with essential controls in the same places as
+  updated ones. Where a trial needs set versions of the phone and
+  navigation applications, state those versions where the person
+  checks before joining, not after a failed start.
+- Video playback on the car display is offered only while parked, and
+  that limit is stated before playback starts rather than discovered
+  when the vehicle moves.
+
 ## Game interfaces
 
 For play surfaces where the interface competes with the game itself for
