@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Language learning lesson pattern extended — where a streak
+  runs to a deadline, each finished session moves it a stated
+  number of days further and it sits at most a stated number of
+  days ahead, so saved-up buffer cannot make a streak
+  unbreakable without practice; introducing the cap brings
+  longer deadlines down to it on a stated date without breaking
+  a streak or shortening its length, and a ranking list shows
+  each learner once with their best streak. Review keeps one
+  decision per card — again soon, or good — with the next
+  interval on the good control itself and the same two controls
+  on every review surface. 1 new source record (2274 total).
+
 - Voicemail greeting, collaborative editing presence, and lightweight
   app entry patterns extended — greetings organised by triggering
   condition with a temporary override, a separate name greeting, record,

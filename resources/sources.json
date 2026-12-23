@@ -18185,6 +18185,14 @@
    "type": "article",
    "accessed": "2026-12-23",
    "notes": "A feature sunset guide published 18 October 2026, opened and verified live: deprecation is a phased lifecycle — targeted in-context warnings shown only to people who actually use the feature, a parallel dual-run period with an automated migration assistant rather than manual recreation, scheduled temporary brownouts that surface hidden automated dependencies, a read-only freeze, and contextual redirection from old links to the replacement with an explanation of where the old action now lives. Example pacing runs from announcement at 90 days through replacement at 60, brownouts at 30, and read-only at 14 to removal, scaled to switching cost; reminders go only to people still on the old version, with snooze periods shrinking as the deadline nears; historical data stays downloadable or permanently read-only; and the reason is framed around user value rather than internal convenience."
+  },
+  {
+   "title": "Streak deadline cap and two-button review: 16 December 2026",
+   "url": "https://www.learnwitholiver.com/main/blog-post-10",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-23",
+   "notes": "Change notes published 16 December 2026, opened and verified live: each finished session moves the streak deadline 2 days further, and from 18 December the deadline can sit at most 7 days ahead, so banked buffer no longer makes a streak unbreakable; no streak breaks from the change, deadlines further away simply come down to 7 days from that day, and the streak leaderboard shows every site in one list with each learner once at their best streak. Word and sentence reviews and picture flashcards use the same two buttons as the language courses, Again Soon or Good, and Good states when the card will be seen next, one decision per card instead of four."
   }
  ]
 }
