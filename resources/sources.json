@@ -18073,6 +18073,14 @@
       "type": "article",
       "accessed": "2026-12-23",
       "notes": "Notice dated 10 December 2026, opened and verified live: a digital visitor card combining access to the public transport network with free and discounted programmes and attractions became available for purchase in the journey-planner app, reaching all users gradually over the following days and requiring an update to the latest app version to appear; it is offered in versions of different durations, at an introductory discount valid until withdrawn and no later than 15 April 2027; in the app it is used like any other pass, scanning the code at metro entry or front-door boarding to display the animated validity icon, showing the inspection code by tapping the inspector icon, and displaying a discount code in the app when entering or buying a ticket to claim a benefit."
+    },
+    {
+      "title": "Pharmacy refill app update notes: December 2026",
+      "url": "https://appsxray.com/app/com.valleypharmrx.pharmacy",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-23",
+      "notes": "Listing opened and verified live 23 December 2026, showing updates dated 12, 13 and 18 December 2026: refills can be requested in a few taps day or night without the pharmacy being open, and a quick refill route works without an account when only one item needs reordering; the 13 December update added step-by-step sign-in help for a forgotten password or a locked account, with a sign-in code that can be emailed instead of texted; the 18 December update made messaging with the pharmacy more reliable and added a notice when a newer version of the app is available."
     }
   ]
 }

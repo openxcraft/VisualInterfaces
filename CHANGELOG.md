@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Medication refill request pattern extended — a no-account route
+  for reordering a single prescription sits beside the signed-in
+  list, showing only what is needed to confirm that one request and
+  giving a confirmation reference that can be quoted without
+  signing in; failed sign-in is recovered one step at a time from
+  the sign-in screen, with a code sent by email as an alternative to
+  a text message and its destination shown masked; and a notice
+  that a newer version is available never blocks or discards a
+  refill request already being entered. 1 new source record (2260
+  total).
+
 - Public transport season ticket purchase pattern extended — where a
   period pass is bundled with visitor benefits beyond transport, what
   is included and what is only discounted is listed beside the
