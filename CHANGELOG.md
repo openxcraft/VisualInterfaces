@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Audiobook library app pattern extended — where a book has
+  more than one recording, the narrator choice sits in the
+  player and is remembered for that book on every device;
+  where the written text of the same book is held, a
+  read-along control opens it at the passage the narration
+  has reached, keeps playing, and keeps the screen on while
+  following. The player and track list stay together on wide
+  screens, the position is saved on every track and synced
+  across devices, starting a new book pauses whatever was
+  playing, and whether the next track plays on its own is a
+  choice in the player's own settings. 1 new source record
+  (2276 total).
+
 - Ski pass purchase pattern extended — where the pass lives on
   a phone instead of a card, the whole activation chain is stated
   before payment: buy online, load the ticket into the resort app
