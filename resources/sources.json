@@ -18345,6 +18345,14 @@
       "type": "article",
       "accessed": "2026-12-24",
       "notes": "Article dated 22 December 2026, opened and verified live: a stable watch software update reaching older watches brings a redesigned interface, a rebuilt companion app with an improved watch face gallery, smarter recommendations, and easier customisation, refreshed health and workout surfaces, and support for applying custom font sizes to tiles. The rollout starts in one country with units from the earlier test programme, so other regions and units receive it later."
+    },
+    {
+      "title": "Training plan app redesign puts today first and the week on one screen, December 2026",
+      "url": "https://en.run-motion.com/runmotion-v10-whats-new/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-24",
+      "notes": "Update page for a release rolling out gradually from 21 December 2026, opened and verified live: navigation is four tabs with profile at top right. The today screen opens with a goal card and countdown, then today's workout on one line expanding to an intensity chart, expected duration, distance and effort, detailed steps with target paces and heart rate, a purpose tip, and export, start, and mark-done actions; after completion it shows actual figures and an analysis. The plan view shows the current week numbered against the whole plan with progress to race day, each day with intensity, duration, and distance, done workouts ticked, missed workouts greyed out rather than red, and activities outside the plan labelled off plan. Edit-my-week and export-to-watch buttons stay within thumb reach. One training-profile screen groups training days, terrain, preferences, special periods such as injury or holiday, and cycle; changing a setting recalculates the plan. Existing plans, statistics, and badges are kept through the update."
     }
   ]
 }

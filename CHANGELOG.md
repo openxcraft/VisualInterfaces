@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Phone-side fitness workout logging pattern extended — where
+  workouts follow a training plan, the app opens on today: the
+  goal with its countdown, then today's session on one line
+  expanding to intensity blocks, steps, purpose, and export,
+  start, and mark-done actions together. The plan shows a week
+  at a time with the week numbered against the whole plan,
+  missed sessions greyed out and stated in words rather than
+  alarm colour, off-plan activity labelled beside planned
+  sessions, and edit-this-week and export-to-watch within thumb
+  reach. Everything that shapes the plan — days, terrain,
+  preferences, special periods, and cycle where recorded —
+  sits on one training-profile screen, changing one setting
+  recalculating the plan.
+  1 new source record (2294 total).
+
 - Watch layout extended — text size can be set tile by tile
   rather than once for the whole watch, a tile that no longer
   fits at the chosen size dropping its secondary line instead
