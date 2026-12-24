@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Cooking mode pattern extended — a ready time stated under the
+  recipe name and kept current as cooking proceeds, shown on the
+  lock screen as well; each ingredient named in a step marked and
+  tappable in place for the amount needed at the chosen servings
+  and units, without scrolling back to the list; ingredient swaps
+  offered from the same place with replacement amounts worked out
+  for the recipe, applied in place with undo, and a plain
+  no-swap state with a route to ask for ideas. 1 new source
+  record (2331 total), opened and verified live.
+
 - E-reader and reading app pattern extended — place and bookmark
   sync covering every book format opened, not only the main
   reflowable one, kept in step between app and web reader; a
