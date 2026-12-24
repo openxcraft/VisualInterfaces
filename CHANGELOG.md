@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Primary navigation pattern extended — a bottom bar that floats
+  over scrolling content in a translucent material may shrink
+  while scrolling down to the home destination and the primary
+  create action alone, provided scrolling up, tapping the
+  shrunken bar, or moving focus into it restores every
+  destination at once and the current destination stays named.
+  Bottom padding or a fade keeps the floating bar from covering
+  the last item's text or controls, labels stay legible over
+  photographs, and reduced-transparency and reduced-motion
+  settings give a solid bar with no shrink animation. Where a
+  new bar reaches accounts in stages, help text and screenshots
+  state which layout they describe.
+  1 new source record (2290 total).
+
 - Shared cart pattern extended — where the shared cart is a
   group food order, the creator sets the terms before inviting
   anyone: one restaurant and one delivery address per cart, a
