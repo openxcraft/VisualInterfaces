@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Subscription cancellation pattern extended — flow
+  discipline from a December 2026 study of 52 cancel
+  flows: about four screens with any offer on the
+  decision screen rather than its own screen; a reason
+  asked before cancelling is labelled optional in words
+  with a skip control that also cancels, and asking
+  after the cancellation is done is equally valid; a
+  need-a-break reason wherever a pause exists, in a
+  list of about seven; both decision buttons name their
+  object, never a bare cancel meaning stay; how long
+  files and saved content stay is stated on the
+  decision and final screens beside the end date; where
+  a store bills the plan that is said where the cancel
+  control is first sought, with no product screens
+  before a platform cancel window; start-to-finish
+  completion is measured as a flow health signal.
+  1 new source record (2316 total), opened and
+  verified live.
+
 - Mobile cheque deposit pattern extended — automatic
   capture: where the camera can judge alignment and
   focus, the frame shows whether the cheque is lined up

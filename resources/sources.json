@@ -18521,6 +18521,14 @@
       "type": "article",
       "accessed": "2026-12-24",
       "notes": "Statement opened and verified live, dated 30 November 2026: automatic capture takes the picture by itself as soon as the cheque is lined up and in focus, so the person does not tap a button and hope the image turns out; it reaches one platform first in a December release for every institution offering remote deposit, seen once the app is updated, while the other platform's improved version stays in a closed trial with general availability targeted for a February release; no request or opt-in is needed, as it becomes available automatically to eligible institutions once released in each app."
+    },
+    {
+      "title": "Cancel subscription flow study of 52 flows, December 2026",
+      "url": "https://pixlpin.com/articles/cancel-subscription-flow",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-24",
+      "notes": "Study opened and verified live, December 2026, covering 52 cancel flows looked at screen by screen: most ask a reason before the cancel is done and about half of those surveys look required, with few saying in words that the question can be skipped; a need-a-break reason is rare even where a pause would answer it; offers often appear before the reason is known; the final screen usually gives an end date but rarely says what happens to files or content; the middle flow runs to six screens. A four-screen flow is proposed: plan page, optional reason, decision with any matched offer on the same screen, and a done screen stating the end date and that no further charge follows."
     }
   ]
 }
