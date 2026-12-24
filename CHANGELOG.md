@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Laundry pickup and delivery pattern extended — garment-by-
+  garment dry cleaning care, with an account garment list
+  showing a photo where attached, cleaning history, and
+  whether each item is at home, in cleaning, or ready, so a
+  ready notice names the clothes waiting; a one-off handling
+  note per garment per order for a stain, missing button, or
+  fragile trim, tagged through every stage and checked at
+  final inspection, kept distinct from saved preferences; an
+  on-my-way collection signal with the collection point named;
+  and branch drop-off with delivery home or to work where
+  offered. 1 new source record (2361 total), opened and
+  verified live.
 - Electric vehicle charging session pattern extended — a
   waitlist at a full or nearly full site, with the sites where
   it runs named beside live availability, joining from the app,

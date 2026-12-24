@@ -18881,6 +18881,14 @@
    "type": "article",
    "accessed": "2026-12-25",
    "notes": "Report dated 18 December 2026, opened and verified live: a waitlist at selected charging sites, joined through an app, a vehicle touchscreen, or a browser when a site is full or nearly full, with drivers navigating to the site in a vehicle of the same make added automatically and other drivers joining by tapping in the app; priority determined by when a driver joined, not arrival time or current location; position in the queue and estimated waiting time shown; a specific bay assigned and notified when the turn comes, with three minutes to reach it and plug in and an additional 30 seconds available on request; and a blocked or occupied assigned bay reportable for allocation of another charger without losing the place in the queue."
+  },
+  {
+   "title": "Dry cleaning app features guide December 2026",
+   "url": "https://yalecleaners.com/app",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-25",
+   "notes": "Guide opened and verified live: order tracking through the cleaning process with ticket details and order total, and a push notice when the order is completed and ready for pick up; a garment list for the account where each item shows its cleaning history and can carry a photo that appears wherever the item is referenced, so the clothes currently held are visible; one-off handling requests identifying stains, missing buttons, or other instructions for a garment, tagged and followed at every step through final inspection; an on-my-way signal so the order is pulled before arrival for a drive-through collection; and drop-off at a branch with delivery home or to work scheduled in the app."
   }
  ]
 }
