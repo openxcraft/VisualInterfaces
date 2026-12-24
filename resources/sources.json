@@ -18369,6 +18369,14 @@
       "type": "article",
       "accessed": "2026-12-24",
       "notes": "Update page dated 8 December 2026, opened and verified live: electricity prices are forecast up to seven days ahead for the bidding zone, with published prices as a solid line, forecast prices as a dashed line, and a shaded uncertainty band; today, forecast, and history views switch between 15-minute and 60-minute intervals, tapping the chart shows the price at a time, and an all-charges view adds variable grid charges and taxes where data is held while the contract decides billing. A planning view shows when a supported device is scheduled to charge, wait, or supply the home beside measured power, with a saving estimate against ordinary self-use that can change as the plan is recalculated. Grid-charge estimates cover subscription, distribution, tax, and any demand charge, warning that several high-power devices at once can raise the peak. Delayed readings are marked delayed, a missing reading is a dash, and a measured zero is 0."
+    },
+    {
+      "title": "Rail booking changelog adds seat-map features, ticket exchange, and checkout price-change display, December 2026",
+      "url": "https://allaboard.eu/docs/changelog",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-24",
+      "notes": "Changelog opened and verified live. 21 December 2026: seat maps show richer per-seat detail such as window, aisle, table, and family area, with seat properties, orientation, and whether a seat is reversible, plus coach tables and travel class; what is shown depends on the operator. 18 December 2026: a ticket on a booked order can be exchanged for another departure with every operator sold, for everyone on the order or only some passengers. 15 December 2026: rebookable tickets are shown as semi-flexible with the condition exchangeable with conditions rather than non-flexible, and operator-defined fully flexible refundable tickets are shown as fully flexible. 9 December 2026: when the operator changes the price after tickets are chosen, checkout shows the old and new totals for the same trains before continuing, and a second change asks for tickets to be chosen again."
     }
   ]
 }

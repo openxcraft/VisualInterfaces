@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Train ticket booking pattern extended — the seat map shows
+  what each seat offers (window or aisle, table, family area,
+  silence area, facing direction, whether the seat can be
+  turned), repeated on the summary and ticket, with missing
+  operator detail marked as not provided rather than blank.
+  Exchangeable fares can be exchanged for another departure
+  from the booking, for all or only some passengers, with the
+  price difference and conditions shown first; flexibility is
+  named in the operator's own terms, no stronger. A price
+  change after choosing shows old and new totals for the same
+  trains at checkout, and a second change asks for a fresh
+  choice. 1 new source record (2297 total).
+
 - Home energy usage dashboard pattern extended — where prices
   vary by time, a forecast up to seven days ahead sits beside
   published prices, solid for published and dashed with a shaded
