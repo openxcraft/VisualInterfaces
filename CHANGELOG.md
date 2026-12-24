@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Smart garden and plant care pattern extended — frost
+  nights, with one instruction for each plant, the same on
+  the frost card, the today list, and the phone alert, so a
+  card saying pick and a job saying cover never stand
+  together; a job that says something else waits for the
+  night, named on the card with the reason, and the
+  keeper's own wording is left unchanged; the night judged
+  against each crop's own cold threshold rather than one
+  figure for all; and a cover offered only where it can
+  save the plant, with picking what is left today advised
+  where the night is colder than a cover's margin. 1 new
+  source record (2363 total), opened and verified live.
 - Wedding gift and thank-you tracking pattern added — one
   row joining giver, gift, address, and note so nothing is
   matched up later, covering presents, cash, gift cards, and
