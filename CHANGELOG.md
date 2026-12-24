@@ -7,6 +7,35 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Passkey sign-in pattern extended — passive offer: on
+  ordinary signed-out pages with no sign-in form, a
+  browser-owned non-blocking account prompt may appear
+  on page load naming the account and credential
+  provider, with a switcher for several credentials and
+  a close control, while the page stays usable and
+  cannot style, position, or read the visibility of the
+  prompt; with no discoverable credential nothing is
+  shown and no signal returns, so a missing credential,
+  an ignored prompt, and leaving the page look identical
+  and silence is never treated as refusal, error, or
+  evidence about an account; the explicit sign-in control
+  and fallback stay unchanged, support is feature-detected
+  as a progressive enhancement while it is experimental
+  and uneven, and the offer is never started when signed
+  in, during a focused payment or form flow, or where a
+  shared device would expose an account name; only one
+  credential request runs at a time, ending before an
+  explicit flow, with one request also supplying autofill
+  on form pages; acceptance updates the page in place,
+  challenge lifetime matches time on page or restarts on
+  expiry, and dismissal is handled whether the request
+  stays pending or is rejected; measurement counts
+  requests started by page type and passive completions
+  separately, with later explicit sign-ins and guest
+  completions, since only successes are observable.
+  1 new source record (2313 total), opened and verified
+  live.
+
 - Data table pattern extended — pinned columns: on a
   table wide enough to scroll sideways, the column a row
   is known by is pinned at the start and the row actions

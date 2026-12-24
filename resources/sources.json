@@ -18497,6 +18497,14 @@
       "type": "documentation",
       "accessed": "2026-12-24",
       "notes": "Design record opened and verified live, implemented 29 November 2026: a wide table pins the column a row is known by at the start while the rest scroll under it, and pins row actions at the end while the table overflows, with end pinning reserved for actions; the person pins and unpins from the columns menu and the header menu by pointer and keyboard, the pinned state is stated and changes are announced, and resetting columns restores default pins; pinned columns come first in their order, pinning moves a column to the end of the pinned set and unpinning to the start of the rest, and the selection checkbox column is pinned first; an edge shadow shows only once scrolled sideways; pins are capped at half the visible width with excess pins scrolling until there is room; pins persist with hidden, order and width choices and inside saved views, with older saved choices falling back to defaults; focus scrolls clear of the pinned width; group headers stay pinned while totals scroll; printed output keeps the order with nothing sticky."
+    },
+    {
+      "title": "Passive passkey sign-in without forms, published 7 December 2026, updated 17 December 2026",
+      "url": "https://www.corbado.com/blog/webauthn-passive-mode",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-24",
+      "notes": "Article opened and verified live, published 7 December 2026 and updated 17 December 2026: a passive passkey offer can appear in a browser-owned non-blocking prompt on page load, with no sign-in form and no click required, naming the account and credential provider with a switcher for several credentials and a close control; the page cannot style, position, or read the visibility of the prompt; with no discoverable credential nothing is shown and the request stays pending, so missing credential, ignored prompt, and leaving the page are indistinguishable and only successes are observable; support is experimental and uneven, so feature detection and unchanged explicit fallback routes are needed; only one credential request can be active, so the passive request ends before an explicit flow, while one request can also supply autofill on form pages; acceptance can update the page in place; challenge lifetime must match time on page or restart on expiry; dismissal behaviour is unspecified; avoid signed-in pages, focused payment or form flows, and shared devices where an account name would be exposed; measure requests started by page type, passive completions separately, later explicit sign-ins, and guest completions."
     }
   ]
 }
