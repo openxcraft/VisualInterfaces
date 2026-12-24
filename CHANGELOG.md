@@ -7,6 +7,33 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Electric vehicle charging session pattern extended —
+  home plan detail: a price cap is recommended with the
+  hours below it over the coming week stated, with an
+  optional guaranteed minimum of energy before a chosen
+  time even above the cap, labelled as the exception and
+  costed apart; vehicles that cannot pause and resume get
+  one uninterrupted block, with the reason stated; a
+  learned needed-by time is shown for correction with the
+  default used while learning, never overriding a set
+  time; while the next day's prices are unpublished,
+  expensive hours are held, the usual publication time is
+  stated, and completion of the plan is notified; home
+  generation is forecast from weather and past generation
+  and counted only where supply is measured, otherwise
+  treated as an uncounted bonus; the plan shows a day
+  chart of hourly prices with charging hours marked beyond
+  colour, an hour-by-hour energy and price list, and
+  recalculation on a stated rhythm and on new prices with
+  changes marked; savings are kept by month and session
+  against the same energy at the same power under the same
+  tariff had charging started on plugging in, with hours,
+  full timeline, and method stated; the charger card
+  summarises state and the month's saving, and blocking
+  tariffs or timers alert with a route to the setting. 1
+  new source record (2314 total), opened and verified
+  live.
+
 - Passkey sign-in pattern extended — passive offer: on
   ordinary signed-out pages with no sign-in form, a
   browser-owned non-blocking account prompt may appear
