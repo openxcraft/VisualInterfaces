@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Image comparison primitive added — two aligned images
+  in one frame with a labelled divider, in horizontal,
+  vertical, and hover-to-compare forms; same scene, size,
+  crop, and alignment on both sides; labels in words at
+  every position; divider moved by pointer, touch, and
+  keyboard alone with its position announced as a share
+  of the frame; hover never the only route and never
+  fighting page scrolling; reset to the middle and a
+  full view of each side; text alternative for both
+  images; reduced-motion honoured. 1 new source record
+  (2336 total), opened and verified live.
+
 - Date picker primitive extended — combined date-and-time
   form for one moment on a fixed slot grid, with calendar
   and stepped time list in one popup behind a field named

@@ -18681,6 +18681,14 @@
       "type": "component documentation",
       "accessed": "2026-12-24",
       "notes": "Component documentation opened and verified live: a read-only field opens a calendar plus a list of times at a stated step for one moment on a slot grid, confirmed with an apply step or discarded with cancel; not for a date alone, a time alone, a range, or a free-form time off the grid; first and last listed hours take effect only as a pair, otherwise the whole day is listed; the field label names the moment and the popup; focus moves from day to time list to confirm, escape acts as cancel and returns focus to the field; field text changes on picking before confirmation and is not the committed value, so validation happens at submission; the popup is clipped by an enclosing overflow-hidden container."
+    },
+    {
+      "title": "Image comparison component: before-and-after slider with labels, vertical form, and hover to compare",
+      "url": "https://railsblocks.com/changelog",
+      "category": "primitives",
+      "type": "component changelog",
+      "accessed": "2026-12-24",
+      "notes": "Changelog entry dated 7 December 2026, opened and verified live: a free image comparison component set with a before and after slider, labels, a vertical version, and hover to compare, working with mouse, touch, keyboard, and screen readers."
     }
   ]
 }
