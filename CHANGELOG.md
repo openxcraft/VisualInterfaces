@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Email client pattern added — the selected message
+  standing out in an open thread, combinable list
+  filters kept across folders, send and archive with
+  undo, replies that can carry the original
+  attachments, recipient pills dragged between the
+  main, copy, and hidden-copy fields, pasted text
+  adopting the compose typeface, selective saving of
+  ticked attachments, printing that can drop quoted
+  history in part or in full, persistent reading
+  zoom, and labels covering the whole conversation
+  including sent replies. 1 new source record
+  (2344 total), opened and verified live.
+
 - Currency summary primitive added — one headline amount
   with its label and period, figure rows whose labels wrap
   rather than truncate, a progress bar that states its

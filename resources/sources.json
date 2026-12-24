@@ -18745,6 +18745,14 @@
       "type": "component release notes",
       "accessed": "2026-12-24",
       "notes": "Release dated 22 December 2026, opened and verified live: a currency summary set for monetary readouts that stay usable on narrow screens, made of a hero amount, a figure list with wrapping-label rows, progress bars, an auto-spanning metric tile grid, and a matching loading skeleton for the tile grid."
+    },
+    {
+      "title": "Email client release notes: selective attachment saving, quoted-history printing, and send and archive",
+      "url": "https://inbox.mikebronka.com/docs/whats-new",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-24",
+      "notes": "Releases dated 1 to 13 December 2026, opened and verified live: ticking which attachments to save, printing with quoted history kept, partly dropped, or dropped, the selected message standing out in an open thread, send and archive with undo, replying with the original attachments, combinable list filters, whole-conversation labels, recipient pills dragged between fields, pasted text adopting the compose typeface, and persistent reading zoom."
     }
   ]
 }
