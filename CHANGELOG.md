@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Fare-capped transit payment pattern extended — where the cap
+  needs registration, eligibility, identity check, eligible and
+  ineligible card types, and one entitlement on one card are
+  stated before the first journey, with a choice between cap
+  types compared by lines covered and switching rule; where the
+  saving arrives as a later refund, the full fare charged first,
+  the return deadline and destination, and per-journey refund
+  states with a dispute route are stated plainly; a multi-operator
+  cap states its transfer window, journey time limit, and
+  system-failure exemption; and gates that cannot yet read the
+  eligible card are named with the working reader's place. 1 new
+  source record (2306 total), opened and verified live.
+
 - Museum timed-entry ticket booking pattern extended — the chosen
   date stays visible above the slots with the time zone labelled,
   price differences by date and ticket type show before checkout,

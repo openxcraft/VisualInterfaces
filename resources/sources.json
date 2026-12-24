@@ -18441,6 +18441,14 @@
       "type": "article",
       "accessed": "2026-12-24",
       "notes": "A timed-entry ticketing guide dated 16 April 2026, opened and verified live: date stays visible above time slots with time zone labelled, price shown before checkout including differences by date or ticket type, window meaning explained as arrival time or fixed-end session, availability in words as well as colour, remaining counts true without manufactured urgency, selected values kept when going back. Ticket types explain who each is for with ages, quantity and running total beside selection, group ticket admission count stated, accompanying adults and very young children clarified, purchaser contact separated from attendee details, add-ons kept apart from admission. Checkout repeats date, window, types, quantities and total with taxes and charges apart and time correctable without rebuilding. Confirmation shows date and window, ticket and code access, venue address, arrival and accessibility information, late and change terms, contact route, and group sharing. Admission planning covers used, refunded, wrong-window and missing-message cases, entrance connectivity limits for enforcing windows and seeing other entrances, late moves consuming later capacity, and arrival capacity differing from live occupancy."
+    },
+    {
+      "title": "Rail fare cap opens for registration, with the saving returned as a later refund rather than at the gate",
+      "url": "https://www.pressthailand.org/article/bangkok-rail-fare-cap-registration-paotang-december-15",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-24",
+      "notes": "A fare-cap registration report opened and verified live, registration opening 15 December 2026 for a year-long per-trip cap across eight rail lines: riders verify identity in an app, choose between the per-trip cap and a daily pass on two lines, and link one eligible contactless card, one entitlement per person and card, with a familiar travel card explicitly ineligible. The saving does not appear at the gate: the full fare is charged first and the difference returned to the app wallet within three days, trips under the cap charged as usual, so riders carry the full fare until repayment. Designated interchanges carry no second entry charge within a 30-minute transfer and three-hour journey, with system-failure exemptions. Some gates cannot yet read the eligible card type and need added readers, raising queue and readiness questions, and refund performance and dispute routes are called out as needing publication."
     }
   ]
 }
