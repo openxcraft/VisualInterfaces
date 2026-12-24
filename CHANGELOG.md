@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Currency summary primitive added — one headline amount
+  with its label and period, figure rows whose labels wrap
+  rather than truncate, a progress bar that states its
+  share in words as well as length, and a metric tile grid
+  that spans wider where content needs it and reflows to
+  one column on narrow screens, with a loading skeleton in
+  the same shapes. 1 new source record (2343 total),
+  opened and verified live.
+
 - Scroll field primitive added — a centred selected value
   with neighbouring inactive values for choosing one
   measurement unit or stepped quantity by swiping,

@@ -18737,6 +18737,14 @@
       "type": "release notes",
       "accessed": "2026-12-24",
       "notes": "Roundup published 17 December 2026, opened and verified live: scroll fields join the component lineup as a new component for selecting different units of measurement, supporting both scroll and input modes, finite or infinitely looping lists, and three sizes, with values chosen by swiping or tapping the inactive values; chips, text fields, and time pickers also gain updated styles, including a scroll variant for time pickers."
+    },
+    {
+      "title": "Currency summary component: hero amount, wrapping-label figure rows, and metric tile grid",
+      "url": "https://github.com/knowns-dev/knowns-ui/releases/tag/v0.17.0",
+      "category": "primitives",
+      "type": "component release notes",
+      "accessed": "2026-12-24",
+      "notes": "Release dated 22 December 2026, opened and verified live: a currency summary set for monetary readouts that stay usable on narrow screens, made of a hero amount, a figure list with wrapping-label rows, progress bars, an auto-spanning metric tile grid, and a matching loading skeleton for the tile grid."
     }
   ]
 }
