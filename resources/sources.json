@@ -18857,6 +18857,14 @@
    "type": "release notes",
    "accessed": "2026-12-25",
    "notes": "Release notes for December 2026, opened and verified live: trip reports send one day or several as one link, with a short write-up, a note on each checklist, and a cover photo added when sharing, and a drafted write-up left for the sender to edit; share and export sit side by side, share sending a link and export saving a file, with trips set out by day; shared links last 30 days, the web page shows a few of the birds seen, and sensitive species are never named; each recipient keeps the checklists they were present for. Earlier entries on the same page: bird names in regional English variants spoken or typed, an unsure identification pencilled in and confirmed later, heard-only birds staying heard-only through export, a pocket state ignoring stray taps with headset-button logging, and offline entries saved with their recording to finish on reconnecting."
+  },
+  {
+   "title": "Journal app changelog December 2026",
+   "url": "https://sorushi.com/changelog",
+   "category": "patterns",
+   "type": "release notes",
+   "accessed": "2026-12-25",
+   "notes": "Changelog entries dated 1-24 December 2026, opened and verified live: search finds goals by title and an entry shows its linked goals, with only added or kept goals brought up and at most one check-in a week; a noticed goal waits for a yes, with keep, turn down, or later, and goal-spotting can be stopped for one entry, one journal, or all; switches stop questions starting by themselves and keep earlier entries, goals, and patterns out of them; answers can be changed or removed, a half-typed answer survives a reload, putting a question away offers undo and the list marks waiting questions; a reason note under each question links to a matching goal; printing includes questions and answers and the personal download opens as plain text; counts reach a share card only when ticked, and a year summary stays open until the end of January."
   }
  ]
 }

@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Reflective journal pattern added — writing that saves as
+  written whether or not a question follows, a plain reason note
+  under every follow-up question naming what was read to ask it,
+  separate switches for questions starting by themselves and for
+  earlier entries being read at all, a noticed goal waiting for
+  an explicit yes, no, or later and never adopted silently,
+  answers changeable after saving with a half-typed answer
+  surviving a reload, undo for a question put away, printing and
+  plain-text download including questions and answers, and counts
+  reaching a share card only when ticked. 1 new source record
+  (2358 total), opened and verified live.
 - Bird sighting log pattern added — an outing started only by
   choice with one-tap incidental entries kept apart, count and
   name captured together by voice or typing with regional names
