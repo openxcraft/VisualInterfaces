@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Note-taking app pattern extended — a drawn-canvas navigator
+  that closes itself once a page, layer, area, waypoint, or
+  reusable component is chosen but stays open while browsing,
+  resizing that separates keeping proportions from scaling stroke
+  widths, a cloud move that waits for a successful upload before
+  deleting the local copy, note lists that reserve space so rows
+  never shift while loading, zoomed-out photo previews with export
+  always using the originals, and failure reports reviewed for
+  private details before anything is sent. 1 new source record
+  (2355 total), opened and verified live.
+
 - Photo tone and mask editing pattern extended — text in a photo
   lifted into an editable layer in place with unsure letters marked
   for checking, a fit-canvas-to-subject control after background

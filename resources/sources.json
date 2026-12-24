@@ -18833,6 +18833,14 @@
    "type": "release notes",
    "accessed": "2026-12-24",
    "notes": "Release notes dated 10 December 2026, opened and verified live: text in a photo or design can be turned into editable text in collage, text, and design modes so it can be changed without retyping; a first and last frame can be set for a still-to-motion clip so it ends on the chosen frame; object removal, subject mask, and sky mask are usable inside the adjustment view without switching tools; in background remove or replace, the canvas can be cropped to the subject in one click with no manual cropping; and raw photos load faster."
+  },
+  {
+   "title": "Handwritten note app release notes December 2026",
+   "url": "https://www.linwood.dev/butterfly/2.6.5/",
+   "category": "patterns",
+   "type": "release notes",
+   "accessed": "2026-12-24",
+   "notes": "Release notes dated 24 December 2026, opened and verified live: choosing a page, layer, area, waypoint, or component in the full-screen navigator returns straight to the canvas while browsing keeps it open; proportional resizing separates keeping aspect ratio from scaling stroke widths, with a modifier for a single resize; moving a note to cloud storage waits for the upload to succeed before deleting the local copy and shows the error with the original kept on failure; note lists reserve space for dates so rows stay put as thumbnails load; zoomed-out photo pages load smaller previews while exports still use the originals; and an import or sync failure offers a report action with details reviewed before sending."
   }
  ]
 }
