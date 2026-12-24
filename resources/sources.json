@@ -18649,6 +18649,14 @@
       "type": "release notes",
       "accessed": "2026-12-24",
       "notes": "Release notes dated 22-23 December 2026, opened and verified live: cook mode shows what time the meal will be ready under the recipe name, the time keeps up as cooking proceeds, and on one phone platform it appears on the lock screen too; in a recipe's steps each ingredient is marked and tapping it shows how much is needed, with preparation, without scrolling back to the list, and the amount follows the servings and units picked; tapping an ingredient also shows what can be used instead with amounts worked out for the recipe, a use action puts the swap in the recipe with undo bringing back the original, and where there is no swap a route to ask for ideas is offered."
+    },
+    {
+      "title": "Note app release notes, December 2026",
+      "url": "https://notes.soix.app/releases",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-24",
+      "notes": "Table cell merging and splitting with touch selection, focus mode, lock return to place, sync status on narrow screens, pause when another cloud client syncs the same folder, per-script word counting."
     }
   ]
 }

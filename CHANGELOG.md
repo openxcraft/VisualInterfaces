@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Note-taking app pattern extended — table cells merged and split
+  with a dragged corner knob on touch screens, first tap selecting
+  and second tap editing; copied cells keeping rows, columns,
+  merges, and colours, pasting as tab-separated text into a
+  spreadsheet, and a table pasted into a table overwriting from
+  the cursor; focus mode hiding sidebar and note list on wide
+  screens with the same top-bar actions at every width; unlocking
+  returning to the note and place left, kept in memory only; sync
+  status on narrow screens with a plain not-yet-arrived state;
+  sync pausing with a stated reason when another cloud client
+  syncs the same folder; word counts per character for
+  character-based scripts and per word elsewhere. 1 new source
+  record (2332 total), opened and verified live.
+
 - Cooking mode pattern extended — a ready time stated under the
   recipe name and kept current as cooking proceeds, shown on the
   lock screen as well; each ingredient named in a step marked and
