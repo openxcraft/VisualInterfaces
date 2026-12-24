@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Home energy usage dashboard pattern extended — business
+  accounts showing prices and costs without value-added tax,
+  with tax exclusion stated beside totals, home-only features
+  hidden, and business tariffs compared by band; home and
+  business accounts never connected together, with the
+  connection to disconnect and remove first named in order;
+  booked free-energy hours and their free price kept visible
+  after the supplier locks the booking in and restored on
+  refresh if they vanish; saved price history kept and marked
+  as saved when current supplier prices cannot be loaded;
+  campaign and free-energy bookings persisting across a
+  refresh; a charge-target control reverting to the previous
+  value when a change cannot be saved, saving the final choice
+  after quick taps, and never resetting to a default with no
+  connection. 1 new source record (2334 total), opened and
+  verified live.
+
 - Pickup point selection pattern extended — carrier-network
   points switched on per dispatch location, eligibility by the
   country shipped from, each carrier added explicitly with
