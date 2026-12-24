@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Electric vehicle charging session pattern extended — a
+  waitlist at a full or nearly full site, with the sites where
+  it runs named beside live availability, joining from the app,
+  the vehicle screen, or a browser and automatic joining while
+  navigating stated plainly, priority set by joining time rather
+  than arrival or location, queue position and estimated wait
+  shown together, a specific bay assigned and notified when the
+  turn comes, a short plug-in countdown with a brief extension
+  on request, and a blocked-bay report that reallocates another
+  bay without losing the place in the queue, kept distinct from
+  advance reservation. 1 new source record (2360 total), opened
+  and verified live.
 - Travel disruption rebooking pattern extended — a
   disruption-risk forecast shown before any delay is announced,
   as a plain level with each reason listed and examinable
