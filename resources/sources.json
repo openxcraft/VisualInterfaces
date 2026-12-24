@@ -18305,6 +18305,14 @@
    "type": "article",
    "accessed": "2026-12-24",
    "notes": "Pattern guide opened and verified live: a handoff is offered where part of a task fits another device better, with the reason stated and a continue-here route kept, and not where the current device finishes the task well or where moving the session would expose sensitive data on a shared or public device. The move is one step — a scannable code, a link to the person's own address, or the waiting task where they are already signed in — and carries the state, not only the account: the same step, draft, and filters. Both sides confirm, so the first device states the task is open on the second and updates when it is done there. A later handoff is offered beside the immediate one, with the waiting task shown first as a resume prompt. A code or link carrying a session is short-lived and single-use, names the account and device it is for, and asks for confirmation before anything sensitive opens."
+  },
+  {
+   "title": "Large group food orders: invite link, deadline, and split payment",
+   "url": "https://help.uber.com/ubereats/restaurants/article/large-group-orders-faq?nodeId=5dfdd2a2-ac78-4dd8-81c4-0500ca29cc12",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-24",
+   "notes": "Help page opened and verified live: a group order invites guests by shareable link to add items to one cart from one restaurant for one delivery, checked out once. The creator sets a name, an optional deadline with manual or automatic submission when it passes, and the payment route before inviting: creator pays for everyone, which allows an order limit and guest joining, or guests pay for themselves including taxes and fees, which requires sign-in and splits at most 18 ways, with the participant beyond the cap told to contact the creator or start a new order. Checkout locks the cart for all guests and can happen early. A participant finishes on an explicit completion screen and is marked with a check beside their name. Flat fees split evenly, percentage fees and taxes follow each person's items, and each person sets their own tip. Orders can be scheduled up to 7 days ahead, large orders need at least 24 hours' notice, every participant can track the delivery, a forwarded link cannot be restricted though the creator can remove people or items before checkout, and refunds go only to the creator where the creator paid or to each participant for their own share where they paid themselves."
   }
  ]
 }

@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Shared cart pattern extended — where the shared cart is a
+  group food order, the creator sets the terms before inviting
+  anyone: one restaurant and one delivery address per cart, a
+  name, a deadline for adding items, and who pays. Creator-pays
+  allows a per-person order limit and guest joining;
+  each-pays-their-own needs sign-in for payment and caps how
+  many ways the bill can split, with the cap stated at joining.
+  The invite link can be forwarded to anyone unless joining is
+  restricted, and the creator can remove a person or their
+  items before checkout. A participant is done only on an
+  explicit completion screen, marked beside their name.
+  Checkout locks the cart for everyone, early, at the deadline
+  by hand, or automatically. Flat fees split evenly,
+  percentage fees and taxes follow each person's items, and
+  each person sets their own tip. Every participant can track
+  the single delivery, and refund routes follow who paid.
+  1 new source record (2289 total).
+
 - Draft autosave and recovery pattern extended — each saving state is
   defined by what is confirmed: changed locally, saving a named
   revision, saved only when that revision is acknowledged, failed, or in
