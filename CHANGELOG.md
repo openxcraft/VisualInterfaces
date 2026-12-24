@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Wedding gift and thank-you tracking pattern added — one
+  row joining giver, gift, address, and note so nothing is
+  matched up later, covering presents, cash, gift cards, and
+  practical help, with a personal mention captured while
+  fresh, a private memory note that never prints, cash
+  amounts kept in the log but out of draft wording, notes
+  split one per person or added with no gift behind them,
+  tone-chosen drafts that ask rather than invent a detail,
+  a small batch for one sitting, a missing-address list with
+  a copyable request, printable cards and labels, sending
+  left with the writer, and gift visibility limited to the
+  couple and anyone explicitly added. 1 new source record
+  (2362 total), opened and verified live.
 - Laundry pickup and delivery pattern extended — garment-by-
   garment dry cleaning care, with an account garment list
   showing a photo where attached, cleaning history, and
