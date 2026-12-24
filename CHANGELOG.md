@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Weather app interface pattern extended — forecast
+  scenario columns: where the outlook could go more
+  than one way, three labelled columns for the same
+  place and interval show the main forecast, a
+  wetter or snowier version, and a sunnier version,
+  with the main column marked most likely and the
+  alternatives never presented as equally likely or
+  as settling what will happen; the time scale stays
+  on every row, hourly for the near days and daily
+  for the longer span with each span stated, paid-
+  tier limits sit beside the control, and the view
+  stays distinct from official warnings. 1 new
+  source record (2322 total), opened and verified
+  live.
+
 - Travel check-in pattern extended — checked-bag
   stage tracking: each checked bag shows its stage
   in plain words — accepted at check-in, loaded,

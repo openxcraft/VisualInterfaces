@@ -18569,6 +18569,14 @@
       "type": "article",
       "accessed": "2026-12-24",
       "notes": "Article dated 28 November 2026, opened and verified live: checked-bag tracking in the travel app updates at four stages — acceptance at check-in, loading onto the aircraft, transfer between flights, and arrival at the collection belt; the rollout starts with arrivals at one hub airport and flights to four named destinations, with more airports expected in the coming months; tracking does not cover connections onto another operator, so a connecting leg can show no updates; earlier coverage only notified arrival at the belt at the hub and gave no sign the bag had been loaded."
+    },
+    {
+      "title": "Forecast range view with three scenarios, announced 17 December 2026",
+      "url": "https://pr-cast.jp/en/releases/11441",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-24",
+      "notes": "Article published 18 December 2026 about a 17 December 2026 announcement, opened and verified live: a forecast-range view for paid members shows three columns for the same place and interval — a main forecast described as most likely, a version leaning toward rain or snow, and a sunnier version; the three are not equally likely and neither alternative settles what will occur; hourly scenarios run up to three days ahead with forecaster comments, daily scenarios up to two weeks ahead; the view adds context to a single-symbol summary and does not replace an official warning."
     }
   ]
 }
