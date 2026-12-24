@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Feature deprecation notice pattern extended —
+  a deprecated label in words beside the name in
+  the overview list and on the item's own page in
+  component documentation, not only in release
+  notes, a related row on every component page
+  naming the replacement and near alternatives so
+  a deprecated page points onward, and known
+  documentation limits stated beside the affected
+  control, such as a live playground that cannot
+  yet show components with more than twelve
+  variant groups. 1 new source record (2350
+  total), opened and verified live.
+
 - Note-taking app pattern extended —
   shared spaces kept separate in storage with their
   own encryption key and single-use expiring invites
