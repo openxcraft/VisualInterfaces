@@ -7,6 +7,47 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Draft autosave and recovery pattern extended — each saving state is
+  defined by what is confirmed: changed locally, saving a named
+  revision, saved only when that revision is acknowledged, failed, or in
+  conflict, so an acknowledgement for an earlier revision never marks
+  later edits saved. The status names its scope, with a pending
+  attachment shown separately rather than one all-saved message. Routine
+  success stays quiet in a compact status with room reserved for its
+  longest label, announced without moving focus; a persistent failure
+  stays visible beside the retained text with a retry that preserves the
+  unsaved revision. The state is called offline only on evidence, the
+  leave warning matches what remains unconfirmed, and the local recovery
+  guarantee is stated plainly. Publishing names a specific saved
+  revision and never silently publishes an older one while a save is
+  pending. 3 new source records (2288 total).
+
+- Appointment management pattern extended — where several
+  services can be booked together, one basket holds any
+  number of appointments, classes, or sessions across
+  services, times, and locations, with one form, payment,
+  and confirmation. Tapping a time adds or removes it,
+  chosen times are held during checkout, and a persistent
+  basket control shows the session count and running total
+  across the service list, calendar view, and returning-
+  customer portal; direct single-service links that bypass
+  the basket state that limit. Each basket line lists its
+  service, date, time, price, location, add-ons,
+  participants, and questions, with discounts, passes, and
+  gift cards applied only to covered lines, membership
+  pricing worked out when the email address is entered,
+  and booking passwords and email-domain restrictions
+  checked before anything is booked. Card-paid and pay-on-
+  the-day lines can mix with only the card part charged,
+  deposits are summed into one payment, each booking,
+  add-on, and deposit is its own payment line, and an
+  all-or-nothing outcome if a time is lost during payment
+  is stated before payment begins. Afterwards each line
+  can be changed, cancelled, or refunded without touching
+  the rest, and the operator switch lists services excluded
+  from the basket with their reasons before it is enabled.
+  1 new source record (2285 total).
+
 - Waitlist pattern extended — where joining the list is also a
   standing purchase authorisation, that is a separate explicit
   step: exactly what is wanted, quantity and acceptable

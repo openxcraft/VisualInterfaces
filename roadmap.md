@@ -15533,6 +15533,100 @@ hen
    rule, recorded as new source records. Done when the row passes all
    quality gates.
 
+863. Extend the Draft autosave and recovery row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: define every saving
+   state by what is confirmed — changed locally, saving a named
+   revision, saved only on acknowledgement of that revision, failed, or
+   in conflict — so an acknowledgement for an earlier revision never
+   marks later edits saved. State the scope the status covers, with a
+   pending attachment given its own status rather than one unqualified
+   all-saved message. Keep routine success quiet and compact near the
+   title, reserving room for the longest label so controls do not shift,
+   and announce changes to assistive technology without moving focus or
+   announcing every keystroke. Keep a persistent failure visible beside
+   the retained text instead of a brief message that disappears, with a
+   retry that preserves the unsaved revision and checks the earlier
+   result where it is uncertain. Name the state offline only on
+   evidence; otherwise say the save could not be confirmed. Match the
+   leave warning to what remains unconfirmed, state the local recovery
+   guarantee and its keeping period plainly, and offer a copy or export
+   route where no recoverable copy exists. Publishing names a specific
+   saved revision and, while a save is pending, waits, asks for a retry,
+   or is unavailable — never silently publishing an older revision as
+   the latest. A newer version is shown beside the local one with what
+   each choice replaces named, so a reload control cannot discard
+   unsaved text by looking harmless — distinct from the version history
+   and restore row, which returns to older saved versions, and from the
+   sync-conflict resolution row, which settles divergent versions of one
+   change. Sources so far are an autosave saving-states guide published
+   in October 2026, with the acknowledged-revision rule, the named-scope
+   rule, the quiet-success and persistent-failure rule, the
+   honest-offline rule, the recovery-guarantee rule, and the
+   publish-a-named-revision rule, recorded as a new source record. Done
+   when the extended row passes all quality gates. (Implemented this
+   run.)
+
+864. Extend the Smartwatch sensitive-notification reveal row in
+   `catalog/patterns.md` with the full pattern depth the row now lacks:
+   classify sensitivity where the notification is created, by category
+   as well as by app, so security, finance, and sign-in-code alerts can
+   be held to a stricter rule than general updates from the same app.
+   Codes, balances, reset links, and security warnings never mirror to
+   the wrist by default; they arrive as a silent badge or haptic tap
+   with no content, and the detail waits inside the app behind its own
+   unlock. Offer preview levels in plain words — nothing, app only,
+   sender only, or tap to reveal — and show a sample of exactly what a
+   bystander would see at the chosen level before it is saved. Quiet
+   delivery is a first-class choice per category, not only on or off,
+   and context modes for work, presenting, theatre, and sleep suppress
+   banners and previews for sensitive categories while keeping the quiet
+   nudge. Settings on the phone and on the watch state the same rule in
+   the same words, and changing one place shows the change in the other,
+   so the wearer never believes the wrist is discreet while a companion
+   setting still mirrors previews. Where a category cannot be kept off
+   the wrist, say so at the point of choice and offer the route that can
+   — in-app alerts only — rather than a toggle that quietly fails. A
+   periodic review prompt lists the sensitive categories still mirroring
+   content, with one route to tighten each — distinct from the
+   notification preferences row, which chooses what may notify at all,
+   and from the app lock row, which guards opening the app itself.
+   Sources so far are a sensitive-notification splitting guide, opened
+   and verified live, with the split-by-category rule, the
+   codes-never-mirror rule, the quiet-badge rule, the private-channel
+   rule, and the context-mode rule, recorded as a new source record.
+   Done when the extended row passes all quality gates.
+
+865. Extend the Multi-device handoff row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: offer the move at the point
+   where the current device falls short, say why the other device fits
+   the step better — a camera, a keyboard, a larger screen — and keep a
+   continue-here route wherever finishing on this device is possible, so
+   handoff is a choice and never a funnel. Make the move one step: a
+   scannable code, a link sent to the person's own address, or the
+   waiting task already present where they are signed in, with no fresh
+   sign-in, search, or navigation to redo. Carry the state, not only the
+   account — the same step, draft, filters, and entries — and confirm on
+   both sides, so the first device states that the task is open on the
+   second and updates again when it is finished there, leaving no doubt
+   about which device holds the current version. Offer a later handoff
+   beside the immediate one, and on the receiving device show the
+   waiting task first as a resume prompt rather than burying it. A code
+   or link that carries a session is short-lived and single-use, names
+   the account and device it is for, and asks for confirmation on the
+   new device before anything sensitive opens, since a photographed or
+   forwarded code must not take over the task. Do not offer the move
+   where the current device finishes the task well, and never move
+   sensitive work onto a shared or public device — distinct from the
+   magic link sign-in row, which moves identity to a start page rather
+   than the task to its exact step, and from the deep-link landing row,
+   which opens a destination without carrying an in-progress state.
+   Sources so far are a device handoff pattern guide, opened and
+   verified live, with the offer-when-the-device-is-the-problem rule,
+   the one-step rule, the carry-the-state rule, the
+   confirm-on-both-sides rule, the later-handoff rule, and the
+   single-use-code rule, recorded as a new source record. Done when the
+   extended row passes all quality gates.
+
 ## Review notes
 
 - Completed this review (deep editorial 2026-11-18): three new
@@ -21579,6 +21673,38 @@ hen
   616, 630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
   769, 770, 771, 772, 773, 774, 775, 777, 778, 792, 793, 839, 840, 841,
   842, 843, 844, 858, 859, 860, 861, 862.
+
+- Completed this review (daily planning 2026-12-24): one row extension
+  in `catalog/patterns.md` — Draft autosave and recovery — completing
+  roadmap action 863, added and implemented in this run as a small
+  self-contained change. Two further improvement actions added (864
+  Smartwatch sensitive-notification reveal extension and 865
+  Multi-device handoff extension), left to the deep cycle; the three are
+  the thinnest pattern rows without an open action, at 1479, 1480, and
+  1482 characters against a median of 2407 before extension;
+  whitespace-tolerant dedup confirmed no existing action for any of the
+  three. Completed items from the light and deep cycles since the last
+  daily run are already recorded in `CHANGELOG.md` (actions 852 to 857
+  and the pattern notes), so nothing further moves across. 3 new source
+  records (2288 total); the three guides behind the new actions were
+  opened and verified live. Coverage matrix checked against reality and
+  unchanged (575 pattern rows, Full 586, Gap 69; row extensions add
+  depth, not rows). Research: four searches — draft autosave, smartwatch
+  notification privacy, device handoff, and December platform and
+  accessibility updates; the platform items were single-product release
+  notes with no new substantive finding for the catalogue. Open actions
+  after this review: 288, 290, 299, 301, 302, 303, 304, 305, 307, 308,
+  309, 310, 313, 314, 315, 318, 329, 331, 332, 336, 343, 344, 349, 350,
+  352, 355, 356, 357, 358, 361, 362, 363, 364, 365, 366, 367, 368, 369,
+  372, 373, 374, 378, 381, 382, 384, 385, 386, 387, 389, 390, 391, 392,
+  393, 404, 415, 416, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430,
+  431, 432, 433, 434, 436, 437, 438, 439, 440, 441, 442, 443, 445, 446,
+  447, 448, 449, 450, 451, 452, 462, 467, 468, 469, 470, 476, 477, 479,
+  484, 486, 487, 488, 495, 496, 497, 499, 504, 505, 523, 524, 527, 528,
+  529, 530, 531, 532, 536, 537, 538, 583, 585, 586, 600, 601, 605, 606,
+  607, 615, 616, 630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766,
+  767, 768, 769, 770, 771, 772, 773, 774, 775, 777, 778, 792, 793, 839,
+  840, 841, 842, 843, 844, 858, 859, 860, 861, 862, 864, 865.
 
 ## Pre-publish checklist
 

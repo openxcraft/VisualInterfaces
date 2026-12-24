@@ -18273,6 +18273,38 @@
    "type": "article",
    "accessed": "2026-12-24",
    "notes": "Report dated 10 December 2026, opened and verified live: buyers specify the tickets they want, set a maximum purchase price, and authorise payment in advance; sellers review a pool of interested buyers and choose who receives their tickets rather than queue position or response speed deciding, and the transaction then completes automatically on the authorised payment method, with tickets reissued or transferred for integrated events. A reputation score draws on more than 20 behavioural indicators including previous transactions, reviews, member interactions, payment records, and fulfilment history. Paid members have purchase offers submitted 10 minutes ahead of free members. The maximum ticket price set does not represent the maximum charged, as platform fees of 5 to 10 percent and payment-processing fees of 3 to 5 percent are added at completion for non-members. Buyers can keep traditional alerts and posted requests alongside the automated route and can revise their automated preferences."
+  },
+  {
+   "title": "Multi-service booking basket in one checkout",
+   "url": "https://Getabooking.co.uk/blog/multi-service-basket",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-24",
+   "notes": "Published 16 December 2026, opened and verified live: a basket holds any number of appointments, classes, or sessions across services, including several times for one service, hourly hire beside fixed appointments, and different locations, with one form, payment, and confirmation. Tapping a time adds or removes it and chosen times are held during checkout; a basket control shows session count and running total, as a top button on desktop and a bottom bar on a phone, and the same basket persists across the booking page, calendar view, and customer portal, while clean views and direct single-service links book one service at a time. The basket lists service, date, time, price, location, add-ons, participants, and questions; discount codes, gift cards, and class passes apply to covered lines, membership and free-session pricing is worked out when the email is entered, and booking passwords and email-domain restrictions are checked before anything is booked. Card-paid and pay-on-the-day lines can mix with only the card part charged, deposits are summed into one payment, each booking, add-on, and deposit is its own payment line, and if a time is taken during payment the card is not charged and nothing is booked. The basket is on by default for new accounts, opt-in for existing accounts, with services excluded from it listed with reasons before enabling; afterwards each line can be changed, cancelled, or refunded separately without affecting the rest."
+  },
+  {
+   "title": "Autosave saving states, failed saves, and recovery",
+   "url": "https://mockitt.com/en/guide/autosave-ux.html",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-24",
+   "notes": "Guide published 5 October 2026, opened and verified live: saving states are defined by what is confirmed — changed locally, saving a named revision, saved only when that revision is acknowledged, failed, or in conflict — and an acknowledgement for an earlier revision does not mark later edits saved. The status names its scope, so text saved while an attachment still uploads is not shown as everything saved. Routine success stays quiet in a compact status near the title with room reserved for its longest label, announced to assistive technology without moving focus; a persistent failure stays visible beside the retained text with a retry that preserves the unsaved revision, checking first where the earlier result is uncertain. The state is called offline only on evidence, the leave warning matches what remains unconfirmed, the local recovery guarantee is stated plainly, and publishing names a specific saved revision, never silently publishing an older one while a save is pending."
+  },
+  {
+   "title": "Splitting sensitive notifications off shared screens and wearables",
+   "url": "https://dataremovalacademy.com/split-sensitive-notifications-keep-security-messages-off-shared-screens-and-wearables/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-24",
+   "notes": "Guide opened and verified live: security alerts, sign-in codes, balances, and reset links should stay in secure places rather than on lock screens, banners, shared screens, or wearables, which mirror message snippets and codes unless limited. Previews are disabled on exposed surfaces so the alert shows without its content; sensitive categories such as security and finance are silenced or blocked on public screens and kept inside the app behind its unlock; high-risk alerts route to the most private channel checked promptly; quiet badges or vibration replace banners. Per-app and per-category choices, quiet delivery, and context modes for work, presenting, and sleep reduce exposure without missing the alert, and a periodic review confirms previews stay off on lock screens and wearables."
+  },
+  {
+   "title": "Device handoff pattern: continue on another device",
+   "url": "https://ui-patterns.com/patterns/DeviceHandoff",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-24",
+   "notes": "Pattern guide opened and verified live: a handoff is offered where part of a task fits another device better, with the reason stated and a continue-here route kept, and not where the current device finishes the task well or where moving the session would expose sensitive data on a shared or public device. The move is one step — a scannable code, a link to the person's own address, or the waiting task where they are already signed in — and carries the state, not only the account: the same step, draft, and filters. Both sides confirm, so the first device states the task is open on the second and updates when it is done there. A later handoff is offered beside the immediate one, with the waiting task shown first as a resume prompt. A code or link carrying a session is short-lived and single-use, names the account and device it is for, and asks for confirmation before anything sensitive opens."
   }
  ]
 }
