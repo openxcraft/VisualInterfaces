@@ -18689,6 +18689,14 @@
       "type": "component changelog",
       "accessed": "2026-12-24",
       "notes": "Changelog entry dated 7 December 2026, opened and verified live: a free image comparison component set with a before and after slider, labels, a vertical version, and hover to compare, working with mouse, touch, keyboard, and screen readers."
+    },
+    {
+      "title": "Mobile tab bar hold-and-release menu selection with peek panel",
+      "url": "https://www.meridianrealmsai.com/news/patch-notes/2026-12-17",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-24",
+      "notes": "Release notes dated 16 December 2026, opened and verified live: holding on a tab bar menu opens a peek panel, continuing the hold and swiping up quick-selects a menu item on release; tab bar peek menus redesigned to be more functional and easier to understand, with commonly used options better positioned, and tab labels always shown."
     }
   ]
 }

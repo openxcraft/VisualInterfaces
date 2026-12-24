@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Primary navigation pattern extended — a bottom-bar
+  destination with a short menu keeps plain tap for the
+  destination itself, while a sustained hold opens a peek
+  panel above the bar without navigating; sliding up with
+  the finger still down highlights each item and releasing
+  on one chooses it, sliding back or releasing outside
+  cancels; most used items nearest the thumb, every item
+  labelled in words, no destructive action on release, and
+  the same items reachable by ordinary taps, keyboard, and
+  assistive technology so the hold is never the only route.
+  1 new source record (2337 total), opened and verified
+  live.
+
 - Image comparison primitive added — two aligned images
   in one frame with a labelled divider, in horizontal,
   vertical, and hover-to-compare forms; same scene, size,
