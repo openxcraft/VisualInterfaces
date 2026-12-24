@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Travel disruption rebooking pattern extended — a
+  disruption-risk forecast shown before any delay is announced,
+  as a plain level with each reason listed and examinable
+  separately, incoming-aircraft tracking with the caveat that a
+  late arrival need not settle a late departure, a
+  departure-window view of conditions around the scheduled
+  time with congestion outlasting easing weather, labelled
+  leave-time estimates, and the original check-in and baggage
+  deadlines kept in force beside any predicted delay. 1 new
+  source record (2359 total), opened and verified live.
 - Reflective journal pattern added — writing that saves as
   written whether or not a question follows, a plain reason note
   under every follow-up question naming what was read to ask it,
