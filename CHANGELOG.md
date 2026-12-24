@@ -7,6 +7,28 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Screen recording and reading list patterns added, smartwatch
+  sensitive-notification reveal extended — capture chosen by area or
+  window, microphone, system sound, and camera overlay before a
+  cancellable countdown, a non-hidable indicator with elapsed time and
+  the stop route, pause excluding paused time, annotation marks stated
+  as burned in with solid-cover redaction, and a review state before any
+  save or share; a reading queue confirmed at once without overstating
+  extraction, download, or sync, unread first with next-item
+  continuation, the offline copy as a per-item state with size and
+  storage limits, read, archive, and delete kept as three acts, and
+  resume anchored to a section of the saved copy; and sensitive
+  notifications classified by category as well as by app, codes,
+  balances, reset links, and security warnings never mirroring to the
+  wrist by default, preview levels shown as a bystander sample before
+  saving, quiet delivery per category with context modes, phone and
+  watch settings stating the same rule in the same words, and a periodic
+  review of categories still mirroring content. Three new improvement
+  actions added (869 voice memo recording, 870 flashcard study session,
+  871 device backup and restore), three gaps with no existing row.
+  Coverage matrix updated (Full 591, Gap 70). 3 new source records (2327
+  total), opened and verified live.
+
 - Public library borrowing pattern extended — hold
   scope and suspension: a shelf copy can be held
   to be set aside beside borrowing it now, with
