@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Hotel self check-in rules extended — where entry is by
+  a key box, its location, access instructions, and opening
+  code are registered at the level they belong to (whole
+  property, room type, or individual room) and released
+  only once every guest has completed the roster and the
+  chosen disclosure date has arrived, with both unmet
+  conditions stated plainly; arrival messages match the
+  roster state (completion link, scheduled disclosure date,
+  or the box details), a key return reminder goes out
+  before check-out, the party can mark everyone entered
+  with host approval as its own state and corrections
+  allowed after approval, a saved document photo stays a
+  separate choice reusable from the shared link and the
+  in-room code page, and room network details can be
+  re-displayed from that page after confirming the contact
+  detail entered. 1 new source record (2341 total), opened
+  and verified live.
+
 - Public transport season ticket rules extended — counted
   ride passes state the ride count, the window counted from
   the activation day, operating hours, and rides remaining,
