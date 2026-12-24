@@ -18409,6 +18409,14 @@
    "type": "article",
    "accessed": "2026-12-24",
    "notes": "An out-of-office message guide updated 19 December 2026, opened and verified live: a good automatic reply states the dates away, the return day, a backup contact asked in advance, what happens to the sender's message, and an urgent route where one is staffed, leaving out destination, an empty home, medical detail, and client or project detail. Work accounts can carry separate inside-organisation and outside-organisation replies, external replies can be limited to contacts only because replying to everyone includes newsletters, advertisements, and junk, and a vacation responder sends once per sender in most cases, again after four days or after the reply is edited, never to spam or mailing lists, starting at midnight on the start date and ending at 11:59 PM on the end date. Without a time period an automatic reply stays on until turned off."
+  },
+  {
+   "title": "A smart lock in your apartment: a unique code for every guest, without copying it by hand",
+   "url": "https://ubyo.cz/en/blog/smart-lock-in-apartment-code-for-every-guest/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-24",
+   "notes": "A booking-linked smart lock guide with requirements valid as of 9 December 2026, opened and verified live: a six-digit code is generated a week before arrival and counts as uploaded only once the lock confirms it, with retries shown in red on the booking; the guest sees the code in the portal only under the host's rule, recommended after check-in is completed and from a chosen arrival-day time, with a sentence saying when it will appear until then; validity runs from arrival with a 20-minute early margin to departure, then deletion, with cancellation removing the code immediately and a later departure moving its end; cleaning codes are valid only on the cleaning day in the cleaning link, tradespeople get a one-off code, and the owner a permanent one; codes created directly in the lock maker's app are never changed or deleted, and only one system should manage codes per lock; every lock needs a keypad and an online connection by its own wireless link or a bridge, some need a per-lock subscription for rental codes, and some allow remote unlock only; sign-in happens with the maker so the booking service never sees the password, locks are assigned to properties, and the keypad location is written in the guest portal; codes already on the lock work offline, new ones upload on reconnection with an outage notice, low battery at 20 percent or less is notified, and lock codes are compared with expected codes every 15 minutes and repaired; a backup keybox code stays on record to send if the lock fails; the guest name goes neither to the lock nor its maker, the code labelled only with the booking number."
   }
  ]
 }

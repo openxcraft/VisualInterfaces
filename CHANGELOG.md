@@ -7,6 +7,27 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Smart lock guest access pattern extended — booking-linked codes
+  created ahead of arrival and ready only once the lock confirms,
+  with a retrying state in words on the booking; the code revealed
+  only under a stated rule, such as completed check-in details and
+  a chosen arrival-day time, with a plain sentence saying when it
+  will appear until then and early release as an explicit
+  exception; early-arrival margin stated, deletion at departure,
+  instant removal on cancellation, and the end moving with a later
+  departure; cleaning, tradesperson, and owner codes kept as
+  separate kinds; automation never touching codes created in the
+  lock's own app and only one system writing codes per lock;
+  keypad, online connection, per-lock subscription, and one-way
+  remote control stated before connecting, sign-in kept with the
+  lock provider, locks assigned to properties explicitly, and
+  keypad location beside the code; codes on the lock working
+  offline, outage and low-battery notices, periodic reconciliation
+  of lock codes against expected codes, a backup entry route on
+  record, and the guest's name kept off the lock with the code
+  labelled by booking reference alone. 1 new source record (2302
+  total), opened and verified live.
+
 - Content moderation appeal, feature deprecation notice, and offline map
   download patterns added — every removal or limit arriving with a plain
   reason, policy version, and automated-or-human statement, an appeal
