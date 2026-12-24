@@ -18905,6 +18905,14 @@
    "type": "release notes",
    "accessed": "2026-12-25",
    "notes": "Update notes dated 15 and 22 December 2026, opened and verified live: on a freezing night the frost card, the Today list, and the phone alert now give the same instruction for each plant, where a card saying pick and a job saying cover could previously stand together; a job that says something else waits for the night, named on the card with the reason, and the keeper's own wording is unchanged; the phone alert reads each crop's own cold threshold, so a hardy crop below its own limit is named instead of left out; a cover holds back about 4 degrees Fahrenheit, so the card says tonight ends a plant only when it is colder than that margin and tells the keeper to pick what is left today, while where a cover would save the plant it says the cold can end it unless covered and offers the cover."
+  },
+  {
+   "title": "Medication reminder screen design: before and after",
+     "url": "https://brainy.ink/paper/medication-reminder-app-design",
+     "category": "patterns",
+     "type": "article",
+     "accessed": "2026-12-25",
+     "notes": "Article opened and verified live: a reminder home screen reordered by urgency — today, how the week went, what is due now, what is running out, and what comes later — with a taken dose shrunk to one line, medicines due at the same time grouped in one due-now card with take and skip controls while each keeps its own check, the week drawn as seven day rings with one caption line giving the share and count taken rather than a percentage alone, later doses listed by time with times aligned and no pending label, each medicine drawn by shape and colour beside its name and strength, and low supply as one quiet row below the due card stating tablets left and about how many days they cover with a refill control."
   }
  ]
 }

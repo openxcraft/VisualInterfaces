@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Medication reminder pattern extended — the today view
+  ordered by urgency, with a compact week summary, the
+  dose due now as the first actionable card grouping
+  medicines taken together while each keeps its own
+  check, a taken dose shrunk to one line, and later
+  doses in time order with aligned times and no pending
+  label the heading already states; the week shown day
+  by day with one caption count rather than a percentage
+  alone; each medicine drawn by shape and colour beside
+  its name and strength, never as the only label; and
+  low supply as one quiet row below the due dose stating
+  tablets left, about how many days they cover, and the
+  refill control. 1 new source record (2364 total),
+  opened and verified live.
 - Smart garden and plant care pattern extended — frost
   nights, with one instruction for each plant, the same on
   the frost card, the today list, and the phone alert, so a
