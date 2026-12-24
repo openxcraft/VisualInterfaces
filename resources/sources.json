@@ -18361,6 +18361,14 @@
       "type": "article",
       "accessed": "2026-12-24",
       "notes": "Article opened and verified live, reporting changes widely available as of 23 December 2026: cover art in the now-playing view can fill the screen edge to edge and run behind the status bar and control row; tapping the artwork shrinks it back to the framed square and the choice is remembered. Full-screen art was found only on paid-tier accounts, not free ones. A pin option at the bottom of an item's overflow menu keeps favourite albums, artists, playlists, and podcasts at the top of the library feed, separate from pinning to a home quick-picks grid. The library search icon moved from the top bar to beside the grid-or-list switch. Both changes switch on in stages from the service for a stated app version, so updating alone may not show them for days."
+    },
+    {
+      "title": "Home energy app adds seven-day price forecast and plan-versus-actual view, December 2026",
+      "url": "https://www.greenhero.com/en/nyheter/green-hero-3-0-6/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-24",
+      "notes": "Update page dated 8 December 2026, opened and verified live: electricity prices are forecast up to seven days ahead for the bidding zone, with published prices as a solid line, forecast prices as a dashed line, and a shaded uncertainty band; today, forecast, and history views switch between 15-minute and 60-minute intervals, tapping the chart shows the price at a time, and an all-charges view adds variable grid charges and taxes where data is held while the contract decides billing. A planning view shows when a supported device is scheduled to charge, wait, or supply the home beside measured power, with a saving estimate against ordinary self-use that can change as the plan is recalculated. Grid-charge estimates cover subscription, distribution, tax, and any demand charge, warning that several high-power devices at once can raise the peak. Delayed readings are marked delayed, a missing reading is a dash, and a measured zero is 0."
     }
   ]
 }

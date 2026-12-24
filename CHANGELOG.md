@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Home energy usage dashboard pattern extended — where prices
+  vary by time, a forecast up to seven days ahead sits beside
+  published prices, solid for published and dashed with a shaded
+  uncertainty band for forecast, each period labelled so an
+  estimate is never read as settled. Intervals switch between
+  15 and 60 minutes, any point can be tapped for its price, and
+  an all-charges view adds variable grid charges and taxes only
+  where that data is held, with the contract stated as deciding
+  billing. A charging plan shows interval by interval beside
+  measured power, saving figures explained as estimates that can
+  change on recalculation; a demand-charge warning covers peaks
+  from several high-power devices at once. Delayed readings are
+  marked delayed, missing readings a dash, measured zero as 0.
+  1 new source record (2296 total).
+
 - Music streaming playlist and queue pattern extended —
   favourite albums, artists, playlists, and podcasts can be
   pinned from each item's overflow menu to stay at the top of
