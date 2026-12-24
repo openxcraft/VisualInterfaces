@@ -18529,6 +18529,14 @@
       "type": "article",
       "accessed": "2026-12-24",
       "notes": "Study opened and verified live, December 2026, covering 52 cancel flows looked at screen by screen: most ask a reason before the cancel is done and about half of those surveys look required, with few saying in words that the question can be skipped; a need-a-break reason is rare even where a pause would answer it; offers often appear before the reason is known; the final screen usually gives an end date but rarely says what happens to files or content; the middle flow runs to six screens. A four-screen flow is proposed: plan page, optional reason, decision with any matched offer on the same screen, and a done screen stating the end date and that no further charge follows."
+    },
+    {
+      "title": "Passkey sign-in migration and account recovery help page, updated 22 December 2026",
+      "url": "https://service.highway.com/en/articles/17771498-a-new-sign-in-experience-and-your-highway-account",
+      "category": "patterns",
+      "type": "documentation",
+      "accessed": "2026-12-24",
+      "notes": "Help page opened and verified live, updated 22 December 2026: a staged move to passkey sign-in from December 2026, with a one-time setup at the next sign-in once an account is included, the account and history carrying over, and a stated minimum app version; choosing a code instead of the saved passkey brings back a live face check, and at least that check is asked whenever a new passkey or authenticator entry is added; recovery starts by trying the new device, since a synced passkey may already be there, then offers self-service recovery from the sign-in screen; saving a new passkey through recovery removes the other passkeys, signs the account out everywhere else, and sends an email notice every time; texted and emailed codes are phased out for everyday sign-in while some actions may still ask for one."
     }
   ]
 }

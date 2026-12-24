@@ -7,6 +7,28 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Account recovery pattern extended — passkey
+  recovery: try the new device first, since a synced
+  credential may already be there, then self-service
+  recovery from a labelled control on the sign-in
+  screen itself; adding a new passkey or authenticator
+  entry through recovery carries its own identity
+  check, distinct from the code proving control of a
+  phone number or inbox, and choosing a code instead
+  of a saved passkey brings that check back, stated
+  beside the choice; saving a new passkey through
+  recovery removes the other passkeys and signs the
+  account out everywhere else, stated before saving,
+  with an email notice every time and an urgent support
+  route for a recovery the person did not make; a
+  staged move to passkey sign-in shows its one-time
+  setup at the next sign-in once an account is
+  included, the account and history carry over, any
+  minimum app version is stated update-first, and
+  actions still asking for a code during the phase-out
+  are labelled as expected. 1 new source record (2317
+  total), opened and verified live.
+
 - Subscription cancellation pattern extended — flow
   discipline from a December 2026 study of 52 cancel
   flows: about four screens with any offer on the
