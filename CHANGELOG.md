@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- List primitive added — one row per item with reading order
+  matching visual order. A sortable list reorders by dragging
+  or by keyboard alone, other rows moving out of the way and
+  each step announced with the new position; dropping,
+  cancelling, and undoing leave a stated order. A virtual
+  list renders only rows in view, allows rows of differing
+  height, keeps find-in-page reaching rows outside the view,
+  and states when more rows load at the end. Focus stays on
+  the same row across reordering and loading, and reduced
+  motion moves rows without animation.
+  1 new source record (2291 total).
+
 - Primary navigation pattern extended — a bottom bar that floats
   over scrolling content in a translucent material may shrink
   while scrolling down to the home destination and the primary

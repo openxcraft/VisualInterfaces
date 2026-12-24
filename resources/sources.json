@@ -18321,6 +18321,14 @@
       "type": "article",
       "accessed": "2026-12-24",
       "notes": "Article dated 22 December 2026, opened and verified live: a phone feed app redesign rolling out to all users from 21 December 2026 after a long limited test replaces the fixed bottom strip with a translucent tab bar floating above the posts; as the person scrolls it shrinks until only the home button and the compose button remain, leaving more room for the timeline, and the reply bar expands in use so photos can be attached without leaving the conversation. The rollout may still take a while to reach every account, so some people see the old layout, and the floating bar lies over the bottom of the timeline so small text near the lower edge of an image can be covered briefly while scrolling, meaning instructions and training screenshots need replacing once the new version reaches everyone."
+    },
+    {
+      "title": "Sortable and virtual list primitives, December 2026",
+      "url": "https://ui.ily2a.net/docs/changelog",
+      "category": "primitives",
+      "type": "changelog",
+      "accessed": "2026-12-24",
+      "notes": "Component changelog entry dated 23 December 2026, opened and verified live: a sortable list is put in order by dragging an item or with the keyboard, the other items glide out of its way, and screen readers hear each step; a virtual list of any length renders only the rows in view, rows can be any height, find-in-page can reach every row, and it can load more at the end."
     }
   ]
 }
