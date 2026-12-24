@@ -18713,6 +18713,14 @@
       "type": "component release notes",
       "accessed": "2026-12-24",
       "notes": "Release dated 22 December 2026, opened and verified live: a new set of base components includes a keyboard-focusable disabled action with tooltip reasons and a refusal shake, alongside click-to-copy key-value tiles with inline confirmation, mobile bottom navigation, and synced horizontal scrollbars for tall wide tables."
+    },
+    {
+      "title": "Counted ride passes, excluded lines, and pass discount limits: December 2026",
+      "url": "https://chinatripblueprint.com/blog/transport/shanghai-metro-fares/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-24",
+      "notes": "Page last updated 14 December 2026, opened and verified live, reading a 24 November 2026 announcement for fares from 1 December 2026: multi-ride passes of 35, 45, 60, and 90 rides went on sale 26 November 2026, bought in the holder's own name and usable only by that person, valid in operating hours on the activation day plus the next 30 calendar days; one-day and three-day passes run 24 and 72 hours from first station entry, for one person in operating hours, with at least five minutes before re-entering the same station after exit; named lines are excluded from the passes, one excluded airport line still counts toward the monthly fare discount, pass rides earn neither the monthly discount nor the bus transfer discount, and pass refunds are capped at three per calendar year."
     }
   ]
 }

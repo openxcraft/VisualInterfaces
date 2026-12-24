@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Public transport season ticket rules extended — counted
+  ride passes state the ride count, the window counted from
+  the activation day, operating hours, and rides remaining,
+  with a named-holder-only statement where the pass cannot be
+  lent; excluded lines are named beside covered ones, an
+  excluded service that still counts towards a separate
+  monthly discount states both halves together, and savings
+  pass rides do not earn are stated before purchase; a day
+  pass clock starting at first station entry and any wait
+  before re-entering the same station are stated beside the
+  duration, with any yearly refund cap beside the refund
+  route. 1 new source record (2340 total), opened and
+  verified live.
+
 - Disabled-state rules extended — a focusable unavailable
   action answers an attempt instead of staying silent:
   pressing it by pointer, touch, or keyboard never runs the
