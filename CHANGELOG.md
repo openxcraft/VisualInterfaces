@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Smart thermostat heating schedule pattern extended —
+  home-screen thermostat card: current room and target
+  temperatures side by side and labelled, with active
+  heating or cooling alerts, demand-response event
+  status, and system mode and fan status readable
+  without opening a detail view; adjusting the
+  temperature, changing the mode, and setting a
+  schedule from the card itself, reflected at once;
+  and a separate persistent temperatures card gathering
+  every temperature-sensing device — thermostats, room
+  sensors, and water sensors — into one home-screen
+  view named by place, with a device that has stopped
+  reporting marked rather than dropped. 1 new source
+  record (2318 total), opened and verified live.
+
 - Account recovery pattern extended — passkey
   recovery: try the new device first, since a synced
   credential may already be there, then self-service

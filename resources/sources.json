@@ -18537,6 +18537,14 @@
       "type": "documentation",
       "accessed": "2026-12-24",
       "notes": "Help page opened and verified live, updated 22 December 2026: a staged move to passkey sign-in from December 2026, with a one-time setup at the next sign-in once an account is included, the account and history carrying over, and a stated minimum app version; choosing a code instead of the saved passkey brings back a live face check, and at least that check is asked whenever a new passkey or authenticator entry is added; recovery starts by trying the new device, since a synced passkey may already be there, then offers self-service recovery from the sign-in screen; saving a new passkey through recovery removes the other passkeys, signs the account out everywhere else, and sends an email notice every time; texted and emailed codes are phased out for everyday sign-in while some actions may still ask for one."
+    },
+    {
+      "title": "Thermostat dashboard card and temperatures card release notes, 14 December 2026",
+      "url": "https://support.suretyhome.com/t/12-14-2026-alarm-com-release-notes-and-bug-fixes/53453",
+      "category": "patterns",
+      "type": "release-notes",
+      "accessed": "2026-12-24",
+      "notes": "Release notes dated 14 December 2026, opened and verified live: a redesigned mobile thermostat dashboard card displays current ambient temperature and set point, active heating and cooling alerts and demand-response event status, and system mode and fan status on the home screen, and the temperature can be adjusted, the system mode changed, and a schedule set directly from that card; a new dedicated temperatures card consolidates all temperature-sensing devices, including thermostats, temperature sensors, and water sensors, into a single persistent home-screen view."
     }
   ]
 }
