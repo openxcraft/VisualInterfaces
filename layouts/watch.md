@@ -99,6 +99,23 @@ actions so the person need not look at the screen.
   person set is never muted by sleep detection. This differs from
   a scheduled focus mode, which runs to stated hours whether or
   not the person is asleep.
+- Per-tile text size: let the wearer set the text size tile by tile,
+  not only once for the whole watch, so a tile read outdoors or at a
+  glance can carry larger type while a denser tile keeps its detail.
+  A tile whose text no longer fits at the chosen size drops its
+  secondary line rather than shrinking the type back or clipping the
+  main datum, the chosen size survives a face change, and the setting
+  is reachable from the tile itself as well as from settings, with a
+  preview at the size the wrist will actually show.
+- Face choice in the companion: choosing and customising a watch
+  face belongs in the paired phone app, where the gallery can show
+  each face at a readable size with its complications named, rather
+  than as a long scroll on the wrist. Recommendations in the gallery
+  state why a face is suggested in plain words and can be switched
+  off, applying a face keeps the complications and tile order the
+  wearer already set unless the new face cannot hold them — in which
+  case what will move or drop is stated before applying — and the
+  previous face stays one action away until the new one is kept.
 - Ambient display follows the wrist: the always-on variant switches
   off entirely when the device is removed from the wrist, instead
   of showing the time to an empty room, and returns when it is worn

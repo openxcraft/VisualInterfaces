@@ -18337,6 +18337,14 @@
       "type": "changelog",
       "accessed": "2026-12-24",
       "notes": "Release notes dated 22 December 2026, opened and verified live: a reading ruler turned on in the reader's view section marks the current lines with a highlight band, dimming of the rest, or an underline, one, three, or five lines high. A tap in the middle of the page hides the system status and navigation bars together with the reader bars, so the top line is not cut off and no light bar covers the bottom line or glows on a dark page; tapping again brings all bars back and the text does not move. A book with no cover of its own gets one with its title and author on a coloured field, a long word in the title making the type smaller instead of breaking in the middle. The footnote window uses the same typeface and size as the book text around it and sits between the reader bars instead of sliding under them at large text sizes."
+    },
+    {
+      "title": "Watch update adds per-tile text sizes and a revised face gallery, December 2026",
+      "url": "https://www.sammobile.com/news/galaxy-watch-6-series-stable-one-ui-9-watch-update-out",
+      "category": "layouts",
+      "type": "article",
+      "accessed": "2026-12-24",
+      "notes": "Article dated 22 December 2026, opened and verified live: a stable watch software update reaching older watches brings a redesigned interface, a rebuilt companion app with an improved watch face gallery, smarter recommendations, and easier customisation, refreshed health and workout surfaces, and support for applying custom font sizes to tiles. The rollout starts in one country with units from the earlier test programme, so other regions and units receive it later."
     }
   ]
 }

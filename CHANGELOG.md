@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Watch layout extended — text size can be set tile by tile
+  rather than once for the whole watch, a tile that no longer
+  fits at the chosen size dropping its secondary line instead
+  of shrinking or clipping its main datum, with the size kept
+  across a face change and previewed at wrist size. Face choice
+  and customisation sit in the paired phone app, where the
+  gallery shows each face at a readable size with its
+  complications named, recommendations state why a face is
+  suggested and can be switched off, and applying a face keeps
+  existing complications and tile order or states what will move
+  or drop before applying.
+  1 new source record (2293 total).
+
 - E-reader and reading app pattern extended — a reading ruler
   from the view settings marks the current lines with a
   highlight band, dimming of the rest of the page, or an
