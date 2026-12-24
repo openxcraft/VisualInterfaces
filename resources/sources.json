@@ -18937,6 +18937,14 @@
       "type": "changelog",
       "accessed": "2026-12-25",
       "notes": "Changelog entry dated 22 December 2026, opened and verified live: a dedicated read-only field component added for non-editable form values, alongside other component additions in the same release."
+    },
+    {
+      "title": "Design system release notes December 2026",
+      "url": "https://developer.microsoft.com/en-us/azure-devops/release-notes",
+      "category": "primitives",
+      "type": "release notes",
+      "accessed": "2026-12-25",
+      "notes": "Release notes dated 1 December 2026, opened and verified live: the clipboard button and copy helper gained support for copying separate plain-text and formatted content in one action, alongside improved keyboard dismissal for tooltips."
     }
   ]
 }

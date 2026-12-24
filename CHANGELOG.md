@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Inline copy primitive extended with dual-format
+  copying — where a value has formatting worth
+  keeping, a formatted version and a plain-text
+  version are copied together in one action so the
+  destination chooses which to paste; the plain-text
+  version is written to stand on its own, with link
+  destinations spelled out and list order and table
+  rows kept readable; both versions carry the same
+  content; and where only one format can be copied,
+  the plain text is copied and that is stated. 1 new
+  source record (2368 total), opened and verified
+  live.
 - Text input primitive extended with the read-only
   value form — a value that cannot be changed on
   this screen shown at full reading contrast,
