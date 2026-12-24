@@ -18697,6 +18697,14 @@
       "type": "release notes",
       "accessed": "2026-12-24",
       "notes": "Release notes dated 16 December 2026, opened and verified live: holding on a tab bar menu opens a peek panel, continuing the hold and swiping up quick-selects a menu item on release; tab bar peek menus redesigned to be more functional and easier to understand, with commonly used options better positioned, and tab labels always shown."
+    },
+    {
+      "title": "Component library release candidate with boolean picker, quick edit fields, and scroll box",
+      "url": "https://commercegeek.com/articles/polaris-2-1-release-candidate-new-components-and-changes",
+      "category": "primitives",
+      "type": "component release notes",
+      "accessed": "2026-12-24",
+      "notes": "Article published 24 December 2026 about a release candidate announced 11 December 2026, opened and verified live: new pickers include a boolean picker offering true, false, or not set, alongside single and multi pickers, quick edit fields for changing a value in place, a segmented control, and a scroll box that warns when it has no accessibility label."
     }
   ]
 }

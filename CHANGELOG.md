@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Checkbox primitive extended — boolean picker form for a
+  stored value that can be yes, no, or not set yet, with
+  all three offered as named choices in words rather than
+  an empty box meaning both no and not set; not set kept
+  distinct in wording, shape, and submitted value, its
+  fallback stated beside the control where one exists,
+  return to not set allowed where clearing is permitted,
+  current choice announced in words, every choice keyboard
+  reachable, and the three-choice form avoided where only
+  yes and no are ever stored. 1 new source record (2338
+  total), opened and verified live.
+
 - Primary navigation pattern extended — a bottom-bar
   destination with a short menu keeps plain tap for the
   destination itself, while a sustained hold opens a peek
