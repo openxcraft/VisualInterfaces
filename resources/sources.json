@@ -18625,6 +18625,14 @@
       "type": "release notes",
       "accessed": "2026-12-24",
       "notes": "Update notes dated 16 December 2026, opened and verified live: stopping a charge shows three clear steps (request received, command sent to station, station confirmed) with a retry route if something goes wrong; update reminders appear in the app and updates never interrupt an active charging session; the latest completed session appears in the full session list; a change-notes sheet after updating can be re-read at any time from account settings."
+    },
+    {
+      "title": "Fitness app release notes, 17-18 December 2026: random session generator",
+      "url": "https://gymish.app/changelog",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-24",
+      "notes": "Release notes dated 17-18 December 2026, opened and verified live: a dedicated random workout generator sits alongside the ordinary start action on the home screen and launches a quick random session using the person's gym or bodyweight setting, with a picture strip and exercise list shown up front and distinct redraws; the exercise library expanded to 189 illustrated moves with start and end diagrams and muscle maps; earlier December notes state that settings set the default sets and repetitions for new workouts, that they can be changed in review for today or for one exercise, and that saved workouts keep their numbers."
     }
   ]
 }

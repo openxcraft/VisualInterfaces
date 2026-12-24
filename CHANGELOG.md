@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Phone-side fitness workout logging pattern extended — a random
+  session offered beside the ordinary start action, built from the
+  equipment setting already chosen and stated on the preview, the
+  whole session shown before starting as a picture strip and a full
+  exercise list, each redraw genuinely different with a single
+  exercise swappable without losing the rest, exclusions and
+  recently trained areas respected, the preview unsaved until
+  started, and sets and repetitions taken from saved defaults with
+  session-only changes leaving saved workouts on their own numbers.
+  1 new source record (2329 total), opened and verified live.
+
 - Electric vehicle charging session pattern extended — stopping as a
   tracked sequence: each stage shown in words as it completes
   (request received, command sent to the station, station
