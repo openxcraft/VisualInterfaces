@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Museum timed-entry ticket booking pattern extended — the chosen
+  date stays visible above the slots with the time zone labelled,
+  price differences by date and ticket type show before checkout,
+  and the window is explained as an arrival time or a fixed-end
+  session; availability is marked in words as well as colour with
+  honest remaining counts; ticket types state who each is for,
+  group tickets state how many they admit, and purchaser details
+  stay apart from attendee details; checkout repeats the full
+  choice with taxes and charges apart; confirmation covers ticket
+  access, venue address, arrival and accessibility information,
+  and group sharing; entrance planning covers used, refunded, and
+  wrong-window tickets, connectivity limits at each entrance, late
+  moves consuming later capacity, and arrival capacity kept apart
+  from live occupancy. 1 new source record (2305 total), opened
+  and verified live.
+
 - Pet sitting and dog walking booking pattern extended — where care
   happens at a boarding place, what arrives with the pet is recorded
   at check-in as a belongings list beside notes, behaviour, and

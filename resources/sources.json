@@ -18433,6 +18433,14 @@
       "type": "article",
       "accessed": "2026-12-24",
       "notes": "A pet boarding check-in feature dated 20 December 2026, opened and verified live: check-in gains a belongings section beside notes, behaviour and feeding schedule, built by tapping chips (twice for two bags of food) with quantity, a note, or free text, plus a same-as-last-stay button filling the list in one tap; anything marked as medication is flagged in red on the stay, the printed tag, the current boarders list and at check-out; a caretaker assigned at check-in covers every pet on the booking, is notified straight away and shows on the stay and boarders list; the printed boarding tag lists the bag contents with medication flagged; items dropped off mid-stay are added with who took them, and a stay log keeps check-in, items in and out and team notes across every pet; check-out shows the real list grouped by pet to tick back, with a recorded reason where something is not going home and nothing blocked; and the belongings item list can be renamed, extended, reordered and flagged for medication in settings."
+    },
+    {
+      "title": "Timed-entry ticketing screens: date and slots, ticket types, checkout, confirmation, admission",
+      "url": "https://ticketspotapp.com/blog/timed-entry-ticketing-ux-five-screens",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-24",
+      "notes": "A timed-entry ticketing guide dated 16 April 2026, opened and verified live: date stays visible above time slots with time zone labelled, price shown before checkout including differences by date or ticket type, window meaning explained as arrival time or fixed-end session, availability in words as well as colour, remaining counts true without manufactured urgency, selected values kept when going back. Ticket types explain who each is for with ages, quantity and running total beside selection, group ticket admission count stated, accompanying adults and very young children clarified, purchaser contact separated from attendee details, add-ons kept apart from admission. Checkout repeats date, window, types, quantities and total with taxes and charges apart and time correctable without rebuilding. Confirmation shows date and window, ticket and code access, venue address, arrival and accessibility information, late and change terms, contact route, and group sharing. Admission planning covers used, refunded, wrong-window and missing-message cases, entrance connectivity limits for enforcing windows and seeing other entrances, late moves consuming later capacity, and arrival capacity differing from live occupancy."
     }
   ]
 }
