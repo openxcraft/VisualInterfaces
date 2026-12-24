@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Mobile cheque deposit pattern extended — automatic
+  capture: where the camera can judge alignment and
+  focus, the frame shows whether the cheque is lined up
+  and the picture is taken by itself only once every
+  corner is inside the frame and the image is sharp,
+  with the captured front and back shown for checking
+  and a retake beside each before anything is sent, so
+  an automatic picture is never a submitted deposit; a
+  manual capture control stays in the same view for
+  poor light, a damaged cheque, or a camera that cannot
+  judge focus; where automatic capture reaches one
+  platform or app version before another, that staging
+  is stated where the deposit starts — which platform
+  and version has it, that it appears after updating,
+  and that the manual route stays until then. 1 new
+  source record (2315 total), opened and verified live.
+
 - Electric vehicle charging session pattern extended —
   home plan detail: a price cap is recommended with the
   hours below it over the coming week stated, with an
