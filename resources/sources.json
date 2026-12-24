@@ -18769,6 +18769,14 @@
       "type": "release notes",
       "accessed": "2026-12-24",
       "notes": "Published 23 December 2026, opened and verified live: saved passkeys syncing automatically across desktop and phone systems with one system in testing, saving no longer limited to the phone, synced copies encrypted end to end, and a six-digit-by-default store code or existing phone screen lock unlocking them on a new device."
+    },
+    {
+      "title": "Security camera app December 2026 update: alarm profiles, exclusion zones and timeline scrubber",
+      "url": "https://releasebot.io/updates/ubiquiti/ubiquiti-protect",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-24",
+      "notes": "December 2026 release notes, opened and verified live: alarm profiles with triggers grouped by motion, door state change and cameras, a profile list showing current state with arm and test actions, individual arming with breach details and live breach events, and several individually named entry codes; a redesigned zone editor adding exclusion zones with an optional privacy blackout; and a timeline event scrubber showing video frames while scrubbing recorded events and an audio waveform for sound detections."
     }
   ]
 }

@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Smart home security camera pattern extended —
+  detection exclusion zones kept distinct from privacy
+  masking, with an optional blackout that blanks an
+  area in live view and recordings, a recorded-event
+  timeline scrubber showing video frames and an audio
+  waveform for sound detections, and alarm profiles
+  with triggers grouped by kind, current state in the
+  list, individual arming beside a test action, breach
+  details on the profile that raised them, and several
+  individually named entry codes. 1 new source record
+  (2347 total), opened and verified live.
+
 - Passkey sign-in pattern extended — saved credentials
   syncing through a credential store rather than staying
   tied to one device, saving that can start on a computer
