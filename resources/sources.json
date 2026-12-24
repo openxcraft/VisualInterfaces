@@ -18449,6 +18449,14 @@
       "type": "article",
       "accessed": "2026-12-24",
       "notes": "A fare-cap registration report opened and verified live, registration opening 15 December 2026 for a year-long per-trip cap across eight rail lines: riders verify identity in an app, choose between the per-trip cap and a daily pass on two lines, and link one eligible contactless card, one entitlement per person and card, with a familiar travel card explicitly ineligible. The saving does not appear at the gate: the full fare is charged first and the difference returned to the app wallet within three days, trips under the cap charged as usual, so riders carry the full fare until repayment. Designated interchanges carry no second entry charge within a 30-minute transfer and three-hour journey, with system-failure exemptions. Some gates cannot yet read the eligible card type and need added readers, raising queue and readiness questions, and refund performance and dispute routes are called out as needing publication."
+    },
+    {
+      "title": "Library catalogue December update: switchable active location, copyable lists, edition-specific holds",
+      "url": "https://spare.librarytechnology.org/pr/33225/grove-for-libraries-announces-its-december-contributions-to-aspen-discovery-and-aspen-lida",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-24",
+      "notes": "A December 2026 library catalogue update announcement opened and verified live: readers can switch their active location in the catalogue app, and libraries can choose whether to display all locations or only local branches. Lists gain a single place to manage all of them and the ability to copy a list, for sharing or creating a new list, for readers and staff alike. Edition selection is updated so a reader who prefers a specific edition can choose that version when placing a hold."
     }
   ]
 }

@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Public library borrowing pattern extended — the reader can
+  switch the active location, with the active location stated
+  beside search and availability and a local-branches-only
+  scope named plainly where the library chooses it; every
+  reading list is managed in one place and can be copied to
+  share or to start a new one, with whether later changes
+  follow into the copy stated; and a hold can be placed on a
+  specific edition — printing, translation, or narrator —
+  shown beside the hold and its place in line, distinct from
+  a hold accepting any edition, with a longer wait for one
+  edition stated plainly. 1 new source record (2307 total),
+  opened and verified live.
+
 - Fare-capped transit payment pattern extended — where the cap
   needs registration, eligibility, identity check, eligible and
   ineligible card types, and one entitlement on one card are
