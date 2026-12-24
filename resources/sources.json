@@ -18633,6 +18633,14 @@
       "type": "release notes",
       "accessed": "2026-12-24",
       "notes": "Release notes dated 17-18 December 2026, opened and verified live: a dedicated random workout generator sits alongside the ordinary start action on the home screen and launches a quick random session using the person's gym or bodyweight setting, with a picture strip and exercise list shown up front and distinct redraws; the exercise library expanded to 189 illustrated moves with start and end diagrams and muscle maps; earlier December notes state that settings set the default sets and repetitions for new workouts, that they can be changed in review for today or for one exercise, and that saved workouts keep their numbers."
+    },
+    {
+      "title": "Reading app release notes, 9-11 December 2026: cross-format sync and screen-reader actions",
+      "url": "https://lecternreader.app/changelog",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-24",
+      "notes": "Release notes dated 9-11 December 2026, opened and verified live: account sync covers place and bookmarks in fixed-layout documents, comics and other book formats, not only the main reflowable format, and keeps app and web reader in step; when another device is elsewhere in the book it asks first, go there or stay here; no book text is stored and a book or the whole account can be removed in the app; adding a bookmark confirms briefly with undo and makes no duplicates; with the screen reader on, the reader menu stays and page turns, reading aloud and word lookup are actions, while ratings, sliders, colours and settings read out their real value; numbered titles sort naturally, 2 before 10."
     }
   ]
 }

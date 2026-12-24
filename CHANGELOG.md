@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- E-reader and reading app pattern extended — place and bookmark
+  sync covering every book format opened, not only the main
+  reflowable one, kept in step between app and web reader; a
+  position-conflict prompt offering to go to the synced place or
+  stay, naming both, instead of a silent jump; sync holding
+  positions and bookmarks but not book text, removable per book or
+  as a whole account in the app; bookmark confirmation with undo
+  and no duplicates; screen-reader running keeping the reader menu
+  present with page turns, reading aloud, and word lookup as named
+  actions and controls announcing their real value; numbered
+  titles sorted as people count, 2 before 10. 1 new source record
+  (2330 total), opened and verified live.
+
 - Phone-side fitness workout logging pattern extended — a random
   session offered beside the ordinary start action, built from the
   equipment setting already chosen and stated on the preview, the
