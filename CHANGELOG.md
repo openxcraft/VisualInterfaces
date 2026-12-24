@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Photo tone and mask editing pattern extended —
+  watermark and masonry layout: a watermark can be
+  the person's own logo or signature, with colour,
+  opacity, size, and position adjustable and
+  previewed on the photo before export and
+  remembered for the next export; a masonry collage
+  layout staggers photos and clips in rows or
+  columns, with the featured photo resized by
+  dragging handles on the canvas and the rest
+  reflowing around it; and in landscape on a wider
+  screen the editor toolbar moves to the side,
+  keeping controls in the same order as portrait.
+  1 new source record (2319 total), opened and
+  verified live.
+
 - Smart thermostat heating schedule pattern extended —
   home-screen thermostat card: current room and target
   temperatures side by side and labelled, with active
