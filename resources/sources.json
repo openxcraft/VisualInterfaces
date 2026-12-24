@@ -18908,11 +18908,19 @@
   },
   {
    "title": "Medication reminder screen design: before and after",
-     "url": "https://brainy.ink/paper/medication-reminder-app-design",
-     "category": "patterns",
-     "type": "article",
-     "accessed": "2026-12-25",
-     "notes": "Article opened and verified live: a reminder home screen reordered by urgency — today, how the week went, what is due now, what is running out, and what comes later — with a taken dose shrunk to one line, medicines due at the same time grouped in one due-now card with take and skip controls while each keeps its own check, the week drawn as seven day rings with one caption line giving the share and count taken rather than a percentage alone, later doses listed by time with times aligned and no pending label, each medicine drawn by shape and colour beside its name and strength, and low supply as one quiet row below the due card stating tablets left and about how many days they cover with a refill control."
+   "url": "https://brainy.ink/paper/medication-reminder-app-design",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-25",
+   "notes": "Article opened and verified live: a reminder home screen reordered by urgency — today, how the week went, what is due now, what is running out, and what comes later — with a taken dose shrunk to one line, medicines due at the same time grouped in one due-now card with take and skip controls while each keeps its own check, the week drawn as seven day rings with one caption line giving the share and count taken rather than a percentage alone, later doses listed by time with times aligned and no pending label, each medicine drawn by shape and colour beside its name and strength, and low supply as one quiet row below the due card stating tablets left and about how many days they cover with a refill control."
+  },
+  {
+   "title": "Renovation project release notes December 2026",
+   "url": "https://app.gorenovate.nl/docs/releases.html",
+   "category": "patterns",
+   "type": "release notes",
+   "accessed": "2026-12-25",
+   "notes": "Release notes dated 11 December, 2 December, and 30 November 2026, opened and verified live: inviting anyone to a renovation by code or link with no email address needed, inviting a contractor from their contact page with assigned work reaching them once they join, and importable renovation phase and demolition checklists; starting from a guide adds its checklist to tasks or sets up its phases with a checklist for each, carried into the setup wizard when signing up from a guide; a shorter create menu with quick capture, task, cost item, and decision on top, two stage-following shortcuts, stage change at the menu bottom reordering overview cards and the documents filter, and press-and-hold on the add button for quick capture; home-screen capture adding a photo, task, voice note, cost item, decision, or document in one tap with editable button order, adding to the open renovation with a switch for another; offline photo forms saying so and keeping photos, asking before dropping attached photos on close; a password on the family share link entered once per device; and a weekly activity recap by kind shared with family."
   }
  ]
 }

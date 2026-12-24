@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Renovation project pattern added — starting from a
+  guide that sets up phases with a checklist for each
+  or adds just its checklist to the tasks, carried
+  into setup; planning by phase and by room as two
+  views of the same work; inviting a tradesperson by
+  link or scannable code with no email address, work
+  assigned before joining waiting on arrival, and a
+  password option on the family share link; a short
+  create menu whose shortcuts follow the current
+  stage, with the stage change also reordering the
+  overview and documents filter; one-tap home-screen
+  capture naming its destination project; offline
+  photo forms keeping their photos and asking before
+  dropping them; and a weekly recap by kind. 1 new
+  source record (2365 total), opened and verified
+  live.
 - Medication reminder pattern extended — the today view
   ordered by urgency, with a compact week summary, the
   dose due now as the first actionable card grouping
