@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Note-taking app pattern extended —
+  shared spaces kept separate in storage with their
+  own encryption key and single-use expiring invites
+  with a word check, standalone tasks beside note
+  checklists with table checkboxes updating the exact
+  cell, saved filtered searches as sidebar or widget
+  views, replace across notes with match preview,
+  exclusions, and batch undo until locking, typed
+  search filters with highlighted matches, and a
+  command palette with in-place preview, space tabs,
+  item actions, and a calculator. 1 new source record
+  (2349 total), opened and verified live.
+
 - Music streaming playlist and queue pattern extended —
   sing-along sliders for vocals, drums, bass, and
   instruments inside the lyrics with device capability

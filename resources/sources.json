@@ -18785,6 +18785,14 @@
       "type": "release notes",
       "accessed": "2026-12-24",
       "notes": "Release notes dated 24 December 2026, opened and verified live: a sing-along control in the lyrics with separate sliders for vocals, drums, bass and instruments, separated on the phone with device capability and one-time download stated; a best-part button on the cover jumping to the passage listeners return to, or the chorus; music videos playing as sound with artwork, show-video opening full screen at the same moment; home rows that can be hidden, moved and switched between cards, large covers and list, with undo; a grouped song menu with download progress in its row and the sleep timer opening in place; queue removal with undo and multi-select; a quality badge reading the file actually playing with hold-to-compare at the same loudness; and an ordered list of song sources with switching to a better local copy."
+    },
+    {
+      "title": "Note-taking release notes, 20 December 2026: shared spaces, standalone tasks and saved search views",
+      "url": "https://beta.privacynotes.app/changelog",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-24",
+      "notes": "Release notes dated 20 December 2026, opened and verified live: a shared space for live collaboration on notes and related items, encrypted on the device with its own key and separate storage, invited by a single-use seven-day link or code with a four-word verification; standalone tasks in an inbox or named lists with notes, steps, reminders and repeats beside existing checklists, and table checkboxes that update the exact cell; a filtered search saved as a view in the sidebar or a home widget; replace across notes with a preview of every match, exclusions, and batch undo until the app locks; typed search filters with highlighted matches and close-spelling suggestions; and a command palette with in-place preview, space tabs, item actions, and a calculator."
     }
   ]
 }
