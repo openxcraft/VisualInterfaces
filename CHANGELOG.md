@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Flight search and booking pattern extended — extra
+  services can be bought after booking at a lower price
+  inside a stated window, so offers during booking stay
+  few and skipping one never loses the later price; the
+  confirmation states when the window starts and the exact
+  time it ends, which extras it covers, and the price or
+  route after it closes; capacity limits are stated beside
+  the offer so a lower price never reads as promised
+  availability; each extra bought afterwards is confirmed
+  against the booking reference as its own line with its
+  own change and refund terms; and a reminder before the
+  window closes goes only to travellers who agreed to
+  booking messages. 1 new source record (2309 total),
+  opened and verified live.
+
 - Shared shopping list pattern extended — a list built inside
   a conversation through a linked outside service links each
   service as a separate opt-in asked at first use, with linked

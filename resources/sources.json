@@ -18465,6 +18465,14 @@
       "type": "article",
       "accessed": "2026-12-24",
       "notes": "A 22 December 2026 rollout report opened and verified live: eight outside services across grocery delivery, home care, design, music and meditation can be linked opt-in, one link enabling a service on both conversation surfaces, with linked services viewable, managed or disconnected at any time from account settings and an account-linking prompt at first use. A service is invoked from an @ mention menu or by naming it, and the conversation retains that context so follow-ups add or remove cart items without naming it again. Grocery carts can start from a typed request, a photograph of a handwritten list, or a shared recipe link, with live local pricing shown in the conversation. Checkout opens the partner app or website to review items, pricing and delivery details and complete payment directly with the provider. The rollout is limited by region, language, platform and surface, with one service available on one surface and expected on the other later."
+    },
+    {
+      "title": "Faster flight booking in a mobile app, with fewer offers during booking and discounted extras afterwards",
+      "url": "https://m.travelnews.lv/?pid=158539",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-24",
+      "notes": "A 17 December 2026 report opened and verified live: an upgraded mobile booking experience completes a purchase in four steps from flight search to booking confirmation, replacing the previous web-based flow inside the app with a clearer presentation of flight options and fares and integrated payment. The number of additional service offers presented during booking is reduced, and passengers can purchase additional services at discounted prices within 48 hours of completing their flight booking."
     }
   ]
 }
