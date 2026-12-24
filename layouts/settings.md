@@ -23,6 +23,20 @@ Section navigation; grouped form sections; switch and select controls; save acti
 - Expanded: section navigation on the left, content on the right; compact: section list first, then one section per view.
 - Prefer sidebar or list navigation over an icon grid: cards with a left sidebar let people scan what each category contains, while icon grids hide where a setting lives.
 - Group related choices under short headings; one topic per group.
+- Where settings sit in a scrolling list, a segmented grouped list can
+  carry the grouping: related rows share one rounded container, with
+  the outer corners of the group rounded and the rows between them
+  flatter, separated by a narrow gap that shows the page background.
+  Apply the same grouping on the root list and inside every section,
+  not on the main menu alone, so depth never changes how a group
+  reads. The container states relatedness only — it never implies a
+  shared save action, scope, or on/off state, and each row keeps its
+  own label, value, and target. Keep the grouping legible in light
+  and dark appearance alike: the container surface must stay distinct
+  from the page background in both, without relying on a border alone.
+  Where the grouped list arrives in a staged rollout, help text and
+  screenshots state which layout they show, since two people on the
+  same version may see different settings screens.
 - Match the edit chrome to the stakes: inline edits for low-stakes changes, modal dialogs where focus or a confirm step is warranted, confirmation dialogs for destructive actions.
 - State the save behaviour in words: either changes apply immediately or a save action is required, never a mix without labels.
 - State the scope of each setting beside its control: whether it applies to the account everywhere, the current device, the current workspace, or a single project; never mix scopes inside one group without a label, and when a change affects other people, say so before it is applied. Show the change lifecycle plainly: pending while it saves, confirmed once saved, and a failure message with a retry that keeps the entered values.

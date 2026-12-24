@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Settings layout extended — segmented grouped
+  list: related settings rows share one rounded
+  container with flatter rows between them, applied
+  on the root list and inside every section; the
+  container states relatedness only, never a shared
+  save action, scope, or on/off state; grouping
+  stays legible in light and dark appearance, and
+  staged-rollout help states which layout it shows.
+  1 new source record (2323 total), opened and
+  verified live.
+
 - Weather app interface pattern extended — forecast
   scenario columns: where the outlook could go more
   than one way, three labelled columns for the same
