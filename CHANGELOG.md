@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Disabled-state rules extended — a focusable unavailable
+  action answers an attempt instead of staying silent:
+  pressing it by pointer, touch, or keyboard never runs the
+  action, gives immediate refusal feedback, and brings the
+  reason into view beside the control or in a short anchored
+  explanation; a brief shake may signal refusal but words
+  carry it, announced on the attempt and reachable without
+  hover, with a static highlight under reduced motion;
+  repeated attempts repeat the same answer, and dimming,
+  refusal feedback, and reason clear together once the
+  action becomes available. 1 new source record (2339
+  total), opened and verified live.
+
 - Checkbox primitive extended — boolean picker form for a
   stored value that can be yes, no, or not set yet, with
   all three offered as named choices in words rather than

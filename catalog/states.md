@@ -153,6 +153,21 @@ control removed from keyboard order cannot explain itself, and a
 dimmed label on its own is often too faint to read. Never use
 dimming alone to carry the reason: pair it with words.
 
+A focusable unavailable action also answers an attempt. Pressing
+it — by pointer, touch, or keyboard — never runs the action and
+never stays silent: it gives immediate refusal feedback and
+brings the reason into view, for example by highlighting the
+helper text beside it or opening a short explanation anchored
+to the control. A brief shake or nudge may carry the refusal
+for sighted users, but words carry it for everyone: the reason
+is announced to assistive technology on the attempt, the
+explanation is reachable without hover, and reduced-motion
+settings replace the shake with a static highlight. Repeated
+attempts repeat the same answer rather than escalating, the
+control keeps its place in keyboard order, and the moment the
+action becomes available the dimming, refusal feedback, and
+reason all clear together.
+
 ## Loading-state rules
 
 A skeleton previews the shape of arriving content; it is not decoration.
