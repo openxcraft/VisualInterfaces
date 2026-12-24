@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Pet sitting and dog walking booking pattern extended — where care
+  happens at a boarding place, what arrives with the pet is recorded
+  at check-in as a belongings list beside notes, behaviour, and
+  feeding, built by tapping items with quantities, notes, and free
+  text, with a same-as-last-stay fill for returning pets; medication
+  is flagged in words and a warning colour on the stay, the printed
+  bag tag, the current-boarders list, and at check-out; a named
+  caretaker is assigned at check-in to every pet on the booking and
+  notified at once; the bag tag lists its contents; mid-stay
+  drop-offs are added with who received them in one stay log; and
+  check-out ticks back the real recorded list grouped by pet, with
+  a recorded reason where something is not going home rather than a
+  block. 1 new source record (2304 total), opened and verified live.
+
 - Language learning lesson pattern extended — a small stated set of
   words can be tried before signing up, with that progress merged
   into the account on sign-in; the active deck and audio already
