@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Electric vehicle charging session pattern extended — where
+  charging happens at home on a time-varying tariff, the plan is
+  shown before it runs: the hours the charger intends to use,
+  the expected finish, the energy expected, and the expected
+  cost under the tariff set in the app. The plan is set by the
+  time the vehicle is needed, up to a stated number of days
+  ahead, or by a maximum price per unit, with which is in force
+  stated; hours whose prices are not yet published are marked
+  as a forecast and are not sent to the charger until prices
+  are confirmed. Where the charger cannot read the actual
+  battery level, a percentage setting is stated as limiting how
+  much energy is added rather than setting the final charge
+  level, a separate active timer that could stop the plan is
+  named, and a flat all-day price is stated as offering no
+  saving from charging at a different time. 1 new source
+  record (2283 total).
+
 - Size guide and fit recommendation and shoppable video patterns
   extended, and subscription price increase notice pattern added — the
   guide beside the selector opening in place with this product's chart

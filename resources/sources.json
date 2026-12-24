@@ -18257,6 +18257,14 @@
    "type": "article",
    "accessed": "2026-12-24",
    "notes": "Read-later design guide, opened and verified live: immediate capture confirmation without overstating extraction or sync, pending extraction states, deduplication of repeated saves, offline-package states and storage limits with eviction keeping the entry, reading-position anchors tied to the saved copy, archive distinct from delete, and sync of saved, read, archived, and progress states across devices."
+  },
+  {
+   "title": "Home charging schedules updated: planned hours, energy and estimated cost",
+   "url": "https://one360.es/en/news/v2c-ecocharging-2-recarga-domestica-2026/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-24",
+   "notes": "Release report dated 23 December 2026, opened and verified live: a redesigned home charging screen shows when charging is expected to finish, which hours the charger plans to use, and what the session is expected to cost under the tariff set in the app. Automatic mode schedules charging before departure; drivers can set a maximum price per unit or choose when they need the car, up to seven days ahead. Where prices are not yet published the app shows a forecast but does not send those hours to the charger until prices are confirmed. The app does not read the car's actual battery level, so the percentage setting limits how much it can add rather than the final state of charge, and an active timer on the charger can prevent the plan running as expected."
   }
  ]
 }
