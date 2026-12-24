@@ -18753,6 +18753,14 @@
       "type": "release notes",
       "accessed": "2026-12-24",
       "notes": "Releases dated 1 to 13 December 2026, opened and verified live: ticking which attachments to save, printing with quoted history kept, partly dropped, or dropped, the selected message standing out in an open thread, send and archive with undo, replying with the original attachments, combinable list filters, whole-conversation labels, recipient pills dragged between fields, pasted text adopting the compose typeface, and persistent reading zoom."
+    },
+    {
+      "title": "File manager release notes: folder identity through rename, move, and merge, and exact undo",
+      "url": "http://forum.zorin.com/t/new-file-manager-odysseus/70234?page=21",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-24",
+      "notes": "Update dated 24 December 2026, opened and verified live: a folder's colour, emblems, icon, sort order, columns, view, bookmarks, stars, and tabs following rename, move, and merge, merging keeping the existing folder's permissions and date, originals kept when a copy is missing or changed meanwhile, replacing sending the old file to the trash only once the new one arrives, and undo and redo covering the exact operation and never a same-name newcomer."
     }
   ]
 }

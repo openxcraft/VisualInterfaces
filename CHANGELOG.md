@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- File manager pattern extended — a folder's colour,
+  emblems, icon, sort, columns, view, bookmarks,
+  stars, and tabs following it through rename, move,
+  and merge, merging keeping the existing folder's
+  permissions and date, originals deleted only once
+  an unchanged copy has arrived on another disk or
+  drive, replacing that sends the old file to the
+  trash only after the new one arrives and re-asks
+  when a file changes while the question is open,
+  and undo and redo acting on the exact operation
+  rather than a same-name newcomer. 1 new source
+  record (2345 total), opened and verified live.
+
 - Email client pattern added — the selected message
   standing out in an open thread, combinable list
   filters kept across folders, send and archive with
