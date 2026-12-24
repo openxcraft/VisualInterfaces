@@ -7,6 +7,35 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Size guide and fit recommendation and shoppable video patterns
+  extended, and subscription price increase notice pattern added — the
+  guide beside the selector opening in place with this product's chart
+  preselected, size buttons with sold-out sizes visible,
+  body-versus-garment measurements in both units, a fit block and
+  aggregated review fit signal near the selector, and charts as real
+  accessible tables; shoppable video split into content and commerce
+  layers with three platform patterns, scenes mapped to product
+  decisions, a central safe zone clear of platform controls, a complete
+  handover package, and measurement only along the exposed path; and a
+  price increase notice stating old and new prices as numbers with who
+  is affected, when existing subscribers meet the new price, the exact
+  last date to switch or cancel, a fair choice set beside the price, and
+  reminders near each person's own renewal. Three new improvement
+  actions added (860 offline map download, 861 screen recording, 862
+  reading list), three gaps with no existing row. Coverage matrix
+  updated (575 pattern rows, Full 586, Gap 69). 5 new source records
+  (2282 total), opened and verified live.
+
+- Language learning lesson pattern extended — speaking scores
+  are shown part by part for grammar, vocabulary, pacing, and
+  pronunciation across the full stated scale rather than
+  clustering around the middle; a practice page shows a sample
+  answer and the same answer said again with the fix applied;
+  pronunciation feedback names the sound that was said and the
+  sound to make, with the letters concerned marked in the word;
+  and an issues view opens with what to practise next before
+  the history. 1 new source record (2277 total).
+
 - Audiobook library app pattern extended — where a book has
   more than one recording, the narrator choice sits in the
   player and is remembered for that book on every device;
