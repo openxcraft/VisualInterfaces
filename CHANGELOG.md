@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Travel check-in pattern extended — checked-bag
+  stage tracking: each checked bag shows its stage
+  in plain words — accepted at check-in, loaded,
+  transferred between flights, and delivered to the
+  collection belt — with the time each stage was
+  recorded; the airports and legs covered are stated
+  before the journey, a connection on another
+  operator that is not tracked is said plainly
+  rather than left as a silent gap, and a missing
+  stage update is never presented as proof the bag
+  is missing, with the bag tag number and missing-
+  bag report route kept beside the tracker. 1 new
+  source record (2321 total), opened and verified
+  live.
+
 - Card freeze pattern extended — spend controls
   beside the freeze: single-purchase and daily,
   weekly, or monthly limits and blocks by purchase

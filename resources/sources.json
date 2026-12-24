@@ -18561,6 +18561,14 @@
       "type": "help-page",
       "accessed": "2026-12-24",
       "notes": "Help page updated 22 December 2026, opened and verified live: spend controls set single-purchase and daily, weekly, or monthly limits and block in-person, online, cash-machine, or international purchases per card, including temporary virtual cards, without locking the card; a purchase breaking a rule is declined with a notification naming the control and leaves no activity entry; there is no one-time approval, so the control must be changed and the purchase tried again; a set limit does not change the credit limit or tap limit, and turning it off restores the standard limit; international blocks follow the country where the store is registered, not the currency; specific stores or merchant kinds cannot be blocked; controls roll out in phases and need the latest app version."
+    },
+    {
+      "title": "Checked-bag tracking in a travel app, reported 28 November 2026",
+      "url": "https://www.paddleyourownkanoo.com/2026/11/28/british-airways-is-finally-bringing-full-baggage-tracking-to-its-mobile-app-more-than-eight-years-after-industry-wide-deadline/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-24",
+      "notes": "Article dated 28 November 2026, opened and verified live: checked-bag tracking in the travel app updates at four stages — acceptance at check-in, loading onto the aircraft, transfer between flights, and arrival at the collection belt; the rollout starts with arrivals at one hub airport and flights to four named destinations, with more airports expected in the coming months; tracking does not cover connections onto another operator, so a connecting leg can show no updates; earlier coverage only notified arrival at the belt at the hub and gave no sign the bag had been loaded."
     }
   ]
 }
