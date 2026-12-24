@@ -18777,6 +18777,14 @@
       "type": "release notes",
       "accessed": "2026-12-24",
       "notes": "December 2026 release notes, opened and verified live: alarm profiles with triggers grouped by motion, door state change and cameras, a profile list showing current state with arm and test actions, individual arming with breach details and live breach events, and several individually named entry codes; a redesigned zone editor adding exclusion zones with an optional privacy blackout; and a timeline event scrubber showing video frames while scrubbing recorded events and an audio waveform for sound detections."
+    },
+    {
+      "title": "Music player release notes, 24 December 2026: sing-along sliders, best-part jump and customisable home rows",
+      "url": "https://www.voxtrona.in/announcements/official-update-v5-4",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-24",
+      "notes": "Release notes dated 24 December 2026, opened and verified live: a sing-along control in the lyrics with separate sliders for vocals, drums, bass and instruments, separated on the phone with device capability and one-time download stated; a best-part button on the cover jumping to the passage listeners return to, or the chorus; music videos playing as sound with artwork, show-video opening full screen at the same moment; home rows that can be hidden, moved and switched between cards, large covers and list, with undo; a grouped song menu with download progress in its row and the sleep timer opening in place; queue removal with undo and multi-select; a quality badge reading the file actually playing with hold-to-compare at the same loudness; and an ordered list of song sources with switching to a better local copy."
     }
   ]
 }

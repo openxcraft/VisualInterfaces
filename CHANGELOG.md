@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Music streaming playlist and queue pattern extended —
+  sing-along sliders for vocals, drums, bass, and
+  instruments inside the lyrics with device capability
+  and one-time download stated, a jump-to-best-part
+  button with chorus fallback, videos playing as sound
+  with artwork and show-video at the same moment, home
+  rows that can be hidden, moved, and restyled with undo,
+  a grouped song menu with download progress in its row
+  and the sleep timer opening in place, queue removal
+  with undo and multi-select, a quality badge describing
+  the file actually playing with hold-to-compare at the
+  same loudness, and song sources listed in the order
+  they are tried. 1 new source record (2348 total),
+  opened and verified live.
+
 - Smart home security camera pattern extended —
   detection exclusion zones kept distinct from privacy
   masking, with an optional blackout that blanks an
