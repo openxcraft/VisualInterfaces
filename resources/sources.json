@@ -18585,6 +18585,14 @@
       "type": "article",
       "accessed": "2026-12-24",
       "notes": "Article published 2 December 2026, opened and verified live: a messaging app settings redesign replaces the flat list of options with rounded containers grouping related settings together, each group rounded at top and bottom with flatter options between, applied across the settings menu and inside individual sections rather than the main menu alone, working in light and dark appearance, reaching a limited number of testers first with no stated date for wider availability."
+    },
+    {
+      "title": "Library member app guide to holds, renewals, and self-checkout",
+      "url": "https://docs.librarika.com/en/latest/app-members/",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-24",
+      "notes": "Guide opened and verified live: a hold can be placed when every copy is checked out and, unless turned off, when a copy is on the shelf to be set aside for pickup, with the branch named; the hold dialog offers a title-level hold for any copy or a copy-level hold for a specific copy, confirming queue position or ready-for-pickup with the collection date; a second hold on a held title is blocked and no hold is offered on a title on loan; holds list ready first with active, waiting, ready, and suspended filters, showing type, queue position, and date placed, and a ready hold shows branch and pickup-by date; suspending a waiting hold until a date keeps the queue place but the reader may be skipped, activating returns it to the queue, and cancelling loses the place with a ready copy passing to the next reader; a date-range request for a specific copy is separate from a hold."
     }
   ]
 }

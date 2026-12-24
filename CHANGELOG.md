@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Public library borrowing pattern extended — hold
+  scope and suspension: a shelf copy can be held
+  to be set aside beside borrowing it now, with
+  the branch named; title-level holds accepting
+  any copy are told apart from copy-level holds
+  for one specific copy, confirmed as queued with
+  the place in line or ready with the collection
+  date; duplicate holds and holds on titles
+  already on loan are blocked; holds list ready
+  first with waiting, ready, and suspended
+  filters, each showing type, position, and date
+  placed; suspending until a date keeps the queue
+  place while allowing the reader to be skipped,
+  activating rejoins the queue, and cancelling
+  loses the place; date-range reservations stay
+  distinct from holds. 1 new source record
+  (2324 total), opened and verified live.
+
 - Settings layout extended — segmented grouped
   list: related settings rows share one rounded
   container with flatter rows between them, applied
