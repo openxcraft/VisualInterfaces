@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Content moderation appeal, feature deprecation notice, and offline map
+  download patterns added — every removal or limit arriving with a plain
+  reason, policy version, and automated-or-human statement, an appeal
+  route beside the decision with named case states, and an overturn
+  taking effect everywhere the original did, with any independent second
+  restriction named rather than full restoration claimed; deprecation
+  named in product words with one honest reason, an exact date, notice
+  only to people who use the feature scaled to switching cost,
+  side-by-side running with an automated move, reminders only to people
+  still on the old version, data at cutoff stated, and old links landing
+  on the replacement with an explanation; and offline areas chosen with
+  a fixed frame, layer and capability toggles, a live size breakdown
+  before download, a retention choice, saved areas drawn with size and
+  freshness, resumable downloads, and honest statements of what still
+  needs a connection. Three new improvement actions added (866 print
+  queue, 867 clipboard history, 868 out-of-office automatic reply),
+  three gaps with no existing row. Coverage matrix updated (Full 589,
+  Gap 69). 3 new source records (2301 total), opened and verified live.
+
 - Medication refill request pattern extended — on the
   prescribing side, several medicines for one person are
   gathered into one queue, reviewed together, and sent with
