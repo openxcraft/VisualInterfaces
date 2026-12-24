@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Electric vehicle charging session pattern extended — stopping as a
+  tracked sequence: each stage shown in words as it completes
+  (request received, command sent to the station, station
+  confirmed), the session reading as active with energy and cost
+  still updating until confirmation, a failed or stalled stage kept
+  visible with a retry that resumes from that stage, the latest
+  completed session at the head of the full list, update reminders
+  never interrupting an active session, and change notes re-readable
+  from a stable place. 1 new source record (2328 total), opened and
+  verified live.
+
 - Screen recording and reading list patterns added, smartwatch
   sensitive-notification reveal extended — capture chosen by area or
   window, microphone, system sound, and camera overlay before a
