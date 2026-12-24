@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Waitlist pattern extended — where joining the list is also a
+  standing purchase authorisation, that is a separate explicit
+  step: exactly what is wanted, quantity and acceptable
+  variants, a maximum price, and a payment method authorised
+  in advance. Where the holder of an opening chooses among
+  eligible entries rather than queue position deciding, what
+  the holder can see and weigh and any paid-membership timing
+  advantage are disclosed before authorisation. A price
+  ceiling states whether it binds the total charged or only
+  the item price, with the highest possible total including
+  fees shown beside it. Completion on the earlier
+  authorisation brings immediate notice of what was bought,
+  the amount charged with fees separated, and how the item is
+  transferred, with revision, pause, and cancellation
+  available at any time before selection and an expiry or
+  re-confirmation point stated. 1 new source record (2284
+  total).
+
 - Electric vehicle charging session pattern extended — where
   charging happens at home on a time-varying tariff, the plan is
   shown before it runs: the hours the charger intends to use,

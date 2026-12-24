@@ -18265,6 +18265,14 @@
    "type": "article",
    "accessed": "2026-12-24",
    "notes": "Release report dated 23 December 2026, opened and verified live: a redesigned home charging screen shows when charging is expected to finish, which hours the charger plans to use, and what the session is expected to cost under the tariff set in the app. Automatic mode schedules charging before departure; drivers can set a maximum price per unit or choose when they need the car, up to seven days ahead. Where prices are not yet published the app shows a forecast but does not send those hours to the charger until prices are confirmed. The app does not read the car's actual battery level, so the percentage setting limits how much it can add rather than the final state of charge, and an active timer on the charger can prevent the plan running as expected."
+  },
+  {
+   "title": "Ticket waitlist with advance purchase authorisation and seller choice",
+   "url": "https://www.ticketnews.com/2026/12/cashortrade-auto-purchase-ticket-waitlist/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-24",
+   "notes": "Report dated 10 December 2026, opened and verified live: buyers specify the tickets they want, set a maximum purchase price, and authorise payment in advance; sellers review a pool of interested buyers and choose who receives their tickets rather than queue position or response speed deciding, and the transaction then completes automatically on the authorised payment method, with tickets reissued or transferred for integrated events. A reputation score draws on more than 20 behavioural indicators including previous transactions, reviews, member interactions, payment records, and fulfilment history. Paid members have purchase offers submitted 10 minutes ahead of free members. The maximum ticket price set does not represent the maximum charged, as platform fees of 5 to 10 percent and payment-processing fees of 3 to 5 percent are added at completion for non-members. Buyers can keep traditional alerts and posted requests alongside the automated route and can revise their automated preferences."
   }
  ]
 }
