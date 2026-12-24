@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Date picker primitive extended — combined date-and-time
+  form for one moment on a fixed slot grid, with calendar
+  and stepped time list in one popup behind a field named
+  for the moment; wrong control for a date alone, a time
+  alone, a range, or a free-form time; listed hours bounded
+  as a pair so unbookable slots are never offered; explicit
+  confirmation with focus moving day to time to confirm,
+  cancel and escape restoring the last confirmed moment;
+  field text tentative until confirmation and validated at
+  submission; popup kept unclipped by its container. 1 new
+  source record (2335 total), opened and verified live.
+
 - Home energy usage dashboard pattern extended — business
   accounts showing prices and costs without value-added tax,
   with tax exclusion stated beside totals, home-only features

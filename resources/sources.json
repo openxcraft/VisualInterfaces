@@ -18673,6 +18673,14 @@
       "type": "release notes",
       "accessed": "2026-12-24",
       "notes": "Release notes with updates dated 23 and 24 December 2026, opened and verified live: business accounts show prices and costs without value-added tax, home-only features are hidden, and business tariffs can be compared by band with one supplier; home and business accounts cannot be connected at the same time, and the app names which supplier to disconnect and remove first; booked free hours and their free price now stay after the supplier locks them in and return on refresh if missing; saved price history is kept when supplier prices cannot be loaded; campaign and free-energy bookings no longer disappear after a refresh; a charge-target widget reverts to the previous value if a change cannot be saved, saves the final choice after several quick taps, and no longer resets to a default when opened with no connection."
+    },
+    {
+      "title": "Date and time picker component guidance: slot grid, explicit confirmation, and focus flow",
+      "url": "https://altitude.pages.dev/docs/southleft/components/date-time-picker.md",
+      "category": "primitives",
+      "type": "component documentation",
+      "accessed": "2026-12-24",
+      "notes": "Component documentation opened and verified live: a read-only field opens a calendar plus a list of times at a stated step for one moment on a slot grid, confirmed with an apply step or discarded with cancel; not for a date alone, a time alone, a range, or a free-form time off the grid; first and last listed hours take effect only as a pair, otherwise the whole day is listed; the field label names the moment and the popup; focus moves from day to time list to confirm, escape acts as cancel and returns focus to the field; field text changes on picking before confirmation and is not the committed value, so validation happens at submission; the popup is clipped by an enclosing overflow-hidden container."
     }
   ]
 }
