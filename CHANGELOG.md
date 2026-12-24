@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Bird sighting log pattern added — an outing started only by
+  choice with one-tap incidental entries kept apart, count and
+  name captured together by voice or typing with regional names
+  recognised and ambiguity asked about rather than guessed,
+  heard-only birds staying heard-only, unsure identifications
+  pencilled in for later confirmation, heard-then-seen entries
+  merging into one sighting, a pocket state ignoring stray
+  touches with tone and buzz confirmation, and offline entries
+  saved with their recording to finish later. Sharing sends one
+  day or several as a single report link beside a plainly
+  labelled export-to-file action, with an editable write-up,
+  a note per checklist, a stated link lifetime, sensitive
+  species never named on the public page, and recipients who
+  were present keeping their own checklists. 1 new source
+  record (2357 total), opened and verified live.
 - Task list pattern added — plain-words date, time, and repeat
   typed in the title filling those fields in with the recognised
   words highlighted, subtasks added during creation with a stated

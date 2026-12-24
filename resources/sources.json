@@ -1,6 +1,6 @@
 {
  "version": "0.1.0",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "sources": [
   {
    "title": "Design trends overview for 2026",
@@ -18849,6 +18849,14 @@
    "type": "release notes",
    "accessed": "2026-12-24",
    "notes": "Release notes dated 18 and 23 December 2026, opened and verified live: writing a date, time, or repeat in plain words in the title fills those fields in with the recognised words highlighted; up to 20 subtasks can be added while creating a task; search finds past and completed tasks by title and keeps recent searches; pasting several lines adds up to 10 tasks, one per line; deleting or moving a task offers immediate undo; a duplicate action and a resume-writing action keep similar or half-written tasks. Priority levels show by checkbox colour and label without changing list order; up to two reminders per task move when it is rescheduled, all-day tasks turn reminders off, previous-day reminders are labelled, and passed reminders are skipped."
+  },
+  {
+   "title": "Bird sighting app release notes December 2026",
+   "url": "https://www.birdscribe.com/whats-new",
+   "category": "patterns",
+   "type": "release notes",
+   "accessed": "2026-12-25",
+   "notes": "Release notes for December 2026, opened and verified live: trip reports send one day or several as one link, with a short write-up, a note on each checklist, and a cover photo added when sharing, and a drafted write-up left for the sender to edit; share and export sit side by side, share sending a link and export saving a file, with trips set out by day; shared links last 30 days, the web page shows a few of the birds seen, and sensitive species are never named; each recipient keeps the checklists they were present for. Earlier entries on the same page: bird names in regional English variants spoken or typed, an unsure identification pencilled in and confirmed later, heard-only birds staying heard-only through export, a pocket state ignoring stray taps with headset-button logging, and offline entries saved with their recording to finish on reconnecting."
   }
  ]
 }
