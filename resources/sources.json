@@ -18825,6 +18825,14 @@
    "type": "article",
    "accessed": "2026-12-24",
    "notes": "A screen-mirroring privacy guide published 9 December 2026, opened and verified live: mirroring copies the whole screen pixel for pixel, including every app opened, banner, and keyboard suggestion, until stopped, while casting one video, photo, or tab sends only that item and leaves the sending device private, and one-app casting shows that app rather than the home screen. Notifications are allowed by default during mirroring on one platform, with a setting to turn them off and previews set to never; sensitive-content hiding during sharing may not cover every app, so quieting notifications first is advised. A receiving display can ask with allow for this session only, always allow, block, and always block options, automatic connection to nearby displays can be set to ask or never in shared spaces, a code shown on the display may need entering on the sender, and stopping happens in the same control that started the session."
+  },
+  {
+   "title": "Photo editing release notes December 2026",
+   "url": "https://www.cyberlink.com/products/photodirector-photo-editing-software-365/whats-new_en_US.html",
+   "category": "patterns",
+   "type": "release notes",
+   "accessed": "2026-12-24",
+   "notes": "Release notes dated 10 December 2026, opened and verified live: text in a photo or design can be turned into editable text in collage, text, and design modes so it can be changed without retyping; a first and last frame can be set for a still-to-motion clip so it ends on the chosen frame; object removal, subject mask, and sky mask are usable inside the adjustment view without switching tools; in background remove or replace, the canvas can be cropped to the subject in one click with no manual cropping; and raw photos load faster."
   }
  ]
 }

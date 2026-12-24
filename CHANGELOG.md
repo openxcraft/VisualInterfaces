@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Photo tone and mask editing pattern extended — text in a photo
+  lifted into an editable layer in place with unsure letters marked
+  for checking, a fit-canvas-to-subject control after background
+  removal with preview and restore, and subject, sky, and
+  object-removal masks reachable inside the adjustment view without
+  switching tools. 1 new source record (2354 total), opened and
+  verified live.
+
 - Print queue and clipboard history patterns added and multi-device
   handoff extended — every waiting job shown in printing order with
   named states, pause taking effect at the end of the current page,
