@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Scroll field primitive added — a centred selected value
+  with neighbouring inactive values for choosing one
+  measurement unit or stepped quantity by swiping,
+  tapping a neighbour, arrow keys, or typing, with
+  scroll and input modes, finite lists that stop at
+  their ends, looping lists only where values
+  genuinely cycle, three sizes chosen by density,
+  the unit always named with the value, typed entry
+  validated against the same range and step, and the
+  settled value announced once. 1 new source record
+  (2342 total), opened and verified live.
+
 - Hotel self check-in rules extended — where entry is by
   a key box, its location, access instructions, and opening
   code are registered at the level they belong to (whole

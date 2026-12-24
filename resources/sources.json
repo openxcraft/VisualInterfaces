@@ -18729,6 +18729,14 @@
       "type": "release notes",
       "accessed": "2026-12-24",
       "notes": "Update published 19 December 2026, opened and verified live: a key box location, access instructions, and opening code can be registered for a whole property, a room type, or an individual room; the details are shown and emailed starting on a chosen disclosure date once all guests complete the guest roster, with a key return reminder before check-out; arrival messages adapt to roster status, appending a roster completion link, the scheduled disclosure date, or the box instructions and code; guests can mark everyone entered, hosts approve the roster and can edit records after approval, and a saved document photo can be reused from the shared link and the room code page; guests who completed the roster can re-display room network details from the room code page using the contact detail they entered."
+    },
+    {
+      "title": "Expressive component updates including scroll fields: December 2026 roundup",
+      "url": "https://m3.material.io/blog/2026-wrapped",
+      "category": "primitives",
+      "type": "release notes",
+      "accessed": "2026-12-24",
+      "notes": "Roundup published 17 December 2026, opened and verified live: scroll fields join the component lineup as a new component for selecting different units of measurement, supporting both scroll and input modes, finite or infinitely looping lists, and three sizes, with values chosen by swiping or tapping the inactive values; chips, text fields, and time pickers also gain updated styles, including a scroll variant for time pickers."
     }
   ]
 }
