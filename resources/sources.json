@@ -18761,6 +18761,14 @@
       "type": "release notes",
       "accessed": "2026-12-24",
       "notes": "Update dated 24 December 2026, opened and verified live: a folder's colour, emblems, icon, sort order, columns, view, bookmarks, stars, and tabs following rename, move, and merge, merging keeping the existing folder's permissions and date, originals kept when a copy is missing or changed meanwhile, replacing sending the old file to the trash only once the new one arrives, and undo and redo covering the exact operation and never a same-name newcomer."
+    },
+    {
+      "title": "Password manager passkey sync: saving from more systems and a new-device unlock code",
+      "url": "https://www.nexumlab.tech/google-password-manager-passkeys-sync/",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-24",
+      "notes": "Published 23 December 2026, opened and verified live: saved passkeys syncing automatically across desktop and phone systems with one system in testing, saving no longer limited to the phone, synced copies encrypted end to end, and a six-digit-by-default store code or existing phone screen lock unlocking them on a new device."
     }
   ]
 }

@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Passkey sign-in pattern extended — saved credentials
+  syncing through a credential store rather than staying
+  tied to one device, saving that can start on a computer
+  as well as a phone, coverage stated by system with
+  testing and not-yet-covered systems named, synced copies
+  encrypted end to end, and a store code set up in advance
+  (six digits by default, longer option beside it) or an
+  existing phone screen lock unlocking them on a new
+  device. 1 new source record (2346 total), opened and
+  verified live.
+
 - File manager pattern extended — a folder's colour,
   emblems, icon, sort, columns, view, bookmarks,
   stars, and tabs following it through rename, move,
