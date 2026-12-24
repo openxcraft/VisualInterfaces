@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Text input primitive extended with the read-only
+  value form — a value that cannot be changed on
+  this screen shown at full reading contrast,
+  selectable and copyable, with no caret,
+  placeholder, or error state; the reason and the
+  change route stated beside it; kept distinct
+  from disabled; announced as label and value
+  together; an empty value shown in words rather
+  than as a blank box; long values wrapping or
+  offering their full text; and submission of the
+  value decided deliberately, with a submitted
+  copy never treated as authoritative. 1 new
+  source record (2367 total), opened and verified
+  live.
 - Pantry staples check pattern added — each staple
   answered with have it or need it, have it in one tap
   putting the item away for a stated period with the

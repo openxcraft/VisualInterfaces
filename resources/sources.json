@@ -18929,6 +18929,14 @@
       "type": "release notes",
       "accessed": "2026-12-25",
       "notes": "Release notes dated 24 and 23 December 2026, opened and verified live: on the pantry page, have it now puts an item away for a week in one tap without asking anything else, with the rest in its menu — a calendar showing the day the person will next be asked, which can be moved or put back, and a how-often-we-buy-it choice from every week, just add it, to rarely, do not ask; an empty pantry tour explains need it and have it; a shared note such as to taste now reaches every ingredient in the line; and pasted recipes with no title open as a draft with the title blank to fill in."
+    },
+    {
+      "title": "Component library changelog December 2026",
+      "url": "https://bds.base.org/changelog",
+      "category": "primitives",
+      "type": "changelog",
+      "accessed": "2026-12-25",
+      "notes": "Changelog entry dated 22 December 2026, opened and verified live: a dedicated read-only field component added for non-editable form values, alongside other component additions in the same release."
     }
   ]
 }
