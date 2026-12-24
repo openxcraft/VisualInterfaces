@@ -18417,6 +18417,14 @@
    "type": "article",
    "accessed": "2026-12-24",
    "notes": "A booking-linked smart lock guide with requirements valid as of 9 December 2026, opened and verified live: a six-digit code is generated a week before arrival and counts as uploaded only once the lock confirms it, with retries shown in red on the booking; the guest sees the code in the portal only under the host's rule, recommended after check-in is completed and from a chosen arrival-day time, with a sentence saying when it will appear until then; validity runs from arrival with a 20-minute early margin to departure, then deletion, with cancellation removing the code immediately and a later departure moving its end; cleaning codes are valid only on the cleaning day in the cleaning link, tradespeople get a one-off code, and the owner a permanent one; codes created directly in the lock maker's app are never changed or deleted, and only one system should manage codes per lock; every lock needs a keypad and an online connection by its own wireless link or a bridge, some need a per-lock subscription for rental codes, and some allow remote unlock only; sign-in happens with the maker so the booking service never sees the password, locks are assigned to properties, and the keypad location is written in the guest portal; codes already on the lock work offline, new ones upload on reconnection with an outage notice, low battery at 20 percent or less is notified, and lock codes are compared with expected codes every 15 minutes and repaired; a backup keybox code stays on record to send if the lock fails; the guest name goes neither to the lock nor its maker, the code labelled only with the booking number."
+  },
+  {
+   "title": "Language learning changelog: offline study, spoken-form drill and try-before-sign-up",
+   "url": "https://www.vocabfreak.com/changelog/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-24",
+   "notes": "A language learning changelog entry dated 18 December 2026, opened and verified live: the scheduling method was upgraded while preserving existing progress, with fewer unnecessary reviews for the same recall; once opened online, the active language deck and played audio are cached for offline study, and ratings, notes, and streaks sync on reconnecting; spoken forms are practised in both directions, spoken to written and written to spoken, without touching the review schedule; a shareable progress card with streak, words learned, estimated level, and a 12-week activity view is made in one action from the profile or end-of-session screen; listen controls sit on example sentences and spoken forms; and five words can be studied before signing up, with progress merging into the account on sign-in."
   }
  ]
 }

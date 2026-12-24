@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Language learning lesson pattern extended — a small stated set of
+  words can be tried before signing up, with that progress merged
+  into the account on sign-in; the active deck and audio already
+  played are cached for offline study, with ratings, notes, and
+  streaks syncing on reconnecting and no card reviewed elsewhere
+  shown again; spoken-form practice runs in both directions as a
+  separate drill that leaves the review schedule untouched, with a
+  listen control on examples and spoken forms; a scheduling-method
+  change preserves progress and states its expected effect on
+  review count and recall; and a shareable progress card is made
+  in one action from the profile or end-of-session view. 1 new
+  source record (2303 total), opened and verified live.
+
 - Smart lock guest access pattern extended — booking-linked codes
   created ahead of arrival and ready only once the lock confirms,
   with a retrying state in words on the booking; the code revealed
