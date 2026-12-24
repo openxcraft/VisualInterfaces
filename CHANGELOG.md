@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Task list pattern added — plain-words date, time, and repeat
+  typed in the title filling those fields in with the recognised
+  words highlighted, subtasks added during creation with a stated
+  limit, pasting several lines creating one task per line with a
+  preview, labelled priority that never reorders the list, up to
+  two reminders moving with a rescheduled task, search covering
+  past and completed tasks, and immediate undo for delete or move.
+  1 new source record (2356 total), opened and verified live.
 - Note-taking app pattern extended — a drawn-canvas navigator
   that closes itself once a page, layer, area, waypoint, or
   reusable component is chosen but stays open while browsing,

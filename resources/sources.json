@@ -18841,6 +18841,14 @@
    "type": "release notes",
    "accessed": "2026-12-24",
    "notes": "Release notes dated 24 December 2026, opened and verified live: choosing a page, layer, area, waypoint, or component in the full-screen navigator returns straight to the canvas while browsing keeps it open; proportional resizing separates keeping aspect ratio from scaling stroke widths, with a modifier for a single resize; moving a note to cloud storage waits for the upload to succeed before deleting the local copy and shows the error with the original kept on failure; note lists reserve space for dates so rows stay put as thumbnails load; zoomed-out photo pages load smaller previews while exports still use the originals; and an import or sync failure offers a report action with details reviewed before sending."
+  },
+  {
+   "title": "Task app release notes December 2026",
+   "url": "https://aido.kr/en/patch-notes",
+   "category": "patterns",
+   "type": "release notes",
+   "accessed": "2026-12-24",
+   "notes": "Release notes dated 18 and 23 December 2026, opened and verified live: writing a date, time, or repeat in plain words in the title fills those fields in with the recognised words highlighted; up to 20 subtasks can be added while creating a task; search finds past and completed tasks by title and keeps recent searches; pasting several lines adds up to 10 tasks, one per line; deleting or moving a task offers immediate undo; a duplicate action and a resume-writing action keep similar or half-written tasks. Priority levels show by checkbox colour and label without changing list order; up to two reminders per task move when it is rescheduled, all-day tasks turn reminders off, previous-day reminders are labelled, and passed reminders are skipped."
   }
  ]
 }
