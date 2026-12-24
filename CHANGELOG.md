@@ -7,6 +7,27 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Print queue and clipboard history patterns added and multi-device
+  handoff extended — every waiting job shown in printing order with
+  named states, pause taking effect at the end of the current page,
+  cancel-all confirmed by printer and job count with cancelled jobs
+  unretrievable, print-next promotion, other people's document names
+  masked, and a short job history with reprint choosing copies and
+  destination afresh; clipboard history stating how many entries and
+  which kinds are kept and what never is, sensitive values masked until
+  chosen, pinning named as a durable record surviving restart and
+  clear-all, clear stating what it removes and leaves, sync as its own
+  choice, and clearing removing the staging copy only; and handoff
+  offered where the current device falls short with the reason named and
+  a continue-here route kept, one-step moves carrying state rather than
+  only the account, confirmation on both sides, a later handoff beside
+  the immediate one, and session codes short-lived, single-use, and
+  confirmed on the new device. Three new improvement actions added (872
+  lost device location and lock, 873 device storage cleanup, 874 screen
+  mirroring and casting), three gaps with no existing row. Coverage
+  matrix updated (Full 593, Gap 71). 3 new source records (2353 total),
+  opened and verified live.
+
 - Feature deprecation notice pattern extended —
   a deprecated label in words beside the name in
   the overview list and on the item's own page in
