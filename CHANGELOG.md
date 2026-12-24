@@ -7,6 +7,31 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Data table pattern extended — pinned columns: on a
+  table wide enough to scroll sideways, the column a row
+  is known by is pinned at the start and the row actions
+  at the end while the table overflows, with end pinning
+  kept for actions alone; pinning belongs to a column
+  rather than a count of leading columns; pin and unpin
+  are offered from both the columns menu and the header
+  menu, by keyboard as well as pointer, with the state
+  stated, changes announced, and reset returning pins to
+  the defaults; pinned columns sit first in their order,
+  with the selection checkbox column ahead of them, and
+  pinning or unpinning moves a column to the end of the
+  pinned set or the start of the rest; an edge shadow
+  appears only once the table has scrolled sideways; the
+  pinned set is capped at about half the visible width,
+  judged by width rather than count, with excess pins
+  scrolling until there is room; pins persist with the
+  hidden, order, and width choices and inside saved
+  views, with older saved choices falling back to the
+  defaults; keyboard focus scrolls clear of the pinned
+  width; group headers stay pinned while totals scroll;
+  and printed output keeps the order with nothing held
+  in place. 1 new source record (2312 total), opened
+  and verified live.
+
 - Radio group primitive extended — clearable optional
   groups: activating the selected option again does not
   clear a native group, so the way back to no answer is

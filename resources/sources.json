@@ -18489,6 +18489,14 @@
       "type": "article",
       "accessed": "2026-12-24",
       "notes": "Article opened and verified live, updated 26 September 2026: activating a selected radio option again does not clear it, so a group cannot return to blank by itself; where no answer is valid, add an explicit neutral option such as none of the above or do not know rather than expecting a blank; a single yes-or-no setting that may stay unticked fits a checkbox; an optional group with no sensible none label can carry a separate clear-selection control; pre-selecting a default is unsafe where a wrong default has consequences; an empty group submits no value, so the receiving side must handle a missing value."
+    },
+    {
+      "title": "Pinned columns design record, implemented 29 November 2026",
+      "url": "https://elyracode.com/docs/framework/0075-pinned-columns",
+      "category": "patterns",
+      "type": "documentation",
+      "accessed": "2026-12-24",
+      "notes": "Design record opened and verified live, implemented 29 November 2026: a wide table pins the column a row is known by at the start while the rest scroll under it, and pins row actions at the end while the table overflows, with end pinning reserved for actions; the person pins and unpins from the columns menu and the header menu by pointer and keyboard, the pinned state is stated and changes are announced, and resetting columns restores default pins; pinned columns come first in their order, pinning moves a column to the end of the pinned set and unpinning to the start of the rest, and the selection checkbox column is pinned first; an edge shadow shows only once scrolled sideways; pins are capped at half the visible width with excess pins scrolling until there is room; pins persist with hidden, order and width choices and inside saved views, with older saved choices falling back to defaults; focus scrolls clear of the pinned width; group headers stay pinned while totals scroll; printed output keeps the order with nothing sticky."
     }
   ]
 }
