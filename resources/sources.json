@@ -18657,6 +18657,14 @@
       "type": "release notes",
       "accessed": "2026-12-24",
       "notes": "Table cell merging and splitting with touch selection, focus mode, lock return to place, sync status on narrow screens, pause when another cloud client syncs the same folder, per-script word counting."
+    },
+    {
+      "title": "Pickup point delivery guide, December 2026: carriers, per-location setup and checkout rules",
+      "url": "https://xceleratebrands.com/blogs/shopify-pickup-points-carriers-setup-and-checkout-rules",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-24",
+      "notes": "Guide read 12 December 2026 from platform help pages and changelog, opened and verified live: two carriers added 1 December 2026, eligibility by dispatch-location country, points switched on per location with carriers added explicitly and one rolling out gradually, rate per location, pickup regions derived from shipping regions with a sync exception for externally managed profiles, full points hidden, point kinds and their hours, offer hidden for split-location or short-stock carts, express checkout starts and business buyers, and carrier pickup orders not editable after placing."
     }
   ]
 }

@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Pickup point selection pattern extended — carrier-network
+  points switched on per dispatch location, eligibility by the
+  country shipped from, each carrier added explicitly with
+  gradual rollout stated; rate priced per location; offered
+  regions derived from shipping regions with a stated sync
+  exception; full points hidden; point kind named with the
+  hours that kind keeps; a vanished offer explained in plain
+  words with home delivery kept and a seller preview for
+  single- and mixed-location carts; uneditable point warned
+  before confirmation with its remedy; returns kept distinct
+  from collection. 1 new source record (2333 total), opened
+  and verified live.
+
 - Note-taking app pattern extended — table cells merged and split
   with a dragged corner knob on touch screens, first tap selecting
   and second tap editing; copied cells keeping rows, columns,
