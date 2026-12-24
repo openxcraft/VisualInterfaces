@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Card freeze pattern extended — spend controls
+  beside the freeze: single-purchase and daily,
+  weekly, or monthly limits and blocks by purchase
+  kind, set per card including temporary virtual
+  cards, with the on state shown; turning a limit
+  off restores the standard limit or available
+  credit, and a set limit never raises the credit
+  or contactless limit; a purchase that breaks a
+  rule is declined with a notice naming the
+  control, and letting it through means changing
+  the control and trying again, with the change
+  staying until changed back; an international
+  block follows where the seller is registered,
+  not the currency. 1 new source record (2320
+  total), opened and verified live.
+
 - Photo tone and mask editing pattern extended —
   watermark and masonry layout: a watermark can be
   the person's own logo or signature, with colour,
