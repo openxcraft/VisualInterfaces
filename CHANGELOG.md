@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Shared shopping list pattern extended — a list built inside
+  a conversation through a linked outside service links each
+  service as a separate opt-in asked at first use, with linked
+  services managed or disconnected in one place and one link
+  covering more than one surface stated plainly; the chosen
+  service stays named beside the cart so follow-ups need no
+  re-naming, while switching service starts a separate cart;
+  a typed request, a photograph of a handwritten list, or a
+  shared recipe link can start the cart, with what was read
+  shown as plain items to correct; prices are live local
+  prices labelled with place and currency and rechecked at
+  handoff; checkout is a stated handoff naming the service it
+  opens, with final pricing, delivery, substitutions, and
+  payment finished there so a ready cart is never read as a
+  placed order; and region, language, platform, or surface
+  limits are stated where the service is offered. 1 new
+  source record (2308 total), opened and verified live.
+
 - Public library borrowing pattern extended — the reader can
   switch the active location, with the active location stated
   beside search and availability and a local-branches-only

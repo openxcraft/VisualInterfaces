@@ -18457,6 +18457,14 @@
       "type": "article",
       "accessed": "2026-12-24",
       "notes": "A December 2026 library catalogue update announcement opened and verified live: readers can switch their active location in the catalogue app, and libraries can choose whether to display all locations or only local branches. Lists gain a single place to manage all of them and the ability to copy a list, for sharing or creating a new list, for readers and staff alike. Edition selection is updated so a reader who prefers a specific edition can choose that version when placing a hold."
+    },
+    {
+      "title": "Linked services inside a conversation build a grocery cart, with checkout handed off to the service",
+      "url": "https://www.mysmartprice.com/gear/internet/internet-news/google-brings-connected-apps-to-ai-mode-and-gemini-in-india-adds-swiggy-instamart-zepto-and-canva/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-24",
+      "notes": "A 22 December 2026 rollout report opened and verified live: eight outside services across grocery delivery, home care, design, music and meditation can be linked opt-in, one link enabling a service on both conversation surfaces, with linked services viewable, managed or disconnected at any time from account settings and an account-linking prompt at first use. A service is invoked from an @ mention menu or by naming it, and the conversation retains that context so follow-ups add or remove cart items without naming it again. Grocery carts can start from a typed request, a photograph of a handwritten list, or a shared recipe link, with live local pricing shown in the conversation. Checkout opens the partner app or website to review items, pricing and delivery details and complete payment directly with the provider. The rollout is limited by region, language, platform and surface, with one service available on one surface and expected on the other later."
     }
   ]
 }
