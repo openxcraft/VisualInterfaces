@@ -18473,6 +18473,14 @@
       "type": "article",
       "accessed": "2026-12-24",
       "notes": "A 17 December 2026 report opened and verified live: an upgraded mobile booking experience completes a purchase in four steps from flight search to booking confirmation, replacing the previous web-based flow inside the app with a clearer presentation of flight options and fares and integrated payment. The number of additional service offers presented during booking is reduced, and passengers can purchase additional services at discounted prices within 48 hours of completing their flight booking."
+    },
+    {
+      "title": "Selectable card component documentation, updated 24 December 2026",
+      "url": "https://ui.urnextdoor.com/components/selectable-card",
+      "category": "primitives",
+      "type": "documentation",
+      "accessed": "2026-12-24",
+      "notes": "Component documentation opened and verified live on its 24 December 2026 update: a card that is a checkbox or radio selectable anywhere on the card, with title, price or description content; radio cards sharing a name select one, checkbox cards toggle independently; an option hides the check indicator so the selected ring alone shows state while the native input stays for keyboard, forms and assistive technology; selection shows as thicker border and tint plus filled indicator, not colour alone; elevated cards keep the resting shadow with the selection ring layered on top; one tab stop per radio group, arrow keys move and select, space toggles a checkbox card; no interactive content inside the card; required, optional, error, description and disabled-fieldset behaviour described."
     }
   ]
 }

@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Radio group primitive extended — selectable-card form
+  for options carrying a title with a price, limit, or
+  short description: the whole card selects, with no
+  interactive element inside; native radio behaviour
+  stays underneath (one tab stop, arrow keys move and
+  select, group label, card named by title and described
+  by description); selection shows by thicker border,
+  tint, and filled indicator rather than colour alone,
+  and the indicator is hidden only where ring and border
+  change still read clearly; elevated cards keep their
+  resting shadow with the ring layered over it; checkbox
+  cards toggle independently and never mix with radio
+  cards in one group. 1 new source record (2310 total),
+  opened and verified live.
+
 - Flight search and booking pattern extended — extra
   services can be bought after booking at a lower price
   inside a stated window, so offers during booking stay
