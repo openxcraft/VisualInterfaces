@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Radio group primitive extended — clearable optional
+  groups: activating the selected option again does not
+  clear a native group, so the way back to no answer is
+  designed deliberately rather than left to a reload or a
+  whole-form reset; an explicit neutral option is added
+  first where one is factually true, with a blank answer,
+  an explicit none, and restoring a stated default kept
+  as three different outcomes; a separate clear-selection
+  control beside the group label is used only for an
+  optional group with no sensible none label, clearing
+  that group alone and announcing the change; clearing is
+  never offered on a required group and no default is
+  pre-selected where a wrong default carries
+  consequences; a single yes-or-no setting that may stay
+  unticked uses a checkbox instead; and an empty group
+  submits no value, so a missing value is treated as the
+  designed no-answer state. 1 new source record (2311
+  total), opened and verified live.
+
 - Radio group primitive extended — selectable-card form
   for options carrying a title with a price, limit, or
   short description: the whole card selects, with no

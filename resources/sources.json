@@ -18481,6 +18481,14 @@
       "type": "documentation",
       "accessed": "2026-12-24",
       "notes": "Component documentation opened and verified live on its 24 December 2026 update: a card that is a checkbox or radio selectable anywhere on the card, with title, price or description content; radio cards sharing a name select one, checkbox cards toggle independently; an option hides the check indicator so the selected ring alone shows state while the native input stays for keyboard, forms and assistive technology; selection shows as thicker border and tint plus filled indicator, not colour alone; elevated cards keep the resting shadow with the selection ring layered on top; one tab stop per radio group, arrow keys move and select, space toggles a checkbox card; no interactive content inside the card; required, optional, error, description and disabled-fieldset behaviour described."
+    },
+    {
+      "title": "How to deselect a radio button, and why it usually cannot be done, updated 26 September 2026",
+      "url": "https://uxpickle.com/why-is-it-impossible-to-deselect-radio-buttons/",
+      "category": "primitives",
+      "type": "article",
+      "accessed": "2026-12-24",
+      "notes": "Article opened and verified live, updated 26 September 2026: activating a selected radio option again does not clear it, so a group cannot return to blank by itself; where no answer is valid, add an explicit neutral option such as none of the above or do not know rather than expecting a blank; a single yes-or-no setting that may stay unticked fits a checkbox; an optional group with no sensible none label can carry a separate clear-selection control; pre-selecting a default is unsafe where a wrong default has consequences; an empty group submits no value, so the receiving side must handle a missing value."
     }
   ]
 }
