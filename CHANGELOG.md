@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Medication refill request pattern extended — on the
+  prescribing side, several medicines for one person are
+  gathered into one queue, reviewed together, and sent with
+  one approval step. Unfinished prescriptions save as drafts
+  kept across sessions with a clear continue action, and one
+  pending queue covers everyone awaiting approval. Patient
+  directions and the total amount to dispense are built from
+  structured dose fields entered once and shown for checking
+  before sending; common combinations can be saved as named
+  sets for reuse. Price and coverage options compare by
+  pharmacy or medicine type side by side before any explicit
+  replacement, and an interface refresh gives notice ahead
+  while preserving history, permissions, and settings.
+  1 new source record (2298 total).
+
 - Train ticket booking pattern extended — the seat map shows
   what each seat offers (window or aisle, table, family area,
   silence area, facing direction, whether the seat can be

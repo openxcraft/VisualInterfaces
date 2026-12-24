@@ -18377,6 +18377,14 @@
       "type": "article",
       "accessed": "2026-12-24",
       "notes": "Changelog opened and verified live. 21 December 2026: seat maps show richer per-seat detail such as window, aisle, table, and family area, with seat properties, orientation, and whether a seat is reversible, plus coach tables and travel class; what is shown depends on the operator. 18 December 2026: a ticket on a booked order can be exchanged for another departure with every operator sold, for everyone on the order or only some passengers. 15 December 2026: rebookable tickets are shown as semi-flexible with the condition exchangeable with conditions rather than non-flexible, and operator-defined fully flexible refundable tickets are shown as fully flexible. 9 December 2026: when the operator changes the price after tickets are chosen, checkout shows the old and new totals for the same trains before continuing, and a second change asks for tickets to be chosen again."
+    },
+    {
+      "title": "Electronic prescribing interface refresh adds batch prescribing, drafts, multi-person approval, directions builder, order sets, and price comparison, December 2026",
+      "url": "https://help.gethealthie.com/article/1388-e-rx-dosespot-user-interface-refresh-what-s-new-in-the-updated-experience",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-24",
+      "notes": "Help article opened and verified live, last updated 21 December 2026. Multiple prescriptions for one patient can be queued, reviewed in a single view, and submitted with one approval action, with a confirmation banner. Prescriptions save as drafts preserved across sessions with a continue action. Pending prescriptions across multiple clients sit in one approval queue. A directions builder derives patient-facing directions and total dispense amount from dose method, quantity, form, route, frequency, and day supply. Common combinations can be saved as named order sets reused across patients. Real-time benefits compare pricing by pharmacy and medication type with side-by-side comparison before replacement. The refresh preserves history, permissions, and settings, with advance notice of migration."
     }
   ]
 }
