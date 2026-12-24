@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Pantry staples check pattern added — each staple
+  answered with have it or need it, have it in one tap
+  putting the item away for a stated period with the
+  next-ask day shown and movable, a plain-words
+  buying-frequency choice from every week, just add
+  it, to rarely, do not ask, need it joining the
+  shopping list once, and an empty pantry explaining
+  both actions first. 1 new source record (2366
+  total), opened and verified live.
 - Renovation project pattern added — starting from a
   guide that sets up phases with a checklist for each
   or adds just its checklist to the tasks, carried
