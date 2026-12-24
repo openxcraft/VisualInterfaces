@@ -18353,6 +18353,14 @@
       "type": "article",
       "accessed": "2026-12-24",
       "notes": "Update page for a release rolling out gradually from 21 December 2026, opened and verified live: navigation is four tabs with profile at top right. The today screen opens with a goal card and countdown, then today's workout on one line expanding to an intensity chart, expected duration, distance and effort, detailed steps with target paces and heart rate, a purpose tip, and export, start, and mark-done actions; after completion it shows actual figures and an analysis. The plan view shows the current week numbered against the whole plan with progress to race day, each day with intensity, duration, and distance, done workouts ticked, missed workouts greyed out rather than red, and activities outside the plan labelled off plan. Edit-my-week and export-to-watch buttons stay within thumb reach. One training-profile screen groups training days, terrain, preferences, special periods such as injury or holiday, and cycle; changing a setting recalculates the plan. Existing plans, statistics, and badges are kept through the update."
+    },
+    {
+      "title": "Music app adds full-screen cover art and library pinning, December 2026",
+      "url": "https://www.talkandroid.com/543993-youtube-music-fullscreen-cover-art-pin-to-library/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-24",
+      "notes": "Article opened and verified live, reporting changes widely available as of 23 December 2026: cover art in the now-playing view can fill the screen edge to edge and run behind the status bar and control row; tapping the artwork shrinks it back to the framed square and the choice is remembered. Full-screen art was found only on paid-tier accounts, not free ones. A pin option at the bottom of an item's overflow menu keeps favourite albums, artists, playlists, and podcasts at the top of the library feed, separate from pinning to a home quick-picks grid. The library search icon moved from the top bar to beside the grid-or-list switch. Both changes switch on in stages from the service for a stated app version, so updating alone may not show them for days."
     }
   ]
 }

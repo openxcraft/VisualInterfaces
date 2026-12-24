@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Music streaming playlist and queue pattern extended —
+  favourite albums, artists, playlists, and podcasts can be
+  pinned from each item's overflow menu to stay at the top of
+  the library, marked as pinned beyond position alone, with
+  library pins kept separate from home quick-picks pins so
+  changing one list never changes the other. Cover artwork
+  can fill the now-playing screen edge to edge behind the
+  status bar and controls, a tap returning it to the framed
+  square and the choice remembered across sessions; a
+  paid-tier limit on that view is stated beside the control
+  rather than the option silently missing. Library search
+  sits beside the grid-or-list switch, and staged arrival
+  after an update is stated so a missing option reads as
+  pending rather than broken.
+  1 new source record (2295 total).
+
 - Phone-side fitness workout logging pattern extended — where
   workouts follow a training plan, the app opens on today: the
   goal with its countdown, then today's session on one line
