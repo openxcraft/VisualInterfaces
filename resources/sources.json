@@ -18329,6 +18329,14 @@
       "type": "changelog",
       "accessed": "2026-12-24",
       "notes": "Component changelog entry dated 23 December 2026, opened and verified live: a sortable list is put in order by dragging an item or with the keyboard, the other items glide out of its way, and screen readers hear each step; a virtual list of any length renders only the rows in view, rows can be any height, find-in-page can reach every row, and it can load more at the end."
+    },
+    {
+      "title": "Reading ruler, hidden system bars, and generated covers in a reading app, December 2026",
+      "url": "https://www.beresta.page/changelog/",
+      "category": "patterns",
+      "type": "changelog",
+      "accessed": "2026-12-24",
+      "notes": "Release notes dated 22 December 2026, opened and verified live: a reading ruler turned on in the reader's view section marks the current lines with a highlight band, dimming of the rest, or an underline, one, three, or five lines high. A tap in the middle of the page hides the system status and navigation bars together with the reader bars, so the top line is not cut off and no light bar covers the bottom line or glows on a dark page; tapping again brings all bars back and the text does not move. A book with no cover of its own gets one with its title and author on a coloured field, a long word in the title making the type smaller instead of breaking in the middle. The footnote window uses the same typeface and size as the book text around it and sits between the reader bars instead of sliding under them at large text sizes."
     }
   ]
 }

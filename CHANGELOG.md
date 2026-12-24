@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- E-reader and reading app pattern extended — a reading ruler
+  from the view settings marks the current lines with a
+  highlight band, dimming of the rest of the page, or an
+  underline, at one, three, or five lines high, remembered
+  and moving with the reading position. Hiding the reader
+  bars hides the system bars with them and the text does not
+  move; a book without a cover gets a plain title-and-author
+  cover with long title words set smaller rather than broken;
+  a footnote window sits between the reader bars at large
+  text sizes in the book's own typeface and size.
+  1 new source record (2292 total).
+
 - List primitive added — one row per item with reading order
   matching visual order. A sortable list reorders by dragging
   or by keyboard alone, other rows moving out of the way and
