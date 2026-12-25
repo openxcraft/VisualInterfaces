@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Bird sighting log pattern extended — life list, target list, and
+  offline journal rules: first record of each species marked and
+  moved when it is deleted or re-identified, first subspecies kept
+  apart from first species, target lists with progress, favourites
+  pinned above the sort, existing record counts on every target,
+  and reference photograph and call cached before a trip with pack
+  size stated; sex, age, and flock marks with photograph quality
+  rated apart from identification certainty; name search by common
+  name, scientific name, or short code ignoring accents, with the
+  language variant stated; imports merging without deleting or
+  duplicating, counts shown before committing, and an open export
+  format; records on the device by default with no account needed
+  and any backup to storage the person controls. 1 new source
+  record (2438 total), opened and verified live.
+
 - Screen mirroring and casting, university admissions application, and
   wedding registry and gift list patterns added — one-item sending named
   apart from whole-screen mirroring with notification quieting before
