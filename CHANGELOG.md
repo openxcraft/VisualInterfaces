@@ -7,6 +7,27 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Data table grid keyboard rules
+  extended — an opt-in grid
+  form for control-heavy rows
+  with grid semantics, one tab
+  stop for the whole table,
+  and arrow keys moving
+  between rows, cells, and
+  controls, plain table
+  semantics kept for read-only
+  tables, the entry cell
+  remembered across focus
+  visits, edge behaviour and
+  position announced, Enter
+  opening a cell control and
+  Escape returning to the
+  cell, and disabled controls
+  staying reachable by arrow
+  keys with their reason
+  stated. 1 new source
+  recorded.
+
 - Telescope observing log
   added — tonight laid out as
   one page with the dark window,

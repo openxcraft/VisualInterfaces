@@ -19209,6 +19209,14 @@
    "type": "app listing",
    "accessed": "2026-12-25",
    "notes": "Opened and verified live: listing describes a tonight view with dark window, moon schedule, cloud outlook, and gear-aware target picks explained in plain words, a session queue reordered by transit with unfinished targets carried forward and peak times kept inside the dark window, a red field mode covering every screen including the keyboard with brightness floored and no white flashes, hold-to-speak observation capture with date, time, site, gear, magnification, and field of view filled in, seeing and transparency scales, sketches, voice notes with failure reasons, and photos, a gear locker computing true field of view, magnification, and exit pupil for every combination, catalogue life lists tracking themselves with validated submission exports carrying site location, session search by object, eyepiece, sky quality, or site, full offline use for catalogue, sums, and log with network only for live sky feeds, open-format export and import with backup and restore, form fields stating accepted ranges, an earlier wrong number not blocking saves or exports, and a failed save or delete keeping the form open with its contents and a reason."
+  },
+  {
+   "title": "Component library release notes for December 2026",
+   "url": "https://starstruk.ai/repository/meta/astryx/release/v0.7.35",
+   "category": "patterns",
+   "type": "changelog",
+   "accessed": "2026-12-25",
+   "notes": "Opened and verified live: release dated 24 December 2026 adds grid accessibility for its table component, enabling grid semantics with one Tab stop for rows and arrow-key navigation between rows and controls; individually disabled radio options now stay focusable with an aria-disabled state instead of native disabled; arrow-key access reaches disabled toolbar buttons; segmented controls gain up and down arrow support."
   }
  ]
 }
