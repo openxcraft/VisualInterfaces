@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Beekeeping hive inspection log pattern extended — a per-hive
+  analysis view deriving warnings from inspection history with the
+  inspections behind each warning named, a colony strength chart,
+  seasons compared on the same measures, and winter stores
+  estimated beside the sugar still to feed; attention hives on the
+  home view and morning task list with push alerts reserved for
+  urgent ones; queens ranked by honey, temperament, and swarming
+  over a stated period with breeding candidates marked and thin
+  history left unranked; a result per hive where pinned income and
+  expenses count in full, shared income splits by honey harvest
+  share, and shared costs split evenly with the allocation rule
+  stated; and a supplies store with minimum levels, a to-buy list
+  showing the shortfall, and stock changed by steps or stocktake.
+  1 new source record (2444 total), opened and verified live.
+
 - Home fermentation batch log pattern extended — done status
   derived from gravity held steady for a stated number of days
   with status and strength updating while a reading is typed and
