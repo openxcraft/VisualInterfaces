@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Parcel locker pickup row extended — storage window stated as a
+  counted span from placement, with any extension shown as its
+  increment and cap together and placed on the tracking view, and
+  the no-extension case stated in the notice with collection by a
+  trusted person as the named alternative; pickup-locker change
+  limits stated with the control, a full chosen locker redirecting
+  to the nearest available one with the new location in the notice;
+  compartment sizes shown before locker choice and indoor opening
+  hours stated beside around-the-clock access; repeated wrong-code
+  entries locking entry briefly with the trigger count, the wait,
+  and a locker-identity check, plus clear and confirm keys in the
+  entry sequence; identity document required in its slot for
+  age-restricted contents; and door closure confirmed on screen
+  after collection.
+  2 new source records (2461 total), opened and verified live.
+
 - Geocaching field log and offline lists pattern added — map
   regions downloaded one at a time with refresh date and size,
   trails, contours, and shading kept offline, and day, night,

@@ -19673,6 +19673,22 @@
       "type": "article",
       "accessed": "2026-12-25",
       "notes": "Feature page opened and verified live 25 December 2026: an offline-first geocaching app where caches are imported and the map downloaded before heading out, with no mobile data needed in the field; whole-country offline maps split into regions to download only what is needed, refreshed monthly, with trails, contour lines, hillshading and slope shading, protected areas and landmarks, and day, night and red-light themes; caches, waypoints, tracks, routes and own drawings together in folders within folders, each folder or item shown or hidden on the map, with search, sort, filter and saved filters, import from common exchange files and export back out, and one-tap track recording with elevation and a lock-screen view; the whole listing — description, hint, waypoints, logs and pictures — readable offline, with personal notes, tags and waypoints, puzzle tools for projection, intersection, midpoint and formula solving, solved coordinates kept with the cache, and logs written offline from templates and exported as field notes; a guide line and distance on the map with a compass for the last few metres, nearby places searchable offline nearest first in switchable categories, driving handed to a car navigation app, drawings of points, lines, areas, circles and sight lines on the map, coordinates read and typed in six common formats, a tablet side panel beside the map, and no account, no ads and no tracking, with everything imported, written and recorded living on the device."
+    },
+    {
+      "title": "Parcel locker pickup, storage extension and locker change, December 2026",
+      "url": "https://www.courier.gr/box-now-lockers/?___store=en&___from_store=el",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-25",
+      "notes": "Operator page opened and verified live 25 December 2026: outdoor lockers open around the clock every day, with deliveries Monday to Saturday and collection at any hour; a six-digit pickup code sent by text message when the parcel reaches the locker, with a reminder if the parcel stays; storage for 48 hours from delivery, extendable by 24 further hours up to three days in total through the parcel-locate page, after which the parcel returns to the sorting centre; three compartment sizes stated with dimensions; the pickup locker changeable only through the app and once per parcel; locker pickup available only when chosen when the shipment is created, not converted afterwards; and prohibited contents named."
+    },
+    {
+      "title": "Parcel locker pick-up instructions and storage times, December 2026",
+      "url": "https://www.smartposti.ee/en/receiving/pick-up-instructions",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-25",
+      "notes": "Operator instructions opened and verified live 25 December 2026: arrival notice with locker location, locker number, parcel number and a unique door code; seven calendar days to collect before return to the sender; indoor lockers accessible within the host location opening hours; keypad entry as clear key, door code, then confirm key, with three incorrect entries locking the locker temporarily for five minutes and a prompt to check the correct locker meanwhile; touchscreen entry by selecting receive and entering the code; no storage extension available, with collection by a trusted person sharing the code as the stated alternative; age-restricted contents requiring an identity document in a slot near the touchscreen; the door pushed firmly closed after collection; up to three ranked preferred pickup locations, with a full chosen locker redirecting the parcel to the nearest available locker."
     }
   ]
 }
