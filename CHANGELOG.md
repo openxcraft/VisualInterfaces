@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Camera peak labelling added — labels placed in clear sky above
+  the ridgeline with leader lines to each summit, spacing against
+  overlap, and drag-to-correct for small offsets; peaks hidden
+  behind a nearer ridge left out, closer peaks first; maximum
+  distance, label count, and minimum elevation set by tapping a
+  control then swiping anywhere on the picture, with a side bar
+  showing the value; direction following camera heading in
+  portrait and landscape, with a bearing scale; raised-ground
+  download required state stated before the camera opens, with
+  the download offered there, interrupted downloads resuming,
+  and what works without it stated; location permission refusal
+  routed to settings; saved photos matching the preview. 1 new
+  source record (2414 total), opened and verified live.
+
 - Sewing pattern and fabric stash added — each pattern kept as one
   entry with cover, garment type, sizes, status, and notes, its
   print-size, instruction, and size files grouped together and paper
