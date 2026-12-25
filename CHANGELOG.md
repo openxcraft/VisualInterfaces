@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Bird sighting log pattern extended — captive birds marked
+  on the record and kept out of wild totals unless explicitly
+  included, with the exclusion stated beside affected totals;
+  introduced or declared-pest standing shown in plain words
+  with the region it applies to; photograph identification
+  offering a second candidate with separating field marks,
+  the person's choice kept as the record; logging ending on
+  a saved-sighting page confirming what was kept and showing
+  nearby sightings of the same species with sensitive places
+  protected; profile sharing by code or link as a separate
+  explicit, withdrawable choice. 1 new source record
+  (2474 total).
+
 - Sailing logbook and crew watch pattern added — one shared
   ship's log per voyage with legs, skipper, and crew named
   once and engine hours carried forward; background position
