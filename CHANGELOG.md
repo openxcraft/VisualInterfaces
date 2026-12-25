@@ -7,6 +7,30 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Comic book collection log and run pricing pattern added — adding
+  by cover, barcode, or title and issue with editions shown by
+  their covers likeliest first, ambiguous editions picked side by
+  side with the choice carried to the rest of the series, and
+  volumes sharing an issue number told apart by date; whole
+  series added by ticking issues held, with missing issues shown
+  in place; any set saved as a run across series while each book
+  stays in the inventory, priced as the books plus a stated
+  uplift or the collector's own price, with unbroken stretches
+  offered as runs only on approval; value shown as a ring by
+  publisher, era, and series, each book's value from the day it
+  came in beside what was paid, every price labelled market,
+  estimated, or set by hand; a history on every book with
+  rollback for one book or a batch that keeps later fixes;
+  overnight tidying waiting for approval with an undo window;
+  a share picture with publishers and counts but no amounts
+  ever; a want list watching for a target price and a pull list
+  against weekly releases, kept on the phone without signal;
+  grading sums shown before spending, with leaving the book as
+  it is as an honest answer; a sale anywhere closing every
+  other listing so nothing sells twice; plan limits stated
+  before they bite, with what was filled in kept while deciding.
+  1 new source record (2451 total), opened and verified live.
+
 - Dating app profile and matching pattern extended — a long
   written profile piece with an anonymous-until-match switch:
   readers meet the writing first under a plain label with age
