@@ -19809,6 +19809,14 @@
       "type": "release notes",
       "accessed": "2026-12-26",
       "notes": "Store listing opened and verified live 26 December 2026: version 7.0.0 adds dragging trees into any order or moving them to another collection, sort and filter on several species and development stage with match counts, a keeper-set identifier per tree shown and searchable, a history tab with last watering, fertilising, pruning and repotting dates, and better offline behaviour; the listing also covers species guides, care calendars timed to species and local climate, today's tasks across trees, a photo timeline with seasonal reminders, identification by questions, transfer of a sold or gifted tree with photographs and care history by invitation, and investment and sale totals grouped by status."
+    },
+    {
+      "title": "Climbing gear log app listing, December 2026",
+      "url": "https://appyonder.com/ios/app/knott-climbing-and-canyoning/id6838115572?country=bh",
+      "category": "patterns",
+      "type": "listing",
+      "accessed": "2026-12-26",
+      "notes": "Store listing mirror opened and verified live 26 December 2026: version 1.3.2 of 17 December 2026 logs gear for climbing, canyoning, via ferrata, and caving with maker, type designation, purchase date, expected lifespan, optional serial numbers and manual links, colour coding with a remaining-life percentage, identical units grouped in one entry, an append-only inspection, fall, and impact logbook, guided inspections by gear type and pre-climb checklists, on-route out-and-back tracking resolving missing gear item by item, staged expiry and periodic-inspection alerts with optional calendar events, tap-tag opening of an item log, temporary trip groups of up to 12 by invite code, a recall feed matched to the rack, custom trip kits and spreadsheet import, full offline use with later sync, a free tier of 20 active items, and paid unlimited items, audit reports, and shared inventory with team roles; the listing states the log does not replace maker instructions or inspection by a competent person and that doubtful gear must not be used."
     }
   ]
 }

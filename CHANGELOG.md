@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Climbing gear lifespan and inspection log pattern added —
+  every piece of gear with its own record and stated lifespan,
+  identical units grouped only while each can be inspected and
+  retired alone, remaining life shown as an estimate with its
+  basis and never by colour alone, append-only inspection,
+  fall, and impact history with corrections as new entries,
+  guided inspections by gear type apart from a pre-climb
+  checklist, doubtful items moved to do-not-use and out of
+  trip kits, staged expiry and inspection alerts, out-and-back
+  trip checks resolving missing gear item by item, recall
+  notices matched to the rack with the match basis shown,
+  paid limits marked before they bite, and full offline use
+  with later sync stated. 1 new source record (2477 total).
+
 - Bonsai collection and care log pattern added — each tree
   with a keeper-set searchable identifier, drag ordering and
   moves between collections with paid limits marked first,
