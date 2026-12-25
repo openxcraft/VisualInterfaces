@@ -19001,6 +19001,14 @@
       "type": "changelog",
       "accessed": "2026-12-25",
       "notes": "Changelog entry dated 22 December 2026, opened and verified live: skeleton text takes the line height of its place so each placeholder line is one line of real text; a circle placeholder for avatars and round icons; motion can be turned off where many moving rows would distract; all skeletons on a page pulse together and stay visible in high contrast; a delay helper waits half a second before showing a skeleton and keeps it at least half a second; table loading keeps column headings, turns rows into placeholders, marks the region busy, allows a per-column placeholder, and the records view keeps headings and pagination while loading."
+    },
+    {
+      "title": "Private notes app release notes December 2026",
+      "url": "https://www.nibprivacy.com/updates/",
+      "category": "patterns",
+      "type": "changelog",
+      "accessed": "2026-12-25",
+      "notes": "Release notes dated 23 December 2026 and 14 December 2026, opened and verified live: a prompt ribbon for new notes, tapped or pulled down for an idea to begin with, switched on in feature settings; release news as a letter in a mailbox beside settings, opened when liked, with a switch to stop letters; appearance as one screen with the page staying in view while theme, style, wallpaper, colour, or text is chosen, locked looks triable without the paid tier, and feature settings marking full and partial paid coverage; the paid tier stating what it gives, both prices, and why it exists, with free features staying free and backup download free; empty lists saying what goes there and how to start; asking once how the person writes and turning on what suits that choice, every feature switchable afterwards, a custom mix labelled as such, switching off only hiding while content stays and opens as usual, each device keeping its own set; rewards off unless turned on, with anything earned meanwhile still counted."
     }
   ]
 }

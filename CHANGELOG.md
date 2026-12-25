@@ -7,6 +7,28 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Note-taking app pattern extended with
+  feature-set and appearance rules — ask
+  once how the person writes and turn on
+  only what suits that choice, with every
+  feature switchable in one list, a custom
+  mix labelled as such, switching off
+  hiding rather than deleting, and each
+  device keeping its own set; prompt
+  ribbons and streak rewards opt-in and
+  quiet, with anything earned meanwhile
+  still counted; release news as a letter
+  in a mailbox opened when liked, with a
+  switch to stop it; appearance on one
+  screen with the page in view, locked
+  looks triable before paying, and the
+  features list marking full and partial
+  paid coverage; the paid tier stated
+  plainly with both prices, why it exists,
+  and free features staying free; empty
+  lists saying what belongs there and how
+  to start. 1 new source record (2376
+  total), opened and verified live.
 - Loading-state rules extended with skeleton
   timing and table rules — a short wait
   before a skeleton shows so fast responses
