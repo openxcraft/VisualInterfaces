@@ -7,6 +7,27 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Compost heap mix and heat log
+  added — each heap kept
+  separate, mix solved from
+  materials on hand with the
+  least extra added, both
+  targets shown and any
+  shortfall named, assumed
+  values marked, core
+  temperature and turn log
+  with plain stage names,
+  heat chart beside a typical
+  curve, turn advice from
+  readings as well as the
+  calendar, ready-by date
+  moving with readings and
+  curing stated, worm bin
+  feeding and dated harvest
+  steps, and limits stated
+  plainly. 1 new source
+  recorded.
+
 - Aquarium care and water log
   added — each tank kept
   separate with its own

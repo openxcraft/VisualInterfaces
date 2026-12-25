@@ -19225,6 +19225,14 @@
    "type": "app listing",
    "accessed": "2026-12-25",
    "notes": "Opened and verified live: listing (version dated 10 December) describes recording thirteen water parameters with a keypad and step controls and one-tap reuse of last values, trend charts over 30, 90, or 365 days with out-of-range highlighting and event markers linking spikes to water changes, doses, or new arrivals, a maintenance calendar for water changes, filter cleaning, gas swaps, plant trimming, and feeding with alerts when readings drift out of safe ranges and one-tap completion writing the log entry, a resident library with preferred parameters and compatibility hints, an equipment tracker with warranty dates and replacement reminders, several tanks side by side with independent data and reminders, offline-first entry beside the tank with later sync, and health guidance stated as educational and not a substitute for a qualified aquatic veterinarian."
+  },
+  {
+   "title": "Compost mix and heat log app listing",
+   "url": "https://apps.apple.com/af/app/rotwise-compost-calculator/id6846264533",
+   "category": "patterns",
+   "type": "app listing",
+   "accessed": "2026-12-25",
+   "notes": "Opened and verified live: listing describes entering materials on hand and marking the rest to solve, choosing amounts that reach a carbon-to-nitrogen ratio of 25-30:1 and 50-60 percent moisture with the least added weight, keeping moisture first and stating the shortfall when both targets cannot be met, weight and volume with bucket counts, material values with assumptions marked and replaceable by measured values, core temperature and turn logging with stages from warming up to ready and too hot above 65 degrees, turn advice on interval, overheating, or heat dropping after its peak, a ready-by date moving with readings with curing from a turn that brings no heat back plus at least four weeks, a heat chart beside a typical curve, worm bin weekly feeding from worm weight adjusted to consumption with a dated harvest plan, and a plain statement that estimates are not a laboratory test or proof of pathogen-free compost."
   }
  ]
 }
