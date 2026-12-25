@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Hearing device lock-screen control pattern
+  added — volume and battery level for paired,
+  connected hearing devices adjustable from the
+  lock screen without unlocking, full settings
+  behind the unlock by one labelled route,
+  values stated in words with each change
+  confirmed on the card, the same adjustments
+  by voice with the result read back, the card
+  removed or marked unavailable on disconnect,
+  and staged rollout or support limits stated
+  plainly so missing controls never read as a
+  fault. 1 new source record (2371 total),
+  opened and verified live.
 - Electric vehicle charging session pattern extended
   with workplace fairness rules — session caps
   per driver group, daily, weekly, or both,

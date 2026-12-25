@@ -18961,6 +18961,14 @@
       "type": "product update",
       "accessed": "2026-12-25",
       "notes": "Product update published 1 December 2026 and updated 3 December 2026, opened and verified live: a consolidated admin queue view with prioritise and remove actions for unresponsive drivers, real-time queue metrics, configurable snooze limits, remote queuing scope and station-group management, and a timestamped audit log of driver and system actions; driver session limits capping sessions per employee group daily, weekly, or both, cumulative across groups, with an in-app notice when the cap is reached and no new session until the period resets."
+    },
+    {
+      "title": "Hearing device lock-screen controls update December 2026",
+      "url": "https://www.accessibility.org.au/android-17-introduces-hearing-aid-controls-on-lock-screens/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-25",
+      "notes": "Article dated 4 December 2026, opened and verified live: a December 2026 system update lets wearers adjust connected hearing device volume and check battery levels from the lock screen without unlocking, with voice adjustment as a hands-free route; rollout began 1 December 2026 to supported phones and tablets over the following months."
     }
   ]
 }
