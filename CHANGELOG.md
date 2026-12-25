@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Reptile and amphibian care log pattern added —
+  feeding queue sorted overdue first with due dates from
+  species and life stage, refusals logged as refusals and
+  repeated refusals with weight loss flagged toward a vet,
+  seven dated log types, species guide ranges labelled
+  general guidance and never a safety promise, readings
+  labelled in range, marginal, or out of range with drift
+  flagged, lamp replacement before output fades, brumation
+  pausing feeding reminders without instructions, prey-size
+  suggestions showing their rule, feeder order list and
+  weekly digest, shareable vet visit summary, optional
+  guided helpers only after consent with what leaves the
+  device stated, guest start with photos on the device,
+  free-plan limits named, and an explicit not-veterinary-
+  advice boundary. 1 new source record (2479 total).
+
 - Orienteering course with virtual controls pattern added —
   the whole course carried in a printed code on the map with
   unusable courses listed with reasons, fixed-order and score
