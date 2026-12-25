@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Drone flight logbook and hangar pattern added — guided
+  timer walking through custom pre-flight and post-flight
+  checklists, capturing position, and saving straight to the
+  log, startable hands-free; airspace, notices, weather, and
+  authorisation checks kept in an auditable trail; each flight
+  classified day, night, or twilight from the sun position;
+  duplicate-last-flight for back-to-back sorties with the new
+  time, place, and battery confirmed; hangar with recurring
+  maintenance due and overdue alerts, wear-part lifespans,
+  battery cycles against a stated retirement line, and
+  registration and certificate expiry reminders; incidents
+  linked to their flight and gathered in an appendix; one
+  paginated audit packet with scope and counts shown before
+  export, import of existing logs with encrypted files needing
+  the pilot's own key and explicit consent, and backup restore
+  as merge or replace; regulatory profile driving labels and
+  export wording, with plain limits stated. 1 new source
+  record (2472 total).
+
 - Sourdough starter feeding log pattern extended — bake
   planned backwards from the ready time with overnight steps
   marked and bulk counting from the starter, not the
