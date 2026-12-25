@@ -19401,6 +19401,14 @@
       "type": "article",
       "accessed": "2026-12-25",
       "notes": "Release notes for December 2026, opened and verified live: a stay split across several pitches stays one reservation with one number and one bill listing a line per pitch, with the price kept as promised, set per pitch, or typed, each pitch shown in stay order with a move-day check-out and check-in action; a stay sold by pitch group gives the pitch number at check-in, assigned automatically, picked by the guest during online self check-in, or given by staff, with remaining pitches per group shown; earlier entries in the same notes cover a paid exact-pitch guarantee addable later from the booking view with the fee retained on a move, an availability timeline or calendar under each pitch showing booked days only as unavailable, booking questions asked before the pitch enters the cart that can block a booking with a stated reason, and self check-in showing the pitch, directions, contact details, bought extras, and optionally a gate code."
+    },
+    {
+      "title": "Electric vehicle route planner release notes, December 2026",
+      "url": "https://evua.site/en/articles/ev-ua-1-7-1-route-to-santa-claus",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-25",
+      "notes": "Release notes dated 24 December 2026, opened and verified live: route settings add bounded sliders for the charge level on arrival at a charger (10 to 25 percent) and the level to charge up to (75 to 90 percent), replacing a fixed 10 to 80 percent window, with an on-screen message where the route had to be built with small deviations from the settings; each station card carries its own charge-up-to slider showing the span charged there, recalculated without a full rebuild, and set levels are kept when stops are added, removed, or reordered or filters change; route length and stop-count limits rise by subscription tier and country coverage, with prices and a trial stated; a ferry leg is marked with its own icon, its distance stated in route details, its time and distance counted in totals, and no charge used while sailing; station cards show distance since the last charge, planned charge span, operator, facilities, connector count, type and power, plus instructions for starting a charge; saved routes appear on the car display with stop charge spans and can be sent whole or per point to another navigation app, with a warning where that app would drop stops past its limit."
     }
   ]
 }

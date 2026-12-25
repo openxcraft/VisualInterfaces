@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Route planning extended — electric-vehicle charge-level
+  and ferry-leg rules: bounded arrival-charge and
+  charge-up-to sliders beside the start and destination
+  charge, an on-screen deviation notice naming affected
+  stops where the chosen floor cannot be kept, a per-stop
+  charge override on the station card showing the span
+  charged there and kept through stop edits, station
+  cards stating distance since the last charge, operator,
+  facilities, and how to start a charge, a ferry leg
+  marked in the plan with its distance in the totals and
+  no charge used while sailing, route-length and
+  stop-count limits stated beside the planner including
+  where a paid tier raises them, a warning before handing
+  stops to another navigation app would drop any, and the
+  saved route on the car display with each stop's charge
+  span. 1 new source record (2426 total), opened and
+  verified live.
+
 - Campsite pitch booking pattern added — exact-pitch, pitch-group,
   and split-stay rules: pitch size, surface, hook-up, and fit shown
   with a free-date timeline or calendar that never names who booked,
