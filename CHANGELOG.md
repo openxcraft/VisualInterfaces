@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Bouldering session log pattern added — wall-photo and
+  attempt rules: a photo of the problem with the starting
+  hold tapped and the route highlighted on that photo,
+  the hold where each attempt ended tapped in order, one
+  plain state per problem (in progress, topped, flashed)
+  grouped by circuit colour with a progress ring, a
+  previously scanned problem reopened rather than
+  duplicated, session volume, flashes, and hardest grade
+  or colour with level kept separate per gym and colour,
+  nearby gyms on a map, shared-problem discovery with
+  photos and results where sharing is on, movement
+  videos liked by double tap, and any leaderboard kept
+  secondary with its scope stated. 1 new source record
+  (2428 total), opened and verified live.
+
 - Self-storage unit rental booking extended — digital-key
   and three-hours rules: unit access, staff on site, and
   any paid extended-access add-on shown separately for
