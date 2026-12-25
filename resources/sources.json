@@ -19321,6 +19321,14 @@
       "type": "article",
       "accessed": "2026-12-25",
       "notes": "An article dated 23 December 2026, first published 17 December 2026 and updated to version 2.0, opened and verified live: a chromatic tuner and metronome opening straight on the listening tuner with no account, showing note, cents off, and frequency with a needle, a five-second pitch-history dial, and a peg-direction hint; instrument and preset-tuning choices with automatic or manual string detection, a reference tone per string, concert pitch from 415 to 466 Hz, selectable in-tune windows with chime and vibration, quiet-room and rehearsal-room noise settings, and microphone, headset, line, and interface inputs; version 2.0 adding a strum check that reads all six open guitar strings from one strum and shows which are out and roughly how far, tune-by-feel vibration signalling peg direction and closeness, and fewer false notes from nearby speech; a metronome from 20 to 300 BPM with tap tempo, per-beat accent, normal, or silent settings, subdivisions, count-in, beat lights without sound, background playing, and a trainer dropping whole bars into silence, muting random beats, or pushing the tempo up; a small always-on-top desktop tuner with keyboard shortcuts; free core tools with a one-time stage purchase whose store-specific limit is stated before buying; and sound analysed on the device only, never recorded, stored, or sent, with offline working."
+    },
+    {
+      "title": "Melboard changelog",
+      "url": "https://www.melboard.com.au/changelog/",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-25",
+      "notes": "Release notes opened and verified live, including a release dated 17 December 2026 and a pending release: home-screen widgets redesigned around one saved stop, the small widget showing the next departure countdown and status and the wide widget up to three upcoming departures with departure times, both showing train destinations and platform numbers when available, route numbers for combined bus stops, and alternative tram destinations where applicable; a retired three-stop widget with guidance to remove old widgets and add new ones using existing saved stops; departure times refreshing automatically in the background with the app closed; a watch view where tapping a saved departure card shows the next destination or route with countdown, departure time, status, and platform when available, and swiping up shows up to two later departures with their own destinations or routes; nearby stop cards appearing as soon as the view opens while times refresh; and, in the pending release, choosing which services to include on a combined-routes card when more than two lines or routes are available, starting with all selected, keeping at least two, with a different choice allowed for the trip home."
     }
   ]
 }

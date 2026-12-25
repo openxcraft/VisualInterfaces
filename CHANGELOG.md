@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Real-time departure board extended — a personal widget built
+  around one saved stop, small size showing the next countdown and
+  status and wide size up to three departures with clock times,
+  destination and platform where available, route number for a
+  combined bus stop, and an alternative destination where a
+  service ends short; background refresh with the app closed,
+  countdown ticking between refreshes, stale labelling when
+  refresh fails, and plain remove-and-re-add guidance reusing
+  saved stops when a widget shape is retired; watch tap for the
+  next departure's destination or route, countdown, clock time,
+  status, and platform, with swipe for up to two later departures;
+  nearby cards appearing at once while times refresh, each card
+  updating as its own times arrive; and combined-routes cards
+  letting the person choose which services to include when more
+  than two are available, all selected at first, at least two
+  kept, with a different choice allowed for the return direction.
+  1 new source record (2416 total).
+
 - Instrument tuner and metronome added — opens straight on the
   listening tuner with no account or tour, note, cents off, and
   frequency beside a needle, a short pitch-history dial, and the
