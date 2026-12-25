@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Long-document navigation row extended
+  with outline forms — a nested outline,
+  an expanded list, or a compact rail of
+  marks that reveals each title on hover,
+  focus, or tap while still naming the
+  current section in words; the same
+  headings in the same order in every
+  form. 1 new source record (2381 total),
+  opened and verified live.
 - Out-of-office automatic reply, voice memo
   recording, and flashcard study session
   patterns added, completing roadmap
