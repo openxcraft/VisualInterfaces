@@ -7,6 +7,29 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Darts scorecard and checkout practice pattern added — game,
+  players, teams, and computer opponents chosen first with house
+  rules resettable without losing players, nearest-the-centre start
+  showing each dart's distance; remaining score readable from the
+  throwing line with the checkout route beside it updating dart by
+  dart and a setup suggestion when the finish cannot be taken;
+  impossible totals refused at the keypad, busts caught before
+  saving, scoring buttons still when hints appear; camera scoring
+  with step-by-step calibration, one-tap bounce-out question,
+  knocked-camera darts held greyed until counted or removed with
+  self-recalibration at the next takeout, and only one device
+  scoring at a time; any dart in the current or last visit corrected
+  without undoing the rest; checkout percentage counted from darts
+  thrown at a double with per-double hit rates, head-to-head
+  following players across name changes and never lumping unnamed
+  opponents, figures filtered by start score; a weaker double
+  suggested for a daily drill once enough attempts exist; visit
+  replay and a finish picture saved before leaving, recording off
+  unless switched on; game clock stopped while away from the game
+  screen, older setting copies never undoing newer changes, and no
+  game counted twice across linked devices. 1 new source record
+  (2469 total).
+
 - Sleep therapy night review and comfort settings pattern
   added — last night first in plain words with hours used,
   mask fit, leak, and breathing events per hour, each figure

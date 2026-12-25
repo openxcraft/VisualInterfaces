@@ -19745,6 +19745,14 @@
       "type": "article",
       "accessed": "2026-12-25",
       "notes": "Article opened and verified live 25 December 2026, updated 27 November 2026: recommended comfort settings such as ramp time and pressure relief offered from the first night to reduce trial and error; comfort and device controls for airflow and temperature reachable in the app instead of adjusting equipment in the dark; nightly progress checked the next morning; and a streak built from consecutive nights of four or more hours of use, with four freezes a month so a missed night does not end it."
+    },
+    {
+      "title": "Darts scorecard release notes, December 2026",
+      "url": "https://dartssam.co.uk/releases.html",
+      "category": "patterns",
+      "type": "changelog",
+      "accessed": "2026-12-25",
+      "notes": "Release notes opened and verified live 25 December 2026, newest version dated 24 December 2026 with earlier December entries: shorter variant games playable one against one or in local teams of two with computer opponents filling places, score, match progress, and next target in one panel with rules a tap away and house rules resettable without losing players; three-dart averages shown or hidden; game clock stopping while away from the game screen; a setting changed on one device no longer undone by an older copy on another; head-to-head following each player after a name change and unnamed online opponents no longer lumped into one rival; a linked home computer no longer also sharing games without a name so nothing is counted twice; checkout route beside the score with a setup suggestion when the finish cannot be taken; the keypad refusing totals no three darts can make; bounce-out prompts counted as a miss or ignored in one tap; knocked-camera darts held greyed until counted or removed, with self-recalibration once the board is empty and still; only one device scoring the board at a time; any dart in the current or last visit corrected without undoing the rest; per-double checkout rates and a weaker double suggested for a daily drill once enough attempts exist."
     }
   ]
 }
