@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Parking fine payment and appeal extended — private-charge
+  rules: a private charge named plainly and kept apart from a
+  council penalty, consideration time on arrival and grace time
+  for leaving shown separately with their exceptions and never
+  added as free parking, cancel-versus-reduce outcome lists
+  shown before the form opens, the maximum, early discount, and
+  later addition as one dated ladder, appeal and reply windows
+  with late appeals restarting in exceptional circumstances,
+  narrow appeal routes after payment, a refusal naming the
+  independent second-stage service and its deadline with chasing
+  paused and the discount warning, and no charge where
+  camera-read parking is paid in full before leaving.
+  1 new source record (2421 total), opened and verified live.
+
 - Comparison extended — design directions for a project: a
   persistent preference record tied to the project rather than a
   single conversation, reference material gathered in one
