@@ -19537,6 +19537,14 @@
       "type": "article",
       "accessed": "2026-12-25",
       "notes": "An aquarium management listing opened and verified live on 25 December 2026 (updated 12 December 2026): water parameters with target ranges and trends across freshwater, saltwater, and reef tanks; recurring reminders for water changes, feeding, and filter replacement with home-screen widgets; livestock records across tanks; equipment, dosing schedules, and filter-life tracking; connected controllers pulling probe readings into the parameter history; a photo and diary record; sync across phone and web. The December update notes add following public aquariums, product ratings from product lists, probe and hand tests of the same parameter sharing one chart with disagreement flagged and a chosen source driving warnings and dosing advice, and a dosing stirrer shown beside the test kits with powder left, refill logging, and a next-refill reminder."
+    },
+    {
+      "title": "Fermentation log release note with done-status and bottling check, opened December 2026",
+      "url": "https://zhukovskyi.space/blog/ferment-app-store/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-25",
+      "notes": "A fermentation log release note opened and verified live on 25 December 2026 (published 20 December 2026, app released 18 December 2026): gravity readings in three scales with a still fermenting, settling, or done status once gravity has held for three days, status and strength updating while typing and following corrections; step feeds counted in strength; per-drink steps with reminders including daily pressure release for flavoured second-fermentation bottles, bottles per flavour with ratings and the best marked; calculators for strength, gravity conversion, additions for a target gravity, priming sugar per batch and per bottle, and a pre-bottling check comparing expected gas from remaining gravity plus priming sugar with the bottle rating, each formula sourced; refractometer and hydrometer temperature corrections; free limits stated with backup and plain-text export, offline with no account."
     }
   ]
 }

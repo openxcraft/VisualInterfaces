@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Home fermentation batch log pattern extended — done status
+  derived from gravity held steady for a stated number of days
+  with status and strength updating while a reading is typed and
+  following corrections, a pre-bottling safety check adding gas
+  from unfermented gravity to priming sugar against the bottle
+  rating with no safe verdict when the rating is unknown,
+  flavoured second-fermentation bottles tracked per flavour with
+  ratings, the best marked, and daily pressure-release reminders,
+  instrument corrections shown beside the raw reading with each
+  formula's published source listed, and free limits stated
+  beside a full backup and plain-text export. 1 new source
+  record (2443 total), opened and verified live.
+
 - Aquarium care and water log pattern extended — probe and hand-test
   readings of the same value drawn on one chart as separately marked
   lines, disagreement beyond a stated tolerance flagged in words with
