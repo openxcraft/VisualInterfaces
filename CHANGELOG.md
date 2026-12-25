@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Photo viewer second-display projection
+  pattern added — one action shows the
+  current photo on another display in a
+  clean window with no toolbar or gallery,
+  following the main window as browsing
+  moves on; the chosen display is stated
+  with a plain move-or-close route, zoom
+  and pan can stay in step, the pointer
+  can be highlighted for the audience,
+  several projections can tile on one
+  display, transition effects stay off by
+  default and are set separately for
+  slideshows and browsing, and a print
+  window previews each page as printed
+  with named sizes, contact sheets,
+  unsaved edits included, crop printing,
+  save-as-document, and a system-dialog
+  route. 1 new source record (2383 total),
+  opened and verified live.
 - System share sheet pattern extended
   with proximity sending rules — touching
   two phones back to back starts sending
