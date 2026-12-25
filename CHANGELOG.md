@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Family tree research and branch views pattern added — an
+  all-relatives view with one parent's side left and the other
+  right and no crossing lines, branches folding with a count of
+  the people held, and cards coloured by generation from the
+  focus person; ancestor and descendant lists by branch with
+  known-ancestor counts per generation, and a relationship
+  finder naming common ancestors as a small tree with a direct
+  return; children grouped by partnership, marriages edited
+  from their dates, each census kept separately, and exact
+  addresses held apart from the place with a small map below
+  it so same-named places can be told apart; a year marker
+  showing who was alive and their ages; a gallery per person
+  whose captions link to the event or source; living people
+  shown by name only in views and exports without changing
+  who may open a shared tree; imports keeping address lines,
+  notes, times, and bundled files, re-imports filling only
+  what is missing, outside matches compared field by field,
+  and a seven-day reset previewed before it applies.
+  1 new source record (2452 total), opened and verified live.
+
 - Comic book collection log and run pricing pattern added — adding
   by cover, barcode, or title and issue with editions shown by
   their covers likeliest first, ambiguous editions picked side by
