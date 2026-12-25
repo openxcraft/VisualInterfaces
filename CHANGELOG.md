@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Knitting and crochet row counter added — each project kept separate
+  with craft, term set, hook or needle size, and finish-by date, one
+  large tap target with confirmation per tap, undo for a double tap,
+  and a reset that always asks first; linked pattern showing current
+  row, repeat, and expected stitches, with extra named counters and
+  stitch-count flags on lines that do not add up; session history
+  including rows ripped back with reasons; finish pace beside real
+  pace, gauge check naming the size or stitch-count change, and yarn
+  forecast from balls joined; stash with fibre, weight, colour, dye
+  lot, and amount left, ball-band scans checked before saving, and
+  stash matching by weight and yardage; term set stated with glossary
+  beside the pattern; consent before a photo or pasted pattern leaves
+  the device, with converted steps checked before counting; limits
+  stated plainly. 1 new source record (2411 total), opened and
+  verified live.
+
 - Device backup and restore, lost device location and lock, and device
   storage cleanup patterns added — backup choices in plain words with
   account, storage, and what is left out stated at the point of choice,
