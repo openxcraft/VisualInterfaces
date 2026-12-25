@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Fishing catch log pattern added — conditions and
+  private-spot rules: a catch logged in seconds from a
+  photo with species, length, weight, bait, method,
+  water, and spot, date, time, and place filled from the
+  photo and correctable, weather and moon phase added
+  afterwards even when logged in the evening with the
+  source named and hand entry where history does not
+  reach back, spots private by default with shared images
+  carrying no location data, fishing days where blank
+  days still count, a personal best per species, next
+  session hour scores labelled a forecast not a promise,
+  packing lists with a permit-expiry warning, and free
+  limits that hide rather than delete with backup and
+  export always including everything. 1 new source record
+  (2429 total), opened and verified live.
+
 - Bouldering session log pattern added — wall-photo and
   attempt rules: a photo of the problem with the starting
   hold tapped and the route highlighted on that photo,

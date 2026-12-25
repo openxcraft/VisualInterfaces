@@ -19425,6 +19425,14 @@
       "type": "article",
       "accessed": "2026-12-25",
       "notes": "App listing updated 24 December 2026, opened and verified live: take a photo of the boulder and tap the starting hold to highlight the route on the real photo of the wall; after each attempt tap the hold where the climber fell; the log is organised by circuit colour with in-progress, topped, and flashed states and a progress ring per boulder; nearby climbing gyms are shown on a map; progress covers training volume, level gym by gym and colour by colour, sessions, flashes, and the hardest grade or colour completed, with a leaderboard; the December update adds discovering climbers working on the same boulders with their photos and results, recognition of previously scanned boulders, and double-tap liking of movement videos."
+    },
+    {
+      "title": "Fishing catch log app page, opened December 2026",
+      "url": "https://fishinc-app.com/en/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-25",
+      "notes": "Product page opened and verified live on 25 December 2026: log a catch in seconds with photo, species, length, and weight, with date, time, and place filled in even from the photo, plus bait, method, water, spot, notes, and who caught it, working without signal; temperature, wind, air pressure with trend, conditions, and moon phase added automatically even when logged in the evening, with the weather source named and hand entry where history does not reach back; list or gallery filtered by species, water, bait, or angler, fishing days with an hour-by-hour timeline where blank days count, and catches, photos, and spots stored on the phone with no account; personal best per species by length and weight; catches on a satellite map with spots kept private and shared images carrying no location data; next-session planning scoring each hour 0 to 10 from forecast, pressure, dawn and dusk, moon, and the angler's own log, labelled a forecast not a promise; packing lists with templates and a warning when a permit runs out before or soon after a trip; free limits hide rather than delete, with backup including photos and a plain export always including everything."
     }
   ]
 }
