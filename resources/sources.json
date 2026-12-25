@@ -19553,6 +19553,14 @@
       "type": "article",
       "accessed": "2026-12-25",
       "notes": "Apiary journal release notes opened and verified live on 25 December 2026 (entries dated 10 and 16 December 2026): a per-hive analysis view with warnings derived from inspection history, a colony strength chart, an estimate of winter stores with the sugar to feed, seasons compared, attention hives on the dashboard and in a morning task message with urgent ones pushed, and a queen ranking by honey, temperament, and swarming pointing out breeding candidates; income and expenses pinned to a hive or an apiary with a per-hive result where pinned amounts count in full, shared income is split by honey harvest, and shared costs are split evenly; and an equipment and supplies store with minimum levels, a to-buy list showing the shortfall, and stock changed by single steps or a typed stocktake amount."
+    },
+    {
+      "title": "Record collection app changelog, opened December 2026",
+      "url": "https://www.groovv.app/changelog",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-25",
+      "notes": "Release notes opened and verified live on 25 December 2026: catalogue data source named and linked on search, scan results, pressing picker, statistics, and record pages, with a link from a record to listings for that pressing; optional new, used, or gift acquisition shown on the record page and in the plain export, and sorting by last cleaned including never-cleaned records; screen-reader crate browsing one record per swipe with announced selections, headings, 44-point controls, and reduced-motion support; starting a collection by search beside scan and import, add-to-collection pinned while scrolling, remaining free cover scans stated with barcode scans free, and profile details asked after the first record; separate off-by-default switches for sending condition grades, notes, and pressing changes to an outside catalogue, both versions shown on conflict, removal asking one place or both, lowest price and have/want counts per record, and a pressing picker with sleeve pictures and edition differences; sync summaries naming items left out as non-records, a stop-and-ask guard on mass removal, read-only lock, exact date-and-time-added editing, accent-insensitive search, collection value stating ungraded count, and crates with counted dividers."
     }
   ]
 }

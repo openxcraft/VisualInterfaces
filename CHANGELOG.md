@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Record collection log pattern added — starting by search beside
+  scan and import with profile details asked after the first record;
+  a pressing picker with sleeve pictures and edition differences,
+  opened on the regional pressing and changeable later; each copy
+  kept distinct from the release with condition grades, acquisition,
+  editable date and time added, and notes and tags surviving sync;
+  catalogue data source named and linked wherever it appears;
+  separate off-by-default switches for sending grades, notes, and
+  pressing changes outward, both versions shown on conflict, and
+  removal asking one place or both; sync summaries naming items
+  left out as non-records and a stop-and-ask guard on mass removal;
+  accent-insensitive search by artist, title, label, and catalogue
+  number; crates with counted dividers, statistics opening the
+  records behind each figure, and value stating the ungraded count;
+  sorting by last cleaned, play history, wantlist with undo,
+  screen-reader crate browsing, free limits and remaining free
+  cover scans stated, read-only lock, and plain export.
+  1 new source record (2445 total), opened and verified live.
+
 - Beekeeping hive inspection log pattern extended — a per-hive
   analysis view deriving warnings from inspection history with the
   inspections behind each warning named, a colony strength chart,
