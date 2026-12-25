@@ -7,6 +7,35 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Sailing logbook and crew watch pattern added — one shared
+  ship's log per voyage with legs, skipper, and crew named
+  once and engine hours carried forward; background position
+  track with the screen locked and no connection, stray fixes
+  filtered, offline entries queued with their waiting state
+  shown; routine entries written automatically by time,
+  distance, or course change and passing seamarks logged,
+  each marked and editable; one-tap sail, engine, reefing,
+  weather, and incident entries with time and position filled
+  in, plus on-device dictation checked before saving; crew
+  writing from their own devices and editing only their own
+  entries; live wind, depth, temperature, heading, and speed
+  with source and freshness, and a plain warning on a jammed
+  or spoofed position signal; shared anchor-drag alarm,
+  barometer storm warning, night-watch timer, and an
+  always-reachable person-overboard mark; harbour-to-harbour
+  route planning against draught, mast height, bridges, and
+  restricted areas, stated as an aid rather than a substitute
+  for official charts; forecast, tides, and official notices
+  with an alert when the planned route is shut; watch
+  schedule, cash box with fair settlement, maintenance,
+  inventory with stowage, safety checklists, and boat papers
+  in one place, with shared-ownership bookings, costs,
+  decisions, and work hours; public passage page and live
+  position only by explicit choice; printed logbook, crew
+  list, and sea-time record exports with backup counts shown
+  first, and free limits stated ahead. 1 new source record
+  (2473 total).
+
 - Drone flight logbook and hangar pattern added — guided
   timer walking through custom pre-flight and post-flight
   checklists, capturing position, and saving straight to the
