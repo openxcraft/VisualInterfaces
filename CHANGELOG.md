@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Orienteering course with virtual controls pattern added —
+  the whole course carried in a printed code on the map with
+  unusable courses listed with reasons, fixed-order and score
+  courses with points, time limit, and penalty stated before
+  the start, position accuracy shown with a punching verdict
+  and training-only limits named, starts by clock, delay, or
+  start point, a black pocket screen with spoken punches and
+  an alarm if position updates stop, the finish as a line
+  crossed mid-course, nearly-taken controls shown with
+  closest approach and no points, approved to not-approved
+  results with per-control track pictures, sharing chosen
+  before the start with what leaves the device stated, and
+  open track export. 1 new source record (2478 total).
+
 - Climbing gear lifespan and inspection log pattern added —
   every piece of gear with its own record and stated lifespan,
   identical units grouped only while each can be inspected and
