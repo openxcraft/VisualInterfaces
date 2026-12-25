@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Home energy savings estimate rules
+  extended — a cumulative estimate from
+  automatic heating and cooling shown
+  consistently in the climate area,
+  thermostat controller, and favourites,
+  labelled an estimate rather than a
+  bill reduction, with unmet eligibility
+  conditions named in place; a separate
+  power-loss offline alert, and an
+  away-mode switch notice explained in
+  the controller and able to be turned
+  off without silencing power alerts.
+  1 new source record (2386 total),
+  opened and verified live.
 - Meeting room display agenda pattern
   added — today's meetings as large
   agenda cards on the room home screen,
