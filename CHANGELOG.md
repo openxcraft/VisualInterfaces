@@ -7,6 +7,35 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Aquarium care and water log
+  added — each tank kept
+  separate with its own
+  readings, residents,
+  equipment, and reminders,
+  parameter entry with step
+  controls, units, and checked
+  reuse of last values, per-
+  tank target ranges with out-
+  of-range readings marked in
+  text, trend charts with
+  their own scales, missing-
+  data gaps, and event markers
+  for water changes, doses,
+  and new arrivals, recurring
+  care with drift alerts
+  distinct from calendar
+  reminders and done-tasks
+  writing their own log entry,
+  resident compatibility
+  checked against current
+  readings before adding,
+  equipment life and
+  replacement reminders,
+  offline entry beside the
+  tank, and health guidance
+  stating its limits. 1 new
+  source recorded.
+
 - Data table grid keyboard rules
   extended — an opt-in grid
   form for control-heavy rows

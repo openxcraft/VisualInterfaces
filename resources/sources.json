@@ -19217,6 +19217,14 @@
    "type": "changelog",
    "accessed": "2026-12-25",
    "notes": "Opened and verified live: release dated 24 December 2026 adds grid accessibility for its table component, enabling grid semantics with one Tab stop for rows and arrow-key navigation between rows and controls; individually disabled radio options now stay focusable with an aria-disabled state instead of native disabled; arrow-key access reaches disabled toolbar buttons; segmented controls gain up and down arrow support."
+  },
+  {
+   "title": "Aquarium water log app listing",
+   "url": "https://apps.apple.com/iq/app/aqualog-fish-tank-water-log/id6785401592",
+   "category": "patterns",
+   "type": "app listing",
+   "accessed": "2026-12-25",
+   "notes": "Opened and verified live: listing (version dated 10 December) describes recording thirteen water parameters with a keypad and step controls and one-tap reuse of last values, trend charts over 30, 90, or 365 days with out-of-range highlighting and event markers linking spikes to water changes, doses, or new arrivals, a maintenance calendar for water changes, filter cleaning, gas swaps, plant trimming, and feeding with alerts when readings drift out of safe ranges and one-tap completion writing the log entry, a resident library with preferred parameters and compatibility hints, an equipment tracker with warranty dates and replacement reminders, several tanks side by side with independent data and reminders, offline-first entry beside the tank with later sync, and health guidance stated as educational and not a substitute for a qualified aquatic veterinarian."
   }
  ]
 }
