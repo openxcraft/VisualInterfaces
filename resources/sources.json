@@ -19513,6 +19513,14 @@
       "type": "article",
       "accessed": "2026-12-25",
       "notes": "A garden planner updates page opened and verified live on 25 December 2026, December 2026 release: a previous year's garden can be copied into the following year choosing what comes with it — layout including beds, pathways and objects, perennial plants, or the entire design; plants may overlap for closer-than-recommended spacing with green indicators for recommended spacing and grey for closer; new objects include grass, soil, raised beds and stone borders; earlier 2026 entries add a harvest tracker with dates, photos and notes including preserved harvests, a what-can-still-be-planted view by local growing season with seed-starting and transplanting dates before adding a plant, perennial tracking with maintenance guidance by season and stage, task-based notes, auto-saving designs, and planning without drawing a layout."
+    },
+    {
+      "title": "Deep-sky planner and logbook listing, opened December 2026",
+      "url": "https://appyonder.com/ios/app/nebulog-deep-sky-planner/id6843877553?country=lv",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-25",
+      "notes": "A deep-sky planner and logbook listing opened and verified live on 25 December 2026 (released 7 December 2026): tonight's objects above an altitude limit during astronomical darkness ranked by an estimated visibility score weighing altitude, total and surface brightness, sky-darkness class, moon phase and distance, and aperture, each row with best time and an altitude curve; the night drawn as a sunset-to-sunrise strip with twilight shading and the dark window, draggable to any moment with the list following; a separate moon interference reading; object cards with catalogue figures, an altitude chart, and a clearly labelled drawn eyepiece illustration; finder charts from 8,404 catalogued stars with the finder field as a circle, step-by-step star-hops, and a flip for a star diagonal; session logs with site, darkness class, seeing and transparency on one-to-five scales, seen or not seen with eyepiece and magnification, sketches on an eyepiece circle, and open-format export; catalogue progress stamps and personal lists with tonight's scores; one-tap deep red display for night vision; all computation on the device with no account or network, location read once and rounded to about 10 km; scores and illustrations labelled estimates; catalogue data terms stated."
     }
   ]
 }

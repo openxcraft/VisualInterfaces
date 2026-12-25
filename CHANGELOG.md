@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Deep-sky observing planner and log pattern added — tonight's
+  objects above a stated altitude limit during full darkness ranked
+  best first by a visibility score labelled an estimate with its
+  ingredients named, best time and altitude curve on every row, the
+  night as one sunset-to-sunrise strip with twilight shading and
+  the dark window draggable to any moment, the moon's interference
+  stated as its own reading, object cards with catalogue figures
+  and a drawn eyepiece illustration labelled as drawn, finder
+  charts with the finder's field at true size, step-by-step
+  star-hops, and a stated flip for a mirrored view, session logs
+  keeping not-seen entries with the same care as sightings, seeing
+  and transparency on stated scales, sketches inside an eyepiece
+  circle, and open-format export, catalogue progress as quiet
+  stamps beside personal lists with tonight's scores, one-tap deep
+  red across every screen for night vision, and on-device working
+  with no account, a coarse rounded position stated before it is
+  read, and catalogue data terms named in the reference material.
+  1 new source record (2440 total), opened and verified live.
+
 - Garden bed planner and season jobs pattern added — unique bed and
   pot names with repeats numbered, same-named plants told apart by
   place and planting day, bed picture, count, and saved plan agreeing
