@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Mushroom grow batch log
+  added — each batch kept
+  separate, stage in plain
+  words from inoculation to
+  harvest or contamination,
+  date-stamped photo timeline
+  with temperature and
+  humidity beside notes,
+  strain library linked to
+  batches, supplies inventory
+  with quick quantities,
+  flushes recorded separately
+  with biological efficiency
+  only when dry substrate
+  weight is given, full
+  backup export and import,
+  and limits stated plainly.
+  1 new source recorded.
+
 - Home fermentation batch log
   added — each batch kept
   separate, phase in plain
