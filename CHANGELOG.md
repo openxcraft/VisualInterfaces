@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Music streaming playlist and
+  queue extended — unplayable
+  queued tracks marked and skipped
+  across next, previous, automatic
+  advance, and play-next, with
+  repeat-one stopping, a stated
+  consecutive-failure limit, retry
+  beside each marked track, skip
+  notices in the mini player,
+  offline skipping to saved tracks,
+  and an add-to menu confirming
+  bulk favourites. 1 new source
+  recorded.
+
 - Referral invitation extended —
   the recipient landing preserves
   the referral through installation
