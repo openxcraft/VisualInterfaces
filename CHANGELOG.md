@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Beekeeping hive inspection log
+  added — apiary and hives set
+  up in one step with boxes in
+  stacked order, full, quick,
+  and status checks carried
+  hive to hive, guided voice
+  questions showing last time's
+  answer with a read-back before
+  saving, free-talk entry checked
+  before it fills the form, mite
+  counts read against colony
+  size, whole-apiary and
+  per-hive tasks, printable
+  field sheets, and a season
+  review per apiary. 1 new
+  source recorded.
+
 - Password vault item editor
   added — adding and editing
   every vault item type in one
