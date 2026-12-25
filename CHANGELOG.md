@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Home fermentation batch log
+  added — each batch kept
+  separate, phase in plain
+  words driving reminders,
+  gravity readings charted
+  with strength, strength kept
+  correct after step feeding,
+  finish range forecast from
+  readings, staggered nutrient
+  doses planned and ticked
+  off, calculators beside
+  batch data, bottled stock
+  with ready and ageing
+  counts, offline use and
+  export, and limits stated
+  plainly. 1 new source
+  recorded.
+
 - Sourdough starter feeding
   log added — each starter
   kept separate, status in
