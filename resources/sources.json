@@ -19529,6 +19529,14 @@
       "type": "article",
       "accessed": "2026-12-25",
       "notes": "A telescope optics bench listing opened and verified live on 25 December 2026 (released 7 December 2026): a dimensioned optical-train drawing with an eyepiece turret updating every figure at once; a calculator giving magnification, true field by two methods, exit pupil, focal ratio, highest and lowest useful powers, resolution limits, faintest stars, light grasp, and surface brightness, each with formula and plain meaning, fed by pupil size and naked-eye limit; true-scale drawn field views of the moon, planets, double stars with split verdicts, and clusters, in erect, mirror-reversed, or inverted orientation; an eyepiece set chart along a magnification scale against low, medium, and high exit-pupil bands naming gaps and near-duplicates and proposing a balanced buyable set; a seeing ceiling naming the highest eyepiece worth using tonight; camera frame, pixel scale, and sampling verdict; generic or typed-in gear kept on the device with no account, network, or permissions; estimate figures labelled as rules of thumb."
+    },
+    {
+      "title": "Aquarium log listing with probe and hand-test charting, opened December 2026",
+      "url": "https://play.google.com/store/apps/details?id=aquaticlog.mobile.android&hl=en_AU",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-25",
+      "notes": "An aquarium management listing opened and verified live on 25 December 2026 (updated 12 December 2026): water parameters with target ranges and trends across freshwater, saltwater, and reef tanks; recurring reminders for water changes, feeding, and filter replacement with home-screen widgets; livestock records across tanks; equipment, dosing schedules, and filter-life tracking; connected controllers pulling probe readings into the parameter history; a photo and diary record; sync across phone and web. The December update notes add following public aquariums, product ratings from product lists, probe and hand tests of the same parameter sharing one chart with disagreement flagged and a chosen source driving warnings and dosing advice, and a dosing stirrer shown beside the test kits with powder left, refill logging, and a next-refill reminder."
     }
   ]
 }

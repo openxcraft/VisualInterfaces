@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Aquarium care and water log pattern extended — probe and hand-test
+  readings of the same value drawn on one chart as separately marked
+  lines, disagreement beyond a stated tolerance flagged in words with
+  both readings and times shown rather than averaged away, the keeper
+  choosing which source drives warnings and dosing advice with that
+  choice named wherever a warning or dose appears and the other source
+  kept visible, a persistent disagreement prompting a calibration or
+  fresh-test check before any dose changes, and consumable equipment
+  shown with a fill level beside the test kits, refills logged with
+  amounts, and the next refill reminder following level and recent use
+  as a labelled estimate. 1 new source record (2442 total), opened and
+  verified live.
+
 - Telescope optics bench and eyepiece set planner pattern added —
   the optical train drawn with real dimensions and an eyepiece
   turret updating every figure at once, each calculated figure
