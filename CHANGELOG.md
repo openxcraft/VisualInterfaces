@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Screen mirroring and casting, university admissions application, and
+  wedding registry and gift list patterns added — one-item sending named
+  apart from whole-screen mirroring with notification quieting before
+  mirroring, allow-once apart from always-allow on the receiving
+  display, a persistent indicator naming the display, and stopping
+  confirmed on both sides; admissions with entry term and per-choice
+  closing dates and time zone stated, choice order and preference
+  changes before each round, per-choice tracking naming what is missing,
+  offer conditions and acceptance effects, and accepting apart from
+  enrolling; and a gift list stating reserve, buy, or fund plainly,
+  guest reservation without an account where allowed, reserved items
+  visible without naming who reserved, surprise hiding for hosts, mixed
+  prices and group giving, and bank details and delivery address kept
+  off the shared list. Three new improvement actions added (884
+  streaming household viewer profiles, 885 pet adoption application, 886
+  lost property reporting), three gaps with no existing row. Coverage
+  matrix updated (Full 602, Gap 65). 3 new source records (2437 total),
+  opened and verified live.
+
 - Aquarium care and water log pattern extended —
   feeding plan, top-off, and device rules: each food
   entered once with fed days and morning and evening
