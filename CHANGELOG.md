@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Size guide and fit recommendation
+  extended — footwear width and
+  instep compared beside length,
+  photo measurement against a sheet
+  of known size with adjustable
+  heel, toe, and width points, left
+  and right feet kept separate, and
+  suggested label size kept apart
+  from insole length and toe room.
+  1 new source recorded.
+
 - Gift card balance check pattern
   added — confirmed balance with
   currency and check time kept

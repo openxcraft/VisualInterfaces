@@ -19137,6 +19137,14 @@
    "type": "article",
    "accessed": "2026-12-25",
    "notes": "Opened and verified live: show the last confirmed balance with currency and check time, keep a confirmed zero separate from a failed check, never replace an unknown amount with zero, state transaction-history coverage, explain partial-payment splits, and keep card details out of analytics and public links."
+  },
+  {
+   "title": "Foot measurement from a traced outline on paper, December 2026",
+   "url": "https://apps.apple.com/ae/app/foot-size-check/id6789844290",
+   "category": "patterns",
+   "type": "app listing",
+   "accessed": "2026-12-25",
+   "notes": "Opened and verified live: trace a foot on a sheet of known size and photograph it to read length and width with heel, toe, and width points placed automatically and adjustable by hand; left and right feet tracked separately; suggested label size adds an allowance to foot length and stays separate from insole inside length and toe room; outlines kept at true size and overlaid at a shared scale; photo analysis on the device; results labelled estimates since fit varies."
   }
  ]
 }
