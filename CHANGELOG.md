@@ -7,6 +7,40 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Home broadband installation and router setup pattern added —
+  engineer visit versus self-install stated at order with the
+  expected time to activation and what could extend it; the
+  appointment showing date, window, who must be present and
+  their minimum age, rearranging, and any missed-appointment
+  charge with its cut-off, beside equipment delivery tracking;
+  pre-visit questions on termination box and router placement,
+  nearby power socket, and entry access, with the warning that
+  the choice fixes the router position; visit steps in order
+  ending in a tested connection shown before sign-off; and
+  activation named separately from installation, with its
+  window, switch-over effect on an existing service, expected
+  downtime, and what to do if the connection is not live by
+  the end of the day. Conversation catch-up summary row
+  extended — current state first, decided and still-open
+  points in separate lists, suggestions without a reply never
+  promoted to decisions, the named ask with owner and date or
+  a plain no-action statement, rejected options kept where the
+  reason still matters, commitments kept with their maker and
+  date and checked against the messages, and disagreement
+  reported neutrally. Guardian approval request row extended —
+  three equal decision routes with a do-this-later option that
+  leaves the request pending, code validity with refresh that
+  keeps the request, resumable interrupted flows, limited use
+  while pending stated feature by feature with status check and
+  resend, permission changes explained to the child in neutral
+  words, and unavailable guardian-managed features carrying the
+  ask route instead of an error. Roadmap actions 877, 879, and
+  880 completed, action 878 confirmed already implemented and
+  removed, and three new actions added (887 allotment plot
+  application and waiting list, 888 home exchange listing and
+  swap agreement, 889 language exchange partner matching).
+  3 new source records (2465 total), opened and verified live.
+
 - Archery scorecard and arrow plotting pattern added — face,
   distance, and ends chosen before the first arrow, with full,
   half, open practice, and chosen-ends rounds kept distinct;
