@@ -19385,6 +19385,14 @@
       "type": "article",
       "accessed": "2026-12-25",
       "notes": "Guide updated 22 December 2026: licensed-copy lending with one copy per reader and hold queues beside pay-per-borrow lending with monthly caps and, in one reported service, a shared daily spending cap; local limits tightening with future effective dates and home-library eligibility; suspended holds that stay suspended when uncollected and cancel after a year; skip-the-line copies that cannot be reserved or renewed; bonus borrows in the last seven days of the month that do not count toward the cap."
+    },
+    {
+      "title": "Change journey or request refund to your rail ticket, December 2026",
+      "url": "https://help.seatfrog.com/hc/en-gb/articles/4408449267215-Change-journey-or-request-refund-to-your-Rail-Ticket",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-25",
+      "notes": "Help page verified 25 December 2026: exchange and refund requests made in the app cannot be processed from 18 December to 7 January, resuming 8 January, yet the buttons still work and an open request locks the tickets in the app until cancelled there, with tickets still reachable from the confirmation email; the alternative is to book a new ticket then claim the original through a separate refund form as change of journey with a per-ticket administration fee; inside 48 hours of departure the new booking must be made at least 15 minutes before the original departure; refunding one leg may lock the whole booking while email ticket links still scan and printed tickets stay valid; booking fee returned on a full refund, kept on a part refund, and neither returned nor recharged on exchange; form requests cannot be cancelled in the app."
     }
   ]
 }

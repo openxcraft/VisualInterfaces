@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Train ticket booking extended — seasonal processing-pause
+  and locked-ticket rules: a stated pause span with its
+  resume date shown on the booking itself, in-app change and
+  refund actions disabled or replaced rather than left working
+  while unprocessed, the ticket-locking consequence and the
+  cancel-to-unlock route stated in place with the confirmation
+  message as the fallback, the alternative rebook-then-refund
+  steps with the per-ticket fee beside them, the
+  near-departure split between a handled exchange and
+  rebooking with a latest moment relative to the original
+  departure, one-leg refunds locking the whole booking while
+  message links and printed tickets still work, the
+  booking-fee fate kept apart from the administration fee for
+  full refund, part refund, and exchange, and form requests
+  that cannot be cancelled in the app named before sending.
+  1 new source record (2424 total), opened and verified live.
+
 - Public library borrowing extended — lending-arrangement and limit
   rules: licensed-copy queues and pay-per-borrow caps named
   apart per title, monthly and shared daily counters shown
