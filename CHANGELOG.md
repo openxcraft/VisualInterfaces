@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- 3D print spool and job tracking pattern extended — slicer
+  scenes renamed from the save menu or their own menu, an
+  unsaved scene keeping the name for its first save and draft
+  and a scene from files renaming the file without a new
+  version; arrange spacing automatic, with room for supports,
+  or a chosen distance re-arranging live with one undo for the
+  whole change and a result notice offering the same choices;
+  per-group queue rights for copies, repeating until stopped,
+  and keeping items queued when done, with lowering or
+  switching off never needing a right; slicing rights
+  separating own printers from printer types, neither set
+  meaning both, and spool picking hidden without filament
+  stock access; slicer notices updating in place, at most
+  three timed at once, pausing on hover, focus, or an open
+  menu, closing with Escape, and announced to assistive
+  reading tools; only the settings column scrolling, and
+  move, turn, and scale tools opening on a lone object.
+  1 new source record (2457 total), opened and verified live.
+
 - Pottery piece and kiln firing log pattern extended — firing
   duration and running-cost estimates from entered kiln and
   schedule details, an optional completion notice, and live

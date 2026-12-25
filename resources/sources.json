@@ -19649,6 +19649,14 @@
       "type": "article",
       "accessed": "2026-12-25",
       "notes": "Listing opened and verified live 25 December 2026, version 2.8.3 dated 14 December: glaze recipes scaled to any batch size and pieces followed from greenware to glaze, synced across phone, tablet and desktop; firing schedules calculated from kiln and firing details showing how long a firing takes and what it costs, with optional completion notifications; firing logs showing the contribution to the power bill, firings flagged to track kiln errors or other details, live firing widgets on home and lock screens, and kiln maintenance recorded; inventory of pieces, raw materials and glaze batches warning when running low; the 2.8 notes add folding-phone support with toolbars and tab bar moving to the side bar, layouts clear of the fold and place kept on folding or unfolding, recipes, firings, kilns and pieces opening with a Back button and beside the sidebar on tablet and desktop, edits showing straight away including photos, photos, ingredients and project pieces keeping their order, firing flag colours no longer turning black, and onboarding, empty lists and firing logs fitting better at large text sizes."
+    },
+    {
+      "title": "3D printing slicer and queue changelog, December 2026",
+      "url": "https://simplyprint.io/changelog/2026",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-25",
+      "notes": "Changelog opened and verified live 25 December 2026, entry dated 18 December 2026: a slicer scene can be renamed from the save menu or its right-click menu, an unsaved scene keeping the name for its first save and browser draft and a scene opened from files renaming the file without a new version; arrange spacing chosen by right-click, long press, or corner control as automatic, spaced for supports, or a chosen distance that re-arranges live with one undo and a result banner offering the same choices; three per-group queue permissions for adding copies or raising quantity, repeating until stopped, and keeping an item in queue when done, lowering or switching off never needing permission and existing groups keeping all three until changed; two slicing permissions for own printers, printer types, or both, neither set meaning both, a group limited to own printers queueing for the printer picked in the slicer with the printer-type picker hidden and spool picking hidden without filament inventory access; slicer banners updating in place, one per action, repeats bumping rather than stacking, at most three timed at once, pausing on hover, focus, or an open menu, Escape closing, and screen readers announcing them; only settings scrolling in the sidebar, basic mode growing with content, and move, rotate, and scale opening straight away on a single object."
     }
   ]
 }
