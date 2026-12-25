@@ -7,6 +7,27 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Telescope observing log
+  added — tonight laid out as
+  one page with the dark window,
+  moon, cloud outlook, and a
+  short target list explained in
+  plain words for the person's
+  own gear, a session queue that
+  carries unfinished targets
+  forward, a red field mode on
+  every screen with no white
+  flash, hold-to-speak capture
+  with session details filled in,
+  seeing and transparency
+  scales, a gear locker working
+  out field of view and
+  magnification for every
+  pairing, catalogue lists that
+  track themselves, and open
+  export with backup. 1 new
+  source recorded.
+
 - Beekeeping hive inspection log
   added — apiary and hives set
   up in one step with boxes in

@@ -19201,6 +19201,14 @@
    "type": "changelog",
    "accessed": "2026-12-25",
    "notes": "Opened and verified live: 1-24 December 2026 entries describe adding an apiary and all its hives in one step, hive boxes in any order with a second excluder, guided voice inspections asking each question aloud with last time's answer, learning the person's words, reading the inspection back, saving by voice and moving to the next hive, free-talk entry filling the inspection offline with answers checked before they go on the form, dictated notes, printable field sheets with hive names filled in, keep-screen-on, a voice-improvement setting off unless turned on with no audio sent and a forget control clearing learned words, full, quick, and status checks with the kind carried to the next hive, mite tray counts read against colony size with a small colony at half the action line and double brood at double and the line never raised in late fall and winter, tasks added to a whole apiary or chosen hives with each chosen hive getting its own task and whole-apiary completion completing for the yard, one scrolling tick-list for choosing hives including sharing only some, latest inspection first, treating a yard logging a quick inspection per hive, frames of bees, hive weight history, supers by year, a not-in-use status for empty hives not counted as a loss, winter mode, and a season review per apiary."
+  },
+  {
+   "title": "Telescope observing log app listing",
+   "url": "https://apps.apple.com/gm/app/telescope-log-darksite/id6792251293",
+   "category": "patterns",
+   "type": "app listing",
+   "accessed": "2026-12-25",
+   "notes": "Opened and verified live: listing describes a tonight view with dark window, moon schedule, cloud outlook, and gear-aware target picks explained in plain words, a session queue reordered by transit with unfinished targets carried forward and peak times kept inside the dark window, a red field mode covering every screen including the keyboard with brightness floored and no white flashes, hold-to-speak observation capture with date, time, site, gear, magnification, and field of view filled in, seeing and transparency scales, sketches, voice notes with failure reasons, and photos, a gear locker computing true field of view, magnification, and exit pupil for every combination, catalogue life lists tracking themselves with validated submission exports carrying site location, session search by object, eyepiece, sky quality, or site, full offline use for catalogue, sums, and log with network only for live sky feeds, open-format export and import with backup and restore, form fields stating accepted ranges, an earlier wrong number not blocking saves or exports, and a failed save or delete keeping the form open with its contents and a reason."
   }
  ]
 }
