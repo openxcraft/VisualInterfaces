@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Electric vehicle charging session pattern extended
+  with workplace fairness rules — session caps
+  per driver group, daily, weekly, or both,
+  with the cap and sessions remaining shown
+  before the limit; counts cumulative across
+  groups rather than resetting per group; a
+  reached cap explained in the app with the
+  reset time; one consolidated admin queue
+  view with prioritise and remove actions for
+  unresponsive drivers; snooze limits,
+  remote-joining scope, and station-group
+  queue policies stated where drivers join;
+  and a timestamped audit log of driver and
+  system actions for settling disputes.
+  1 new source record (2370 total), opened and
+  verified live.
 - Smart lock guest access pattern extended with
   named code states — shared but not yet active,
   activating at check-in, active, pending until

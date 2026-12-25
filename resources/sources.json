@@ -18953,6 +18953,14 @@
       "type": "help article",
       "accessed": "2026-12-25",
       "notes": "Help article opened and verified live: named code statuses (shared, activating at check-in, active, backup active, pending sync, no code), syncing starting within a stated window before check-in, a backup code staying active until removed or the lock returns online, a bounded post-checkout grace span not shown to guests, manual edits or deletions in the lock app reverting on sync, and offline cancellation removing the code only when the lock returns."
+    },
+    {
+      "title": "Workplace charging waitlist and session limits update December 2026",
+      "url": "https://www.chargepoint.com/blog/whats-new-workplace-ev-charging",
+      "category": "patterns",
+      "type": "product update",
+      "accessed": "2026-12-25",
+      "notes": "Product update published 1 December 2026 and updated 3 December 2026, opened and verified live: a consolidated admin queue view with prioritise and remove actions for unresponsive drivers, real-time queue metrics, configurable snooze limits, remote queuing scope and station-group management, and a timestamped audit log of driver and system actions; driver session limits capping sessions per employee group daily, weekly, or both, cumulative across groups, with an in-app notice when the cap is reached and no new session until the period resets."
     }
   ]
 }
