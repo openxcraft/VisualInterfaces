@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Device backup and restore, lost device location and lock, and device
+  storage cleanup patterns added — backup choices in plain words with
+  account, storage, and what is left out stated at the point of choice,
+  details checked after the first backup and before replacing the
+  device, restore timing and version limits stated, and the old device
+  kept until restore finishes; missing-device steps in safe order from
+  locate and sound through mark-as-lost lock to erase only as a last
+  resort, last-seen time and accuracy stated, payment suspension and
+  lock-screen message choice with its scam warning, offline pending
+  states, and closing steps on recovery; and storage cleanup starting
+  from what uses the space, recommendations reviewable one by one,
+  offload keeping documents and data apart from delete removing both,
+  cache apart from stored data, local copies removed only after backup
+  is confirmed, and space actually freed reported after each action.
+  Three new improvement actions added (881 battery charging limit, 882
+  mobile data usage and roaming controls, 883 account recovery codes),
+  three gaps with no existing row. Coverage matrix updated (Full 599,
+  Gap 68). 3 new source records (2410 total), opened and verified live.
+
 - Mushroom grow batch log
   added — each batch kept
   separate, stage in plain

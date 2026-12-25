@@ -19257,6 +19257,30 @@
    "type": "app listing",
    "accessed": "2026-12-25",
    "notes": "Opened and verified live: listing dated 6 December 2026 describes tracking active and past batches from inoculation and colonisation through fruiting and harvest or contamination, recording strain, grain, substrate, start date, status, and notes in one workspace, a date-stamped photo timeline with temperature and humidity logged beside each photo and note, bulk photo import for past grows, a strain library with generation, source, and lineage notes linked to batches, spawn, substrates, jars, and equipment organised in inventory groups with quick quantity updates, up to twelve flushes per batch with wet and dry weights, biological efficiency worked out when dry substrate weight is included, on-device storage with no account, and full backup export and import covering strains, inventory, batches, timeline photos, flushes, and settings."
+  },
+  {
+   "title": "How to set a charge limit on iPhone, Pixel and Galaxy",
+   "url": "https://batterymentor.com/blog/how-to-set-a-charge-limit-on-iphone-pixel-and-galaxy",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-25",
+   "notes": "A charge-limit guide read against maker support pages on 17 December 2026 and updated 23 December 2026, opened and verified live: a fixed limit stops charging at a chosen level between 80 and 100 percent in steps of five on newer devices, while a routine-learning mode holds at about 80 percent and finishes before the usual unplug time, needing at least fourteen days and repeated long charges in one place to learn, and may not apply when the routine changes. Stopping a few points below the limit and restarting only after a stated drop is normal, and an occasional full charge maintains accurate charge estimates even with a limit set. Heat or several days of continuous charging can trigger a protective cap near 70 to 80 percent with no limit set. No maker page gives a number for extra battery life, so none is claimed."
+  },
+  {
+   "title": "How to avoid surprise roaming charges on iPhone and Android",
+   "url": "https://tizigo.app/en/guides/avoid-roaming-charges-iphone-android",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-25",
+   "notes": "A roaming-charges guide published 5 December 2026, opened and verified live: check the plan rates for the destination first, turn data roaming off on the home line while calls and texts keep working at roaming rates, and note that a travel line may need roaming on for its own line. With two lines, choose which line carries data and keep automatic data switching off so a weak signal does not move data to the home line. A data-saving mode pauses automatic updates and background tasks, with an unrestricted list for apps that must keep working. A warning threshold and a hard limit are separate settings; reaching the hard limit switches mobile data off until the limit is turned off again. Resetting the usage counter on arrival shows only what was used abroad, beside per-app usage."
+  },
+  {
+   "title": "2FA backup codes: where to keep them safe",
+   "url": "https://twovault.app/guides/backup-codes-where-to-keep-them/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-25",
+   "notes": "A backup-codes storage guide published 19 December 2026, opened and verified live: backup or recovery codes are one-time spare keys for an account with a second factor, generally without a timer expiry, stopping when used or when a new set is made, and a new set switches the old set off. Codes can only be seen or made while signed in, so they are saved at setup. The strongest storage is two places that survive losing the phone, an encrypted password manager entry for that account and a printed copy labelled with account and date kept with important documents; codes only on the same phone as the authenticator, in an email to oneself, or in an unlabelled note fail or expose. After using one, cross it off, and make a fresh set when two or three remain. A single long recovery key does the same job, with a warning that losing it can lock the account for good."
   }
  ]
 }
