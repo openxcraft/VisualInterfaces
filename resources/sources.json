@@ -19097,6 +19097,14 @@
    "type": "release notes",
    "accessed": "2026-12-25",
    "notes": "Release notes dated 3 December 2026, opened and verified live: page counts for reflowable books are estimated from words and figures instead of a character count, counting words, adding half a page per chapter and a page for each full-page image, and skipping the cover and contents, so picture books and poetry still get a count. Any book's page count can be edited; the field takes whole numbers from 1 up and a bad value stops the save."
+  },
+  {
+   "title": "Floor plan customise, space check, and builder quotes, 22 December 2026",
+   "url": "https://archstudioglobal.com/releases.html",
+   "category": "patterns",
+   "type": "release notes",
+   "accessed": "2026-12-25",
+   "notes": "Release notes dated 22 December 2026, opened and verified live: customising is open on the free plan with up to 10 changes per home and re-editing always free; a space check shows walkable room and tight spots by how much and can move a piece by the smallest amount that helps; builder quotes turn a design into a request with quantities, windows, rooms, and floor plans, comparing up to three builders line by line; a design book gathers outside and room views with key facts and scaled plans; an existing plan can be traced from a photo, scan, or screenshot calibrated by one known wall length, kept on the device; room counts generate up to three comparable plans; inside walls print straight on to scale with measured openings."
   }
  ]
 }

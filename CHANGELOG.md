@@ -7,6 +7,29 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Floor plan design pattern added —
+  start from room counts with up to
+  three plans compared side by side,
+  trace an existing plan calibrated
+  by one known wall length with the
+  picture kept on the device, or draw
+  from blank; furnish empty rooms to
+  suit their name clear of doors and
+  stairs, pieces staying put when a
+  wall moves; a space check naming
+  tight spots by how much and moving
+  a piece by the smallest amount that
+  helps; saved homes keeping their
+  layout until new defaults are turned
+  on; phone gestures that never place
+  by accident; free-plan change limits
+  stated before they bite; and scaled
+  wall sheets, a builder quote request
+  with line-by-line comparison, and a
+  printable design book for handing
+  the design onward. 1 new source
+  record (2388 total), opened and
+  verified live.
 - Correctable page-count estimate rules
   added to the e-reader row — a
   reflowable book's page count stated
