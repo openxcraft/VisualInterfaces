@@ -7,6 +7,27 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Aquarium care and water log pattern extended —
+  feeding plan, top-off, and device rules: each food
+  entered once with fed days and morning and evening
+  amounts, fast days set once for every food, today's
+  food shown with nothing to tick or log, and the plan
+  carried into a sitter sheet; a top-off logged apart
+  from a water change in litres, diluting nothing and
+  leaving a planned change open, with a one-tap switch
+  when an entry sounds like evaporation; implausible
+  readings questioned before saving with the likely
+  unit conversion offered, future dates refused, and
+  the weekday written out; device-logged water changes
+  counted like typed entries without duplicating a
+  hand entry or product, probe readings kept outside
+  the logbook so forecasts count hand tests only, and
+  a token per device; water-change reminders only when
+  due and not yet logged, combined with a due test;
+  away days pausing reminders with an expiring sitter
+  sheet link and a measure-first prompt on return; and
+  the history chart reopening on the last value picked
+  per tank and device unless a toxic value comes first.
 - Beekeeping hive inspection log pattern extended —
   care-log and harvest rules: the queen recorded as
   seen, suspected, or not seen beside brood pattern,
