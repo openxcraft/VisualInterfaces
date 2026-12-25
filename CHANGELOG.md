@@ -7,6 +7,41 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Disc golf round scorecard pattern added — group
+  scoring and offline rules: a quick round with a
+  standard hole count and par and no course setup,
+  or a saved course and layout, starting on any hole
+  for shotgun starts; every stroke saved on the
+  device as entered so a call, a closed app, a flat
+  battery, or no signal never costs the card, an open
+  round brought back where it stopped, and a plain
+  reason when a finished round has not uploaded;
+  large sunlight-readable entry with a running total
+  against par, corrections to a throw or this round's
+  par without rewriting the course, and a warning
+  before leaving a hole with a missing score;
+  optional putts, penalties, fairway, circle,
+  out-of-bounds, wind, ground, and notes never
+  blocking the next hole; one group card, live shared
+  rounds on every phone, a follow link for watching
+  in a browser without an account, and a finished
+  card for everyone colour-coded with shapes as well
+  as colour; hole map beside the scorecard with
+  distance along the fairway, hazards flagged before
+  the throw, the whole course one tap away with
+  scores and an estimated finish time; watch scoring
+  started from the phone at no extra cost; bag list
+  with flight numbers and measured throw distances;
+  best score per course and layout, the hole costing
+  the most strokes, fairway, putting, scramble, and
+  penalty rates, personal and competitive ratings
+  kept apart, leaderboards with scope stated; import
+  from other scoring apps linking rounds to the
+  layout whose holes and pars match, whole-course
+  moves when a match was wrong, open-format export;
+  everything needed to play free, the player's own
+  rounds never locked, offline course coverage named
+  by region with its published date.
 - Metal detecting finds log pattern added — permission
   and reporting rules: a find logged in seconds from a
   photo and the detector's target number on a large
