@@ -18993,6 +18993,14 @@
       "type": "article",
       "accessed": "2026-12-25",
       "notes": "Launch report dated 16 December 2026, opened and verified live: a hands-free driving view on the vehicle display showing the best nearby chargers along the route with no typing, zooming, or searching; ranking by price, live availability, preferred networks, and a reliability score; direction of travel recognised with recommendations updated on the moving map, including fast chargers; full session price including idle fees shown before starting; start on arrival starts the session automatically when parking at the selected charger."
+    },
+    {
+      "title": "Design system changelog December 2026",
+      "url": "https://emadhakimi.com/4/changelog/",
+      "category": "states",
+      "type": "changelog",
+      "accessed": "2026-12-25",
+      "notes": "Changelog entry dated 22 December 2026, opened and verified live: skeleton text takes the line height of its place so each placeholder line is one line of real text; a circle placeholder for avatars and round icons; motion can be turned off where many moving rows would distract; all skeletons on a page pulse together and stay visible in high contrast; a delay helper waits half a second before showing a skeleton and keeps it at least half a second; table loading keeps column headings, turns rows into placeholders, marks the region busy, allows a per-column placeholder, and the records view keeps headings and pagination while loading."
     }
   ]
 }

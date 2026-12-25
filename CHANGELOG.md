@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Loading-state rules extended with skeleton
+  timing and table rules — a short wait
+  before a skeleton shows so fast responses
+  never flash one, paired with a matching
+  minimum time once shown; placeholder lines
+  taking the line height of the text they
+  stand in for and round placeholders for
+  avatars and round icons; skeletons on one
+  page moving in step, motion off where many
+  rows would distract, and placeholders kept
+  visible in high-contrast settings; table
+  and record lists keeping column headings
+  and pagination while only the rows become
+  placeholders, with a per-column placeholder
+  shape where content differs from plain
+  text. 1 new source record (2375 total),
+  opened and verified live.
 - Electric vehicle charging session pattern
   extended with in-motion ranking rules — a
   hands-free driving view on the vehicle

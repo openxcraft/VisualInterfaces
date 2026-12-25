@@ -189,6 +189,21 @@ Pick the indicator from the wait, not the layout.
   announce loading status to assistive technology: mark loading regions
   busy and announce with a polite live region when content replaces the
   skeleton.
+- Time the skeleton as a pair: wait briefly before showing it (about
+  half a second) so fast responses never flash a placeholder, then
+  keep it for a matching minimum once shown, so it does not blink out
+  again. A placeholder line takes the line height of the text it
+  stands in for, so each line is exactly one line of real text and
+  nothing moves when the content arrives; round placeholders stand in
+  for avatars and round icons.
+- Animate skeletons on one page together, in step, and turn the motion
+  off where many rows would move at once and distract. Keep every
+  placeholder visible in high-contrast settings, not only at the
+  default fill.
+- In a table or record list, keep the column headings and pagination
+  in place while rows load, replace only the rows with placeholders,
+  let a column set its own placeholder shape where its content differs
+  from plain text, and mark the region busy until the rows arrive.
 
 ## Produced-result states
 
