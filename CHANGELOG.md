@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Telescope optics bench and eyepiece set planner pattern added —
+  the optical train drawn with real dimensions and an eyepiece
+  turret updating every figure at once, each calculated figure
+  carrying its formula and plain meaning with personal inputs
+  named, true-scale drawn field views with double-star split
+  verdicts and stated orientation, the eyepiece set charted
+  against low, medium, and high exit-pupil bands naming gaps and
+  near-duplicates with a balanced buyable set proposed, tonight's
+  seeing ceiling naming the highest eyepiece worth using, camera
+  frame and sampling verdict, gear kept on the device with no
+  account or network, and estimate figures labelled as rules of
+  thumb. 1 new source record (2441 total), opened and verified
+  live.
+
 - Deep-sky observing planner and log pattern added — tonight's
   objects above a stated altitude limit during full darkness ranked
   best first by a visibility score labelled an estimate with its

@@ -19521,6 +19521,14 @@
       "type": "article",
       "accessed": "2026-12-25",
       "notes": "A deep-sky planner and logbook listing opened and verified live on 25 December 2026 (released 7 December 2026): tonight's objects above an altitude limit during astronomical darkness ranked by an estimated visibility score weighing altitude, total and surface brightness, sky-darkness class, moon phase and distance, and aperture, each row with best time and an altitude curve; the night drawn as a sunset-to-sunrise strip with twilight shading and the dark window, draggable to any moment with the list following; a separate moon interference reading; object cards with catalogue figures, an altitude chart, and a clearly labelled drawn eyepiece illustration; finder charts from 8,404 catalogued stars with the finder field as a circle, step-by-step star-hops, and a flip for a star diagonal; session logs with site, darkness class, seeing and transparency on one-to-five scales, seen or not seen with eyepiece and magnification, sketches on an eyepiece circle, and open-format export; catalogue progress stamps and personal lists with tonight's scores; one-tap deep red display for night vision; all computation on the device with no account or network, location read once and rounded to about 10 km; scores and illustrations labelled estimates; catalogue data terms stated."
+    },
+    {
+      "title": "Telescope optics bench and eyepiece planner listing, opened December 2026",
+      "url": "https://appyonder.com/ios/app/exitpupil-telescope-planner/id6844050194?country=de",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-25",
+      "notes": "A telescope optics bench listing opened and verified live on 25 December 2026 (released 7 December 2026): a dimensioned optical-train drawing with an eyepiece turret updating every figure at once; a calculator giving magnification, true field by two methods, exit pupil, focal ratio, highest and lowest useful powers, resolution limits, faintest stars, light grasp, and surface brightness, each with formula and plain meaning, fed by pupil size and naked-eye limit; true-scale drawn field views of the moon, planets, double stars with split verdicts, and clusters, in erect, mirror-reversed, or inverted orientation; an eyepiece set chart along a magnification scale against low, medium, and high exit-pupil bands naming gaps and near-duplicates and proposing a balanced buyable set; a seeing ceiling naming the highest eyepiece worth using tonight; camera frame, pixel scale, and sampling verdict; generic or typed-in gear kept on the device with no account, network, or permissions; estimate figures labelled as rules of thumb."
     }
   ]
 }
