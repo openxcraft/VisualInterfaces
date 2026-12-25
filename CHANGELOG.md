@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Sourdough starter feeding log pattern extended — bake
+  planned backwards from the ready time with overnight steps
+  marked and bulk counting from the starter, not the
+  flour-and-water rest; formula opening with the grams first
+  and finer choices one layer deeper with the grams pinned,
+  a proportion bar, and one colour per ingredient; reserve
+  water shown up front with the hydration if all of it goes
+  in, and a hydration past one hundred percent questioned as
+  a typing slip; fold sets and rise target following the
+  flour blend; bake-day fold timing from one tap with snooze,
+  undo, and a bulk clock running past the last fold; each
+  bake journalled with planned beside actual times and one
+  change for next time, shown at the top when baking again.
+  1 new source record (2471 total).
+
 - Beekeeping hive inspection log pattern extended —
   frame-by-frame tap view where a picture of the box fills in
   as each frame is marked for brood, honey, and pollen, totals

@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "sources": [
     {
       "title": "Design trends overview for 2026",
@@ -19761,6 +19761,14 @@
       "type": "listing",
       "accessed": "2026-12-26",
       "notes": "Listing opened and verified live 26 December 2026, released 20 December 2026 and updated 21 December 2026: inspect by tapping each frame to mark brood, honey and pollen with queen or queen cells and calmness noted while a picture of the box fills in; mites per hundred bees against a stated line with trend; one plain next step from the last inspection; next-inspection date following the season, about every ten days while bees are active, every thirty days in winter and within a week after queen cells, hemisphere set once; feeding, treatments and harvests in the same history; brood and honey charts per hive; everything on the device with no account; advice stated as a guide from own entries, not professional advice."
+    },
+    {
+      "title": "Sourdough bake planner changelog, December 2026",
+      "url": "https://doughmath.app/changelog/",
+      "category": "patterns",
+      "type": "changelog",
+      "accessed": "2026-12-26",
+      "notes": "Changelog opened and verified live 26 December 2026, newest entry 15 December 2026: a short first-run tour; recipes becoming a journal with a starter tab, each bake logged with up to four photos, stars, rise at shaping, notes and one change for next time, planned and actual times kept, and baking again opening the recipe with the change at the top; a flour-and-water rest of 30 to 90 minutes before the starter with bulk counting from the starter; fold sets and rise targets set from the flour, four sets and 50 to 75 percent for white doughs down to two or three gentle sets and 30 to 40 percent for mostly whole wheat or rye; the formula opening with grams of flour, water, starter and salt from three inputs, finer choices in a sheet with grams pinned, a colour proportion bar, weigh mode with ticks and screen kept on; a backwards plan timeline with current step on bake day, fold timing and finished steps marked with their times; reserve water shown up front with the hydration if all is added; a hydration over 100 percent flagged as a likely typo; starter countdown with grams to feed."
     }
   ]
 }
