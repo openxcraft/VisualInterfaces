@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Stamp collection log and album pattern added — a photo scan that
+  finds, crops, and straightens each stamp and reads country, year,
+  and face value on the device for confirmation; the full record
+  beside the picture with catalogue number, condition, rarity,
+  quantity, notes, and an estimated value feeding a collection
+  total; search, filter, and sort by country, era, album, or
+  rarity with favourites; a touch-and-hold loupe over perforations
+  and print detail; albums by country, theme, or series laid out
+  like a stockbook with missing stamps as empty slots; a wishlist
+  with the most the person would pay and a high-priority flag; an
+  album story view once an album holds ten stamps, plus world map,
+  era, and value-over-time views; sync through the person's own
+  account with no separate sign-up and a plain spreadsheet export;
+  and paid-plan limits stated with the trial conversion deadline
+  named.
+  1 new source record (2447 total), opened and verified live.
+
 - Coin collection log and batch valuation pattern added — one coin,
   a hands-free pile scan with flip and next-coin prompts, and
   front-and-back photo batches with pairing review before
