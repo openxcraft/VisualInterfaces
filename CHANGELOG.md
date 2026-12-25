@@ -7,6 +7,29 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Sleep therapy night review and comfort settings pattern
+  added — last night first in plain words with hours used,
+  mask fit, leak, and breathing events per hour, each figure
+  explained where it appears and stated as a record of what
+  the machine measured, not a diagnosis; a simple nightly
+  score kept apart from the detailed figures; comfort
+  settings such as ramp time, pressure relief, airflow, and
+  tube temperature changed from the phone with the current
+  value and when it takes effect, and a recommended starting
+  set on the first night that can be accepted, changed, or
+  dismissed; consecutive nights at or over a stated usage
+  threshold as a streak with monthly freezes, and adherence
+  over its full window counting missed nights; trends grouped
+  by mask or setting with setting changes marked on the
+  timeline and no change marked that nobody made; nights split
+  by a clock correction or starting after midnight kept whole
+  and on the right date; what is sent anywhere stated before
+  it is sent, clinician share links showing exactly what they
+  include with a way to revoke, open export of the full
+  history, and deletion of one night or its oximetry without
+  deleting the rest. 2 new source records (2468 total),
+  opened and verified live.
+
 - Clear aligner wear and tray tracker pattern added — daily
   wear goal and tray plan set up front with mixed intervals
   and an estimated finish date, stated as a time record and

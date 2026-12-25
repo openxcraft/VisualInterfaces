@@ -19729,6 +19729,22 @@
       "type": "app listing",
       "accessed": "2026-12-25",
       "notes": "Listing opened and verified live 25 December 2026, version dated 14 December 2026: one tap out and one tap in with a wear dial toward a daily goal set to match the clinician plan and a live break timer; break reasons and logging a forgotten break; current tray and days to the next switch; month calendar of goal met, close, or missed with per-day pain or comfort notes, streaks with freezes, and appointment logging; progress photos with an alignment guide, two-tray slider compare, and sequence playback; separate switchable reminders for putting aligners back in, tray switch, bedtime, appointments, and tray supply; seating-chew timer after a tray change; nights-only retainer mode after treatment; clinician report and data export for appointments; no account and data stated to stay on the phone; wear days kept correct across time zones, timers counting up with deadlines as clock times; and a plain statement that the tracker is not medical advice."
+    },
+    {
+      "title": "Sleep therapy data review updates, December 2026",
+      "url": "https://airwaylab.app/changelog",
+      "category": "patterns",
+      "type": "changelog",
+      "accessed": "2026-12-25",
+      "notes": "Changelog opened and verified live 25 December 2026, week of 21 December 2026: daily imports fetch only the newest nights once some are held, with a choice to fetch the whole card; a stored oxygen trace is shown after reload instead of asking for the file again, and oximetry can be removed from one night or every matching night; setting changes are marked on a timeline and missing pressure ranges are stated plainly; a clock set back during recording no longer shortens the night; adherence counts every day in its window including missed days; trends can group nights by mask setting; share links state exactly what they share; exports and deletion cover long histories in full; and descriptive answers about a person's own nights decline to judge therapy."
+    },
+    {
+      "title": "Sleep therapy companion comfort settings and streaks, updated November 2026",
+      "url": "https://www.resmed.com/en-us/sleep-health/blog/new-myair-features/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-25",
+      "notes": "Article opened and verified live 25 December 2026, updated 27 November 2026: recommended comfort settings such as ramp time and pressure relief offered from the first night to reduce trial and error; comfort and device controls for airflow and temperature reachable in the app instead of adjusting equipment in the dark; nightly progress checked the next morning; and a streak built from consecutive nights of four or more hours of use, with four freezes a month so a missed night does not end it."
     }
   ]
 }
