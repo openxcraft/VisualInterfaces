@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Museum audio guide extended —
+  existing recordings placed as one
+  step in a story, statement votes
+  with agree and disagree kept apart
+  from quiz questions and polls,
+  quiz explanations written beside
+  the question, and every story
+  sentence traceable to its fact in
+  the editing view. 1 new source
+  recorded.
+
 - Size guide and fit recommendation
   extended — footwear width and
   instep compared beside length,
