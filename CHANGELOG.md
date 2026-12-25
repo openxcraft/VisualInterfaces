@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Sewing pattern and fabric stash added — each pattern kept as one
+  entry with cover, garment type, sizes, status, and notes, its
+  print-size, instruction, and size files grouped together and paper
+  patterns kept beside file-based ones; folder, shared-file, and
+  spreadsheet import through a preview that fixes entries in bulk,
+  merges, or splits before saving and overwrites nothing; shelves by
+  garment type, status, and paper or file, with search and next-up
+  or sewn marks; instructions reopened at the page last read with
+  pages to print noted; each fabric kept with photo, fibre, width,
+  length, colour, and prewash state, linked to the pattern or make
+  it is planned for so length left falls as it is used; a check
+  naming which fabrics are long enough, with width and fibre limits
+  beside the length; a make log from planned to done with a count
+  of makes per pattern; on-device storage, offline use, and full
+  export and restore stated plainly. 1 new source record (2413
+  total), opened and verified live.
+
 - Pottery piece and kiln firing log added — each piece kept separate
   with form, clay body, dimensions, and photos, moved through named
   stages with a filter per stage and drying windows phrased as a
