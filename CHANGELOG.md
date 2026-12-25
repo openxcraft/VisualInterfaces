@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Geocaching field log and offline lists pattern added — map
+  regions downloaded one at a time with refresh date and size,
+  trails, contours, and shading kept offline, and day, night,
+  and red-light themes; caches, waypoints, tracks, routes, and
+  drawings in nested folders shown or hidden per item, with
+  saved filters and plain import and export; the whole listing
+  readable offline, notes, tags, and solved coordinates kept
+  with the cache apart from the posted ones; puzzle tools and
+  map drawings beside the listing; guide line and distance
+  handing over to a compass for the last few metres, nearby
+  places searchable offline, and driving handed to a car
+  navigation app; one-tap track recording with elevation and
+  logs written offline from templates, queued as field notes;
+  common coordinate formats read and typed; and data stated to
+  stay on the device with no account or tracking.
+  1 new source record (2459 total), opened and verified live.
+
 - Family tree and genealogy record pattern added — focus-person
   views for ancestors, descendants, all relatives, fan chart, and
   a year-marker timeline; folded branches showing their counts;
