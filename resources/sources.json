@@ -19753,6 +19753,14 @@
       "type": "changelog",
       "accessed": "2026-12-25",
       "notes": "Release notes opened and verified live 25 December 2026, newest version dated 24 December 2026 with earlier December entries: shorter variant games playable one against one or in local teams of two with computer opponents filling places, score, match progress, and next target in one panel with rules a tap away and house rules resettable without losing players; three-dart averages shown or hidden; game clock stopping while away from the game screen; a setting changed on one device no longer undone by an older copy on another; head-to-head following each player after a name change and unnamed online opponents no longer lumped into one rival; a linked home computer no longer also sharing games without a name so nothing is counted twice; checkout route beside the score with a setup suggestion when the finish cannot be taken; the keypad refusing totals no three darts can make; bounce-out prompts counted as a miss or ignored in one tap; knocked-camera darts held greyed until counted or removed, with self-recalibration once the board is empty and still; only one device scoring the board at a time; any dart in the current or last visit corrected without undoing the rest; per-double checkout rates and a weaker double suggested for a daily drill once enough attempts exist."
+    },
+    {
+      "title": "Beekeeping inspection log listing, December 2026",
+      "url": "https://appyonder.com/ios/app/hivecheck-beekeeping-log/id6849600659?country=ee",
+      "category": "patterns",
+      "type": "listing",
+      "accessed": "2026-12-26",
+      "notes": "Listing opened and verified live 26 December 2026, released 20 December 2026 and updated 21 December 2026: inspect by tapping each frame to mark brood, honey and pollen with queen or queen cells and calmness noted while a picture of the box fills in; mites per hundred bees against a stated line with trend; one plain next step from the last inspection; next-inspection date following the season, about every ten days while bees are active, every thirty days in winter and within a week after queen cells, hemisphere set once; feeding, treatments and harvests in the same history; brood and honey charts per hive; everything on the device with no account; advice stated as a guide from own entries, not professional advice."
     }
   ]
 }

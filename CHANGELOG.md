@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Beekeeping hive inspection log pattern extended —
+  frame-by-frame tap view where a picture of the box fills in
+  as each frame is marked for brood, honey, and pollen, totals
+  worked out from the marks, an untouched frame reading as not
+  checked rather than empty, and one-tap clearing with undo;
+  next-inspection date derived from the season with its reason
+  shown, about ten days while bees are active, thirty in winter,
+  and within a week after queen cells, hemisphere set once and
+  a hand-picked date overriding without losing the reason;
+  one plain next step from the last inspection with the finding
+  behind it named and its limits stated; on-device records
+  with no account saying what that means for backup first.
+  1 new source record (2470 total).
+
 - Darts scorecard and checkout practice pattern added — game,
   players, teams, and computer opponents chosen first with house
   rules resettable without losing players, nearest-the-centre start
