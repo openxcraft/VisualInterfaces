@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Archery scorecard and arrow plotting pattern added — face,
+  distance, and ends chosen before the first arrow, with full,
+  half, open practice, and chosen-ends rounds kept distinct;
+  scoring by tapping where each arrow landed, press-and-hold
+  magnifier for exact placement, and plain score buttons as an
+  equal alternative; bow type and arrow size applied so line
+  touches score by the rules in use, inner ring counted
+  separately, and warm-up ends kept out of every total; any
+  arrow in any end fixable while shooting; group middle and
+  size shown after each end, with a circle per spot on
+  multi-spot faces and earlier ends faded on the face; saved
+  bows and named setups started in one tap; sessions compared
+  only with the usual for the same face and distance, trends
+  split by face and distance, and finished sessions replayed
+  end by end; lock-screen scoring without unlocking, with a
+  stats-only choice; and offline working with no account and
+  scores stated to stay on the device.
+  1 new source record (2462 total), opened and verified live.
+
 - Parcel locker pickup row extended — storage window stated as a
   counted span from placement, with any extension shown as its
   increment and cap together and placed on the tracking view, and

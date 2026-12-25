@@ -19689,6 +19689,14 @@
       "type": "article",
       "accessed": "2026-12-25",
       "notes": "Operator instructions opened and verified live 25 December 2026: arrival notice with locker location, locker number, parcel number and a unique door code; seven calendar days to collect before return to the sender; indoor lockers accessible within the host location opening hours; keypad entry as clear key, door code, then confirm key, with three incorrect entries locking the locker temporarily for five minutes and a prompt to check the correct locker meanwhile; touchscreen entry by selecting receive and entering the code; no storage extension available, with collection by a trusted person sharing the code as the stated alternative; age-restricted contents requiring an identity document in a slot near the touchscreen; the door pushed firmly closed after collection; up to three ranked preferred pickup locations, with a full chosen locker redirecting the parcel to the nearest available locker."
+    },
+    {
+      "title": "Archery scorecard and arrow plotting app, December 2026",
+      "url": "https://apps.apple.com/us/app/archery-scorer-by-xtuned/id6834735556",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-25",
+      "notes": "App listing opened and verified live 25 December 2026, version 2.0.4 released three days earlier: tap where each arrow hit on the target face, with press-and-hold magnifier for exact placement; several face families scored for three bow types including line cutters for arrow size; official rounds full or half, open practice, or a chosen number of ends; warm-up ends before a round not counted; any arrow in any end fixable while shooting; bows and named setups saved and started in one tap; score, average arrow, group size and group middle per session, plain-language comparison with the usual on the same target and distance, sessions by day, week or month with trends per target and distance, arrows shot and day streaks; group circle on every spot of multi-spot faces and earlier ends kept faded on the face; session replay end by end; scoring from a lock-screen card without unlocking, or a stats-only view of total, average and group; inner-ring counts on every face that has one; clear-background score and group picture for sharing; no account, works offline, scores stay on the device."
     }
   ]
 }
