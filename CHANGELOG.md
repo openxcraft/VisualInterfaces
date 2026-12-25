@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Family tree and genealogy record pattern added — focus-person
+  views for ancestors, descendants, all relatives, fan chart, and
+  a year-marker timeline; folded branches showing their counts;
+  colour by generation from the focus person; family, timeline,
+  and details tabs restoring their spot on return; a per-person
+  photo gallery whose captions link to events and sources; a map
+  under each place and a place directory fixing names once for
+  everywhere; a relationship finder naming shared ancestors;
+  import previews preserving addresses, notes, and times, with
+  fill-missing re-import never overwriting existing values;
+  living people shown names-only by default in views and
+  exports, separate from sharing permissions; viewer and editor
+  roles; and a reset preview naming affected people and sources.
+  1 new source record (2458 total), opened and verified live.
+
 - 3D print spool and job tracking pattern extended — slicer
   scenes renamed from the save menu or their own menu, an
   unsaved scene keeping the name for its first save and draft
