@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- System share sheet pattern extended
+  with proximity sending rules — touching
+  two phones back to back starts sending
+  the previewed photos, videos, contact
+  cards, or links with no pairing step or
+  target menu, from inside the photo or
+  file view; the tap starts the handoff
+  but never replaces consent, with the
+  receiving device named on both screens,
+  accept or refuse for the receiver, and
+  cancellation of an accidental tap with
+  nothing sent; progress and completion
+  shown on both devices, supported-device
+  and staged-rollout limits stated where
+  the gesture is offered, and the ordinary
+  sheet kept one action away.
+  1 new source record (2382 total),
+  opened and verified live.
 - Long-document navigation row extended
   with outline forms — a nested outline,
   an expanded list, or a compact rail of

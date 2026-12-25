@@ -19049,6 +19049,14 @@
       "type": "changelog",
       "accessed": "2026-12-25",
       "notes": "Changelog entry dated 21 December 2026, opened and verified live: four free component sets with 21 examples, each with a shared partial and a component form — a timeline showing review comments, a workshop agenda, shipment tracking, and expandable release notes that works without scripting; a product tour that explains a report, spotlights a feature, or teaches a task; a table of contents that tracks the current heading while scrolling, offered as a nested outline, an expanded list, or a compact rail that reveals the titles; and an empty state set with ten examples — plus four single-field one-time code examples covering a live count, an email sign-in card, a masked PIN, and a recovery code."
+    },
+    {
+      "title": "December 2026 phone update: tap-to-share proximity sending",
+      "url": "https://pandromeda.com/mobile/androids-december-2026-feature-drop-whats-new-and-how-to-get-it",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-25",
+      "notes": "Update published 1 December 2026, opened and verified live: touching two phones back to back sends photos, videos, contact cards and links with no pairing or menus, works from inside the photo view, and is expanding to more makers in stages with some support still to come; availability varies by maker, region and version."
     }
   ]
 }
