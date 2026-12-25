@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Password vault item editor
+  added — adding and editing
+  every vault item type in one
+  side panel over the list, with
+  a strength meter and a
+  plain-word health badge before
+  saving, created and updated
+  times at a glance, and masked
+  secrets revealed only on
+  request. 1 new source
+  recorded.
+
 - Music streaming playlist and
   queue extended — unplayable
   queued tracks marked and skipped
