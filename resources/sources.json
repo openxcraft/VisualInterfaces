@@ -19393,6 +19393,14 @@
       "type": "article",
       "accessed": "2026-12-25",
       "notes": "Help page verified 25 December 2026: exchange and refund requests made in the app cannot be processed from 18 December to 7 January, resuming 8 January, yet the buttons still work and an open request locks the tickets in the app until cancelled there, with tickets still reachable from the confirmation email; the alternative is to book a new ticket then claim the original through a separate refund form as change of journey with a per-ticket administration fee; inside 48 hours of departure the new booking must be made at least 15 minutes before the original departure; refunding one leg may lock the whole booking while email ticket links still scan and printed tickets stay valid; booking fee returned on a full refund, kept on a part refund, and neither returned nor recharged on exchange; form requests cannot be cancelled in the app."
+    },
+    {
+      "title": "Campground booking release notes, December 2026",
+      "url": "https://www.pitchcamp.org/docs/release-notes/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-25",
+      "notes": "Release notes for December 2026, opened and verified live: a stay split across several pitches stays one reservation with one number and one bill listing a line per pitch, with the price kept as promised, set per pitch, or typed, each pitch shown in stay order with a move-day check-out and check-in action; a stay sold by pitch group gives the pitch number at check-in, assigned automatically, picked by the guest during online self check-in, or given by staff, with remaining pitches per group shown; earlier entries in the same notes cover a paid exact-pitch guarantee addable later from the booking view with the fee retained on a move, an availability timeline or calendar under each pitch showing booked days only as unavailable, booking questions asked before the pitch enters the cart that can block a booking with a stated reason, and self check-in showing the pitch, directions, contact details, bought extras, and optionally a gate code."
     }
   ]
 }

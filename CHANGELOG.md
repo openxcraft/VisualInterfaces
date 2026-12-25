@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Campsite pitch booking pattern added — exact-pitch, pitch-group,
+  and split-stay rules: pitch size, surface, hook-up, and fit shown
+  with a free-date timeline or calendar that never names who booked,
+  a paid exact-pitch guarantee offered before payment and addable
+  later with no silent move, a pitch-group stay naming the group and
+  the pitches left with the number given at check-in, a split stay
+  kept as one booking with one number and one bill with each pitch
+  in stay order, its move day, and the price basis stated, booking
+  questions asked before the cart that can block with a plain reason,
+  and self check-in settling any balance before showing the pitch,
+  directions, extras, and gate code where shared. 1 new source
+  record (2425 total), opened and verified live.
+
 - Train ticket booking extended — seasonal processing-pause
   and locked-ticket rules: a stated pause span with its
   resume date shown on the booking itself, in-app change and
