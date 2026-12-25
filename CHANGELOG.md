@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Blood donation appointment booking extended — shortage and
+  illness rules: most-needed groups named plainly beside the
+  booking route with priority access shown as earlier or
+  reserved slots while ordinary booking stays open, the stock
+  position stated as a plain fraction with its date, cancelling
+  for illness as one clear action that releases the slot at
+  once, states any wait before giving again, and offers the
+  next eligible booking in the same flow, and remaining
+  appointments near the chosen centre shown so a cancelled
+  slot is visibly refillable.
+  1 new source record (2422 total), opened and verified live.
+
 - Parking fine payment and appeal extended — private-charge
   rules: a private charge named plainly and kept apart from a
   council penalty, consideration time on arrival and grace time
