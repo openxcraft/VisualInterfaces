@@ -19065,6 +19065,14 @@
       "type": "release notes",
       "accessed": "2026-12-25",
       "notes": "Release notes dated 17 December 2026, opened and verified live: a projector tool shows the current photo on another monitor in a window with only the photo, no toolbar or gallery, changing as the main window moves to another photo; paid tier adds several projectors with up to four tiled on one monitor, zoom and pan synced with the main window, and cursor highlighting on the projectors. A new print window previews each page as printed, offers one photo filling the page, several prints per page, named sizes including wallet and passport, or a contact sheet, prints unsaved rotations and edits, prints a selected crop, saves pages as a document file, and keeps a route to the system dialog. Transition effects between photos are off by default, chosen separately for slideshows and browsing."
+    },
+    {
+      "title": "Reading comfort component: theme, stepped text size, and page zoom preferences",
+      "url": "https://github.com/knowns-dev/knowns-ui/releases/tag/v0.17.0",
+      "category": "primitives",
+      "type": "component release notes",
+      "accessed": "2026-12-25",
+      "notes": "Release dated 22 December 2026, opened and verified live: a reading comfort set with a compact panel, a dialog form, and a shared preference hook covering theme, a three-step font scale, and page zoom from 75% to 150%, persisted in browser storage with server-rendering-safe restore."
     }
   ]
 }

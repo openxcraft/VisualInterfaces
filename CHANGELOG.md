@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Reading comfort primitive added — a
+  compact panel or dialog holding theme,
+  stepped text size, and page zoom with
+  current values shown, changes applied
+  at once to real text, a one-action
+  reset, the choice remembered on the
+  device and restored without a size
+  jump, larger text reflowing instead of
+  clipping, and keyboard opening with
+  focus returned. 1 new source record
+  (2384 total), opened and verified live.
 - Photo viewer second-display projection
   pattern added — one action shows the
   current photo on another display in a
