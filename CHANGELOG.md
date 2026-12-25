@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Self-storage unit rental booking extended — digital-key
+  and three-hours rules: unit access, staff on site, and
+  any paid extended-access add-on shown separately for
+  each day, including bank holidays and days with no
+  staff, identity verification by photo in the app before
+  move-in with a staffed route where it fails, one-tap
+  phone unlocking of building and unit with the flat or
+  lost phone route stated before booking, and a shareable
+  digital key for family, team, or delivery entry that can
+  be revoked at any time with an entry log of who entered
+  and when. 1 new source record (2427 total), opened and
+  verified live.
+
 - Route planning extended — electric-vehicle charge-level
   and ferry-leg rules: bounded arrival-charge and
   charge-up-to sliders beside the start and destination

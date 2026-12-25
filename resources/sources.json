@@ -19409,6 +19409,14 @@
       "type": "article",
       "accessed": "2026-12-25",
       "notes": "Release notes dated 24 December 2026, opened and verified live: route settings add bounded sliders for the charge level on arrival at a charger (10 to 25 percent) and the level to charge up to (75 to 90 percent), replacing a fixed 10 to 80 percent window, with an on-screen message where the route had to be built with small deviations from the settings; each station card carries its own charge-up-to slider showing the span charged there, recalculated without a full rebuild, and set levels are kept when stops are added, removed, or reordered or filters change; route length and stop-count limits rise by subscription tier and country coverage, with prices and a trial stated; a ferry leg is marked with its own icon, its distance stated in route details, its time and distance counted in totals, and no charge used while sailing; station cards show distance since the last charge, planned charge span, operator, facilities, connector count, type and power, plus instructions for starting a charge; saved routes appear on the car display with stop charge spans and can be sent whole or per point to another navigation app, with a warning where that app would drop stops past its limit."
+    },
+    {
+      "title": "Self storage facility page, opened December 2026",
+      "url": "https://storex.storage/greenwich",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-25",
+      "notes": "Facility page opened and verified live on 25 December 2026, stating a 19 December 2026 opening: units booked online by size with insurance chosen at booking; opening hours shown in three columns per day — unit access, staff on site, and a paid extended-access add-on running 05:00 to 23:00 every day — with bank-holiday hours and named days with no staff; identity verification completed in the app by photo before immediate move-in access; keyless app entry unlocking the unit with a tap, no lock to buy or key to lose; digital keys shareable with family, friends, team members, or delivery drivers from the app, revocable at any time, with real-time entry logs; no deposit, seven days notice, move in today, and an introductory price with its minimum stay and post-offer price stated."
     }
   ]
 }
