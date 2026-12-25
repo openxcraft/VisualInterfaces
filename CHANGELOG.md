@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Correctable page-count estimate rules
+  added to the e-reader row — a
+  reflowable book's page count stated
+  as an estimate worked out from its
+  words and figures, with a share for
+  each chapter opening and a page for
+  each full-page picture and the cover
+  and contents left out, so picture
+  books and poetry still get a count;
+  any book's count editable to a whole
+  number from one up, an invalid value
+  refused at save with the reason
+  beside the field, and the corrected
+  count kept in force for progress,
+  time-left, and shelf display, marked
+  corrected rather than estimated.
+  1 new source record (2387 total),
+  opened and verified live.
 - Home energy savings estimate rules
   extended — a cumulative estimate from
   automatic heating and cooling shown
