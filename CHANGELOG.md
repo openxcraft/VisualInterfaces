@@ -7,6 +7,29 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Amateur radio contact log pattern added — per-callsign
+  and per-service rules: each contact kept in the log of
+  the callsign it was made with, operating profiles that
+  bring the needed fields to the top and count towards a
+  valid activation, name, grid, and zone filling only from
+  lookup sources the operator ticked, each outside log
+  service answering only for itself with sync cards showing
+  what it really holds and send-again filling gaps,
+  automatic sync a few minutes after logging with times
+  labelled by their standard, phone-to-phone movement over
+  the home wireless network with no account, large-target
+  voice-dictated entry for mobile operating with speech
+  handling stated, entry following the radio's frequency
+  and mode, one spots list read from each programme's own
+  service, a worked-station map with band information
+  labelled prediction, lookup daily caps counted with part
+  of the budget reserved for hand-typed callsigns and
+  refusals shown as given without retrying a wrong
+  password, an encoding choice shown from sample names
+  before import, and each permission's purpose stated
+  where asked. 1 new source record (2430 total), opened
+  and verified live.
+
 - Fishing catch log pattern added — conditions and
   private-spot rules: a catch logged in seconds from a
   photo with species, length, weight, bait, method,
