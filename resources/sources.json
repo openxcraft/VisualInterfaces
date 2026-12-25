@@ -19153,6 +19153,30 @@
       "type": "article",
       "accessed": "2026-12-25",
       "notes": "Opened and verified live: an existing recording can sit as one step in a story with skip back, skip forward, and playback speed; a statement asks visitors to agree or disagree and then shows how others voted, separate from a quiz question or a poll; the editing view shows which fact each sentence comes from and lets a wrong link be removed; a quiz explanation can be written beside the question, with a reminder where none exists yet."
+    },
+    {
+      "title": "Mobile referral programme design review, 26 November 2026",
+      "url": "https://screensdesign.com/articles/mobile-app-referral-program-examples/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-25",
+      "notes": "Opened and verified live: state what each side receives in explicit units, turn qualification into a visible sequence, preserve the referral through installation and sign-in with manual code redemption where matching fails, keep share confirmation separate from joining and earning, keep pending value outside credited totals, state how milestone and per-referral rewards combine, and show expired or ineligible referrals with a date, a plain reason, and a route to query the outcome."
+    },
+    {
+      "title": "Writing a catch-up summary for a long thread",
+      "url": "https://wrivio.com/blog/how-to-write-a-catch-up-summary-for-a-long-thread",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-25",
+      "notes": "Opened and verified live: lead with where things stand now, keep decided and still-open points in separate lists, never promote an unanswered suggestion into a decision, name what is needed from the reader and by when or state that no action is needed, cut dead ends while keeping a rejected option whose reason still matters, and report disagreement neutrally."
+    },
+    {
+      "title": "Guardian consent interface guidelines",
+      "url": "https://docs.k-id.com/cdk/ux-guidelines/",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-25",
+      "notes": "Opened and verified live: offer a sent request, a scannable code, and a manual code with equal visibility plus a do-this-later option, state code expiry and refresh without losing the request, allow resuming an interrupted flow, state which features are available while approval is pending, and notify clearly when permissions later change."
     }
   ]
 }

@@ -15961,6 +15961,77 @@ hen
    rule, and the activation-window rule, recorded as a new source
    record. Done when the row passes all quality gates.
 
+878. Extend the Referral invitation row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: design the recipient side as
+   part of the same loop, with the landing stating who the invitation is
+   for, what the invited person receives, and the qualifying step, and
+   the referral preserved through installation and sign-in, with manual
+   code entry where automatic matching fails and confirmation of the
+   account before any reward is applied; keep a share or copy
+   confirmation separate from joining and from earning, and keep pending
+   value outside any credited balance or total until qualification is
+   established, stating the pending period, the qualification date, and
+   the credited value when it lands; where milestone rewards sit beside
+   per-referral rewards, state how the two combine and show progress
+   toward the next milestone without pressuring further invitations;
+   show expired, ineligible, and rejected referrals with a date, a plain
+   reason, and a route to query the outcome, without exposing the
+   invited person's account details, and state any cap, expiry, region,
+   or plan limit beside the reward claim in the same prominence; an
+   empty history teaches the first step rather than reading as failed
+   tracking. Sources so far are a referral programme design review
+   published 26 November 2026, opened and verified live, with the
+   recipient-preservation rule, the pending-outside-the-total rule, the
+   milestone-combination rule, and the empty-state rule, recorded as a
+   new source record. Done when the extended row passes all quality
+   gates. (Implemented this run.)
+
+879. Extend the Conversation catch-up summary row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: lead with where things
+   stand now rather than retelling the history in order, so the first
+   line is the current state and the detail follows for whoever wants
+   it; keep decided points and still-open points in separate lists, and
+   never promote a suggestion that drew no reply into a decision — it
+   belongs under still open or is left out; name what is needed from the
+   reader, from whom, and by when, or state plainly that no action is
+   needed, so nobody has to guess whether they are the approver or
+   merely being informed; cut dead ends but keep a rejected option where
+   the reason still matters and the reader is likely to propose it
+   again; keep commitments attached to the person who made them with
+   their date, and check every name, date, and figure in the summary
+   against the messages it came from; report disagreement neutrally
+   without adjectives about the people involved, labelling any view of
+   the summariser as their own and placing it after the facts.
+   Implementation is left to the deep cycle. Sources so far are a
+   catch-up summary writing guide, opened and verified live, with the
+   current-state-first rule, the decided-versus-open rule, the named-ask
+   rule, and the keep-the-reason rule, recorded as a new source record.
+   Done when the extended row passes all quality gates.
+
+880. Extend the Guardian approval request row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: offer more than one
+   route for the guardian to decide — a request sent to the guardian's
+   own address, a scannable code shown on the child's device, and a
+   short manual code the guardian can enter elsewhere — with each route
+   given equal visibility and a do-this-later option that leaves the
+   request pending rather than cancelled; state how long a code stays
+   valid, refresh it without losing the request, and let an interrupted
+   flow resume where it stopped instead of starting again; where limited
+   use is allowed while approval is pending, state plainly which
+   features are available now and which open only after approval, with a
+   way to check the request status and resend it; when permissions later
+   change — a guardian adjusts them, the child reaches a new age band,
+   or a session ends — tell the child what changed, which features
+   opened or closed, and why, in neutral words with a clear dismissal,
+   never leaving a feature silently available or unavailable; a
+   guardian-managed feature shown as unavailable carries the ask route
+   beside it rather than an error state. Implementation is left to the
+   deep cycle. Sources so far are guardian consent interface guidelines,
+   opened and verified live, with the three-routes rule, the
+   expiring-code refresh rule, the limited-use-while-pending rule, and
+   the permission-change notice rule, recorded as a new source record.
+   Done when the extended row passes all quality gates.
+
 ## Review notes
 
 - Completed this review (deep editorial 2026-11-18): three new
@@ -22125,6 +22196,39 @@ hen
   645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768, 769, 770, 771,
   772, 773, 774, 775, 777, 778, 792, 793, 839, 840, 841, 842, 843, 844,
   868, 869, 870, 871, 872, 873, 874.
+
+- Completed this review (daily planning 2026-12-25): one row extension
+  in `catalog/patterns.md` — Referral invitation — completing roadmap
+  action 878, added and implemented in this run as a small
+  self-contained change. Two further improvement actions added (879
+  Conversation catch-up summary extension and 880 Guardian approval
+  request extension), left to the deep cycle; the three are the thinnest
+  pattern rows without an open action, at 1488, 1492, and 1494
+  characters against a median of 2439 before extension; text search of
+  the catalogue and this roadmap confirmed no existing extension action
+  for any of the three. Completed items from the light and deep cycles
+  since the last daily run are already recorded in `CHANGELOG.md`
+  (actions 858 to 862, 864 to 870, and the pattern notes), so nothing
+  further moves across. 3 new source records (2397 total); the three
+  guides behind the new actions were opened and verified live. Coverage
+  matrix checked against reality and unchanged (row extensions add
+  depth, not rows). Research: four searches — referral invitation
+  design, conversation catch-up summaries, guardian approval requests,
+  and December platform and accessibility updates; the platform items
+  were single-product release notes with no new substantive finding for
+  the catalogue. Open actions after this review: 288, 290, 299, 301,
+  302, 303, 304, 305, 307, 308, 309, 310, 313, 314, 315, 318, 329, 331,
+  332, 336, 343, 344, 349, 350, 352, 355, 356, 357, 358, 361, 362, 363,
+  364, 365, 366, 367, 368, 369, 372, 373, 374, 378, 381, 382, 384, 385,
+  386, 387, 389, 390, 391, 392, 393, 404, 415, 416, 421, 422, 423, 424,
+  425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 438, 439,
+  440, 441, 442, 443, 445, 446, 447, 448, 449, 450, 451, 452, 462, 467,
+  468, 469, 470, 476, 477, 479, 484, 486, 487, 488, 495, 496, 497, 499,
+  504, 505, 523, 524, 527, 528, 529, 530, 531, 532, 536, 537, 538, 583,
+  585, 586, 600, 601, 605, 606, 607, 615, 616, 630, 631, 645, 646, 660,
+  661, 762, 763, 764, 765, 766, 767, 768, 769, 770, 771, 772, 773, 774,
+  775, 777, 778, 792, 793, 839, 840, 841, 842, 843, 844, 871, 872, 873,
+  874, 875, 876, 877, 879, 880.
 
 ## Pre-publish checklist
 

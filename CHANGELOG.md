@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Referral invitation extended —
+  the recipient landing preserves
+  the referral through installation
+  and sign-in with a manual code
+  route where matching fails,
+  pending value stays outside any
+  credited total, milestone and
+  per-referral rewards state how
+  they combine, and expired or
+  ineligible referrals carry a date,
+  a plain reason, and a route to
+  query the outcome. 1 new source
+  recorded.
+
 - Museum audio guide extended —
   existing recordings placed as one
   step in a story, statement votes
