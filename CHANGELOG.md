@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Smart lock guest access pattern extended with
+  named code states — shared but not yet active,
+  activating at check-in, active, pending until
+  the lock confirms it, backup active, or no
+  code, with pending inside the sync window
+  pointing to an offline lock; a backup code
+  staying active until removed or the lock
+  returns, stated as open-ended; a bounded
+  post-departure grace span shown truly to the
+  owner while the guest view keeps the stated
+  departure time; manual edits or deletions in
+  the lock app reverting on sync, with a warning
+  and the one route that truly ends a code; and
+  offline cancellation removing the code only
+  when the lock returns, stated as delayed.
+  1 new source record (2369 total), opened and
+  verified live.
 - Inline copy primitive extended with dual-format
   copying — where a value has formatting worth
   keeping, a formatted version and a plain-text

@@ -18945,6 +18945,14 @@
       "type": "release notes",
       "accessed": "2026-12-25",
       "notes": "Release notes dated 1 December 2026, opened and verified live: the clipboard button and copy helper gained support for copying separate plain-text and formatted content in one action, alongside improved keyboard dismissal for tooltips."
+    },
+    {
+      "title": "Guest smart lock code management guidance",
+      "url": "https://www.airbnb.ie/help/article/3482",
+      "category": "patterns",
+      "type": "help article",
+      "accessed": "2026-12-25",
+      "notes": "Help article opened and verified live: named code statuses (shared, activating at check-in, active, backup active, pending sync, no code), syncing starting within a stated window before check-in, a backup code staying active until removed or the lock returns online, a bounded post-checkout grace span not shown to guests, manual edits or deletions in the lock app reverting on sync, and offline cancellation removing the code only when the lock returns."
     }
   ]
 }
