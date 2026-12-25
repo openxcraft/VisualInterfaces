@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Logo cloud primitive added — marks
+  sized by visible weight after
+  measuring transparent margins,
+  rows wrapping to the available
+  width, optional dividers, and
+  pausable motion that stills under
+  reduced-motion preferences.
+  1 new source recorded.
+
 - Smart home dashboard extended —
   conversational automation creation
   inside the editor, refined through

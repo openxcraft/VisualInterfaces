@@ -19121,6 +19121,14 @@
    "type": "news",
    "accessed": "2026-12-25",
    "notes": "Coverage dated 21 December 2026, opened and verified live: a help-me-create entry inside the automation editor opens a conversation where the person describes the wanted automation and refines it through a back-and-forth, with support for more devices and capabilities, limited to a paid plan; the same conversational area in the home app also answers everyday questions such as weather and sports and can check a calendar, set reminders, and update notes and lists, rolling out over the following weeks in one language and region."
+  },
+  {
+   "title": "Logo cloud with optical sizing, 24 December 2026",
+   "url": "https://ui.mattdowney.com/docs/changelog",
+   "category": "primitives",
+   "type": "release notes",
+   "accessed": "2026-12-25",
+   "notes": "Design system changelog entry dated 24 December 2026, opened and verified live: a logo cloud component was added with automatic sizing, optional dividers, and pausable animation across one or more rows; it measures transparent margins and adjusts image sizes to their visible weight, wraps to fit the available width, and manual height settings are removed to use the automatic sizing. The same entry sets informational icons at 12px beside 13px text and 14px beside 14px text, leaving button and control icon sizes unchanged."
   }
  ]
 }
