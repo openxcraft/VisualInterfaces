@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Cooking mode pattern extended with
+  multi-recipe rules — several recipes in
+  progress at once, each parked in a shared
+  cooking list with its photo, step reached,
+  and running timers and returning to the
+  exact page left after the app closes; a
+  header switcher between recipes; every
+  timer listed together soonest first and
+  labelled by recipe and step, with quick
+  and custom named timers, in-step pause,
+  add-a-minute and stop, and undo after
+  deletion; two equal times in one step kept
+  as separate timers; a finished-timer card
+  that leaves the screen underneath usable;
+  finishing a recipe while timers run asking
+  whether to stop or keep them. 1 new source
+  record (2373 total), opened and verified
+  live.
 - Personal budgeting dashboard pattern extended
   with spending calendar rules — the
   calendar opened from the spent-this-period

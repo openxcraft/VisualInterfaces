@@ -18977,6 +18977,14 @@
       "type": "article",
       "accessed": "2026-12-25",
       "notes": "Release notes for December 2026 versions, opened and verified live: a spending calendar showing what was spent each day, opened by tapping the spent-this-month figure, with single-day checking, week and month home-screen calendar widgets, custom categories with a chosen symbol and income-or-expense kind, and free-tier limits (calendar showing the current week, reports covering the current and previous month, new savings goals no longer in the free version while existing goals are kept)."
+    },
+    {
+      "title": "Recipe app release notes December 2026",
+      "url": "https://indieappcatalog.com/app/1007/changelog",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-25",
+      "notes": "Release notes dated 17 December 2026, opened and verified live: cooking several recipes at once from a shared list that keeps each recipe photo, step, and timers and returns to the page left after the app closes; a header switcher between recipes in progress; every timer listed soonest first with quick and custom named timers; in-step timer pause, add-a-minute and stop; undo after deleting a timer; a finished-timer card that leaves the screen underneath usable; two equal times in one step kept as separate timers; finishing a recipe while timers run asks whether to stop or keep them."
     }
   ]
 }
