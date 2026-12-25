@@ -18985,6 +18985,14 @@
       "type": "article",
       "accessed": "2026-12-25",
       "notes": "Release notes dated 17 December 2026, opened and verified live: cooking several recipes at once from a shared list that keeps each recipe photo, step, and timers and returns to the page left after the app closes; a header switcher between recipes in progress; every timer listed soonest first with quick and custom named timers; in-step timer pause, add-a-minute and stop; undo after deleting a timer; a finished-timer card that leaves the screen underneath usable; two equal times in one step kept as separate timers; finishing a recipe while timers run asks whether to stop or keep them."
+    },
+    {
+      "title": "In-motion charger ranking launch December 2026",
+      "url": "https://tapelectric.app/blog/tap-electric-launches-drive-mode/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-25",
+      "notes": "Launch report dated 16 December 2026, opened and verified live: a hands-free driving view on the vehicle display showing the best nearby chargers along the route with no typing, zooming, or searching; ranking by price, live availability, preferred networks, and a reliability score; direction of travel recognised with recommendations updated on the moving map, including fast chargers; full session price including idle fees shown before starting; start on arrival starts the session automatically when parking at the selected charger."
     }
   ]
 }

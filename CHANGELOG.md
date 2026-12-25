@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Electric vehicle charging session pattern
+  extended with in-motion ranking rules — a
+  hands-free driving view on the vehicle
+  display needing no typing, zooming, or
+  searching, with recommendations following
+  the direction of travel along the route
+  ahead; nearby chargers ranked openly by
+  price, live availability, preferred
+  networks, and a reliability score, with
+  the factors named; the full session price
+  including any idle fee shown before
+  committing; start on arrival as an
+  explicit choice for the selected charger,
+  its armed state shown before arrival and
+  cancellable in one action. 1 new source
+  record (2374 total), opened and verified
+  live.
 - Cooking mode pattern extended with
   multi-recipe rules — several recipes in
   progress at once, each parked in a shared
