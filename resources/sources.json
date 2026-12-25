@@ -19641,6 +19641,14 @@
       "type": "article",
       "accessed": "2026-12-25",
       "notes": "Listing opened and verified live 25 December 2026, version 1.6.6 released six days earlier: counting from the lock screen, home-screen widgets, and a watch by tap or crown with haptic feedback, without opening the app; multiple counters per project for rows, repeats, and stitch sections with milestone markers, shake to undo, and confirm-before-decrease; pattern and counter read side by side, written instructions turned into tappable step-by-step rows that highlight the current place, and a note attached to any row shown on arrival; legible typeface choices with adjustable line and letter spacing, large text, high contrast, reduced motion, and a focus mode; a session timer with a choice for what happens when stepping away; free tier of three projects with five counters each including watch, widgets, and accessibility features, and a one-time paid unlock adding unlimited projects, voice counting, notes per row, and part-by-part tracking and assembly; the 1.6.6 notes add that replacing a pattern file no longer carries drawings and highlights from the old file onto the new one, asking first where drawings would be removed, and that restoring from a recent auto-backup reports when the restore is done."
+    },
+    {
+      "title": "Ceramics studio and kiln log listing, December 2026",
+      "url": "https://apps.apple.com/ke/app/ceramispace-ceramics-studio/id1526050930?platform=mac",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-25",
+      "notes": "Listing opened and verified live 25 December 2026, version 2.8.3 dated 14 December: glaze recipes scaled to any batch size and pieces followed from greenware to glaze, synced across phone, tablet and desktop; firing schedules calculated from kiln and firing details showing how long a firing takes and what it costs, with optional completion notifications; firing logs showing the contribution to the power bill, firings flagged to track kiln errors or other details, live firing widgets on home and lock screens, and kiln maintenance recorded; inventory of pieces, raw materials and glaze batches warning when running low; the 2.8 notes add folding-phone support with toolbars and tab bar moving to the side bar, layouts clear of the fold and place kept on folding or unfolding, recipes, firings, kilns and pieces opening with a Back button and beside the sidebar on tablet and desktop, edits showing straight away including photos, photos, ingredients and project pieces keeping their order, firing flag colours no longer turning black, and onboarding, empty lists and firing logs fitting better at large text sizes."
     }
   ]
 }

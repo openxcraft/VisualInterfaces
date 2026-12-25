@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Pottery piece and kiln firing log pattern extended — firing
+  duration and running-cost estimates from entered kiln and
+  schedule details, an optional completion notice, and live
+  firing progress on home-screen and lock-screen surfaces;
+  flagged firings for errors with stable flag colours, dated
+  kiln maintenance records, and an inventory of pieces, raw
+  materials, and glaze batches warning before stock runs low;
+  folding-phone layouts with toolbars and tab bar in a side
+  bar, content clear of the fold, and place kept on folding or
+  unfolding; recipes, firings, kilns, and pieces opening with a
+  way back on narrow screens and beside the sidebar on wider
+  ones; edits showing at once, arranged order kept for
+  photographs, ingredients, and project pieces; and onboarding,
+  empty lists, and firing logs fitting at large text sizes.
+  1 new source record (2456 total), opened and verified live.
+
 - Knitting and crochet row counter pattern extended — counting
   from lock-screen, home-screen, and watch surfaces showing the
   project, row, and repeat with felt confirmation and a confirm
