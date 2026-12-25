@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Garden bed planner and season jobs pattern added — unique bed and
+  pot names with repeats numbered, same-named plants told apart by
+  place and planting day, bed picture, count, and saved plan agreeing
+  with no crowding claim for an unsized bed, each sowing listed
+  separately in rows, a first plan filling empty beds around the
+  person's picks, swapping a crop changing only that crop with undo,
+  a rested bed saying why and a moved crop keeping its count, copying
+  a garden into next year choosing what comes with it, closer spacing
+  allowed with its indicator changed rather than blocked, planting
+  windows open, coming up, and passed, and harvest records informing
+  next season, the day's jobs grouped by urgency, one frost
+  instruction per plant across card, today list, and alert with a
+  cover offered only where it can save the plant, one-tap problem
+  logging with a recheck job, clashing jobs changed with the reason,
+  and undo, photo-answer cost stated before sending, photo sorting
+  with offline and undo rules, a finished plant recorded with undo,
+  the yard map confirming the house before drawing, and today's jobs
+  working offline with ticks saved on reconnect. 1 new source record
+  (2439 total), opened and verified live.
+
 - Bird sighting log pattern extended — life list, target list, and
   offline journal rules: first record of each species marked and
   moved when it is deleted or re-identified, first subspecies kept
