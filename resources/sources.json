@@ -19113,6 +19113,14 @@
    "type": "release notes",
    "accessed": "2026-12-25",
    "notes": "Release notes dated 13 to 23 December 2026, opened and verified live: meals and workouts can be scheduled in advance with repeats and logged as they happen, with fasting windows, medication, and supplements in one calendar and control over what is shared when connected or subscribed elsewhere; imported runs include splits with heart rate, cadence, power, and elevation where supported; a caffeine timeline estimates how much remains now and at bedtime; food tracking can be turned off to hide cards and reminders while history stays saved, and logging a meal turns it back on; fasting runs from a single fast to a weekly routine with a live timer; reports are built by choosing contents and date range and exported as a document, spreadsheet data, or image."
+  },
+  {
+   "title": "Conversational automation creation in the home app, 21 December 2026",
+   "url": "https://www.droid-life.com/2026/12/21/google-home-gets-massive-holiday-update-with-20-changes/",
+   "category": "patterns",
+   "type": "news",
+   "accessed": "2026-12-25",
+   "notes": "Coverage dated 21 December 2026, opened and verified live: a help-me-create entry inside the automation editor opens a conversation where the person describes the wanted automation and refines it through a back-and-forth, with support for more devices and capabilities, limited to a paid plan; the same conversational area in the home app also answers everyday questions such as weather and sports and can check a calendar, set reminders, and update notes and lists, rolling out over the following weeks in one language and region."
   }
  ]
 }

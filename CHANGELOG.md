@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Smart home dashboard extended —
+  conversational automation creation
+  inside the editor, refined through
+  a back-and-forth into a visible
+  draft of trigger, conditions, and
+  actions; nothing saved or run
+  until confirmed; unsupported parts
+  named rather than dropped; plan,
+  language, and region limits stated
+  at entry. 1 new source recorded.
+
 - Health insights and longevity summary
   extended — planned meals, workouts,
   fasting windows, medication, and
