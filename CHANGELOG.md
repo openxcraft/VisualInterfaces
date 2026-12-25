@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Personal budgeting dashboard extended — tablet layout matching
+  the wider-screen form: account editing as a side panel with
+  cancel and save at its foot, reconciling as a centred card
+  titled with the account name, and a help panel beside the page
+  that slides over only in narrow windows; sidebar taps switching
+  pages instead of stacking them, back naming its destination and
+  closing an open panel first; notifications as a tab beside items
+  awaiting review with waiting counts shown once; settings
+  sections with names, descriptions, and option cards; currency
+  and percent signs with marked examples so hints never read as
+  saved figures; lowest-balance figures wrapping in full; and
+  tables fitting either orientation and resizing on rotation.
+  1 new source record (2419 total), opened and verified live.
+
 - 3D print spool and job tracking added — one tile per printer
   with named step, progress, time left, temperatures, and camera;
   loader slots mapped to the spool the printer sees, unknown

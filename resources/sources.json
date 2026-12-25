@@ -19345,6 +19345,14 @@
       "type": "release notes",
       "accessed": "2026-12-25",
       "notes": "Release notes opened and verified live, updated 24 December 2026: adding or editing a spool names the missing field, accepts comma or dot, price may stay empty; changing a spool in a loader shows the spool the printer sees and offers to add an unknown spool pre-filled, with same-colour replacement recognised by chip; save control stays above the keyboard, stock updates across devices, a printer added by two routes appears once, shared-workshop spools show their space; an up-next list per printer, the same file on several machines, multicolour deduction, and a bed-clear question before each start; prints finished while the app was closed return for deduction, batches counted part by part."
+    },
+    {
+      "title": "Household finance release notes, December 2026",
+      "url": "https://www.tovarifinancial.com/docs/whats-new/2026-12-20-1",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-25",
+      "notes": "Release notes published 20 December 2026, opened and verified live: on tablets, account editing opens as a right-side panel with cancel and save at the bottom, reconciling as a centred card titled with the account name, and credit-limit and interest-rate fields gain currency and percent signs plus a marked example so a hint does not look saved; a side panel keeps the page in view and usable, sliding over it in narrower windows; notifications become a tab beside items to review with waiting counts, the unread count shown once, and mark-all-read at the top; tablet settings match the wider-screen form with section names, descriptions, and option cards; sidebar taps switch pages instead of stacking them, back names its destination and closes an open panel first; tables fit in either orientation and resize on rotation, and a lowest-balance figure wraps in full instead of truncating."
     }
   ]
 }
