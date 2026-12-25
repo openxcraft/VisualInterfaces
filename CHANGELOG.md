@@ -7,6 +7,27 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Clear aligner wear and tray tracker pattern added — daily
+  wear goal and tray plan set up front with mixed intervals
+  and an estimated finish date, stated as a time record and
+  not medical advice; one tap out and one tap in with a live
+  break timer, a put-back-in deadline as a clock time, and
+  the remaining out-of-mouth budget for today in plain words;
+  separate switchable reminders for breaks, tray switch,
+  bedtime, appointments, and tray supply; forgotten breaks
+  added afterwards and past days edited, with times correct
+  across midnight, time zones, and restarts; a tray worn
+  longer when wear fell short and a refinement phase without
+  starting over, with average wear per tray; month calendar
+  of goal met, close, or missed with pain or comfort notes
+  and streak freezes; progress photos per tray with an
+  alignment guide, two-tray slider compare, and sequence
+  playback; a seating-chew timer after a tray change and
+  break reasons; nights-only retainer mode after treatment
+  with replacement reminders; and a wear report and data
+  export for appointments, shared only by explicit action.
+  1 new source record (2466 total), opened and verified live.
+
 - Home broadband installation and router setup pattern added —
   engineer visit versus self-install stated at order with the
   expected time to activation and what could extend it; the
