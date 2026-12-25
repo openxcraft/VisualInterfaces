@@ -19329,6 +19329,14 @@
       "type": "release notes",
       "accessed": "2026-12-25",
       "notes": "Release notes opened and verified live, including a release dated 17 December 2026 and a pending release: home-screen widgets redesigned around one saved stop, the small widget showing the next departure countdown and status and the wide widget up to three upcoming departures with departure times, both showing train destinations and platform numbers when available, route numbers for combined bus stops, and alternative tram destinations where applicable; a retired three-stop widget with guidance to remove old widgets and add new ones using existing saved stops; departure times refreshing automatically in the background with the app closed; a watch view where tapping a saved departure card shows the next destination or route with countdown, departure time, status, and platform when available, and swiping up shows up to two later departures with their own destinations or routes; nearby stop cards appearing as soon as the view opens while times refresh; and, in the pending release, choosing which services to include on a combined-routes card when more than two lines or routes are available, starting with all selected, keeping at least two, with a different choice allowed for the trip home."
+    },
+    {
+      "title": "Onboarding steps block: verified tasks, collapsible completed group, and all-set summary",
+      "url": "https://github.com/knowns-dev/knowns-ui/releases/tag/v0.17.0",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-25",
+      "notes": "Release dated 22 December 2026, opened and verified live: a first-run onboarding card that checks and verifies tasks one by one, folds finished rows into a collapsible completed group, and settles into an all-set summary with a dashboard action."
     }
   ]
 }

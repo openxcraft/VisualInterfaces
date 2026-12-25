@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Setup checklist extended — tasks checked and verified one by
+  one as they finish, with a done mark meaning the outcome holds
+  and a failed check leaving the item open with its reason and
+  fix route; finished rows folding into a collapsible completed
+  group that can be reopened to review or undo; and the card
+  settling into a brief all-set summary naming what is ready,
+  with one clear action onward to the main workspace.
+  1 new source record (2417 total), opened and verified live.
+
 - Real-time departure board extended — a personal widget built
   around one saved stop, small size showing the next countdown and
   status and wide size up to three departures with clock times,
