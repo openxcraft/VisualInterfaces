@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Translucent control material primitive
+  extended with floating dock rules — a
+  moving highlight patch under the current
+  item may stretch and swell the icon, but
+  labels stay whole above it and current
+  state is stated in words; the patch can
+  be dragged or thrown, every item stays
+  a real link with arrow-key, Home, and
+  End movement, and reduced motion moves
+  it straight; a round search button
+  opens into a field while the dock folds
+  to a circle, Escape returning focus;
+  the surface thickens evenly until the
+  hardest label meets its contrast target
+  over the picture behind it, with a
+  solid surface for reduced transparency,
+  more contrast, and forced colours.
+  1 new source record (2377 total).
 - Note-taking app pattern extended with
   feature-set and appearance rules — ask
   once how the person writes and turn on

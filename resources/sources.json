@@ -19009,6 +19009,14 @@
       "type": "changelog",
       "accessed": "2026-12-25",
       "notes": "Release notes dated 23 December 2026 and 14 December 2026, opened and verified live: a prompt ribbon for new notes, tapped or pulled down for an idea to begin with, switched on in feature settings; release news as a letter in a mailbox beside settings, opened when liked, with a switch to stop letters; appearance as one screen with the page staying in view while theme, style, wallpaper, colour, or text is chosen, locked looks triable without the paid tier, and feature settings marking full and partial paid coverage; the paid tier stating what it gives, both prices, and why it exists, with free features staying free and backup download free; empty lists saying what goes there and how to start; asking once how the person writes and turning on what suits that choice, every feature switchable afterwards, a custom mix labelled as such, switching off only hiding while content stays and opens as usual, each device keeping its own set; rewards off unless turned on, with anything earned meanwhile still counted."
+    },
+    {
+      "title": "Glass navigation dock component release December 2026",
+      "url": "https://gsapvault.com/ui-elements/glass-dock",
+      "category": "primitives",
+      "type": "component",
+      "accessed": "2026-12-25",
+      "notes": "Component released 23 December 2026, opened and verified live: a floating navigation dock whose highlight patch stretches between items and swells the icon beneath it while labels stay whole and sharp above it; the patch can be dragged or thrown to change item and pulling past either end leans and eases back; a round search button opens into a field while the dock folds into a circle showing the current icon, with Escape returning; items are real links with current state stated, arrow keys, Home and End, and a visible focus ring; the patch is hidden from assistive technology and under reduced motion moves straight to the item; the surface thickens evenly until the hardest word or icon meets a stated contrast target against the picture behind it, and reduced transparency, more contrast, and forced colours get a solid surface."
     }
   ]
 }
