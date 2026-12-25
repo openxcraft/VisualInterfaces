@@ -19129,6 +19129,14 @@
    "type": "release notes",
    "accessed": "2026-12-25",
    "notes": "Design system changelog entry dated 24 December 2026, opened and verified live: a logo cloud component was added with automatic sizing, optional dividers, and pausable animation across one or more rows; it measures transparent margins and adjusts image sizes to their visible weight, wraps to fit the available width, and manual height settings are removed to use the automatic sizing. The same entry sets informational icons at 12px beside 13px text and 14px beside 14px text, leaving button and control icon sizes unchanged."
+  },
+  {
+   "title": "Gift card balance display guidance, 13 December 2026",
+   "url": "https://appcradle.io/blog/gift-card-balance",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-25",
+   "notes": "Opened and verified live: show the last confirmed balance with currency and check time, keep a confirmed zero separate from a failed check, never replace an unknown amount with zero, state transaction-history coverage, explain partial-payment splits, and keep card details out of analytics and public links."
   }
  ]
 }

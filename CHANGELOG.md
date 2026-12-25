@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Gift card balance check pattern
+  added — confirmed balance with
+  currency and check time kept
+  separate from a failed refresh,
+  unknown amounts never shown as
+  zero, history coverage stated,
+  and partial-payment splits shown
+  before payment. 1 new source
+  recorded.
+
 - Logo cloud primitive added — marks
   sized by visible weight after
   measuring transparent margins,
