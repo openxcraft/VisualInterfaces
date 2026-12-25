@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Knitting and crochet row counter pattern extended — counting
+  from lock-screen, home-screen, and watch surfaces showing the
+  project, row, and repeat with felt confirmation and a confirm
+  step before decreasing, counts from every surface landing once
+  in the same project; pattern and counter side by side with the
+  current instruction highlighted, a marker when a repeat
+  completes, and a note attached to a row surfacing on arrival;
+  part-by-part tracking with each part's own count and state, a
+  finished part locked against stray taps, and assembly steps
+  ticked off after the parts; optional voice counting with
+  confirmation, undo, and a plain statement of when the
+  microphone listens; legible typefaces with adjustable size,
+  line and letter spacing, high contrast, reduced motion, and a
+  focus view; a session timer that follows the maker's choice
+  when they step away; and a replaced pattern file starting
+  clean, asking before old drawings are removed.
+  1 new source record (2455 total), opened and verified live.
+
 - Miniature railway layout planner and stock roster pattern
   added — layouts split into boards and scenes moving through
   baseboard, track, wiring, scenery, and detailing stages with
