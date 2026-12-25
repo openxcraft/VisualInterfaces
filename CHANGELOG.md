@@ -7,6 +7,33 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Metal detecting finds log pattern added — permission
+  and reporting rules: a find logged in seconds from a
+  photo and the detector's target number on a large
+  glove-friendly keypad, with time, findspot, session,
+  and detector filled in at once and depth, weight,
+  material, period, denomination, and condition added
+  later at home; each outing a timed session recording
+  the walked route from a pocket, pausable, with the
+  timer and a log-find action on the lock screen; every
+  permission kept in one place with landowner details,
+  boundary, dates, agreed share, and a photo of the
+  written agreement, finds and sessions inside a
+  boundary filed under that site, a reminder before a
+  permission runs out, and a season report for the
+  landowner; a possible-treasure find starting a dated
+  reporting reminder, a recording pack of photos,
+  measurements, and grid references at the precision
+  chosen, and area guidance linked to the official
+  source as general guidance, not legal advice;
+  findspots private by default with shared photos
+  carrying no location and sharing precision chosen per
+  item; statistics by site, material, and period with
+  detectors compared by finds per hour; open-format
+  export, one-file backup, and import, with free limits
+  stated before they are hit. 1 new source record (2431
+  total), opened and verified live.
+
 - Amateur radio contact log pattern added — per-callsign
   and per-service rules: each contact kept in the log of
   the callsign it was made with, operating profiles that
