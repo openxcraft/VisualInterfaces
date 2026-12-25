@@ -7,6 +7,31 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Beekeeping hive inspection log pattern extended —
+  care-log and harvest rules: the queen recorded as
+  seen, suspected, or not seen beside brood pattern,
+  stores, and temperament, pest and disease signs
+  ticked from a plain list, and a health level per
+  colony always shown with its reason in words, with
+  colonies needing attention listed apart from healthy
+  ones; mite counts per hundred bees with the counting
+  method named so methods are never plotted as one
+  series, charted against the action line; each
+  treatment recorded with dose and withdrawal period
+  and a honey-safe date derived from them, warned
+  about before supers go back on; feeding, requeening,
+  splits, and swarms in the same care log with queen
+  year and marking colour; harvests logged in the unit
+  taken — weight, jars, or frames — with this-year,
+  all-time, monthly, and best-colony summaries and no
+  silent unit conversion; seasonal tasks grouped from
+  early spring to winter beside a weather card saying
+  whether today suits an inspection; a printable
+  report per colony; guidance that reads inspections
+  or a frame photo stating beforehand what leaves the
+  device, its free-run cap, and its limit beside the
+  result. 1 new source record (2433 total), opened
+  and verified live.
 - Disc golf round scorecard pattern added — group
   scoring and offline rules: a quick round with a
   standard hole count and par and no course setup,
