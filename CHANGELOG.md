@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Personal budgeting dashboard pattern extended
+  with spending calendar rules — the
+  calendar opened from the spent-this-period
+  figure, each day's total in its cell and a
+  tap on a day listing that day's entries,
+  blank days rather than zeroes, and the
+  calendar total matching the figure it was
+  opened from; week and month home-screen
+  widgets mirroring the same daily totals;
+  free-tier limits stated on the calendar
+  and report screens themselves, with goals
+  created before a limit arrived kept
+  usable; custom categories carrying a
+  chosen symbol and a stated income-or-
+  expense kind. 1 new source record (2372
+  total), opened and verified live.
 - Hearing device lock-screen control pattern
   added — volume and battery level for paired,
   connected hearing devices adjustable from the
