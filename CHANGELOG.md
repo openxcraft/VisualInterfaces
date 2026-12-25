@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Public library borrowing extended — lending-arrangement and limit
+  rules: licensed-copy queues and pay-per-borrow caps named
+  apart per title, monthly and shared daily counters shown
+  with the pause stated plainly, the reader's own numbers
+  against their own library's limits, tightening limits and
+  narrowing eligibility announced ahead with the fate of
+  existing holds and the account each sits under, suspended
+  holds staying suspended when uncollected and cancelling
+  after a stated long period with warning, skip-the-line
+  copies marked with their no-reserve, no-renew, and
+  queue-place terms, and bonus borrows shelved apart with
+  dates and does-not-count statements.
+  1 new source record (2423 total), opened and verified live.
+
 - Blood donation appointment booking extended — shortage and
   illness rules: most-needed groups named plainly beside the
   booking route with priority access shown as earlier or
