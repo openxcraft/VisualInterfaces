@@ -7,6 +7,29 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Instrument tuner and metronome added — opens straight on the
+  listening tuner with no account or tour, note, cents off, and
+  frequency beside a needle, a short pitch-history dial, and the
+  peg direction in words; instrument and tuning presets with
+  automatic or manual string choice, a chromatic route, reference
+  tones, a stated concert-pitch range, and a selectable in-tune
+  window confirmed by chime and vibration; tune-by-feel vibration
+  signalling peg direction and closeness without looking at the
+  screen; a strum check reading all open strings at once, marking
+  which are out and roughly how far as an approximate result routed
+  to single-string tuning; quiet and rehearsal noise settings,
+  false-note guarding, and microphone, headset, line, and interface
+  inputs with on-device-only analysis stated plainly; a metronome
+  with stated tempo range, tap tempo, per-beat accent, normal, or
+  silent settings, subdivisions, count-in, beat lights alone, and
+  trainer routes dropping bars into silence, muting random beats,
+  or raising the tempo with settings stated first; background
+  playing with a clear stop route, a small always-on-top desktop
+  tuner, free core tools beside a one-time stage purchase whose
+  store limit is warned of before buying, and offline working
+  stated. 1 new source record (2415 total), opened and verified
+  live.
+
 - Camera peak labelling added — labels placed in clear sky above
   the ridgeline with leader lines to each summit, spacing against
   overlap, and drag-to-correct for small offsets; peaks hidden
