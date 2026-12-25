@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Pottery piece and kiln firing log added — each piece kept separate
+  with form, clay body, dimensions, and photos, moved through named
+  stages with a filter per stage and drying windows phrased as a
+  window to check; glaze recipes with percentages, target cone, and
+  finish, batch scaling with a weigh-out tick list, and a combined
+  material order; test tiles tied to one recipe, clay body, cone, and
+  thickness, with layering results and movement warnings; firing
+  plans with ramp, hold, and cool segments, shelf-by-shelf load plan,
+  and cone-range warnings; one-tap controller readings, live
+  cool-down countdown, and witness cone records; unload results
+  logged against piece, glaze, and firing together, with ranked
+  defect causes; limits stated plainly, including that no log entry
+  can declare a glaze food-safe. 1 new source record (2412 total),
+  opened and verified live.
+
 - Knitting and crochet row counter added — each project kept separate
   with craft, term set, hook or needle size, and finish-by date, one
   large tap target with confirmation per tap, undo for a double tap,
