@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Wine cellar log and drinking window pattern added — a label
+  photograph read on the device into a card to check and correct
+  before saving, working with no signal; a cellar layout matched
+  to real racks, shelves, fridge, or case, with unplaced bottles
+  in a visible tray and case entries split one bottle per slot
+  without changing count or history; a drinking window estimated
+  from appellation, grapes, and bottle size, labelled an estimate
+  and changeable in two taps, ranked into a ready-tonight list
+  with home and lock screen widgets; bottle history (drunk,
+  given, sold, broken); tasting notes kept with the bottle across
+  vintages; cellar shape by colour, region, grape, and vintage
+  with cost against the person's own worth estimate and no
+  looked-up market price; spreadsheet import that shows what it
+  understood before saving, and export at any time; sync through
+  the person's own account with no separate sign-up, fully
+  offline; and free and paid limits stated with trial terms.
+  1 new source record (2448 total), opened and verified live.
+
 - Stamp collection log and album pattern added — a photo scan that
   finds, crops, and straightens each stamp and reads country, year,
   and face value on the device for confirmation; the full record
