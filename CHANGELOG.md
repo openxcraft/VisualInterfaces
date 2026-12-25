@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Miniature railway layout planner and stock roster pattern
+  added — layouts split into boards and scenes moving through
+  baseboard, track, wiring, scenery, and detailing stages with
+  one progress bar; a roster of owned, ordered, and wanted stock
+  with scale, maker, livery, era, running number, control type,
+  digital address, and home layout, with a warning on shared
+  addresses; materials with storage place and low marks gathered
+  onto one shopping list by shop; exhibitions and running days
+  on a calendar with per-section stage targets and countdowns
+  that move with the date; bench time recorded per section and
+  photographs kept on the section they show; sharing chosen per
+  layout and section with no ranking feed; offline use, plain
+  export, and free and paid limits stated beside the feature,
+  with nothing deleted when a paid plan ends.
+  1 new source record (2454 total), opened and verified live.
+
 - Library study room booking pattern added — rooms shown by
   branch and posted capacity with free times before any contact
   detail is asked, larger meeting rooms kept on their own route;
