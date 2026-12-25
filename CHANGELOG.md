@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Sourdough starter feeding
+  log added — each starter
+  kept separate, status in
+  plain words driving
+  reminders from daily to
+  none, feeding entry with
+  ratio choices and amounts
+  worked out from starter
+  weight, creation day kept
+  apart, short health check
+  with warnings naming what
+  to do next, monthly
+  calendar and thirty-day
+  frequency chart, pinned
+  notes, pre-bake checklist,
+  and limits stated plainly.
+  1 new source recorded.
+
 - Compost heap mix and heat log
   added — each heap kept
   separate, mix solved from
