@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Bonsai collection and care log pattern added — each tree
+  with a keeper-set searchable identifier, drag ordering and
+  moves between collections with paid limits marked first,
+  multi-species and stage filters with match counts, care
+  calendars timed to species and local climate with the
+  assumed place stated, one today list naming each tree,
+  a history tab leading with last care dates, seasonal photo
+  timeline, question-based identification keeping the
+  keeper's choice, plain sold, gifted, transferred, and dead
+  labels kept out of today's tasks, investment and sale
+  totals grouped by status, and transfer of photographs and
+  history to a new keeper by invitation. 1 new source record
+  (2476 total).
+
 - Button primitive extended — keep the label working when the
   browser translates the page in place, so switching to a
   loading state, hiding or showing labels, or adding and

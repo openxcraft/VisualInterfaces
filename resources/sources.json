@@ -19801,6 +19801,14 @@
       "type": "changelog",
       "accessed": "2026-12-26",
       "notes": "Release notes opened and verified live 26 December 2026: the 18 December 2026 stable release adds a slots table to component pages listing what goes inside a component, with a live example on the text field page, and fixes breakage with in-browser page translation when a button switches to its loading state and when pagination switches label visibility, adding conditional icons beside translated text to the known issues with a fix for icons added or swapped in front of text in the person's own code."
+    },
+    {
+      "title": "Bonsai care app store listing, December 2026",
+      "url": "https://apps.apple.com/ke/app/bonsai-care-app/id6463043424",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-26",
+      "notes": "Store listing opened and verified live 26 December 2026: version 7.0.0 adds dragging trees into any order or moving them to another collection, sort and filter on several species and development stage with match counts, a keeper-set identifier per tree shown and searchable, a history tab with last watering, fertilising, pruning and repotting dates, and better offline behaviour; the listing also covers species guides, care calendars timed to species and local climate, today's tasks across trees, a photo timeline with seasonal reminders, identification by questions, transfer of a sold or gifted tree with photographs and care history by invitation, and investment and sale totals grouped by status."
     }
   ]
 }
