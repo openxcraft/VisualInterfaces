@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Meeting room display agenda pattern
+  added — today's meetings as large
+  agenda cards on the room home screen,
+  readable across the room, each card
+  stating title, time, and organiser with
+  recording and streaming indicators and
+  the conferencing service named before
+  joining; a free room offers booking on
+  the home screen, and joining from a
+  card, starting an unscheduled meeting,
+  and joining by code stay beside the
+  agenda. 1 new source record (2385
+  total), opened and verified live.
 - Reading comfort primitive added — a
   compact panel or dialog holding theme,
   stepped text size, and page zoom with
