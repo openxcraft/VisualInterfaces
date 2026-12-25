@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Dating app profile and matching pattern extended — a long
+  written profile piece with an anonymous-until-match switch:
+  readers meet the writing first under a plain label with age
+  and country, name and city hidden both ways until mutual
+  interest opens both at once, the same hiding on shared links
+  and wider channel posts while earlier posts stay removable,
+  and what still shows stated plainly so anonymity is never
+  promised as complete; sensitive words blurred for strangers
+  with the surrounding text readable and the page opening in
+  full on match, earlier pieces taking up blurring on next
+  edit; the writer's own view showing hidden words out of
+  focus, each tappable to clear with a reason line, plus one
+  control for the whole page; the identity line tappable in
+  place with a reader's-eye view behind it, one short share
+  line opening a scannable card, and reading starting on a
+  clear page. 1 new source record (2450 total), opened and
+  verified live.
+
 - Board game collection and play log pattern added — the shelf and
   the play history as two views of one record, with expansions
   under their base game; a quick entry for a past game beside a
