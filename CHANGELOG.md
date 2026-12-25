@@ -7,6 +7,27 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Library study room booking pattern added — rooms shown by
+  branch and posted capacity with free times before any contact
+  detail is asked, larger meeting rooms kept on their own route;
+  the advance window, shortest increment, and daily booking and
+  time caps stated beside the grid, with the cap applied to the
+  people using the room so rebooking under another account cannot
+  extend a sitting; same-day walk-in booking where a room is
+  free, and cancellation online, in person, or by phone up to
+  the start time freeing the slot at once; check-in place and
+  confirmation stated with the grace period after which the room
+  is released and the missed booking still counts towards the
+  daily limit; rooms not soundproofed, capacity not to be
+  exceeded, and belongings left unattended not held safe; end
+  time kept visible, the room left as found, early finishing
+  reported so the room can be offered again, and rooms vacated
+  ahead of building closing; operator priority, refusal, or
+  tighter limits at high demand stated at booking, with any
+  cancellation notified with the reason and nearest alternative,
+  never silently.
+  1 new source record (2453 total), opened and verified live.
+
 - Family tree research and branch views pattern added — an
   all-relatives view with one parent's side left and the other
   right and no crossing lines, branches folding with a count of
