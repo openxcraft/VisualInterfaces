@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Aquarium care and water log pattern extended —
+  several tanks ordered preventively with urgent first,
+  then attention, then healthy tanks carrying a current
+  advisory, then tanks without current data, an advisory
+  lifting a card without making it an alert and only
+  current readings lifting it, a suggested temperature
+  range intersected from the residents' recommended
+  keeping ranges with the resident setting each end
+  named and the reference version shown, non-overlapping
+  ranges stated rather than invented, broad-group
+  residents refined to an exact kind before counting,
+  partial coverage labelled indicative and kept from
+  warnings, and the keeper's own limits never replaced
+  silently. 1 new source record (2481 total).
+
 - Seed packet and sowing calendar pattern added —
   each packet recorded once with packed year and timing,
   the whole calendar counted back from the gardener's own

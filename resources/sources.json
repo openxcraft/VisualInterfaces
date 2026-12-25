@@ -19841,6 +19841,14 @@
       "type": "product page",
       "accessed": "2026-12-26",
       "notes": "Product page opened and verified live 26 December 2026: a seed year counted back from the gardener's own last-frost date rather than a region, packet timing for cold stratification, indoor start, direct sowing, and projected harvest on one timeline with today and frost date marked, the same windows as a dated to-do list, packet details read in once or photographed, comparison of up to three packets with germination and seedling survival and cost per seedling, and a plant record linked to its packet and tray carrying bought, chilled, sown, germinated, potted up, hardened off, and planted out stages with counts, yearly measurements and bloom history, and photographs grouped by season."
+    },
+    {
+      "title": "Aquarium ecosystem monitoring release notes, December 2026",
+      "url": "https://biosensei.org/changelog",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-26",
+      "notes": "Release notes opened and verified live 26 December 2026, entries dated 21 and 22 December 2026: a preventive overview order (urgent, then attention, then healthy with a current advisory, then no current data, then the rest), an informational advisory lifting a card without turning a healthy ecosystem into an alert, only current measurements lifting a card while stale data does not, a sensor that stops reporting keeping its top position, a suggested temperature range intersecting residents' recommended keeping ranges (highest minimum, lowest maximum) naming the resident setting each limit with cited references and catalogue version shown, recommended ranges distinguished from survival or safety limits, non-overlapping or narrowly overlapping ranges reported instead of an invented range, broad groups needing an exact kind, partial coverage labelled indicative with confirmation before applying and information-only use, complete coverage required for warnings, and the keeper's own limits taking precedence and never changed automatically."
     }
   ]
 }
