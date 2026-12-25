@@ -19353,6 +19353,14 @@
       "type": "release notes",
       "accessed": "2026-12-25",
       "notes": "Release notes published 20 December 2026, opened and verified live: on tablets, account editing opens as a right-side panel with cancel and save at the bottom, reconciling as a centred card titled with the account name, and credit-limit and interest-rate fields gain currency and percent signs plus a marked example so a hint does not look saved; a side panel keeps the page in view and usable, sliding over it in narrower windows; notifications become a tab beside items to review with waiting counts, the unread count shown once, and mark-all-read at the top; tablet settings match the wider-screen form with section names, descriptions, and option cards; sidebar taps switch pages instead of stacking them, back names its destination and closes an open panel first; tables fit in either orientation and resize on rotation, and a lowest-balance figure wraps in full instead of truncating."
+    },
+    {
+      "title": "Design workspace adds project preference record and direction choice, December 2026",
+      "url": "https://gadgetlistings.com/blog/21st-design-agent-taste-inspiration-canvas-workspace-december-24",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-25",
+      "notes": "Article reporting releases dated 23 and 24 December 2026: a redesigned workspace pairing a searchable library of interface references (screens and flows from 139 applications) with a persistent record of project-specific design preferences tied to the project rather than a single chat, versioned design comparisons on an iteration canvas, and a follow-up release adding an explicit way to choose a design direction, marking the selected version and passing the choice back to connected tools; the route back to the old workspace was removed, and plan limits cover projects, daily catalogue unlocks, canvases, version history, and design reviews."
     }
   ]
 }

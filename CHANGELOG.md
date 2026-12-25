@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Comparison extended — design directions for a project: a
+  persistent preference record tied to the project rather than a
+  single conversation, reference material gathered in one
+  searchable library stating what each item was saved for, rival
+  directions side by side on one canvas with version history, an
+  explicit choose-direction action marking the chosen version and
+  passing it to connected tools while unchosen directions stay in
+  history, removal of a route back to an older workspace stated
+  plainly, and plan limits stated beside the work they limit.
+  1 new source record (2420 total).
+
 - Personal budgeting dashboard extended — tablet layout matching
   the wider-screen form: account editing as a side panel with
   cancel and save at its foot, reconciling as a centred card
