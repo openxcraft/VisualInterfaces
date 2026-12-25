@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Coin collection log and batch valuation pattern added — one coin,
+  a hands-free pile scan with flip and next-coin prompts, and
+  front-and-back photo batches with pairing review before
+  identification; a batch summary with one estimated total grouped
+  by worth protecting, collectible, precious metal, or face value;
+  identity with country, denomination, year, and mint mark beside
+  four grade ranges, regional currency, and separate metal value;
+  estimates labelled as never authentication, a formal grade, or a
+  guaranteed price; a free-to-keep collection with manual entry,
+  own value and grade, folders, search, and plain export surviving
+  the end of a paid plan; spreadsheet import with column-mapping
+  review, on-device parsing, and details sent only for valuation;
+  and scan allowances stated up front, with unsuccessful results
+  consuming no scan.
+  1 new source record (2446 total), opened and verified live.
+
 - Record collection log pattern added — starting by search beside
   scan and import with profile details asked after the first record;
   a pressing picker with sleeve pictures and edition differences,

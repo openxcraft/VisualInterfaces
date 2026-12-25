@@ -19561,6 +19561,14 @@
       "type": "article",
       "accessed": "2026-12-25",
       "notes": "Release notes opened and verified live on 25 December 2026: catalogue data source named and linked on search, scan results, pressing picker, statistics, and record pages, with a link from a record to listings for that pressing; optional new, used, or gift acquisition shown on the record page and in the plain export, and sorting by last cleaned including never-cleaned records; screen-reader crate browsing one record per swipe with announced selections, headings, 44-point controls, and reduced-motion support; starting a collection by search beside scan and import, add-to-collection pinned while scrolling, remaining free cover scans stated with barcode scans free, and profile details asked after the first record; separate off-by-default switches for sending condition grades, notes, and pressing changes to an outside catalogue, both versions shown on conflict, removal asking one place or both, lowest price and have/want counts per record, and a pressing picker with sleeve pictures and edition differences; sync summaries naming items left out as non-records, a stop-and-ask guard on mass removal, read-only lock, exact date-and-time-added editing, accent-insensitive search, collection value stating ungraded count, and crates with counted dividers."
+    },
+    {
+      "title": "Coin collection scanning and batch valuation: December 2026",
+      "url": "https://apps.apple.com/lr/app/coinduo-coin-identifier/id6817264448",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-25",
+      "notes": "Store listing opened and verified live on 25 December 2026 (version dated one day earlier): hands-free pile scanning captures each side automatically with on-screen and voice prompts to flip the coin and place the next, with no shutter tap; front-and-back photo batches of up to 100 coins per round pair in the order chosen and allow swapping, replacing, or removing a photo before identification; a batch summary gives one estimated total and groups coins as worth protecting, collectible, precious metal, or face value; each coin shows country, denomination, year, and mint mark where visible with ranges for four grades, regional currency, and melt value for silver and gold; the collection can be kept free with manual entry, own value and grade, folders, search, and list export, saved coins remaining editable after a paid plan ends; spreadsheet import reviews column mapping, keeps existing details and values, parses on the device, and sends details only when valuation is requested; a free first scan is one-time and does not reset daily, and an unsuccessful result or clearer-photo request uses no scan; estimates are stated not to be authentication, grading, or guaranteed sale prices."
     }
   ]
 }
