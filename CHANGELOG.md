@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Health insights and longevity summary
+  extended — planned meals, workouts,
+  fasting windows, medication, and
+  supplements in one routine calendar
+  with repeats and chosen sharing;
+  imported run splits with the
+  measures the recording supplies;
+  a caffeine curve to bedtime labelled
+  as an estimate; food tracking that
+  can pause without deleting history;
+  a live fasting timer; and reports
+  built from chosen contents and a
+  date range before export. 1 new
+  source recorded.
+
 - Floor plan design pattern added —
   start from room counts with up to
   three plans compared side by side,
