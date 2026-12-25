@@ -19833,6 +19833,14 @@
       "type": "listing",
       "accessed": "2026-12-26",
       "notes": "Store listing opened and verified live 26 December 2026, updated 16 December 2026: a husbandry journal sorting the feeding queue overdue first with next due dates from species and life stage, reminders answered fed, refused, or snoozed, seven dated log types (feeding, shed, weight, environment, supplement, note, photo), repeated refusals with weight loss flagged toward an exotic vet, a 29-species guide labelled general guidance and not veterinary-reviewed, temperature and humidity readings labelled in range, marginal, or out of range with drift flagged, an ultraviolet lamp replacement reminder, a brumation record pausing feeding reminders with weekly weight checks and no brumation instructions, prey-size suggestions showing their rule, a collection summary with feeder order list and weekly digest, a shareable vet visit summary, optional guided helpers only after consent with what leaves the device stated and health questions refused, guest start with photos on the device, a free tier capped at two animals with advertising, and an explicit statement that the record is not veterinary advice and guarantees no safe number."
+    },
+    {
+      "title": "Seed starting calendar and seed packet tracker page, December 2026",
+      "url": "https://gardenbinder.app/seeds",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-26",
+      "notes": "Product page opened and verified live 26 December 2026: a seed year counted back from the gardener's own last-frost date rather than a region, packet timing for cold stratification, indoor start, direct sowing, and projected harvest on one timeline with today and frost date marked, the same windows as a dated to-do list, packet details read in once or photographed, comparison of up to three packets with germination and seedling survival and cost per seedling, and a plant record linked to its packet and tray carrying bought, chilled, sown, germinated, potted up, hardened off, and planted out stages with counts, yearly measurements and bloom history, and photographs grouped by season."
     }
   ]
 }

@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Seed packet and sowing calendar pattern added —
+  each packet recorded once with packed year and timing,
+  the whole calendar counted back from the gardener's own
+  last-frost date with every window shifting together,
+  stratification, indoor start, direct sowing, hardening
+  off, and projected harvest as distinct labelled windows
+  also offered as a dated to-do list, counts kept at each
+  stage so germination and survival rates are worked out
+  rather than typed, up to three packets compared with
+  cost per seedling for the reorder decision, and the
+  sowing stages carried onto the linked plant record with
+  yearly measurements, bloom history, and photographs by
+  season. 1 new source record (2480 total).
+
 - Reptile and amphibian care log pattern added —
   feeding queue sorted overdue first with due dates from
   species and life stage, refusals logged as refusals and
