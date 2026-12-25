@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- 3D print spool and job tracking added — one tile per printer
+  with named step, progress, time left, temperatures, and camera;
+  loader slots mapped to the spool the printer sees, unknown
+  spools offered pre-filled and same-colour replacements
+  recognised by chip; stock with remaining weight, named missing
+  fields, comma-or-dot numbers, optional price, group editing and
+  minimums; bed-clear check and slot choice before a start, an
+  up-next list per printer; filament deducted from the right
+  spools including colour-change purge, finished-while-away
+  cards for jobs ending with the app closed, batches counted part
+  by part, and no double counting across devices or duplicate
+  routes to one printer. 1 new source record (2418 total),
+  opened and verified live.
+
 - Setup checklist extended — tasks checked and verified one by
   one as they finish, with a done mark meaning the outcome holds
   and a failed check leaving the item open with its reason and

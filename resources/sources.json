@@ -19337,6 +19337,14 @@
       "type": "release notes",
       "accessed": "2026-12-25",
       "notes": "Release dated 22 December 2026, opened and verified live: a first-run onboarding card that checks and verifies tasks one by one, folds finished rows into a collapsible completed group, and settles into an all-set summary with a dashboard action."
+    },
+    {
+      "title": "Spool tracking release notes",
+      "url": "https://spoolmaster.app/en-GB/whats-new/",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-25",
+      "notes": "Release notes opened and verified live, updated 24 December 2026: adding or editing a spool names the missing field, accepts comma or dot, price may stay empty; changing a spool in a loader shows the spool the printer sees and offers to add an unknown spool pre-filled, with same-colour replacement recognised by chip; save control stays above the keyboard, stock updates across devices, a printer added by two routes appears once, shared-workshop spools show their space; an up-next list per printer, the same file on several machines, multicolour deduction, and a bed-clear question before each start; prints finished while the app was closed return for deduction, batches counted part by part."
     }
   ]
 }
