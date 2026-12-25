@@ -7,6 +7,28 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Out-of-office automatic reply, voice memo
+  recording, and flashcard study session
+  patterns added, completing roadmap
+  actions 868, 869, and 870 — the reply as
+  a scheduled state with internal and
+  external versions, an explicit audience,
+  and once-per-sender rules; voice memos
+  with a non-hidable indicator, pause
+  keeping one file, interruptions
+  preserving the partial recording, and
+  save-as-new editing; flashcard sessions
+  recalling before reveal, ratings stating
+  when a card returns, and progress showing
+  position rather than performance.
+  Coverage matrix updated with the three
+  new rows. Three new improvement actions
+  added (875 university admissions
+  application, 876 wedding registry and
+  gift list, 877 home broadband
+  installation and router setup). 3 new
+  source records (2380 total), opened and
+  verified live.
 - Translucent control material primitive
   extended with floating dock rules — a
   moving highlight patch under the current
