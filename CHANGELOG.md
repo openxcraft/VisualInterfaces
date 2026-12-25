@@ -7,6 +7,28 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Board game collection and play log pattern added — the shelf and
+  the play history as two views of one record, with expansions
+  under their base game; a quick entry for a past game beside a
+  live session, and a rematch carrying players, expansions, and
+  place forward; a score sheet per game with one row per scoring
+  kind, hints, running totals, and expansion rows shown only when
+  that expansion is in play, built by the person or taken from
+  sheets other players shared; live scoring with standings beside
+  each player's clock, switchable off; the scoring shape named
+  before play; a table turn clock with total, per-player, and
+  per-round time and teaching and setup timed apart; other
+  players joining a live session by scanning a code with clocks
+  in step and finished shared plays landing in both histories;
+  statistics by game, player, place, date, and player count,
+  including which scoring rows winners score more on, variant
+  breakdowns, and with-and-without-expansion comparison, each
+  figure stating how many plays it rests on; duplicate player
+  spellings merged across every play in one counted action;
+  import from an outside catalogue with sending back switched on
+  by the person; and backup with restore and a plain export.
+  1 new source record (2449 total), opened and verified live.
+
 - Wine cellar log and drinking window pattern added — a label
   photograph read on the device into a card to check and correct
   before saving, working with no signal; a cellar layout matched
