@@ -19793,6 +19793,14 @@
       "type": "release notes",
       "accessed": "2026-12-26",
       "notes": "Release notes index opened and verified live 26 December 2026: 19 December 2026 notes describe sharing a profile as a code or link, logging ending on a saved-sighting page showing other birders' sightings of the same bird, and showing when a bird is introduced or a declared pest in the person's state, plus notes on the log flow; 5 December 2026 notes add a captive mark for birds seen in zoos and aviaries and a second guess for photograph identifications; earlier notes cover unsure identifications shown so others can help, sightings as record pages, outings as a quick tally posting as one card, private spots with sensitive locations hidden, and a life list working offline."
+    },
+    {
+      "title": "Component library releases December 2026",
+      "url": "https://kesko.design/releases/",
+      "category": "primitives",
+      "type": "changelog",
+      "accessed": "2026-12-26",
+      "notes": "Release notes opened and verified live 26 December 2026: the 18 December 2026 stable release adds a slots table to component pages listing what goes inside a component, with a live example on the text field page, and fixes breakage with in-browser page translation when a button switches to its loading state and when pagination switches label visibility, adding conditional icons beside translated text to the known issues with a fix for icons added or swapped in front of text in the person's own code."
     }
   ]
 }

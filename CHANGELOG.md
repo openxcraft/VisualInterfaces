@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Button primitive extended — keep the label working when the
+  browser translates the page in place, so switching to a
+  loading state, hiding or showing labels, or adding and
+  swapping an icon in front of the text does not break,
+  duplicate, or lose the translated label; label kept in its
+  own stable element with conditional icons and spinners
+  outside it, and those state changes tested with page
+  translation turned on. Named content places in a component
+  documented in a table on its page, with what may go there,
+  whether it is required, and a live example. 1 new source
+  record (2475 total).
+
 - Bird sighting log pattern extended — captive birds marked
   on the record and kept out of wild totals unless explicitly
   included, with the exclusion stated beside affected totals;
