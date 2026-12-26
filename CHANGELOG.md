@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Snooker frame scoring and break display row
+  added in `catalog/patterns.md` — only the balls that
+  are on offered, in ball colours with values written
+  on the pads, colours in order once the reds have
+  gone; break and points remaining always shown, with
+  snookers needed stated when the frame cannot be won
+  on what is left; fouls of four to seven in one tap,
+  free ball and re-spotted black handled, break editing
+  and undo for mistakes; match shape, red count, and
+  first break set before play; ball-tap, keypad, and
+  slider-board entry kept equal; frames won, highest
+  break, and timers on every screen, a player check
+  after a pause, and the match remembered across
+  closing; wrist scoring, television scoreboard, and a
+  spectator link; offline and no-account statements
+  with the free, trial, and paid ground stated before
+  scoring.
+  1 new source record (2546 total), opened and verified live.
 - Table tennis match scoring and umpire display row
   added in `catalog/patterns.md` — one tap per rally on
   large score pads with serve switching every two points
