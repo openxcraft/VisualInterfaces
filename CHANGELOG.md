@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Sourdough starter feeding log row extended in
+  `catalog/patterns.md` — discard logged at each feeding
+  with a discard jar running total and oldest-discard age,
+  rising, peak, and falling checks at any time without a
+  feeding, a peak window predicted from the keeper's own
+  temperature and feeding history and labelled an estimate,
+  a large-type hands-free kitchen mode for floury fingers
+  with screen kept awake and a feeding helper showing keep,
+  discard, flour, and water amounts, reorderable recipe
+  steps with a timer on any step, bake diary notes by stage
+  and time, running timers on a widget, live bake phases on
+  the lock screen, tracking started straight from a plan
+  with a start reminder, feeding edits noted in a change
+  log, and free ground stated as running counts with export
+  free on every plan.
+  1 new source record (2541 total), opened and verified live.
 - Orchid check-before-watering and bloom journal row added in
   `catalog/patterns.md` — each plant kept in its own record
   with photo, genus, pot, and medium, first reminders from
