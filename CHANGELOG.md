@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Horse care record and stable jobs pattern added — profile per
+  horse with passport, microchip, feed, and tack, health timeline
+  where corrections sit beside the original and every line keeps
+  its writer, next due dates worked out from each logged item with
+  reminders ahead of the date, medication courses showing who gave
+  the last dose before the next is recorded, daily jobs board with
+  today's medication first, staff logins with completion notices,
+  one-horse expiring withdrawable history links for the
+  veterinarian or farrier with unchangeable entries, costs per
+  horse by category and month with split invoices, weight and
+  condition over time, papers with vaccination expiry worked out
+  and a printable emergency card, whole-history export with
+  authorship, and offline writing that sends when signal returns.
+  1 new source record (2487 total).
+
 - Backyard flock egg and hatch log pattern added — separate flocks
   by coop or breeding group with the current flock named on entry,
   today dashboard with additional-collection entry checked against
