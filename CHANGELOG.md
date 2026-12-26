@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Heat pump performance dashboard pattern added — current state in
+  plain words beside flow, return, outdoor, room, and tank
+  temperatures with last-reading time and stale values never live,
+  efficiency stated per named period with room and water heating
+  separated and worked-out figures labelled with their inputs,
+  electricity against heat delivered by day, month, and year with
+  cost at the household tariff and steering savings against the
+  unsteered hours, a whole-day mode timeline, compressor frequency
+  charting with short-start counts and a persistence warning,
+  defrost and backup-heater runtime beside the headline figure,
+  hourly-price steering showing windows, actions, and the comfort
+  floor before it acts with automatic return, solar-surplus
+  pre-heating stating its data source and target, threshold alerts
+  naming value, limit, and duration, detailed interval reports and
+  exports stating missing stretches, and shared links that expose
+  readings without control. 1 new source record (2484 total).
+
 - Greenhouse climate dashboard pattern added — every zone in one live
   view with crop, sensor position, and last-reading time named, silent
   zones marked and stale values never shown as live, temperature,
