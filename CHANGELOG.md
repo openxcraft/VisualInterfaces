@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Water polo quarter clock, exclusion
+  timers, and man-up board row added in
+  `catalog/patterns.md` — match shape and
+  level-game route chosen before the first
+  sprint, four eight-minute quarters on a
+  countdown clock stopped on every whistle,
+  one tap per single goal with goals by
+  quarter, exclusion countdown per player
+  with a man-up badge and the timer length
+  named, third personal foul flagged
+  definitive with the penalty-foul counting
+  limit stated, violent action as a
+  four-minute team penalty and penalty
+  shots noted apart, shoot-out attempts in
+  order, live public link and big-screen
+  view with no account, and free
+  single-game ground with tournaments
+  elsewhere stated ahead. 1 new source
+  record (2558 total), opened and verified
+  live.
 - Squash rally scoring, service box, and
   hand-out control row added in
   `catalog/patterns.md` — scoring system
