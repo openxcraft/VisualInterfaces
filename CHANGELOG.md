@@ -7,6 +7,27 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Archery scorecard and arrow plotting row extended in
+  `catalog/patterns.md` — voice entry by holding to speak
+  the end, checked arrow by arrow before saving, on phone
+  and watch; a sight-mark chart per bow and distance with
+  practice sight advice stated in clicks that moves the
+  stored mark only when accepted; standard rounds listed
+  with arrows, distances, and maximum beside custom
+  rounds; a shot clock and a ghost race against a past
+  session, current form, or a chosen level with its basis
+  named; set, cumulative, and team match formats with
+  brackets, round robins, and match days, and leaderboards
+  segmented by round format and bow division; wind and
+  conditions attached in one tap and graphs split by week,
+  bow, distance, wind, or how the archer felt; training
+  plans that ramp and taper toward an event, guided mental
+  exercises with check-ins, and tuning records in each bow
+  style's own terms; coach access granted to exactly the
+  data picked and revocable at any time; and free ground
+  stated for good with plain-file export, in-app account
+  deletion, and analytics opt-in and off by default.
+  1 new source record (2543 total), opened and verified live.
 - Coffee roasting log and repeat profile row extended in
   `catalog/patterns.md` — the hand-written route kept
   first-class where no probe is fitted, with typed
