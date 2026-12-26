@@ -20553,6 +20553,14 @@
       "type": "product page",
       "accessed": "2026-12-26",
       "notes": "Opened and verified live 26 December 2026. Board with four 15-minute quarters as the standard, settable quarter length from 10 to 17 minutes, overtime periods appearing after the fourth quarter, and a horn at 0:00. One tap per goal with minus and undo for a disallowed goal; penalty corner and shot counters beside each score. Green, yellow, and red card counters kept separate from suspension timers of 2 minutes for green and 5 or 10 for yellow, anchored to the game clock so they pause on whistles, survive clock corrections, and carry into the next quarter; red is permanent with no replacement. Automatic player-up marker, full-screen display, swap sides at half time, live view link and code opening in any browser with no account while only the edit link controls. Shoot-out recorded beside a level score rather than changing it. Free board."
+    },
+    {
+      "title": "Futsal scorer with accumulated fouls, timeouts, and shoot-outs",
+      "url": "https://www.sportscoring.co.za/futsal/futsal_scoring_app.php",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-26",
+      "notes": "Opened and verified live 26 December 2026. Browser scorer for one match on a phone, tablet, or laptop with nothing to install: standard stopped clock of two 20-minute halves paused whenever the ball is out, or a running clock for social leagues. Goal, penalty or 10-metre, and own-goal taps with the scorer's name or number go into the match log. Accumulated fouls are counted per team in the half with a warning at five, since from the sixth foul the other team gets a direct free kick from the 10-metre mark with no wall. One timeout per team per half stops the clock and counts down the minute. A red card leaves the team a player short for two minutes or until the other team scores, with a prompt when a replacement may enter. Level knockout matches can go to extra time and a penalty shoot-out tracked kick by kick. First 20 matches without signing up, then a free account keeps scoring unlimited; a six-character match code sends the result to a league log or draw, and free stream overlays update as scoring happens."
     }
   ]
 }

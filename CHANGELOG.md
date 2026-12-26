@@ -7,6 +7,37 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Futsal accumulated fouls,
+  timeout, and short-handed
+  board row added in
+  `catalog/patterns.md` — two
+  20-minute halves with stopped
+  or running clock named before
+  kick-off, one tap per goal
+  with scorer number and
+  own-goal and penalty or
+  10-metre routes, accumulated
+  fouls per team per half with
+  warning at five and the
+  10-metre kick flagged from
+  the sixth, fouls reset at
+  half time and carried into
+  extra time, one one-minute
+  timeout per team per half
+  removed once used and none
+  in extra time, cards by shirt
+  number with second yellow
+  becoming a sending-off,
+  two-minute short-handed timer
+  ended early by the qualifying
+  goal, players-on-court count,
+  extra time and kick-by-kick
+  shoot-out beside the score,
+  match log half by half, and
+  free ground stated ahead.
+  1 new source record (2570
+  total), opened and verified
+  live.
 - Field hockey quarter clock,
   penalty corner, and card
   suspension board row added in
