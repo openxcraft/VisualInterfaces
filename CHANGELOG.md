@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Greenhouse climate dashboard pattern added — every zone in one live
+  view with crop, sensor position, and last-reading time named, silent
+  zones marked and stale values never shown as live, temperature,
+  humidity, and vapour-pressure deficit each holding per-zone low and
+  high limits shown in words as well as colour, calculated figures
+  labelled with their inputs, control stages shown with the reading
+  or schedule that switched them and hand overrides stating who set
+  them and when they end, alerts on leaving a range and on approach
+  where lead time matters with zone, value, limit, and duration named
+  and critical alerts kept apart from notices, a day chart with band
+  and shaded nights, zone comparison with gaps left as gaps, outdoor
+  conditions kept in their own labelled panel, readings pinned on a
+  house photograph or plan, reports and exports stating sampling and
+  missing stretches, sign-in zone groups kept out of every surface,
+  and the same limits and freshness marks on desk, phone, and
+  browser. 1 new source record (2483 total).
+
 - Home weather station dashboard pattern added — measured readings kept
   distinct from forecasts with station, sensor, and observation time
   named, switching stations stating which measurements are missing

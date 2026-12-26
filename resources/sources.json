@@ -19857,6 +19857,14 @@
       "type": "product page",
       "accessed": "2026-12-26",
       "notes": "Product listing opened and verified live 26 December 2026, version dated 20 December 2026: live data, historical charts, and climate patterns from followed stations, with several station kinds and airport reports connectable; a real-time dashboard of gauges, recent trends, highs, lows, and totals that now shows when a station is offline or observations are delayed and can indicate possible fog, frost, or dew; notifications for weather events, measurement thresholds above or below a set value, and station status, limited to compatible stations and a paid tier; historical charts for the past day or a chosen day, week, month, or year with hourly or daily grids, more statistics, gap filling where data is available, tracked and resumable archive downloads, and backup, restore, and sharing of station history; a climate view of daily and seasonal patterns by hour, month, and season; a standby mode with chosen cards and a scheduled night display; widgets, watch cards opening a past-day chart, and menu-bar access; and a plain statement that available data, historical coverage, and notification options depend on the station, sensors, and connected service."
+    },
+    {
+      "title": "Greenhouse climate monitoring dashboard, December 2026",
+      "url": "https://www.growtech-pro.com/",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-26",
+      "notes": "Product page opened and verified live 26 December 2026, current release stated on the page: every greenhouse zone in one live view tracking temperature, humidity, and vapour-pressure deficit per zone with the state of six control stages, five zones per dashboard and a four-second live refresh; per-zone gauge ranges with low and high thresholds for each measure, readings shown below, inside, or above the band; vapour-pressure deficit, absolute humidity, dew point, and enthalpy calculated from each reading; alerts in the app, on the desktop, and by message the moment a reading leaves its range, with approaching-limit notices naming zone, value, and limit; climate reports by day, week, or month and plain exports of any zone and period; an outdoor weather tab with a map-picked location, day charts of temperature and solar radiation, and sunrise and sunset marked; live readings pinned on uploaded photographs of the house; zone comparison on one chart; a warning mark on a zone with no reading for a minute; sign-in deciding which of two zone groups opens, with the other group kept out of tabs, overview, comparison, reports, and alerts; and the same dashboard on desktop, phone, and browser with a two-row header on phones."
     }
   ]
 }
