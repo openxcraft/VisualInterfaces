@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Sewing pattern and fabric stash row extended in
+  `catalog/patterns.md` — construction and stretch beside
+  fibre, price and source, remnants and machine settings,
+  total length and stash value, brand, number, sizes
+  owned and views made, envelope barcode filled from a
+  shared catalogue with fields shown for correction,
+  envelope-back and fabric photographs reading length
+  tables, colours, print style and scale, queued capture
+  of a stack with allowance stated, fabric matched by
+  construction, width, and length for size and view,
+  garment preview on a dress form with lookbook, capsule
+  moodboard, edits saved as new looks, and look turned
+  into a project, make checklists, journal, planning
+  sheet and focus view, length taken off on finishing,
+  wear log with cost per wear, measurement profiles
+  showing pattern size, notions tracked, offline working
+  with later sync, shopping list, and spreadsheet import
+  as well as export. 1 new source record (2533 total),
+  opened and verified live.
 - Aquarium care and water log row extended in
   `catalog/patterns.md` — test sheet built for the tank
   kind across more than thirty values, entry in the unit
