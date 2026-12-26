@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Fermentation temperature and
+  pressure controller dashboard row
+  added in `catalog/patterns.md`
+  — one status line over day count,
+  gravity fall, and pressure, a
+  chart with heating, cooling, and
+  venting marked beneath the curve,
+  the whole set-up as one live
+  connections picture, and control
+  that stays on the device when the
+  connection drops.
+
 - Rotary laser engraving setup,
   calibration, and wrap check row
   added in `catalog/patterns.md`

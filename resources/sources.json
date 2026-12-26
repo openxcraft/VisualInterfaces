@@ -20689,6 +20689,14 @@
       "type": "article",
       "accessed": "2026-12-27",
       "notes": "Opened and verified live 27 December 2026; checked 23 December 2026. A rotary turns round items under the beam: rollers suit straight cylinders and bottles, jaws clamp handled mugs, tapered cups, and full wraps, cones seat tapered glasses, and ring fixtures grip small jewellery, with diameter range, length support, and bed-to-head height minus focus distance checked before buying. Setup names the rotary type and driving axis, enters movement per full turn in the controller's units plus roller diameter and item diameter or circumference as linked fields, then proves one exact 360 degree turn and return before framing. Calibration measures diameter with calipers in several places or circumference by tape, marks a known-size test shape on tape, and adjusts a full-wrap strip for gap or overlap in small steps; stretched output points to movement per turn too high or diameter too small, squashed output the reverse, and mirrored output to turn direction. Tapered items are levelled by tilt, cone, or shim, entered at their largest diameter, focused at the design centre, and pre-distorted so artwork reads straight. Safety notes cover powering off before connecting, pinch points, enclosure interlocks, eyewear, and never leaving the machine unattended."
+    },
+    {
+      "title": "Wireless fermentation controller product page",
+      "url": "https://brewspider.com/",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-27",
+      "notes": "Opened and verified live 27 December 2026. A wireless controller switches heater and fridge through smart plugs with a compressor rest, holds pressure with a built-in venting valve in short pulses and vents regardless near the entered vessel maximum, and reads a floating hydrometer for gravity, temperature, and battery. Control runs on the device: when the network drops it keeps regulating on the last targets, stores about twelve hours of readings, and sends them on return; a plug switches itself off within about a minute if the controller goes quiet, a failed pressure sensor closes the valve and raises an alarm, and a power cut leaves the valve closed with saved targets resumed on return. The app opens with a plain status line, then day count, gravity fall per day, attenuation, and a chart from pitching to packaging with heating, cooling, and venting marked beneath the curve, plus spreadsheet export. A connections view shows each sensor, plug, valve, and linked service as a box with flowing or faulty links. Parts are modular — temperature only or with pressure, heat, cool, or both — manual switching and pressure calibration against a personal gauge are offered, updates list what changed and install only on request, and readings are sent one way to brew logs and home dashboards, locally without internet or remotely on a stated interval."
     }
   ]
 }
