@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Log message pattern grouping pattern added to `catalog/patterns.md` —
+  repeated log lines collapsed into message shapes with typed
+  placeholders for the variable parts, opened from the same search and
+  range beside the table and terminal views with live tail stopping;
+  largest first with share, count, and service, a stated cap with the
+  rest in a labelled remainder, and a pattern opening to levels, course
+  over time, and real examples; comparison against the previous period
+  or the same time yesterday or last week, marking new, gone, changed
+  by a percentage, or too few to say, shown only well beyond chance and
+  never past retention; show-logs, exclude, and create-alert routes,
+  with approximate patterns warned and fixed-text-free patterns not
+  openable as a search; the sample stated at the top, exact under the
+  cap and estimated counts marked above it, a rare message possibly
+  missing with absence not proof, burst and time-limit limits named,
+  patterns computed on request from masked stored messages. 1 new
+  source record (2517 total), opened and verified live.
+
 - Darkroom film developing timer and chemistry log pattern added to
   `catalog/patterns.md` — the process as a switchable seven-stage bath
   pipeline with standard, water-stop, and full archival presets;
