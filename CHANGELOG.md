@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Beehive inspection and mite log pattern added to
+  `catalog/patterns.md` — each apiary and hive set up once with hive
+  type and queen year and marking colour; a glove-friendly tap
+  inspection covering queen, eggs, queen cells, brood pattern,
+  frames, stores, and temper, with a note for next time resurfacing
+  at the next opening and an unfinished inspection restored rather
+  than lost; a frame-by-box side view showing a top box nearing
+  full; a home list naming which colonies need attention and why;
+  mite counts by method per hundred bees beside the seasonal
+  threshold, with trend and a stated-assumption forecast; treatment
+  schedules from the product label with dose and removal days, a
+  medicines record, and before-and-after counts; queen history and
+  a queen clock after a split; a swarm-risk indicator with its
+  reasons shown; harvest totals and a per-hive timeline; records on
+  the device with no account, daily backup, and last-good-copy
+  recovery; spreadsheet and printable report export; the
+  not-veterinary-advice limit and free ground stated plainly. 1 new
+  source record (2514 total), opened and verified live.
+
 - Bird sighting log pattern extended in `catalog/patterns.md` — date
   and place set once and held, so each further bird is a name and a
   save; home-district area list marking species common, uncommon, or
