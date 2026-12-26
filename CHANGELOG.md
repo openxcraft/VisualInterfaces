@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Cross-stitch chart marking, symbol
+  highlight, and thread stash row
+  added in `catalog/patterns.md` — an
+  owned chart imported with the grid
+  snapped or lined up by hand, every
+  cell marked by tap or drag with live
+  completion and per-symbol counts,
+  backstitch kept on its own line,
+  thread needs combined into one buy
+  list, and progress merged cell by
+  cell across devices so no session
+  overwrites another.
 - Quilt block layout, cutting
   list, and fabric stash ledger
   row added in
