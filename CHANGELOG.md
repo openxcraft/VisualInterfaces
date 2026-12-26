@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Hydroponic reservoir mix and top-up record pattern added —
+  any label recipe entered in its own units and scaled to the
+  tank and strength in hand, the mix guided one part at a
+  time with a stir pause and logged with its measured
+  conductivity so the record learns what a full dose reads;
+  every conductivity and acidity reading judged in words
+  against the published crop and stage range with its source
+  named and targets editable; one log per reservoir with
+  temperature, volume, and days since the fresh mix, and
+  reminders worded from the keeper's own log; at a top-up,
+  whether plants took more water or more feed stated with
+  the strength that holds conductivity steady, learned from
+  earlier top-ups; reservoir fixes for too strong and too
+  weak and for refilling a part-empty tank onto target,
+  starting water conductivity included; conversions naming
+  the meter scale; week-by-week feeding schedules with days
+  to harvest, a dated photograph diary, estimates labelled
+  with measure-after-mixing stated, free limits named, and
+  records on the device with backup and export.
+  1 new source record (2504 total).
 - Fruit tree year-ring and picking window record pattern added —
   each tree keeping its years as rings with every picking,
   pruning cut, thinning, treatment, bloom, frost, and pest
