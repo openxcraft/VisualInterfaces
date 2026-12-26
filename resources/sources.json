@@ -20561,6 +20561,14 @@
       "type": "product page",
       "accessed": "2026-12-26",
       "notes": "Opened and verified live 26 December 2026. Browser scorer for one match on a phone, tablet, or laptop with nothing to install: standard stopped clock of two 20-minute halves paused whenever the ball is out, or a running clock for social leagues. Goal, penalty or 10-metre, and own-goal taps with the scorer's name or number go into the match log. Accumulated fouls are counted per team in the half with a warning at five, since from the sixth foul the other team gets a direct free kick from the 10-metre mark with no wall. One timeout per team per half stops the clock and counts down the minute. A red card leaves the team a player short for two minutes or until the other team scores, with a prompt when a replacement may enter. Level knockout matches can go to extra time and a penalty shoot-out tracked kick by kick. First 20 matches without signing up, then a free account keeps scoring unlimited; a six-character match code sends the result to a league log or draw, and free stream overlays update as scoring happens."
+    },
+    {
+      "title": "Locked action component: focusable unavailable action with reason and refusal movement",
+      "url": "https://github.com/knowns-dev/knowns-ui/releases/tag/v0.17.0",
+      "category": "primitives",
+      "type": "release notes",
+      "accessed": "2026-12-26",
+      "notes": "Release dated 22 December 2026, opened and verified live: a free base component for keyboard-focusable disabled actions with tooltip reasons and a refusal shake, shipped alongside copy tiles, bottom navigation, and a floating scroller for wide tables."
     }
   ]
 }

@@ -7,6 +7,27 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Locked action row added in
+  `catalog/primitives.md` —
+  button-shaped control that
+  stays keyboard and pointer
+  reachable while unavailable,
+  lock named in words, exact
+  reason and unlock route in
+  tooltip and plain text,
+  attempt changes nothing and
+  answers with the reason,
+  brief refusal movement that
+  stops under reduced motion,
+  separate real unlock control,
+  readable contrast and
+  announced state, lock removed
+  whole when access is granted,
+  and secrecy and unseen-
+  prerequisite limits stated.
+  1 new source record (2571
+  total), opened and verified
+  live.
 - Futsal accumulated fouls,
   timeout, and short-handed
   board row added in
