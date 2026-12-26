@@ -20297,6 +20297,14 @@
       "type": "store listing",
       "accessed": "2026-12-26",
       "notes": "Listing opened and verified live 26 December 2026, version 3.0.2 dated four days earlier: worm bins are a full part of the workbench rather than an add-on, with feedings logged in two taps, harvests tracked by weight, moisture and temperature monitored, stacking towers managed, and castings value shown; the loop closes by applying castings to the plants the bin feeds; free ground is the first ten plants and a worm bin with the full care record, a single one-time unlock removes every limit, no subscription, no account, no advertising, no tracking, data on the device with daily backup to own storage, and offline working."
+    },
+    {
+      "title": "Homebrew fermentation batch and gravity log, December 2026",
+      "url": "https://zhukovskyi.space/apps/ferment/",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-26",
+      "notes": "Page opened and verified live 26 December 2026, checked against store listings 23 December 2026: a fermentation journal for cider, mead, kombucha, wine, and perry where status is read from gravity readings (same gravity for three days means done), strength and status preview while typing, readings editable with figures following, step-fed honey and sugar counted toward strength, stage and bottle-burping reminders, a bottling check comparing expected gas against bottle rating, priming sugar per bottle, printed labels, flavour splits with ratings, brew-again copies, seven days of automatic on-device copies, free backup and spreadsheet export, free for up to three batches in progress with paid unlimited batches, gravity chart, nutrient schedule, and corrections; on-device, offline, no account, estimates labelled with hydrometer measurement advised."
     }
   ]
 }

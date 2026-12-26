@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Homebrew fermentation batch and gravity log row added in
+  `catalog/patterns.md` — each batch kept by drink type with
+  its own stages, two-tap gravity readings with strength and
+  status previewed before saving, editable readings with
+  figures following, done only when gravity holds for three
+  days, step-fed honey and sugar counted toward strength,
+  stage and bottle-burping reminders, a bottling check of
+  expected gas against bottle rating, priming sugar per
+  bottle, printed labels, flavour splits with ratings,
+  brew-again copies, on-device offline records with free
+  backup and spreadsheet export, and free and paid ground
+  stated ahead.
+  1 new source record (2538 total), opened and verified live.
 - Worm bin feeding, tower, and castings harvest log row added in
   `catalog/patterns.md` — each bin and stacking tower kept
   separate with feeding, resting, and ready trays marked,
