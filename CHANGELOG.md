@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Pottery piece, glaze layer, and kiln firing journal row
+  added to `catalog/patterns.md` — each piece followed
+  through greenware, bisque, glazed, and fired stages
+  with stage photos and a before-and-after view, glaze
+  layers recorded from the bottom up with no limit by
+  kind, area, application, coats, and dip seconds, search
+  by ordered combination and filters across glaze, clay,
+  cone, atmosphere, kiln, stage, rating, tags, and dates,
+  each firing holding many pieces with kiln, target cone,
+  atmosphere, witness cones, and a ramp schedule timed
+  segment by segment, recipes with base materials scaled
+  to one hundred percent and additions on top, a batch
+  calculator whose rounding adds up to the target, and
+  versions side by side, daily and weekly backup
+  snapshots, a trash recovery window, complete export
+  always free, the free piece limit and what passing it
+  stops stated plainly, and calculated figures marked as
+  estimates with no food-safety claim from the journal
+  alone. 1 new source record (2531 total), opened
+  and verified live.
 - Fossil find log and specimen catalogue row added to
   `catalog/patterns.md` — a find logged in under a minute
   with photos, date, finder, locality, formation, and
