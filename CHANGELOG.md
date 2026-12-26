@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Lawn bowls end scoring, shot counting, and
+  rink aggregate row added in
+  `catalog/patterns.md` — format and rink
+  chosen first with ends, shot target, sets,
+  or a time limit, only one side scoring per
+  end from the bowls nearer the jack than the
+  other side's nearest, drawn and dead ends
+  kept apart, a measured-distance counter for
+  a close head copied in only on confirm,
+  running totals per rink beside the team
+  aggregate, delivery order and deciding ends
+  marked, earlier ends correctable with totals
+  and aggregate worked out again, wrist and
+  clubhouse board from one record with no
+  double-counted end on reconnect, and
+  offline, keeping, and price ground stated
+  ahead. 1 new source record (2554 total),
+  opened and verified live.
 - Curling end scoring, hammer, and club board
   row added in `catalog/patterns.md` — format
   and length chosen first from ready-made six,
