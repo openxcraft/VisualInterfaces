@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Beekeeping hive inspection log row extended in
+  `catalog/patterns.md` — opt-in swarm-call dispatch with a
+  travel radius, an arrival answer, and the exact address
+  shown only after the keeper is picked and confirms, a
+  collected swarm logged and turned into a hive in the same
+  flow, the local beekeeping year from a postcode with main
+  flow, summer dearth, fall flow, and forage plants, one-,
+  two-, and three-mile forage rings with acreage and a
+  satellite view, a forage calendar for apiaries outside the
+  home region, working sums and guides beside the record,
+  and free ground stated ahead with an optional contribution
+  unlocking nothing.
+  1 new source record (2539 total), opened and verified live.
 - Homebrew fermentation batch and gravity log row added in
   `catalog/patterns.md` — each batch kept by drink type with
   its own stages, two-tap gravity readings with strength and

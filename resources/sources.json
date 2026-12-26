@@ -20305,6 +20305,14 @@
       "type": "product page",
       "accessed": "2026-12-26",
       "notes": "Page opened and verified live 26 December 2026, checked against store listings 23 December 2026: a fermentation journal for cider, mead, kombucha, wine, and perry where status is read from gravity readings (same gravity for three days means done), strength and status preview while typing, readings editable with figures following, step-fed honey and sugar counted toward strength, stage and bottle-burping reminders, a bottling check comparing expected gas against bottle rating, priming sugar per bottle, printed labels, flavour splits with ratings, brew-again copies, seven days of automatic on-device copies, free backup and spreadsheet export, free for up to three batches in progress with paid unlimited batches, gravity chart, nutrient schedule, and corrections; on-device, offline, no account, estimates labelled with hydrometer measurement advised."
+    },
+    {
+      "title": "Beekeeping hive inspection log with swarm calls, December 2026",
+      "url": "https://apps.apple.com/iq/app/apiary-tools-hive-tracker/id6777284314?platform=tv",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-26",
+      "notes": "Listing opened and verified live 26 December 2026, version 1.9.0: new swarm calls where alerts report a swarm nearby, the keeper picks how far they will travel and says when they can get there, and only once picked and confirmed do they receive the address and directions, then log the swarm and turn it into a hive; a postcode gives the regional beekeeping year with main flow, summer dearth, fall flow, and forage plants, and a forage map draws 1, 2, and 3 mile rings with acreage inside each over a satellite view, with apiaries outside the home region getting the right forage calendar; nineteen calculators, more than forty guides, a glossary, a getting-started checklist that becomes tasks, season review, spreadsheet and document export, printable field sheets, equipment inventory, voice inspection, offline working with later sync, and every feature free with no subscription, no advertising, and no hive limit, an optional contribution unlocking nothing."
     }
   ]
 }
