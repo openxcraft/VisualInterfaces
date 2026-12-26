@@ -7,6 +7,31 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Aquaponics system water, fish, and crop record pattern added —
+  the system described as it stands, beds and tanks with plant
+  counts, area used, space left, and stocking, several systems
+  under one sign-in with the current one named; one screen with
+  fish count, total weight, and density against the keeper's
+  ceiling beside the water readings, each flagged in range or
+  out in words and marked sensor-measured or hand-entered with
+  its time; healthy ranges carried inside the capture form with
+  history behind each number and raw import and export; the
+  day's tests turned into a dosing plan, acidity corrected with
+  a named acid, nutrients as one mix for the day, nitrogen
+  shortfall flagged, targets per crop, amounts stated as worked
+  out from the readings entered; stocking, feed, and growth per
+  tank with feed conversion visible and a warning before density
+  passes the ceiling; every planting a batch with age, days to
+  harvest, and maturity share, moved or harvested from its card,
+  harvests logged against their batch; a leaf photograph read
+  against the system's own tests with confidence, checks,
+  actions, treatments that must never reach fish water, and what
+  was ruled out; dosing, spray, and jobs on one calendar with
+  fish-unsafe treatments marked before scheduling; comparison
+  charts with shaded healthy ranges and normalised scales;
+  early-access and paid limits named with a complete export.
+  1 new source record (2501 total).
+
 - Hot tub water test, dose, and drain record pattern added —
   each tub described once by volume, sanitiser, and extras, the
   test guided by the kit in hand with one tap per drop and strip
