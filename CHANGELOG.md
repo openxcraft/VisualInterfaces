@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Weaving draft, warp plan, and
+  loom step tracker row added in
+  `catalog/patterns.md` — threading,
+  tie-up, and treadling painted on
+  one canvas with a live cloth
+  preview, warp worked out by
+  colour with reed sleying and the
+  actual sett shown, and warping,
+  threading, and weaving kept as
+  separate step modes advanced
+  hands-free at the loom.
 - Cross-stitch chart marking, symbol
   highlight, and thread stash row
   added in `catalog/patterns.md` — an
