@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Quilt block layout, cutting
+  list, and fabric stash ledger
+  row added in
+  `catalog/patterns.md` — the
+  whole quilt seen before any
+  fabric is cut, a greyscale
+  value check, finished and cut
+  sizes kept apart, yardage
+  checked against the stash so
+  only the shortfall is bought,
+  reserved and used fabric as
+  separate reversible states,
+  true-size templates, real
+  stages with a photo journal,
+  and quilts private by default
+  with export at any time.
 - Pickleball rally scoring,
   server, and side board row
   added in `catalog/patterns.md`
