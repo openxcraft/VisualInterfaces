@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Fossil find log and specimen catalogue row added to
+  `catalog/patterns.md` — a find logged in under a minute
+  with photos, date, finder, locality, formation, and
+  period with its era, identification tentative until
+  sure, automatic or own specimen numbering, private
+  sites left out of exports unless switched on for that
+  export with coordinate precision from exact to region
+  only and location never read, search, group and period
+  filters, sorting by geologic age, printable, spreadsheet,
+  and museum exchange catalogues that repeat exactly,
+  loan-condition checkpoints with a custody chronology
+  flagging gaps and time reversals, corrections kept as
+  corrections, damaged-save recovery, labelled samples,
+  and a plain boundary against identifying, dating,
+  authenticating, or valuing specimens. 1 new source
+  record (2530 total), opened and verified live.
 - Foraging spot map, season call, and outing journal row
   added to `catalog/patterns.md` — every find pinned on a
   private colour-coded spot map grouped into zones, each
