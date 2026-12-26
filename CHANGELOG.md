@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Soap batch, mould, and cure record pattern added — each mould
+  described once by dimensions or water weight with bars, fresh
+  and cured weights, and cut positions, a minimum bar weight
+  ruling out lighter cuts, recipes written as percentages and
+  resized to the mould chosen with direct weight entry kept, lye
+  purity shown and changeable to the container in hand, fragrance
+  checked against supplier usage limits as a share of finished
+  soap including blends, every ingredient costed to a real cost
+  per bar with stock warnings before making day, a batch journal
+  with cut, photographs, notes, calendar cure date, and label
+  details, bar weights during curing sharpening later predictions,
+  no mandatory fields with missing inputs stated plainly, a
+  printed bench sheet in making order, safety and cure limits
+  stated, and free limits named before reliance.
+  1 new source record (2496 total).
+
 - Cheese make sheet and ageing room record pattern added — the
   recipe's steps become a checklist at the vat with time,
   temperature, and acidity logged per step, milk lots with test

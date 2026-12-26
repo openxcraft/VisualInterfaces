@@ -19961,6 +19961,14 @@
       "type": "article",
       "accessed": "2026-12-26",
       "notes": "Page opened and verified live 26 December 2026 (page updated 14 October 2026): make sheet started from a recipe with each step logged by time, temperature, acidity reading and titratable acidity from a phone or tablet, milk lots, volume, raw or treated, cultures and culture lot, rennet and amount, wheels made and yield on one sheet, test slip photograph attached to a milk lot; ageing room inventory by room and shelf with wheels left and readiness; earliest release date worked out from make date and recipe minimum age, never less than the raw-milk minimum, with early release refused and room temperature readings kept alongside; flip, rub, brush and wash care schedule logged in one tap with who and when, next due date moving forward; milk lot traceback to every make sheet and wheel batch with shelf position and wheels remaining; yield totalled by recipe each month; roles for owner, cheesemaker, ageing hand and read-only inspector or auditor login; date filtering, printing and spreadsheet download of the whole record; plan limits on logins, roles, rooms, recipes and sheets a month, trial records staying readable and exportable."
+    },
+    {
+      "title": "Soap batch, mould, and cure record page, opened December 2026",
+      "url": "https://soapstudio.app/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-26",
+      "notes": "Page opened and verified live 26 December 2026 (page updated 25 December 2026): cold-process, hot-process and liquid soap on phone, tablet and desktop, free to try with up to two saved recipes and a single purchase unlocking unlimited recipes, no subscription, account or advertisements, working offline; each mould described once or weighed empty and full of water, showing bars given, fresh and cured bar weights and where to cut, with a minimum bar weight never undercut; recipe written as percentages and sized to the mould chosen including lye and water, direct weight and total oil weight entry kept, one batch sized for several moulds; lye purity shown and changeable, pre-mixed lye solution amount worked out, hot process extra fat after the cook, liquid soap paste, dilution and containers filled, milk or other liquid replacing water; fragrance checked against supplier usage limits as a share of finished soap, blends tracked together; every ingredient costed to cost per bar with packaging and time for sellers, stock tracked with shortage warnings, batches exported to a spreadsheet; journal logging what went in, cut, photographs, notes, cure date in calendar and label details, bar weights during curing sharpening predictions; no mandatory fields, missing inputs stated plainly, printed sheets in making order, lye safety advice linked."
     }
   ]
 }
