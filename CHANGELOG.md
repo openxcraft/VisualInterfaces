@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Rock tumbling batch and grit stage log pattern added —
+  one record per barrel batch with material, hardness, start
+  weight, and media; the four stages in order with grit grade,
+  planned days, and the visible sign that ends each stage, the
+  coarse stage repeatable as its own ledger rows and material
+  schedules able to skip stages with the reason shown; grit
+  worked out from rock load with the arithmetic shown and the
+  barrel manual stated first where makers differ; the
+  two-thirds fill and water rule on every stage card; a locked
+  stage ledger with planned against actual days and weight
+  lost; a between-stage cleaning checklist covering eye
+  protection, slurry disposal, rinsing, separate polish media,
+  and broken-stone removal; stage-change reminders with a
+  calendar file, pausing without losing elapsed days, a result
+  and next-time note carried to the next batch, a printable
+  schedule and blank log, and records on the device with free
+  limits named.
+  1 new source record (2505 total).
 - Hydroponic reservoir mix and top-up record pattern added —
   any label recipe entered in its own units and scaled to the
   tank and strength in hand, the mix guided one part at a
