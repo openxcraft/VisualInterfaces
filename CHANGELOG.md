@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Private well water test record pattern added — no supplier tests
+  a private well, so the household record opens on the most recent
+  test with the next due date, results typed or photographed from
+  the laboratory report with every read value checked against the
+  paper before saving, bacteria as present or absent and other
+  readings as numbers in stated units, three plain verdicts
+  separating a secondary taste and staining guideline from a
+  health-based limit with the value and limit shown together, a
+  guide page per substance, trend charts with the limit drawn in,
+  a retest reminder twelve months from the latest test and
+  adjustable to six or twenty-four, the record's own limits stated
+  beside the verdicts, on-device keeping with no account, and free
+  versus paid parts named before reliance.
+  1 new source record (2494 total).
+
 - Battery charging limit, mobile data usage and roaming controls, and
   account recovery codes patterns added — fixed limit named apart from
   routine-learning mode with the trade-off beside each, learning
