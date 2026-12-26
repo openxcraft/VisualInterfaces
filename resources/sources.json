@@ -20665,6 +20665,14 @@
       "type": "product page",
       "accessed": "2026-12-27",
       "notes": "Opened and verified live 27 December 2026; version 1.8.0 dated 15 December. Threading, tie-up, and treadling are painted on one draft canvas with the woven cloth preview updating in real time and repeats resized by count; warp and weft bars are tinted to match the yarn stash. Warp requirements are estimated from finished dimensions, width, take-up, loom waste, and samples, in inches or centimetres, with yarn broken down by colour and a project sheet to share. Reed substitution shows the sleying order for the reed in hand and the actual sett it gives when the target cannot be matched; doubled ends double warp yarn while width, weft, and heddle counts stay accurate; drafts can be flipped side to side or top to bottom. Warping, threading, and weaving are separate step modes with large markers for the exact warp end, threading group, or treadle pick, advanced hands-free by voice or a watch companion, with direct jumps to any end or pick for checking and repair. Loom setup covers treadle or shaft display, rising or sinking shed, threading direction, and 4 to 16 shafts. Draft files import from files, mail, or cloud storage. Fully offline at the loom with no login, account, or cloud upload required. Free tier includes a sample pattern, two custom drafts, and two imports; a paid tier unlocks unlimited drafts and imports by one-time or annual purchase."
+    },
+    {
+      "title": "Resin and epoxy calculator: mould volume, ratio, and cure time",
+      "url": "https://shobfree.com/resin-epoxy-mix-calculator",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-27",
+      "notes": "Opened and verified live 27 December 2026; content last reviewed 2 November 2026. Moulds are listed by shape (rectangles and trays, round coasters and cylinders, domes, cones, triangular prisms, rings and bangles, or a river table with the wood share subtracted) with size and quantity, totalled with a waste allowance, and split into part A and part B in grams and millilitres. The mix ratio is entered as the label states it, by volume or by weight, converting through each part's own density; pigment is worked out by percentage. The deepest mould is divided by the maximum layer depth to suggest pours spaced by the recoat time, and a timeline gives clock times and day numbers for each pour, pot life end, demoulding, and full cure from the pour start. Presets are generic examples rather than brand data, heat build-up is not predicted, cure times are not adjusted for room temperature or humidity, and the safety data sheet governs skin protection. Runs in the browser with input kept on the device and named jobs saved locally; a printable job sheet takes the numbers to the bench."
     }
   ]
 }

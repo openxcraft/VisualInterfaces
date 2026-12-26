@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Resin casting mould volume, mix
+  ratio, and cure timer row added
+  in `catalog/patterns.md` — each
+  mould listed by shape and
+  quantity, the ratio kept as its
+  label states it by weight or by
+  volume with both densities, part
+  A and part B shown in grams and
+  millilitres with waste and
+  pigment allowances, deep pours
+  split into recoat-spaced layers,
+  and pot life, demoulding, and
+  full cure laid out as clock
+  times from the pour.
 - Weaving draft, warp plan, and
   loom step tracker row added in
   `catalog/patterns.md` — threading,
