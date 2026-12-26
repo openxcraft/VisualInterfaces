@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Scale railway layout planner and running board pattern added —
+  room and baseboards first with reach and daylight judged before
+  track, scale and track library fixed with custom pieces defined
+  route by route, flexible track showing its radius live with a
+  warning near the layout minimum, transition curves and cut
+  points in straight runs only; heights on the track with parallel
+  lines levelled to climb as one and generator choices stated and
+  editable; named layers for rails, boards and scenery; blocks
+  built from selected track with detection sections isolated
+  exactly or at rail joints and separate counts for open line and
+  stations; turnout and signal addresses on the plan with paired
+  crossover and distant-signal switches; a build plan counting
+  parts, occupancy inputs and outputs with one section name across
+  plan, wiring and running board; imports listing what did not
+  come over; running-board buttons, plain-order rules with an
+  otherwise branch, closed blocks, and measured speed training;
+  shared layouts with per-layout editing roles and change notices,
+  and a published viewer with owner-chosen starting view and size.
+  1 new source record (2506 total).
 - Rock tumbling batch and grit stage log pattern added —
   one record per barrel batch with material, hardness, start
   weight, and media; the four stages in order with grit grade,
