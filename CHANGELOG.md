@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Handball match clock, suspension
+  timers, and team timeout board row
+  added in `catalog/patterns.md` — rule
+  preset named before throw-off, senior
+  and youth half lengths with count-up or
+  countdown clock, one-tap goals with
+  take-back, numbered two- and
+  four-minute suspensions served in full
+  whatever the score does, one-minute
+  team timeouts checked against the half
+  and closing-minutes limits, extra time
+  then seven-metre throws, remote and
+  hall-screen views kept apart with
+  code-joined extra screens, buzzer and
+  keep-awake warning, and free watermark
+  and advert limits stated ahead. 1 new
+  source record (2559 total), opened and
+  verified live.
 - Water polo quarter clock, exclusion
   timers, and man-up board row added in
   `catalog/patterns.md` — match shape and
