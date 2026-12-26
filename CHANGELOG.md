@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Basketball game clock, shot
+  clock, and team foul board row
+  added in `catalog/patterns.md` —
+  rule preset named before tip-off,
+  game and shot clocks run together
+  from one fixed control with tenths
+  in the last minute, full and short
+  shot-clock resets labelled by how
+  possession changed, shot clock
+  blanking below the game clock and
+  its own higher buzzer, +1/+2/+3
+  scoring with take-back, team fouls
+  with penalty or bonus marker,
+  timeouts stopping both clocks,
+  possession arrow, typed clock
+  correction, undo, separate display
+  window, on-device saving from the
+  wall clock, and stated limits. 1 new
+  source record (2561 total), opened
+  and verified live.
 - Ice hockey period clock, penalty
   clocks, and power-play strength
   board row added in
