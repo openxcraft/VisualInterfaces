@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Allotment plot application and waiting list, home exchange listing and
+  swap agreement, and language exchange partner matching patterns added
+  — who runs each allotment site and where its application goes stated
+  first, with per-site waiting position, viewing before accepting, rent
+  and concessions, and tenancy rules before signing; exchange type named
+  before any home swap request with no rent between members, nothing
+  agreed until both sides confirm the written checklist inside the
+  service, and insurance and lease checks before the first swap; and
+  language exchange profiles matched on schedule and goal, sessions
+  split by the clock with a correction setting the learner chooses, and
+  safety rules designed in. Three new improvement actions added (899
+  seed library borrowing and return, 900 clothing swap event, 901
+  community choir joining and trial rehearsal), three gaps with no
+  existing row. Coverage matrix updated (Full 612, Gap 67). 3 new source
+  records (2549 total), opened and verified live.
+
 - Snooker frame scoring and break display row
   added in `catalog/patterns.md` — only the balls that
   are on offered, in ball colours with values written
