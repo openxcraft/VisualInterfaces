@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Ice fishing trip, hole map,
+  and winter catch diary row
+  added in `catalog/patterns.md`
+  — trip conditions kept apart
+  from catch lines, hole depth
+  and ice thickness never merged,
+  a hand-sketched lake with
+  numbered holes labelled as a
+  sketch, no past measurement
+  presented as certifying ice
+  as safe, and own-history
+  summaries showing the number
+  of trips behind each claim.
 - Firewood seasoning stack and
   winter fuel log row added in
   `catalog/patterns.md` — batches

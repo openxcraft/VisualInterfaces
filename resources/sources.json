@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "sources": [
     {
       "title": "Design trends overview for 2026",
@@ -20625,6 +20625,14 @@
       "type": "product page",
       "accessed": "2026-12-26",
       "notes": "Version 2.0 dated 10 November, opened and verified live 26 December 2026. Stock is kept by batch, storage place, and species with estimates marked; processing records logs received, cut, split, and stacked, and a batch can be split without creating or losing wood. Seasoning keeps moisture readings against a target set by the keeper and shows reading coverage per batch; only wood the keeper confirms counts as ready, and the listing states it never certifies wood as dry or safe to burn. Ready wood can be reserved for this season, a future winter, or someone else. Burns are logged against a batch by volume or own containers, days with no burn can be recorded, and a day with no entry is unknown, not zero. The winter planner compares scenarios from the keeper's own numbers, with still-seasoning wood shown as hypothetical, never as stock. A stock ledger records every change, totals equal the sum of entries, mistakes are undone by reversal, and nothing goes below zero. A stack builder works in metric or imperial sizes with cubic volume, cords, and face cords sized by the keeper. Free ground covers the batch list, stack builder, moisture journal, readiness review, burn journal, ledger, one winter scenario, and an inventory report; a one-time unlock adds unlimited batches, scenario comparison, forecasts, cost tracking, reconciliation, all reports, spreadsheet export, and backup, with records never hidden if access lapses. Offline with no account; records stay on the device."
+    },
+    {
+      "title": "Ice fishing diary: trip conditions, catch lines, and hole map",
+      "url": "http://play.google.com/store/apps/details?id=net.willowbyte.icefishdiary",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-27",
+      "notes": "Updated 24 November 2026, opened and verified live 27 December 2026. A winter trip is logged with lake, spot, hole depth, ice thickness, air temperature, sky, wind, pressure trend, lure, and a one-to-five day rating. Each trip holds any number of catch lines with species from a short winter list or typed by hand, count, total weight, longest fish in centimetres or inches, and whether the fish went back. Favourite spots can be saved and the lake sketched by hand, tapping to drop numbered holes with depth and a short note. Summaries read only the keeper's own entries and point out which depth bites most often, which pressure trend works best, and which spot is best. Everything stays on the phone with no account, no advertising, no internet, and no permissions."
     }
   ]
 }
