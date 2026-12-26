@@ -7,6 +7,27 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Curling end scoring, hammer, and club board
+  row added in `catalog/patterns.md` — format
+  and length chosen first from ready-made six,
+  eight, and ten end games with extra-end,
+  concession, delivery, and wording rules
+  changeable, first hammer by side or coin toss,
+  only one side scoring per end from the stones
+  nearer the button than the other team's best,
+  blank and tied-measure ends kept apart, hammer
+  moved by the format's rule with the mixed
+  doubles power play once per team, line score
+  and club board shown from one record, stones
+  left and next to throw beside the score,
+  earlier ends correctable with totals, hammer,
+  steals, and blanks worked out again, steal,
+  force, and hammer-conversion counts under a
+  definition stated where shown, optional stone
+  ratings kept apart from the end score, and
+  no-account and account ground stated ahead.
+  1 new source record (2553 total), opened and
+  verified live.
 - Tenpin frame scoring, league average, and
   handicap record row added in
   `catalog/patterns.md` — ball-by-ball entry from
