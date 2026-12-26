@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Pickleball rally scoring,
+  server, and side board row
+  added in `catalog/patterns.md`
+  — one tap per rally working
+  out score, serve, server
+  number, and standing places,
+  side-out and rally scoring
+  kept apart, the spoken call
+  order shown with a small
+  court, and undo restoring
+  serve and places with the
+  score.
 - Ice fishing trip, hole map,
   and winter catch diary row
   added in `catalog/patterns.md`
