@@ -7,6 +7,33 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Streaming household viewer profiles, Pet adoption application,
+  and Lost property reporting rows added to `catalog/patterns.md`,
+  completing roadmap actions 884, 885, and 886 — a child profile
+  never presented as protection while an unlocked adult profile
+  sits one tap away, every unrestricted profile lockable, creating
+  a profile checkable, an exit challenge named as different from a
+  lock, where controls can actually be changed, the new-profile
+  default rating, unrated live content, purchase locks and device
+  time limits as separate layers, and a verification check on
+  every device; animal suitability before applying, applying
+  committing the person to nothing with a reply window, steps in
+  order with a reserved state, deposit and refund position before
+  payment, home-check changes blocking adoption until done, fees
+  by species and age with what remains at the adopter's cost, and
+  adoption-day terms, balance, vet history, and insurance; a lost
+  report asking colour, size, brand, and distinguishing features,
+  routed to the operator that actually holds the item, a reference
+  number at once with found items taking days to enter the
+  database, updates on a stated cadence, found-item holding and
+  transfer terms with deadline reminders, and cannot-store items
+  named with their handling. Three new roadmap actions added
+  (896 repair café session, 897 toy library membership and
+  borrowing, 898 community fridge sharing), each a genuine gap.
+  Coverage matrix updated (three rows to Full; three new Gap
+  items; Full 609; Gap 67). 3 new source records (2523 total),
+  opened and verified live.
+
 - Backyard flock egg and hatch log pattern extended in
   `catalog/patterns.md` — eggs followed after collection as a
   running inventory, each day's count carrying colour, size, and
