@@ -20545,6 +20545,14 @@
       "type": "product page",
       "accessed": "2026-12-26",
       "notes": "Opened and verified live 26 December 2026. Board for field lacrosse with four quarters plus overtime, settable period length (15-minute quarters as the college setting), and a configurable shot clock: 80 seconds for college field play, 52 for the professional game, 30 for box, started on the whistle rather than when the game clock runs, stopping with the game clock and resetting on a change of possession or with one tap. Goals by simple plus and minus controls, possession indicator, timeouts per team kept on the narrow stacked layout. Each penalty counts down with the player's number and the board shows man-up or two-man-up; while a releasable penalty runs the other team gets a second goal button that adds the goal and ends the penalty in one tap, the plain goal button leaves it running, and a non-releasable penalty always runs its full time. One switch for girls' and women's rules replaces penalties with green, yellow, and red cards, each with the player's number, a countdown, and a settable time, and adds draw-control counts. Team colours, crests, and names saved as presets; wide, narrow, compact, and full-screen layouts. Controlled from a phone, admin link shared with a second scorekeeper, venue screen by typing a code into its browser, stream overlay from one link with transparent ground. Free plan with essential features, paid plans for custom branding and ad-free use, quote and invoice purchasing for schools and clubs."
+    },
+    {
+      "title": "Field hockey scoreboard with penalty corners, cards, and suspension timers",
+      "url": "https://boardbylink.com/field-hockey-scoreboard",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-26",
+      "notes": "Opened and verified live 26 December 2026. Board with four 15-minute quarters as the standard, settable quarter length from 10 to 17 minutes, overtime periods appearing after the fourth quarter, and a horn at 0:00. One tap per goal with minus and undo for a disallowed goal; penalty corner and shot counters beside each score. Green, yellow, and red card counters kept separate from suspension timers of 2 minutes for green and 5 or 10 for yellow, anchored to the game clock so they pause on whistles, survive clock corrections, and carry into the next quarter; red is permanent with no replacement. Automatic player-up marker, full-screen display, swap sides at half time, live view link and code opening in any browser with no account while only the edit link controls. Shoot-out recorded beside a level score rather than changing it. Free board."
     }
   ]
 }

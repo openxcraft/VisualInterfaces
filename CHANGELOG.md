@@ -7,6 +7,30 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Field hockey quarter clock,
+  penalty corner, and card
+  suspension board row added in
+  `catalog/patterns.md` — four
+  15-minute quarters with
+  settable length and overtime,
+  one tap per goal with
+  take-back for a disallowed
+  goal, penalty corner and shot
+  counters beside each score,
+  card counters kept apart from
+  suspension timers, 2, 5, and
+  10 minute countdowns anchored
+  to the game clock and carried
+  across quarters, red treated
+  as permanent, player-up
+  marker, full-screen display,
+  swap sides at half time, live
+  view link with no account,
+  shoot-out recorded beside a
+  level score, and free ground
+  stated ahead. 1 new source
+  record (2569 total), opened
+  and verified live.
 - Lacrosse quarter clock, shot
   clock, and penalty release
   board row added in
