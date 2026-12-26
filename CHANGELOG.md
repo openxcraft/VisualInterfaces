@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Chess training, game review, and repertoire drill row added in
+  `catalog/patterns.md` — move labels by winning chance given up
+  with plain-words reasons and the reply drawn, retrying own
+  mistakes, rated puzzles by theme with daily, sprint, and
+  streak runs and rating effect stated first, mistake puzzles
+  returning after 1, 3, 7, 14, and 30 days, weak-spot profile
+  by phase, theme, and opening over 30-day windows, opening
+  explorer with spaced repertoire drill, optional named helps,
+  program opponents stated with rating and style, import by
+  username or notation with variant kept, position editor,
+  on-device working with cached puzzle bands, and three daily
+  goals. 1 new source record (2535 total), opened and verified
+  live.
 - Butterfly, moth, and caterpillar field journal row added in
   `catalog/patterns.md` — three likely species with match share
   and telling-apart notes, life-stage label, genus-level and
