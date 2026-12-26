@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Coffee roasting log and repeat profile pattern added to
+  `catalog/patterns.md` — plan from named points or a past roast with
+  drying, browning, and development shares stated, live curve read as
+  ahead, behind, or on plan; wireless or hand logging with probes
+  named and stale readings never shown as live; one-tap event marks
+  with undo and heat and air changes flagged on the chart; alarms
+  before events and at temperature, time, or development share;
+  saved or imported profiles as a faint target, scaled to a bigger
+  batch; green bean lots deducted on roasting, blends across lots;
+  roasted weight, colour, taste notes, rating, and days since roast
+  with a rest target; comparison aligned on roast events; bag labels
+  from the record with a saved printer adjustment; works with no
+  account or signal, file backup and plain export, storage limits
+  and the end-of-plan backup window stated. 1 new source record
+  (2512 total), opened and verified live.
+
 - Scuba dive logbook, site memory, and trip planner pattern added to
   `catalog/patterns.md` — hand entry in seconds or wireless download
   from a dive computer with duplicates skipped and the verified share
