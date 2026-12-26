@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Rotary laser engraving setup,
+  calibration, and wrap check row
+  added in `catalog/patterns.md`
+  — the item chooses how it is
+  held, diameter and circumference
+  stay linked, movement per full
+  turn is proven with a one-turn
+  test and a tape test shape, and
+  a full wrap is checked at the
+  seam before the real piece is
+  marked.
 - Machine embroidery design check,
   hoop fit, and format conversion
   row added in `catalog/patterns.md`
