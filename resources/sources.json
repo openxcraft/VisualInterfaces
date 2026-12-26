@@ -20145,6 +20145,14 @@
       "type": "product page",
       "accessed": "2026-12-26",
       "notes": "Page opened and verified live 26 December 2026: a seed box where each packet is recorded once with quantity in seeds, grams, millilitres, or packets, variety, source as bought, saved, gifted, or swapped, use-by date, usual sprouting share, storage place, and a free note; every packet labelled good, expiring soon within sixty days, or expired, with an expiry filter for sowing those first; sowing from a packet when placing a plant, the planting remembering the packet and variety, the plant page showing packets and seeds held, and the count left as set rather than drawn down by sowing; a logged seed harvest prompting to save the seed as a packet marked saved; saved, bought, gifted, and swapped compared crop by crop on average harvest and sprouting only once a crop has at least two plantings from each source; free up to ten packets with a used counter, paid tier adding unlimited packets and the source comparison."
+    },
+    {
+      "title": "Terrarium climate control app page, December 2026",
+      "url": "https://thejunglevault.com/junglesim/app/",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-26",
+      "notes": "Page opened and verified live 26 December 2026: a terrarium added by name alone with care log, weekday feeding plan, reminders, and dated notes working free from the first day, a sensor or controller joining later bringing climate into the same terrarium; live temperature and humidity per sensor with the average and current season, pairing by scanning a code in three steps, and an example terrarium with simulated readings when no sensor is owned; with a controller and up to eight smart plugs, lights, ultraviolet lamp, mister, fogger, heat mat, fans, and waterfall run by climate, schedule, and season, targets at a glance showing ranges, season, and every plug with name, state, and power drawn now, on and off times per plug including chosen weekdays only; a target range, a lower temperature while lights are off, and absolute limits never to be crossed; a year plan of seasons for temperature, humidity, and day length with gradual change between seasons; day and month charts with feedings, cleanings, and eggs on the same timeline; push alerts when a reading leaves its range and when it returns, when care is due, and when a sensor battery runs low; power use as watts now and kilowatt-hours today and over thirty days per plug; export of animal and plant lists, settings, and sensor data as text or spreadsheet for one terrarium or all; free for up to ten terrariums and thirty animals with every sensor and plug function included, paid tiers adding single-animal records, pedigrees, papers, and a room plan, stated as coming soon with prices liable to change, and nothing deleted when payment ends, records above the free limits staying visible with only adding more stopped."
     }
   ]
 }

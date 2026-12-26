@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Reptile and amphibian care log pattern extended in
+  `catalog/patterns.md` — an enclosure existing by name alone before
+  hardware joins, its climate appearing in the same record later;
+  live temperature and humidity per sensor beside the average and
+  the current season, pairing by scanning a code, and a labelled
+  example enclosure with simulated readings kept out of real
+  history; targets at a glance with every controlled plug named
+  with state and power drawn, weekday-limited schedules, and three
+  distinct levels of target range, night drop, and absolute limits
+  never to be crossed; a year plan of seasons for temperature,
+  humidity, and day length changing gradually; day and month
+  climate charts with feedings, cleanings, and eggs on the same
+  timeline; alerts on leaving and returning to range, care due,
+  low sensor battery, and a silent sensor shown as its own state;
+  power use per plug now, today, and over thirty days; export of
+  lists, settings, and sensor data; free limits as running counts
+  with sensors and plugs working on the free ground and nothing
+  deleted when payment ends. 1 new source record (2519 total),
+  opened and verified live.
+
 - Seed packet and sowing calendar pattern extended in
   `catalog/patterns.md` — packet provenance recorded as bought,
   saved, gifted, or swapped with a free note, quantity kept in seeds,
