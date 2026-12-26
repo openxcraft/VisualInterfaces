@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Seed packet and sowing calendar pattern extended in
+  `catalog/patterns.md` — packet provenance recorded as bought,
+  saved, gifted, or swapped with a free note, quantity kept in seeds,
+  grams, millilitres, or whole packets beside storage place and usual
+  sprouting share; freshness judged in words as good, expiring soon
+  within a stated window, or expired, with an expiring-soon filter
+  making a sow-first list; sowing picks the packet and the planting
+  remembers it and its variety while the plant page shows packets and
+  seeds held, with whether sowing draws the count down stated; a
+  logged seed harvest offering to keep the seed as a saved packet in
+  place; saved against bought, gifted, and swapped compared crop by
+  crop on harvest and sprouting only once a crop has at least two
+  plantings from each source, thin evidence said aloud; free packet
+  limit shown as a running counter with unlimited packets and the
+  source comparison as the paid ground. 1 new source record (2518
+  total), opened and verified live.
+
 - Log message pattern grouping pattern added to `catalog/patterns.md` —
   repeated log lines collapsed into message shapes with typed
   placeholders for the variable parts, opened from the same search and
