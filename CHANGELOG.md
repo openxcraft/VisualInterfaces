@@ -7,6 +7,30 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Mushroom grow batch log pattern extended in
+  `catalog/patterns.md` — culture lineage traced both ways, each
+  source, dish, liquid culture, and grain spawn carrying a code from
+  its parent so a block traces back to jar, plate, and source and a
+  contaminated plate lists everything that came from it; printable
+  block labels with expected colonisation date and write-in flush
+  lines so the shelf matches the record, and delivery labels carrying
+  the batch number so a question about a box leads back to its
+  culture, with buyers and suppliers kept in an address book and sold
+  and unsold harvest tellable apart; contamination cause asked at
+  marking with the prior stage kept, losses ranked by blocks taken
+  with their cost, unidentified losses counted but attributed
+  nothing, and the ranking declared untrustworthy while they match
+  the identified ones; loss comparisons by species, substrate, spawn
+  source, and cause with no verdict under three bags a side; run
+  costs giving cost per unit weight by method and strain with failed
+  runs counted and margin beside a selling price; weekly harvest
+  totals from dated flushes, undated ones counted separately; an
+  overdue-colonisation flag against typical species ranges; the free
+  no-account log kept whole, opt-in private-link backup with who can
+  read the server copy stated beside it, and paid ground named
+  without shrinking the free log. 1 new source record (2515 total),
+  opened and verified live.
+
 - Beehive inspection and mite log pattern added to
   `catalog/patterns.md` — each apiary and hive set up once with hive
   type and queen year and marking colour; a glove-friendly tap
