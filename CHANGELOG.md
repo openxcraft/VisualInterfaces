@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Machine embroidery design check,
+  hoop fit, and format conversion
+  row added in `catalog/patterns.md`
+  — a bought pack opened as it
+  arrived, every design shown in
+  true colour order with stitch
+  count, jumps, and trims, fit
+  answered in words against the
+  maker's own hoops, thread numbers
+  matched from machine makers'
+  charts, a true-size template with
+  a printed ruler, and conversion
+  read back and refused if any
+  stitch would move beyond a small
+  stated tolerance.
 - Resin casting mould volume, mix
   ratio, and cure timer row added
   in `catalog/patterns.md` — each

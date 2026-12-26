@@ -20673,6 +20673,14 @@
       "type": "product page",
       "accessed": "2026-12-27",
       "notes": "Opened and verified live 27 December 2026; content last reviewed 2 November 2026. Moulds are listed by shape (rectangles and trays, round coasters and cylinders, domes, cones, triangular prisms, rings and bangles, or a river table with the wood share subtracted) with size and quantity, totalled with a waste allowance, and split into part A and part B in grams and millilitres. The mix ratio is entered as the label states it, by volume or by weight, converting through each part's own density; pigment is worked out by percentage. The deepest mould is divided by the maximum layer depth to suggest pours spaced by the recoat time, and a timeline gives clock times and day numbers for each pour, pot life end, demoulding, and full cure from the pour start. Presets are generic examples rather than brand data, heat build-up is not predicted, cure times are not adjusted for room temperature or humidity, and the safety data sheet governs skin protection. Runs in the browser with input kept on the device and named jobs saved locally; a printable job sheet takes the numbers to the bench."
+    },
+    {
+      "title": "Machine embroidery design viewer and converter listing",
+      "url": "https://apps.apple.com/sn/app/stitchscope-embroidery-viewer/id6820528199?platform=watch",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-27",
+      "notes": "Opened and verified live 27 December 2026; version 1.0.2 dated 9 December. Opens the common machine embroidery formats and shows every stitch in true colour order with size, stitch count, colours, jumps, and trims; a design check flags long stitches, long jumps, and empty or oversized designs, and a stitch player runs the design in sewing order at a chosen speed. A bought pack opens as it arrived with every design as a thumbnail and can be saved in the machine's format at once. Hoops are recorded once, standard or typed sizes, and fit is answered in words: fits, fits if rotated, or too large by a stated number of millimetres. Colours are matched to thread numbers from machine makers' charts with a shareable thread list, and a true-size template prints with a centre cross and a 50 mm ruler. Every conversion is read back and refused if a stitch would move more than 0.1 mm, the original file is never changed, and a seller pack gathers all formats, a preview image, and a design sheet in one folder. Viewing, checks, hoop fit, and thread numbers are free; conversion and export sit behind a one-time purchase with no subscription and no account, files stay on the device, and a converted design is always test-stitched before production."
     }
   ]
 }
