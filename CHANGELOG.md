@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Sauna and cold plunge session log row added to
+  `catalog/patterns.md` — one-tap hot and cold phase timer
+  with cycle count, pause, resume, and round restoration,
+  a filled-in draft on finish, Finnish, infrared, and
+  steam sessions kept distinct, saved rooms with heater
+  kind and cold source, weekly goal, streak, trends, and
+  mood shift from own scores, consent-first suggested
+  protocols with sent fields named, practice guidance,
+  optional reminders, free and paid ground named, and
+  the stated safety boundary. 1 new source record
+  (2526 total), opened and verified live.
 - Greenhouse climate dashboard pattern extended in
   `catalog/patterns.md` — hand-kept and imported readings
   beside the live view: quick air and leaf deficit check with
