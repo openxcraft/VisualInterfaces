@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Greenhouse climate dashboard pattern extended in
+  `catalog/patterns.md` — hand-kept and imported readings
+  beside the live view: quick air and leaf deficit check with
+  condensation margin and working shown, hour-by-hour zone
+  targets, sensor placement and calibration record, decimal
+  comma entry, logger import with column, unit, and time-zone
+  mapping, preview with rejected rows, duplicate catching and
+  an import receipt, observed-against-plan share inside
+  tolerance, daily light integral with gaps left unfilled and
+  partial days marked, intervention windows, guarded export,
+  and the stated no-control, no-diagnosis boundary. 1 new
+  source record (2525 total), opened and verified live.
 - Aquarium care and water log pattern extended in
   `catalog/patterns.md` — colour-chart values as tap targets
   beside free typing, status and trend arrow per parameter,
