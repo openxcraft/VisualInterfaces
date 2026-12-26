@@ -7,6 +7,33 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Rugby match clock, sin-bin
+  countdowns, and bench minutes
+  board row added in
+  `catalog/patterns.md` — code
+  chosen before kick-off
+  (fifteen-a-side, sevens, tens,
+  league, touch, junior
+  non-contact) loading its own
+  scoring buttons, half length,
+  sin-bin length, and substitution
+  rules, only the taps that code
+  can award, score, clock, cards,
+  and minutes on one one-handed
+  screen, a yellow card starting
+  that player's sin-bin countdown,
+  on-field minutes, points, and
+  cards beside a bench strip with
+  waiting time, minimum-play
+  warnings while there is still
+  time to act, offline tap queue
+  with undo, second-person scoring
+  on a larger screen, box score
+  and final-result notice at full
+  time, and free and paid ground
+  stated ahead. 1 new source
+  record (2564 total), opened and
+  verified live.
 - Cricket ball-by-ball
   scorecard, wagon wheel, and
   pitch map row added in
