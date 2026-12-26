@@ -7,6 +7,30 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Backyard flock egg and hatch log pattern extended in
+  `catalog/patterns.md` — eggs followed after collection as a
+  running inventory, each day's count carrying colour, size, and
+  a note and eggs leaving recorded as sold, used, or given away
+  so stock on hand is derived rather than typed afresh, with a
+  bird's first egg marked as its own dated event; moult and
+  brooding periods overlaid on the production chart so a dip is
+  read against the birds' state, and a single flock health score
+  stating its inputs — health events, medication status, and
+  production trend — beside the records behind it; vital-sign
+  readings in the per-bird history with health checks at a
+  chosen interval; a profile and maintenance log per coop, a
+  document store for receipts, papers, and test results, and a
+  dated journal linked to a flock or bird and searchable by word
+  or tag; the same record shape serving other kept birds with
+  the species named; on-device records with every remaining
+  network use named — purchase validation, a forecast from
+  approximate location only when a weather view is on, and voice
+  transcription without stored audio; a paid tier sold once
+  with its trial length and nothing renewing stated, extended
+  charts, weather overlays, cost per egg, and full export as
+  the paid ground. 1 new source record (2520 total), opened and
+  verified live.
+
 - Reptile and amphibian care log pattern extended in
   `catalog/patterns.md` — an enclosure existing by name alone before
   hardware joins, its climate appearing in the same record later;
