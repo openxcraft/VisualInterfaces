@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Foraging spot map, season call, and outing journal row
+  added to `catalog/patterns.md` — every find pinned on a
+  private colour-coded spot map grouped into zones, each
+  outing kept as a session with track, finds, and notes,
+  custom species beside the catalogue, the season read
+  from recent local weather crossed with each species'
+  pattern with its tuning named and a longer wait after
+  drought explained, when-to-go notice per zone, one-tap
+  lock-screen logging for up to three pinned species,
+  offline zone maps with relief, back-to-start guidance
+  with distance, direction, and height change, a warning
+  in time to return before dark, past-years reminders
+  around the same dates, a season picture with no map or
+  locations, reference pages with look-alikes and toxic
+  warnings, a tracker-not-identifier boundary with deadly
+  look-alikes named, private storage choices, and free
+  and paid ground named ahead. 1 new source record
+  (2529 total), opened and verified live.
 - Aurora hunt forecast, alerts, and sighting log row added
   to `catalog/patterns.md` — one plain tonight call weighing
   activity, cloud, and darkness together, viewing score and
