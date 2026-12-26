@@ -20185,6 +20185,14 @@
       "type": "guide",
       "accessed": "2026-12-26",
       "notes": "Page opened and verified live 26 December 2026, updated 15 October 2026: a public fridge where neighbours leave surplus food for anyone to take free of charge, usually with no voucher, referral, or proof of income; donations edible, in date, sealed, and correctly stored, with raw meat, raw fish, open containers, alcohol, and homemade ready-to-eat meals normally excluded and the rules on the door deciding; take what will genuinely be eaten and leave the rest, check date and seal, put nothing opened back, clean spills, use the contact note if full, broken, or dirty; chilled contents at or below about five degrees with thermometer readings noted once or twice a day; best before explained as quality and use by as safety; daily tidy and weekly clean by volunteers."
+    },
+    {
+      "title": "Aquarium water test log and dosing page, December 2026",
+      "url": "https://zhukovskyi.space/apps/tanklog/",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-26",
+      "notes": "Page opened and verified live 26 December 2026, checked against store listings 23 December 2026: unlimited water tests with no monthly cap for one tank free, with every calculator and reminder and the nitrate trend chart; paid part adds more tanks, every trend chart, a weekly dosing schedule, and spreadsheet export; tap the number read off the test kit colour chart or type any number; target ranges by tank type, each editable; status, trend arrow, and full history per parameter; water-change size worked out to bring nitrate, ammonia, or nitrite back to target and logged in one tap, with repeated changes counted; nitrogen cycle followed stage by stage from the keeper's own tests; tank rhythm for change size and frequency from own tests; re-test prompt a few days after a change or high reading; share the tank as a picture; same-as-last-test fill; calculators showing formulas with sources for dry and liquid doses, carbon dioxide from acidity and carbonate hardness, free ammonia at stated acidity and temperature, salt and salinity conversion with scale named, water-change outcomes, and volume from inside dimensions; home-screen widget with next change, done control, and last test as coloured dots; records on the device, no account, works offline, backup to a file; calculations stated as estimates, product label governs, test before dosing more."
     }
   ]
 }

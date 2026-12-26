@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Aquarium care and water log pattern extended in
+  `catalog/patterns.md` — colour-chart values as tap targets
+  beside free typing, status and trend arrow per parameter,
+  nitrogen cycle stage read from the keeper's own tests,
+  water-change size to target counting the new water with
+  repeated smaller changes counted and a re-test prompt
+  afterwards, tank rhythm drawn from own readings,
+  calculators showing their working and source with the
+  estimate and product-label boundary stated, share as a
+  picture, home-screen widget, and free and paid limits
+  named. 1 new source record (2524 total), opened and
+  verified live.
 - Rainwater cistern level and refill row added to
   `catalog/patterns.md` — level in percent, litres, and height
   from a floor pressure sensor, tank list or hand-entered
