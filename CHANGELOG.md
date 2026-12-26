@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Aurora hunt forecast, alerts, and sighting log row added
+  to `catalog/patterns.md` — one plain tonight call weighing
+  activity, cloud, and darkness together, viewing score and
+  best time with reasons one tap away, hourly cloud, moon,
+  and sunset for the chosen place, approximate location by
+  default and any place searchable for a trip, forecasts
+  worded as probabilities never promises, storm, flare,
+  ejection, and viewing-window alerts set apart with sound,
+  vibration, and pop-up per kind, live readings secondary
+  with source, freshness, and plain-language guides, every
+  hunt logged seen or not with photos, notes, and the
+  conditions at that moment, one-file backup export and
+  import, and free and paid ground named ahead.
+  1 new source record (2528 total), opened and verified
+  live.
 - Caving trip logbook and camp record row added to
   `catalog/patterns.md` — cave, objective, depth, and time
   underground first, six objectives chosen up front and
