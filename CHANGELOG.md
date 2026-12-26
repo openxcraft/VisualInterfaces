@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Aquarium care and water log row extended in
+  `catalog/patterns.md` — test sheet built for the tank
+  kind across more than thirty values, entry in the unit
+  the kit itself reads with the entered figure kept beside
+  the converted one, stability judged apart from range
+  with daily change and swing warnings, daily consumption
+  of alkalinity, calcium, and magnesium from tests, doses,
+  and water changes, calcium-against-alkalinity and
+  nitrate-to-phosphate balance views, laboratory results
+  pasted in one step with unmatched values shown for
+  placing by hand, correcting doses split safely over
+  days with the keeper's own products, supply forecasts
+  in water changes left, losses and rehomes archived
+  and never deleted, hospital tank treatment courses
+  with an observation period, expenses by month and
+  year, daily backups optionally locked with a
+  passphrase, and the free ground complete for one tank
+  including backups and export. 1 new source record
+  (2532 total), opened and verified live.
 - Pottery piece, glaze layer, and kiln firing journal row
   added to `catalog/patterns.md` — each piece followed
   through greenware, bisque, glazed, and fired stages
