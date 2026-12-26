@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Racing pigeon loft, pedigree, and race record pattern added —
+  record started by ring number with loft, breeding, youngster,
+  and archive filters, pedigree built three to six generations
+  from loft records with inbreeding coefficient and printable
+  sheet, pairing compared on common ancestors, coefficient, and
+  both parents' race results, pairs holding eggs, hatchings, and
+  youngsters with parents filled in, races and training tosses
+  with map-picked liberation site, worked-out loft distance,
+  arrival times, positions, velocity, prizes, and season form,
+  entry lists from records, photos, documents, or pasted text,
+  import from registry, spreadsheet, pedigree document, or
+  printout photo, tasks, per-bird journal, and flight widgets,
+  full offline use with no account to start, saved versus
+  backed-up state, one backup file, and spreadsheet export.
+  1 new source record (2490 total).
+
 - Rabbitry breeding, litter, and cage record pattern added —
   breeding entry working out palpation, nest-box, kindling,
   weaning, and breed-back dates from keeper-set day counts with
