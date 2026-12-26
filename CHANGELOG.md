@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Darkroom film developing timer and chemistry log pattern added to
+  `catalog/patterns.md` — the process as a switchable seven-stage bath
+  pipeline with standard, water-stop, and full archival presets;
+  published film and developer recipes at a stated reference
+  temperature checked against maker data sheets, own recipes beside
+  them, and worked-out times for temperature and push or pull shown
+  with the published time and the adjustment; a dilution calculator
+  for any tank volume and ratio; an agitation dial separating rest
+  from inversion cues with ten-second warnings and a pour-in
+  pre-timer, distinct chimes with haptics, lock-screen countdown, and
+  on-device spoken commands with oversized touch controls always
+  available; mixed stocks in one tank warned where times differ, with
+  compromise choices and their cost stated; a chemistry shelf by
+  rolls processed, remaining capacity, and expiry, warning before a
+  spent bottle is poured; a true-black red safelight display with the
+  not-a-certified-safelight limit stated; roll logs reloading the
+  same timer in one tap; free limits and the one-time unlock named,
+  offline with no account, times labelled indicative. 1 new source
+  record (2516 total), opened and verified live.
+
 - Mushroom grow batch log pattern extended in
   `catalog/patterns.md` — culture lineage traced both ways, each
   source, dish, liquid culture, and grain spawn carrying a code from
