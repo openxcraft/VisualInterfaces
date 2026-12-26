@@ -20529,6 +20529,14 @@
       "type": "product page",
       "accessed": "2026-12-26",
       "notes": "Opened and verified live 26 December 2026 (version 1.0.3, 14 December 2026). Phone or tablet board with big scores, game clock, and quarter, propped on the sideline, mirrored to a television, or held on the field. Tap a team's score for touchdown, field goal, safety, and the try for one or two, with swipe-down or undo to fix a tap. One button starts and stops the clock; at the horn it moves to the next quarter, overtime if level, or a new game. Full board adds down, yards to go, and ball-on spotted by tapping the field, with first downs and goal-to-go following on their own, plus timeouts per half and possession. Play clock: tap for 40 seconds, hold for 25, whistle at zero. Rule presets for high school, youth, college, professional, and flag, or own quarters or halves and minutes. Team names, digit styles, and colour schemes; a guided tour on a live board. Free with one banner, one small payment removes it, no subscription, no account required."
+    },
+    {
+      "title": "Netball scoring, centre pass, and live scoreboard",
+      "url": "https://netball.life/",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-26",
+      "notes": "Opened and verified live 26 December 2026. Scoring and timekeeping for umpires, scorers, and coaches in three switchable themes: a paper-style scoresheet where each goal crosses out the last total and writes the next in handwriting quarter by quarter, and two digital scoreboards with large clock digits or a ring clock in bib colours. Centre pass moves automatically on each goal, odds and evens worked out each quarter, press and hold to hand the centre pass over or to change a team name or bib colour mid-match. Buzzer at the end of every quarter and interval even when locked or in the background, then a full-screen prompt for the next centre pass and a scores-agreed check. Score buttons lock while the clock is paused; tap the paused clock to set or nudge the time. One to seven periods of up to 20 minutes. Live broadcast by six-character code, link, or scannable square with nothing to install, phone to phone nearby with no signal, ending when the result is saved and viewable for 7 days. Locked-screen score for scorer and follower, full-screen courtside board on a larger screen, match history with every goal in order and notes. Free demo with 60-second periods, following always free, one payment for full features, no account."
     }
   ]
 }

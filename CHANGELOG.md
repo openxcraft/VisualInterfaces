@@ -7,6 +7,35 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Netball centre-pass scoring,
+  quarter clock, and scoresheet
+  board row added in
+  `catalog/patterns.md` —
+  paper-style scoresheet and
+  digital board as switchable
+  views of one match, each goal
+  written as the next running
+  total crossed over the last
+  with scribble-out repair,
+  centre pass moving on every
+  goal with odds and evens
+  worked out per quarter and
+  press-and-hold correction,
+  buzzer at quarter and interval
+  end even when locked,
+  full-screen centre-pass and
+  scores-agreed prompts, score
+  buttons locked while paused,
+  one to seven periods of up to
+  20 minutes, live broadcast by
+  short code with nothing to
+  install, locked-screen score,
+  courtside big-screen board,
+  saved results with goal order,
+  and free and paid ground
+  stated ahead. 1 new source
+  record (2567 total), opened
+  and verified live.
 - American football down-and-
   distance, play clock, and
   timeout board row added in
