@@ -7,6 +7,28 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Kitesurf spot verdict, session log, and season
+  review row added in `catalog/patterns.md` — every
+  spot on one map with a seven-day verdict, the day
+  scrubbed hour by hour with wind arrow, tide state,
+  and offshore flag together, and the tide window as
+  kiteable, marginal, and no-go bands ending at
+  sunset; live station readings beside the forecast
+  with distance, reading time, and a
+  forecast-versus-actual archive; sessions recorded
+  or imported with duplicate recordings counted once,
+  beach pauses excluded, and sessions away from
+  kiteable water left out of totals by default with
+  a restore choice; runs, tacks, speeds, planing
+  time, and track-estimated wind per session; jump
+  figures typed, scanned, pasted, or imported as a
+  table and kept through track export and re-import;
+  private, link-shared, or listed spots with a
+  nearby-duplicate check; offline-queued wind
+  reports; and a season review from the rider's own
+  log with chosen highlights, name, and photos.
+  1 new source record (2550 total), opened and
+  verified live.
 - Allotment plot application and waiting list, home exchange listing and
   swap agreement, and language exchange partner matching patterns added
   — who runs each allotment site and where its application goes stated

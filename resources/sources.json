@@ -20393,6 +20393,14 @@
    "type": "article",
    "accessed": "2026-12-26",
    "notes": "Guide updated 16 November 2026, opened and verified live 26 December 2026: many community choirs have no audition and welcome complete beginners, where an audition exists it is short and mainly places the singer in a section; trial rehearsal by asking the organiser, sitting in to listen or singing quietly acceptable; first message asks whether there is an audition and whether a trial rehearsal is possible; first rehearsal in order greeting, warm-up together, learning parts in sections, break, run-through; songs taught by ear or practice recordings in many choirs, reading music not always needed; commit to about six rehearsals before deciding; costs, rehearsal times and entry policies differ by choir and the official page decides."
+  },
+  {
+   "title": "Kitesurf spot guide and session log listing, version 2.6 December 2026",
+   "url": "https://apps.apple.com/ca/app/london-kitesurfers-lksa/id6781378372",
+   "category": "patterns",
+   "type": "listing",
+   "accessed": "2026-12-26",
+   "notes": "Listing version 2.6 dated 10 December 2026, opened and verified live 26 December 2026: colour-coded spot map with seven-day verdict, hourly wind-direction scrubber with tide state and offshore flag in sync, tide-zone strip ending at sunset, per-spot peak wind, direction against the beach, hazards and water quality, live station readings with forecast-versus-actual archive, private session log importing tracks from other recorders with duplicate recordings counted once and beach pauses excluded, sessions away from kiteable water left out of totals by default with a restore choice, runs, tacks, speeds, planing time and track-estimated wind per session, jump figures typed, scanned, pasted or imported as a table matched by day, time and spot, track export keeping jumps and summary for whole re-import, private, link-shared or community-listed spots with nearby-duplicate review, offline-queued wind reports, wrist recorder with offshore warning, season review cards with rider-chosen highlights, name and photos, no data collected stated."
   }
  ]
 }
