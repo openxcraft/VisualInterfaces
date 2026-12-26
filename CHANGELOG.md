@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Rainwater cistern level and refill row added to
+  `catalog/patterns.md` — level in percent, litres, and height
+  from a floor pressure sensor, tank list or hand-entered
+  dimensions with coverage limits stated, history and a low
+  warning before a pump runs dry, refill threshold in small
+  steps topping up only as needed through an open air gap,
+  filter clean, due, and clogged states, and subscription-free
+  core features named.
 - Streaming household viewer profiles, Pet adoption application,
   and Lost property reporting rows added to `catalog/patterns.md`,
   completing roadmap actions 884, 885, and 886 — a child profile
