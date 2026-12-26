@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Rabbitry breeding, litter, and cage record pattern added —
+  breeding entry working out palpation, nest-box, kindling,
+  weaning, and breed-back dates from keeper-set day counts with
+  a morning today list where tapping done saves the answering
+  record, overdue kindling asking record, rebreed, or miss,
+  hutch-row cage map with nursing litter kit counts and tap to
+  move, printable cage cards, litter counts keeping born, born
+  alive, losses, and fosters apart, whole-litter or single
+  weighing, weaned kits added as grow-outs with parents filled
+  in, three-generation pedigree sheet and box-by-box paper
+  pedigree entry, sale, death, and dispatch records with a
+  for-sale card, doe and buck performance with income and costs
+  by currency, offline phone records with one backup file, and
+  breeder-count tier limits with records staying readable and
+  editable at every tier.
+  1 new source record (2489 total).
+
 - Goat herd breeding, milk, and health record pattern added —
   herd grouped by milking, bred, dry, or growing out with pens,
   nursery view, and collar-tag profile opening, breeding and heat
