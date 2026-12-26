@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Cheese make sheet and ageing room record pattern added — the
+  recipe's steps become a checklist at the vat with time,
+  temperature, and acidity logged per step, milk lots with test
+  slip photographs, cultures and rennet with lots and amounts,
+  wheels and yield on the same sheet, each batch placed on a named
+  room and shelf with wheels left and readiness, an earliest
+  release date worked out from the make date and minimum age with
+  early release refused and room readings kept alongside, a flip
+  and rub care schedule logged with who and when, milk lot
+  traceback to every make and batch, yield totalled by recipe,
+  roles separating owner, cheesemaker, ageing hand, and a read-only
+  inspector login, date-filtered printing and spreadsheet download,
+  and plan limits named before reliance.
+  1 new source record (2495 total).
+
 - Private well water test record pattern added — no supplier tests
   a private well, so the household record opens on the most recent
   test with the next due date, results typed or photographed from

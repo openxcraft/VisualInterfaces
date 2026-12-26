@@ -19953,6 +19953,14 @@
       "type": "article",
       "accessed": "2026-12-26",
       "notes": "Page opened and verified live 26 December 2026: each entered reading placed in one of three states against a published drinking-water limit, with a secondary guideline for taste, odour, staining and hardness named as not a health limit and an over-limit state naming who to call; eighteen standard parameters with primary limits, secondary guidelines, units and guidance; laboratory report photographed with on-device text recognition filling what it recognises, unread values left blank, and nothing saved until checked against the paper; bacteria present or absent, other readings numeric; any parameter measured more than once plotted across tests with the limit drawn in; reminder twelve months after the most recent test, adjustable to six or twenty-four, rescheduling when a new test is logged; guide page per parameter; offline, no account; stated limits that the record measures nothing and does not replace a certified laboratory or health department, and that one well is tracked in this version; logging, interpretation and reminders free, trend charts and report scanning in a one-time paid unlock."
+    },
+    {
+      "title": "Cheese make sheet and ageing room record page, opened December 2026",
+      "url": "https://cheese-make-log.keeprow.com/",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-26",
+      "notes": "Page opened and verified live 26 December 2026 (page updated 14 October 2026): make sheet started from a recipe with each step logged by time, temperature, acidity reading and titratable acidity from a phone or tablet, milk lots, volume, raw or treated, cultures and culture lot, rennet and amount, wheels made and yield on one sheet, test slip photograph attached to a milk lot; ageing room inventory by room and shelf with wheels left and readiness; earliest release date worked out from make date and recipe minimum age, never less than the raw-milk minimum, with early release refused and room temperature readings kept alongside; flip, rub, brush and wash care schedule logged in one tap with who and when, next due date moving forward; milk lot traceback to every make sheet and wheel batch with shelf position and wheels remaining; yield totalled by recipe each month; roles for owner, cheesemaker, ageing hand and read-only inspector or auditor login; date filtering, printing and spreadsheet download of the whole record; plan limits on logins, roles, rooms, recipes and sheets a month, trial records staying readable and exportable."
     }
   ]
 }
