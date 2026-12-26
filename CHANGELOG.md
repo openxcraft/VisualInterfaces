@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Maple sugaring season and
+  boil log row added in
+  `catalog/patterns.md` — one
+  record per sugarbush set by
+  hand without location
+  permission, a season spanning
+  the turn of the year, a
+  freeze-thaw flow outlook
+  paused outside the tapping
+  season and labelled a planning
+  aid, collections with sugar
+  readings checked but saved as
+  typed, boils with grade and a
+  derived sap-to-syrup ratio,
+  yield predictions labelled
+  estimates, and recorded costs
+  kept separate by currency.
 - Seed lot and germination test
   log row added in
   `catalog/patterns.md` — lots

@@ -20609,6 +20609,14 @@
    "type": "product page",
    "accessed": "2026-12-26",
    "notes": "Opened and verified live 26 December 2026. A counted packet is named with an opening quantity; seeds reserved for a test sample leave available stock once. Sprout observations are cumulative totals, so a later count replaces the earlier one, and finishing freezes the sample while abandoning a test does not return used seed. A finished sample shows the observed sprouted percentage with a 95 percent range; entering desired sprouts compares counts at the observed rate and the lower-bound rate, using unrounded rates and rounding seed counts up, with no finite scenario from a zero result. Exploring spends nothing; only a confirmed physical sowing is withdrawn, and the journal keeps the finished sample, target, scenario counts, and actual withdrawal. The whole local library exports as a data file or readable spreadsheet journal, with no account or paid unlock; the listing states there is no import, restoration, or cloud sync in this version, and that neither scenario guarantees sprouts or transplants."
+  },
+  {
+   "title": "Maple sugaring season log: freeze-thaw flow outlook, collections, and boils",
+   "url": "https://apps.apple.com/in/app/luckysap-maple-syrup-tracker/id6739272045",
+   "category": "patterns",
+   "type": "product page",
+   "accessed": "2026-12-26",
+   "notes": "Version 1.2.1 dated 26 November, opened and verified live 26 December 2026. One saved sugarbush place set by manual search without location permission, with its season tap count; seasons run September to August. A free three-day sap-flow outlook scored from local freeze-thaw temperatures, with ratings paused outside the region's tapping season, an optional evening heads-up before a strong run, and season-opening reminders. Collections log date, volume, sugar reading, taps collected, and notes; boils log sap boiled, syrup made, hours on the fire, and grade; season figures cover totals, first and last collection, best day, average sugar, and sap-to-syrup ratio, with year-over-year comparison. Unusual sugar readings or yield ratios are flagged while the typed values are still saved. Yield predictions from volume and sugar reading are labelled estimates, and the flow outlook is stated to be a planning aid, not a promise. Recorded fuel and season costs stay separate by currency, cover only what was recorded, and remain readable after a paid period ends. Collections and boils export as a spreadsheet file, with full backup and restore."
   }
  ]
 }
