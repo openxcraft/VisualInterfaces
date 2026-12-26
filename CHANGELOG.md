@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Cricket ball-by-ball
+  scorecard, wagon wheel, and
+  pitch map row added in
+  `catalog/patterns.md` — match
+  shape chosen before the toss
+  (limited overs, multi-day,
+  single wicket, box), one tap per
+  ball with strike rotation,
+  partnerships, and run rates
+  following from the taps, optional
+  pitch and shot placement taps
+  building a wagon wheel and pitch
+  map, batter-versus-bowler filter,
+  undo across innings with past-ball
+  repair, local rules set before
+  play, live scorecard link with no
+  login to view, stream overlay,
+  and free ground stated ahead. 1
+  new source record (2563 total),
+  opened and verified live.
 - Baseball pitch-by-pitch
   scorebook, count, and base-runner
   board row added in

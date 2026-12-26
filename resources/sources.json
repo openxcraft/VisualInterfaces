@@ -20497,6 +20497,14 @@
    "type": "product page",
    "accessed": "2026-12-26",
    "notes": "Opened and verified live 26 December 2026; version 1.1 dated 12 December 2026. A pitch-by-pitch digital scorebook for baseball and softball scores every pitch at the field with no signal needed and saves the moment a control is tapped. Every pitch and play is journaled on tap, so an unexpected quit or a dead battery never costs an inning, and reopening at the bottom of the third with two outs and a full count restores the exact count and base runners. Balls, strikes, fouls, walks, outs, stolen bases, and in-play hits are logged with large one-handed controls and instant undo. A live offensive box score shows plate appearances, hits, home runs, walks, strikeouts, batting average, and on-base plus slugging, with season totals. A clean one-page summary sheet can be exported ready to print or share with a league. A wrist pitch and count clicker taps balls, strikes, outs, and pitch limits, and a dugout scoreboard can be shown on a television. It works fully offline with no account and no signal required, built for coaches, parent-scorers, and league keepers who want scoring that stays on their own device."
+  },
+  {
+   "title": "Cricket ball-by-ball scoring, wagon wheel, and pitch map page",
+   "url": "https://criconic.com/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-26",
+   "notes": "Limited-overs, multi-day, single-wicket and box formats scored ball by ball; strike rotation, partnerships and run rates from taps; optional pitch and shot placement taps building wagon wheel and pitch map; batter-versus-bowler filter; undo across innings, reopen window, past-ball repair; local rules for balls per over, free hits, extras, bowler caps; live scorecard link with no login to view, stream overlay, free ground stated."
   }
  ]
 }
