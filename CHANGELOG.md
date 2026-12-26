@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Butterfly, moth, and caterpillar field journal row added in
+  `catalog/patterns.md` — three likely species with match share
+  and telling-apart notes, life-stage label, genus-level and
+  mystery saves, adult form with host and nectar plants and a
+  touch-safety label, rearing cup with stage day ranges,
+  spring-waiting mark, and release log, journal list and map
+  with kind filters, this-month flight list, garden plant
+  marks, offline identification queue, on-device journal with
+  location stripped before identification, and stated coverage
+  and free limits.
 - Sewing pattern and fabric stash row extended in
   `catalog/patterns.md` — construction and stretch beside
   fibre, price and source, remnants and machine settings,
