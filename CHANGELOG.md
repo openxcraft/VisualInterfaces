@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Guest order lookup pattern extended — three ways back to a guest order
+  that need no account, named where the order is confirmed: a secure
+  link on the confirmation page and in the confirmation email with its
+  lifetime stated in days, a tracking page asking for the order number
+  and the email together so the number alone shows nothing, and a
+  find-my-order page for a lost number that asks only for the email,
+  sends a link to each recent order, and answers in the same words
+  whether or not orders exist for that email; both pages linked from the
+  footer and the help area, shipments shown once the order ships with an
+  invoice to print or save, payment-owed and return actions named on the
+  order itself, an expired link landing on the tracking page with the
+  reason stated, and account creation offered only as a separate step
+  with the same email, stating that earlier guest orders placed with
+  that email will appear in the account. Three new improvement actions
+  added (893 guest order lookup extension, implemented in this run, 894
+  sticker and GIF picker extension, and 895 school parent portal
+  extension), the thinnest rows never yet extended. Coverage matrix
+  unchanged (Full 606, Gap 67). 3 new source records (2510 total),
+  opened and verified live.
+
 - Wine cellar log and drinking window pattern extended —
   provenance recorded in both directions (purchase, gift, or
   inheritance in; opened, given away, sold, or swapped out)

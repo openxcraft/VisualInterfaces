@@ -16283,6 +16283,81 @@ hen
    recorded as a new source record. Done when the row passes all quality
    gates.
 
+893. Extend the Guest order lookup row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: give every guest order three
+   ways back that need no account — a secure link on the confirmation
+   page and in the confirmation email with its lifetime stated in days,
+   a tracking page asking for the order number and the email together so
+   the number alone shows nothing, and a find-my-order page for a lost
+   number that asks only for the email, sends a link to each recent
+   order, and answers in the same words whether or not orders exist for
+   that email. Link both pages from the footer and the help area, show
+   shipments once the order ships with an invoice to print or save, name
+   payment-owed and return actions on the order itself where offered,
+   let an expired link land on the tracking page with the reason stated,
+   and offer account creation only as a separate step with the same
+   email, stating that earlier guest orders placed with that email will
+   appear in the account. Sources so far are a guest-orders guide
+   updated 6 December 2026, opened and verified live, with the
+   secure-link-with-lifetime rule, the number-and-email-together rule,
+   the same-answer-either-way rule, and the same-email-account rule,
+   recorded as a new source record. Done when the row passes all quality
+   gates. (Implemented this run.)
+
+894. Extend the Sticker and GIF picker row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: keep the compact picker for
+   quick picks that finish in a few taps with large targets and few
+   words, and reserve the expanded view for work that needs the room,
+   such as a full grid, search, or creating an item, so the main action
+   never lives only in the expanded view. A sticker pack holds one clear
+   idea rather than a mixed bag, each item reads at a small size in a
+   bubble with bold shapes and no thin lines or tiny text, and every
+   item works on light and dark bubble backgrounds alike. Where an item
+   carries a caption, the caption says what happened in a single glance
+   and stays self-explanatory for a recipient who does not have the
+   picker or pack, never a blank picture. Nothing is inserted or sent
+   without an action the person took, a choice to hide the picker is
+   respected, and an insertion failure appears as a sentence in the
+   picker rather than silence. Check the layout with the keyboard open,
+   since the compact view can resize, and on larger screens beside the
+   conversation as well as below it, with pointer targets sized for a
+   mouse where a pointer replaces the thumb. Sources so far are a
+   messaging-drawer sticker design guide updated 23 December 2026,
+   opened and verified live, with the compact-for-quick-picks rule, the
+   one-clear-idea pack rule, the caption-reads-without-the-app rule, and
+   the insertion-error-as-a-sentence rule, recorded as a new source
+   record. Done when the row passes all quality gates.
+
+895. Extend the School parent portal row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: answer the everyday
+   questions first — attendance and lateness today, marks and teacher
+   comments, homework due with submission state, fees owed with
+   invoices, balances, receipts, and online payment, this week's
+   announcements and calendar, and how to reach the teacher — with all
+   children under one login and an easy switch between them, and each
+   parent or carer holding their own account where custody is shared.
+   Accounts are created from enrolment records rather than open sign-up,
+   identity is confirmed before a parent is linked to a child, each
+   parent sees only their own children, and counselling, health, and
+   behaviour records stay staff-only unless policy says otherwise;
+   restricting access under a custody or court order is a named office
+   process, photo galleries follow consent, and account closure and
+   retention after a child leaves are stated. Messaging carries a
+   published policy inside the portal — reply within a stated number of
+   school days, messages outside school hours answered the next school
+   day, safeguarding, medical, and complaint routes named separately,
+   and escalation when a conversation does not resolve — so teachers are
+   never on call around the clock. Launch with attendance, grades, fees,
+   announcements, and messaging, then add homework, polls, consent
+   forms, and galleries once families are signed in; support families
+   who read another language, who have no regular email, grandparents
+   and carers with limited accounts, and paper copies on request.
+   Sources so far are a school parent portal guide published 9 December
+   2026 and updated 26 December 2026, opened and verified live, with the
+   everyday-questions rule, the verified-accounts rule, the
+   messaging-policy rule, and the essentials-first launch rule, recorded
+   as a new source record. Done when the row passes all quality gates.
+
 ## Review notes
 
 - Completed this review (deep editorial 2026-11-18): three new
@@ -22569,6 +22644,42 @@ hen
   762, 763, 764, 765, 766, 767, 768, 769, 770, 771, 772, 773, 774, 775,
   777, 778, 792, 793, 839, 840, 841, 842, 843, 844, 877, 879, 880, 884,
   885, 886, 887, 888, 889, 890, 891, 892.
+
+- Completed this review (daily planning 2026-12-26): one row extension
+  in `catalog/patterns.md` — Guest order lookup, 1504 to 2662 characters
+  — completing roadmap action 893, added and implemented in this run as
+  a small self-contained change. Two further improvement actions added
+  (894 Sticker and GIF picker extension and 895 School parent portal
+  extension), left to the deep cycle; the three are the thinnest pattern
+  rows never yet extended and without an open action, at 1504, 1506, and
+  1507 characters against a median of 2534 before extension, setting
+  aside the two rows added on 25 December and the data table density row
+  already extended once; text search of the catalogue and this roadmap
+  confirmed no existing extension action for any of the three. Completed
+  items from the light and deep cycles since the last daily run are
+  already recorded in `CHANGELOG.md` (actions 871 to 876, 877, 879, and
+  880, and the pattern notes), so nothing further moves across; the open
+  list below drops 877, 879, and 880, which were completed and removed
+  from the action list while still carried as open. 3 new source records
+  (2510 total); the three guides behind the new actions were opened and
+  verified live. Coverage matrix checked against reality and unchanged
+  (row extensions add depth, not rows; 673 pattern rows, Full 606, Gap
+  67). Research: four searches — guest order lookup, sticker picker
+  design, school parent portals, and December platform and accessibility
+  updates; the platform items were single-product release notes with no
+  new substantive finding for the catalogue. Open actions after this
+  review: 288, 290, 299, 301, 302, 303, 304, 305, 307, 308, 309, 310,
+  313, 314, 315, 318, 329, 331, 332, 336, 343, 344, 349, 350, 352, 355,
+  356, 357, 358, 361, 362, 363, 364, 365, 366, 367, 368, 369, 372, 373,
+  374, 378, 381, 382, 384, 385, 386, 387, 389, 390, 391, 392, 393, 404,
+  415, 416, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432,
+  433, 434, 436, 437, 438, 439, 440, 441, 442, 443, 445, 446, 447, 448,
+  449, 450, 451, 452, 462, 467, 468, 469, 470, 476, 477, 479, 484, 486,
+  487, 488, 495, 496, 497, 499, 504, 505, 523, 524, 527, 528, 529, 530,
+  531, 532, 536, 537, 538, 583, 585, 586, 600, 601, 605, 606, 607, 615,
+  616, 630, 631, 645, 646, 660, 661, 762, 763, 764, 765, 766, 767, 768,
+  769, 770, 771, 772, 773, 774, 775, 777, 778, 792, 793, 839, 840, 841,
+  842, 843, 844, 884, 885, 886, 887, 888, 889, 890, 891, 892, 894, 895.
 
 ## Pre-publish checklist
 

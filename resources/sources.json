@@ -20057,6 +20057,30 @@
    "type": "article",
    "accessed": "2026-12-26",
    "notes": "Listing opened and verified live 26 December 2026, updated 15 December: free cellar inventory with label photographs (front and back, one-tap improvement for poor light before saving) filling name, producer, grapes and tasting notes; one or more cellars each as a shelf, row and slot grid; per-bottle readiness with how long waiting is worthwhile and a notice when a bottle reaches its best years; a described dish matched to a bottle already in the cellar with the reason explained; provenance in (purchase, gift, inheritance) and out (opened, given away, sold, swapped) with ratings, notes and statistics kept; shareable bottle lists by link opening without an account and never showing where bottles are kept, downloadable as a document; a printable gift card at two paper sizes with themes and a personal message; spreadsheet import recognising columns, offline working with later sync, and export carrying photographs, prices, notes and bottles already given or sold so re-import restores them; large text and light and dark themes; free with monthly credits for the assisted features."
+  },
+  {
+   "title": "Guest orders guide, updated December 2026",
+   "url": "https://orchardcore.crestapps.com/docs/user-manual/videos/buyer-account-guest-orders/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-26",
+   "notes": "Guide opened and verified live 26 December 2026, updated 6 December: a guest gets a secure link to the order on the confirmation page and in the confirmation email, working for sixty days; a track-your-order page asks for the order number and the email together, both must match so a number alone shows nothing, and shows shipments once shipped; a find-my-order page asks only for the email, emails a link to each recent order, and answers the same way whether or not there are orders; both pages linked from the footer or help page; an order waiting for payment has a pay-now action and a paid order a return action where offered, with an invoice to print; creating an account with the same email in one step gathers every earlier guest order placed with that email; support asks for the order number and email or points to the tracking page."
+  },
+  {
+   "title": "Messaging drawer sticker design guide, updated December 2026",
+   "url": "https://pockethow.org/design/imessage-apps/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-26",
+   "notes": "Guide opened and verified live 26 December 2026, updated 23 December: the compact drawer below a conversation is small and quick, showing the one or two actions people come for with large targets and few words, finishing a task in a few taps; the expanded view is for longer work needing a grid, map, or form; a sticker pack is a collection around one clear idea rather than a mixed bag; stickers read at a small size in a bubble with bold shapes, no thin lines or tiny text, on light and dark bubbles alike; a message layout carries a short caption saying what happened in a single glance, self-explanatory for a recipient without the app, never a blank picture; nothing is inserted without an action the person took and hiding the app is respected; an insertion error appears as a sentence in the drawer; layout checked with the keyboard open and on phone and tablet."
+  },
+  {
+   "title": "School parent portal guide, updated December 2026",
+   "url": "https://apptrovo.com/articles/school-parent-portal-guide",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-26",
+   "notes": "Guide opened and verified live 26 December 2026, published 9 December and updated 26 December: families judge the portal on everyday questions — attendance today, marks and comments, homework due, fees owed and how to pay, this week at school, reaching the teacher — with several children in one login and separate accounts where custody is shared; attendance, grades, fees, announcements, and messaging first, homework, polls, consent forms, galleries, and languages after; accounts created from enrolment records with identity confirmed before linking, each parent seeing only their own children, counselling, health, and behaviour records staff-only, custody restrictions, photo consent, audit trails, and retention after leaving; a published messaging policy with reply times, school hours, separate safeguarding and complaint routes, and escalation; support for other languages, no regular email, grandparents and carers, and paper on request."
   }
  ]
 }
