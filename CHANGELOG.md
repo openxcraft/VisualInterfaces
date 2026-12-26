@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Backyard flock egg and hatch log pattern added — separate flocks
+  by coop or breeding group with the current flock named on entry,
+  today dashboard with additional-collection entry checked against
+  the new daily total, zero recorded apart from a day left open with
+  no count, 7, 30, and 90 day views averaged per recorded day, bird
+  profiles by leg band with parents, weights, and dated health
+  records, label withdrawal periods shown beside the egg count and
+  never invented, hatch batches from set to fertility and hatch
+  rates only where counts exist, feed stock with weighted average
+  cost at use, flock and shared income and expenses with a
+  shareable report, and offline backup with a replace warning
+  before restore. 1 new source record (2486 total).
+
 - Home battery charge schedule and reserve pattern added — live
   flow between grid, battery, home, and solar beside charge level,
   state, and last-reading time with stale values never live, usage
