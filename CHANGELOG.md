@@ -7,6 +7,43 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Repair café session row added in
+  `catalog/patterns.md` — booking
+  or drop-in stated with the
+  repair kinds available that day,
+  sign-in with house rules and no
+  promised result, owner stays and
+  takes part, turned-away list and
+  what to bring named, free repair
+  with optional donation and parts
+  paid by the owner, and a
+  diagnosis with a return date
+  when the item leaves unfixed.
+- Toy library membership and
+  borrowing row added in
+  `catalog/patterns.md` — tiers by
+  toys out at once with prices and
+  deposit terms before sign-up,
+  catalogue filters with high-
+  demand limits, reservation lead
+  time and horizon cap, exchange
+  booking, inspection and cleaning
+  before recirculation, damaged-
+  or-lost terms in plain words,
+  and break, cancellation, and
+  tier-change rules.
+- Community fridge sharing row
+  added in `catalog/patterns.md` —
+  free taking with no voucher,
+  referral, or proof of income,
+  door rules shown before
+  donating, best-before against
+  use-by explained in place, host,
+  hours, problem contact, and fill
+  pattern shown, and the
+  temperature, daily tidy, and
+  weekly clean routine stated so
+  trust rests on visible upkeep.
 - Leather hide, project cost, and
   stock deduction log row added in
   `catalog/patterns.md` — each
