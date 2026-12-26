@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Piano performance readiness and practice proof log row added in
+  `catalog/patterns.md` — work backwards from the performance
+  date with one sentence for what would pass today, per-
+  requirement freshness windows where proofs expire, readiness
+  only on fresh at-target proof, tempo recorded as beat rate
+  with subdivision and compared only when subdivisions match,
+  weakest-first bench view with both-hand fingering and a tap
+  lock, studies kept apart from pieces and never finished,
+  scale and chord reference with forms attached separately,
+  minutes practised never counting as proof, printable
+  readiness sheet, expiry projection line, private record with
+  no syllabus shipped, and free and paid ground stated ahead.
+  1 new source record (2536 total), opened and verified live.
 - Chess training, game review, and repertoire drill row added in
   `catalog/patterns.md` — move labels by winning chance given up
   with plain-words reasons and the reply drawn, retrying own
