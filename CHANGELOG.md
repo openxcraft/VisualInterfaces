@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Table tennis match scoring and umpire display row
+  added in `catalog/patterns.md` — one tap per rally on
+  large score pads with serve switching every two points
+  and every point at deuce, game formats and changing
+  ends stated before play, and any early-win rule named
+  as optional; undo for any point even after the match,
+  shown at once on every display; wrist scoring apart
+  from a phone or television scoreboard, with switchable
+  gesture entry tuned against accidental firing; a game
+  break with an explicit next-game control; timed
+  timeouts, voice announcements, and haptic confirmation;
+  saved matches with game scores and times, history, and
+  one-tap rematch tally; workout recording, no-account
+  and no-data-collection statements, and price stated
+  before scoring.
+  1 new source record (2545 total), opened and verified live.
 - Fencing bout scoring and competition day running row
   added in `catalog/patterns.md` — individual and team
   bouts scored for each weapon with clock, cards,
