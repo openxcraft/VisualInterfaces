@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Wild mushroom identification and lookalike check pattern
+  added — several photo views asked for before naming with the
+  missing separating view stated, ranked matches at species,
+  genus, and family level with runner-up matches kept visible,
+  edibility markers in words as well as colour, dangerous
+  lookalikes with separating features on the match itself before
+  any edibility claim, full profiles with season and place
+  charts stating the recording behind them, identification keys
+  and quizzes beside photo matching, private find history with
+  spot reminders and sharing detail stated, free limits and
+  offline use named before reliance, failed identifications
+  keeping photographs taken, and the safety limit stated on
+  every result. 1 new source record (2497 total).
+
 - Soap batch, mould, and cure record pattern added — each mould
   described once by dimensions or water weight with bars, fresh
   and cured weights, and cut positions, a minimum bar weight
