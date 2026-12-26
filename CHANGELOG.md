@@ -7,6 +7,27 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Squash rally scoring, service box, and
+  hand-out control row added in
+  `catalog/patterns.md` — scoring system
+  chosen and named before the first rally,
+  point-a-rally to eleven or fifteen beside
+  hand-in and hand-out scoring to nine with
+  the set one or set two choice at
+  eight-all, first server and opening box
+  recorded with one tap to switch box, court
+  diagram marking serving side and box with
+  the receiver dimmed, one gesture per rally
+  with the box alternating through a serving
+  run, game ball and match ball stated with
+  the hand-out limit that only the server
+  can stand on game ball, undo replayed from
+  the rally log, warm-up and ninety-second
+  interval timers, summary and capped recent
+  history with rematch, and limits for
+  referee calls and single-device unlock
+  stated ahead. 1 new source record (2557
+  total), opened and verified live.
 - Volleyball set scoring, rotation, and
   libero control row added in
   `catalog/patterns.md` — format and rule
