@@ -7,6 +7,27 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Alpaca herd breeding, fibre, and sale record pattern added —
+  a today dashboard putting overdue jobs, animals to treat,
+  active withdrawal periods, births coming up, and weight loss
+  before the herd list; one page per animal with pedigree,
+  health, weights, matings, young, fleece, and papers; a
+  medicine cabinet with doses, withdrawal periods, stock,
+  batch numbers, and expiry dates, flagged in words until a
+  period ends; recurring routines and follow-up doses set up
+  once, with a private calendar link and same-day checks kept
+  in the record; pregnancies followed from mating to due date
+  with candidate males ranked on fibre, colour genetics, and
+  inbreeding together and risky colour pairings flagged before
+  commitment; the full fibre lab report kept for every
+  shearing, charted year over year with offspring averages per
+  male; for-sale listing from the animal page with records
+  travelling on sale; income and expenses per animal with
+  shared bills split and receipts attached; import with
+  preview and one-step undo; roles keeping money from helpers
+  while every entry shows its writer; free limits and
+  early-access status named, records downloadable on every
+  tier.
 - Aquaponics system water, fish, and crop record pattern added —
   the system described as it stands, beds and tanks with plant
   counts, area used, space left, and stocking, several systems
