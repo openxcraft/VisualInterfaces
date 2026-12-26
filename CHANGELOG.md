@@ -7,6 +7,27 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Tenpin frame scoring, league average, and
+  handicap record row added in
+  `catalog/patterns.md` — ball-by-ball entry from
+  the pins left standing with strikes, spares,
+  splits, and fouls worked out by the frame rules,
+  provisional totals while bonus balls are owed,
+  the tenth frame handled as its own case,
+  final-score-only lines marked as such, earlier
+  balls correctable with totals, series, average,
+  and handicap worked out again, maximum-possible
+  and needed-per-frame figures during play, league,
+  tournament, and practice lines kept apart with
+  practice out of the book average, same-night
+  series grouping, truncated league average with
+  handicap basis and share named, a look-ahead for
+  tonight, leave board and conversion shares from
+  frame detail, ball and lane-condition notes, and
+  free and paid ground stated ahead with offline
+  scoring and export.
+  1 new source record (2552 total), opened and
+  verified live.
 - Pool race, straight-pool sheet, and league
   scoresheet scoring row added in
   `catalog/patterns.md` — every game scored by its
