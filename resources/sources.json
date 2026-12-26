@@ -20433,6 +20433,14 @@
    "type": "product page",
    "accessed": "2026-12-26",
    "notes": "Page updated 20 December 2026, opened and verified live 26 December 2026: shots for two rinks with running totals per rink and a team aggregate, only the side holding the bowl nearest the jack scoring one shot per bowl closer than the other side's nearest, measured distances in centimetres turned into a shot count with equal nearest bowls a drawn end that counts as played, dead ends replayed and never scored, bowls per player and most shots in an end by format, eighteen or twenty-one ends for fours and pairs and singles commonly first to twenty-one shots, undo of the last end per rink, card held on the page until reload with the official card still to be written, free with no sign-up and nothing uploaded."
+  },
+  {
+   "title": "Badminton score keeper page, updated 7 November 2026",
+   "url": "https://galaxyoftools.com/badminton-score-keeper/",
+   "category": "patterns",
+   "type": "product page",
+   "accessed": "2026-12-26",
+   "notes": "Page updated 7 November 2026, opened and verified live 26 December 2026: courtside scoreboard for singles and doubles where one tap on the rally winner adds the point, names who serves and from which court, spots the two-point-lead phase, applies the cap, and prompts intervals and changes of ends. Rules stated as of 30 October 2026: the 2025 laws apply until 3 January 2027 and the three-by-fifteen system, games to fifteen with cap twenty-one, takes effect 4 January 2027, with either system selectable at setup beside one game or best of three and first serve. Rally scoring to twenty-one, two-point lead at twenty-all, thirtieth point wins at twenty-nine-all; fifteen-point games need two points from fourteen-all with the twenty-first point winning at twenty-all. Service court is right on an even serving score and left on odd, receiver diagonally opposite; doubles partners change courts only after winning a rally while serving, and the first-named player starts in the right court each game. Intervals up to sixty seconds at eleven, or eight in the new system, up to two minutes between games, ends changed after the first two games and at eleven or eight in the deciding game, game winner serving first next. Match saved in the browser after every rally, keyboard scoring, undo replayed from the rally log, plain-text result share and file export, nothing uploaded, faults, lets, umpire calls, and handicap formats not covered, official matches left to the organiser sheet."
   }
  ]
 }

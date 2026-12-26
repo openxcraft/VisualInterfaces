@@ -7,6 +7,28 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Badminton rally scoring, service court, and
+  interval prompts row added in
+  `catalog/patterns.md` — scoring system
+  chosen and named before the first rally,
+  games to twenty-one with cap thirty beside
+  the incoming games to fifteen with cap
+  twenty-one and its changeover date, one tap
+  per rally with the point and next serve
+  going to the rally winner, service court
+  read from the serving side's score with
+  server and receiver named, doubles partners
+  swapping courts only on a serving-side win,
+  game and match point and the two-point-lead
+  phase stated, interval, between-game break,
+  and change-of-ends prompts at eleven or
+  eight, undo replayed from the rally log
+  across game boundaries, match saved on the
+  device after every rally with share and
+  export, and limits for faults, lets, and
+  official sheets stated ahead. 1 new source
+  record (2555 total), opened and verified
+  live.
 - Lawn bowls end scoring, shot counting, and
   rink aggregate row added in
   `catalog/patterns.md` — format and rink
