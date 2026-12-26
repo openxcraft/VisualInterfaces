@@ -19921,6 +19921,30 @@
    "type": "listing",
    "accessed": "2026-12-26",
    "notes": "Listing opened and verified live 26 December 2026, version dated one day earlier: whole loft on the phone working offline with no sign-up to start; record started by typing ring number with name, sex, year, colour, status, breed, line, eye colour, hatch date, section, photos and documents, found by ring or name and filtered by loft, breeding, youngsters or archive; parents chosen from loft records building a pedigree three to six generations deep, tapping an ancestor opens its pedigree, inbreeding coefficient per bird, one-page printable pedigree with photo, eye, keeper details and room for stamp and signature; before pairing, common ancestors, youngster coefficient and both parents' race results compared; pairs record eggs, hatchings and youngsters, adding a youngster fills in both parents; race or training toss with date, liberation site picked on a map, liberation time and worked-out distance to the loft, up to 500 birds per flight with arrival times, positions and velocity, each bird keeping flights, prizes, prize distance and season form chart; bird lists built from records or a photo of a handwritten list, saved laid out like the entry form, and lists added from photo, document or pasted text; import from registry, backup, spreadsheet, database, pedigree document or photo of a printout bringing ring, sex, year, colour and parents, result lists bringing the race too; loft tasks with due date and reminder at a chosen hour, journal per bird, home and lock screen widgets for today's tasks, next flight and ring search, elapsed flight time shown live; saved-on-phone versus backed-up state always visible, one backup file with photos and documents, spreadsheet export, velocity and distance units selectable, some features requiring a subscription."
+  },
+  {
+   "title": "Orchard and farm record page, opened December 2026",
+   "url": "https://treesnbees.app/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-26",
+   "notes": "Page opened and verified live 26 December 2026: every tree on a grid matching its rows with species, variety, rootstock and planting date, a variety grouped into a block recorded once for the whole block; spray diary with product, rate, target and who sprayed, wind and temperature from property weather, withholding and re-entry shown on the trees; feeding, pruning and pests per tree, block or orchard with materials cost and hours, harvests in kilograms or bins by grade and picker compared year on year beside bloom and frosts; team access levels, jobs with due dates ticked into the work log, every entry showing who recorded it; offline recording in the paddock, capture now and sort later, seasons looked back across; frost, hot day, heavy rain, dry spell, tank low and spray window alerts; costs against budget, soil sample spots year on year, spreadsheet import and export."
+  },
+  {
+   "title": "Cistern level monitoring page, opened December 2026",
+   "url": "https://mycistern.com/en/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-26",
+   "notes": "Page opened and verified live 26 December 2026: pressure sensor at the tank floor converting to fill height, litres and percent, app history and low warning before the pump runs dry; tank chosen from maintained models or entered by dimensions; level readable on the device with blue bars and a red needs-attention state; refill variant opens a valve below a minimum level set in 5 percent steps, mains water through an open air gap so rainwater and drinking water never touch; filter monitoring clean, cleaning due and clogged states with reset; mount, plug in, pair by code over Wi-Fi or LAN; core app, cloud, push and updates without subscription; several tanks, wells and pump stations monitored remotely."
+  },
+  {
+   "title": "Koi pond record page, opened December 2026",
+   "url": "https://playitkoi.com/pages/koi-pond-app",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-26",
+   "notes": "Page opened and verified live 26 December 2026: home needs-attention list due today and overdue, each pond or quarantine tank with its own tests, jobs and reminders; water tests temperature, pH, ammonia, nitrite, nitrate, KH, GH and salt charted, logging a test sets the next due date; up to 8 feeding times a day, one tap to record, reminders paused for winter with times kept; each koi variety, length growth chart, photos, notes, awards and origin; symptoms for one koi or the whole pond, treatment doses by date ticked off with follow-up check; filter cleaning, UV bulb and skimmer basket jobs with next due set; sample pond with nothing saved, backup download including photos, delete all records in settings."
   }
  ]
 }

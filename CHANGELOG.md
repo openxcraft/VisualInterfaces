@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Battery charging limit, mobile data usage and roaming controls, and
+  account recovery codes patterns added — fixed limit named apart from
+  routine-learning mode with the trade-off beside each, learning
+  requirements and charge-now route, stop-below-limit and occasional
+  full charge explained before they look like faults, and a one-day
+  override named with when it ends; data usage with cycle reset date and
+  per-app figures, warning apart from hard limit, roaming as its own
+  per-line switch with the chosen data line named, and reset-on-arrival
+  as a closing step; and recovery codes saved at setup through download,
+  print, and copy routes to two places that survive losing the phone,
+  remaining count shown, and a new set invalidating every earlier copy.
+  Three new improvement actions added (890 orchard fruit tree and block
+  record, 891 rainwater tank level and refill, 892 garden pond and koi
+  care log), three gaps with no existing row. Coverage matrix updated
+  (Full 606, Gap 67). 3 new source records (2493 total), opened and
+  verified live.
+
 - Racing pigeon loft, pedigree, and race record pattern added —
   record started by ring number with loft, breeding, youngster,
   and archive filters, pedigree built three to six generations
