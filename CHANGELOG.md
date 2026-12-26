@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Goat herd breeding, milk, and health record pattern added —
+  herd grouped by milking, bred, dry, or growing out with pens,
+  nursery view, and collar-tag profile opening, breeding and heat
+  records reading open, bred, or due with worked-out due dates and
+  kid links to dam and sire, fast whole-herd milk entry with
+  lactation curves projecting the full-season total beside a
+  confidence indicator, health, test, and score logs with milk
+  and meat withdrawal windows surfaced at recording and sale,
+  inbreeding coefficient shown on every proposed pairing before
+  confirmation, sales, stud, reservation, and transfer records
+  from the same profile, income, expense, and lease records with
+  export at any time, spreadsheet, document, or photograph import
+  through review and confirm before saving, offline barn writing
+  that syncs later, and free-feature herd-size limits with the
+  effect of stopping payment stated plainly.
+  1 new source record (2488 total).
+
 - Horse care record and stable jobs pattern added — profile per
   horse with passport, microchip, feed, and tack, health timeline
   where corrections sit beside the original and every line keeps
