@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Caving trip logbook and camp record row added to
+  `catalog/patterns.md` — cave, objective, depth, and time
+  underground first, six objectives chosen up front and
+  never assumed, surveyed length opened only where it
+  belongs, date and cave enough to save, pitches, rope,
+  progression, rigging, gear, water level, and form under
+  a more-details fold, role played that day, cave class as
+  a teaching benchmark rather than a grade or guarantee,
+  dated teaching certificates, camp grouping with nights
+  underground, early exit and cancelled before entry worded
+  as decisions, next-trip chaining without copying depth
+  or survey, every figure stating its trip count with the
+  trips behind a chart one tap away, free and paid ground
+  named, and archive, spreadsheet, and printed logbook.
+  1 new source record (2527 total), opened and verified
+  live.
 - Sauna and cold plunge session log row added to
   `catalog/patterns.md` — one-tap hot and cold phase timer
   with cycle count, pause, resume, and round restoration,
