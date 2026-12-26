@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Seed lot and germination test
+  log row added in
+  `catalog/patterns.md` — lots
+  kept apart by crop, variety,
+  and harvest year with storage
+  history, a counted test sample
+  taken from stock once,
+  cumulative daily sprout counts
+  with abnormal and mouldy seed
+  apart, a finished rate shown
+  with its 95 percent range,
+  sowing counts at the observed
+  and lower-bound rates,
+  exploring spending nothing
+  until a sowing is confirmed,
+  and a grow-out list ranked by
+  years left above the keeper's
+  threshold.
 - Repair café session row added in
   `catalog/patterns.md` — booking
   or drop-in stated with the
