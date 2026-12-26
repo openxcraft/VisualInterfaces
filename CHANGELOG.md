@@ -7,6 +7,40 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Lacrosse quarter clock, shot
+  clock, and penalty release
+  board row added in
+  `catalog/patterns.md` — format
+  set before the first face-off
+  or draw with four quarters
+  plus overtime and a shot clock
+  of 80, 52, or 30 seconds by
+  format, started on the whistle
+  rather than with the game
+  clock and reset on a change of
+  possession, numbered penalty
+  countdowns with man-up and
+  two-man-up strength,
+  releasable penalties ended by
+  a second goal button in one
+  tap while the plain goal
+  button leaves them running and
+  non-releasable penalties
+  always run full time, one
+  switch to green, yellow, and
+  red card rules with settable
+  card times and draw-control
+  counts, timeouts kept visible
+  on the narrow layout, saved
+  team presets, wide, narrow,
+  compact, and full-screen
+  layouts, shared second-scorer
+  control, venue screen by short
+  code and stream overlay from
+  one link, and free and paid
+  ground stated ahead. 1 new
+  source record (2568 total),
+  opened and verified live.
 - Netball centre-pass scoring,
   quarter clock, and scoresheet
   board row added in
