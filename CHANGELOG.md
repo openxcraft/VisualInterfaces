@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Orchid check-before-watering and bloom journal row added in
+  `catalog/patterns.md` — each plant kept in its own record
+  with photo, genus, pot, and medium, first reminders from
+  genus and season with hemisphere chosen and intervals
+  adjustable, reminders labelled a starting point, a watering
+  check of medium moisture, roots, new growth, and rest that
+  can answer wait or check further, care logged only once
+  done, repotting and bloom history with a bloom calendar,
+  flower-photograph genus suggestion with confidence and a
+  manual choice when uncertain, genus and symptom guides, a
+  rough camera light estimate, due care on home and lock
+  screens, and an offline journal on the keeper's own devices
+  with optional private sync and free ground stated ahead.
+  1 new source record (2540 total), opened and verified live.
 - Beekeeping hive inspection log row extended in
   `catalog/patterns.md` — opt-in swarm-call dispatch with a
   travel radius, an arrival answer, and the exact address

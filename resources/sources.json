@@ -20313,6 +20313,14 @@
       "type": "product page",
       "accessed": "2026-12-26",
       "notes": "Listing opened and verified live 26 December 2026, version 1.9.0: new swarm calls where alerts report a swarm nearby, the keeper picks how far they will travel and says when they can get there, and only once picked and confirmed do they receive the address and directions, then log the swarm and turn it into a hive; a postcode gives the regional beekeeping year with main flow, summer dearth, fall flow, and forage plants, and a forage map draws 1, 2, and 3 mile rings with acreage inside each over a satellite view, with apiaries outside the home region getting the right forage calendar; nineteen calculators, more than forty guides, a glossary, a getting-started checklist that becomes tasks, season review, spreadsheet and document export, printable field sheets, equipment inventory, voice inspection, offline working with later sync, and every feature free with no subscription, no advertising, and no hive limit, an optional contribution unlocking nothing."
+    },
+    {
+      "title": "Orchid check-before-watering and bloom journal, December 2026",
+      "url": "https://apps.apple.com/lr/app/floraflor-orchid-care-id/id6779432177",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-26",
+      "notes": "Listing opened and verified live 26 December 2026, version 1.0.4 dated 12 October: each orchid added with name and photo and its own history of watering, feeding, notes, blooms, and repotting dates; first reminders set from genus and season with hemisphere or device region and adjustable intervals, stated as a starting point with the plant and medium checked before watering; a watering check weighing potting-medium moisture, roots, new growth, and dormancy that can advise waiting or checking further instead of automatically recommending water, with care logged only when actually done; flower photograph suggesting a genus with a confidence level, alternatives or manual choice when uncertain, recognition on the device and naming genera rather than exact varieties; guides for 20 genera covering light, watering, humidity, temperature, fertiliser, potting medium, repotting, dormancy, and flowering, a species and hybrid catalogue, symptom guides for yellow leaves, soft roots, bud drop, and pests, and a camera light estimate stated as a rough guide not replacing a calibrated meter; due care on home and lock screens and through voice shortcuts; journal kept on the keeper's devices through private sync that can be turned off, working offline with no separate account, no advertising or tracking, and free of charge."
     }
   ]
 }
