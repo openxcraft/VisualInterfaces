@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Worm bin feeding, tower, and castings harvest log row added in
+  `catalog/patterns.md` — each bin and stacking tower kept
+  separate with feeding, resting, and ready trays marked,
+  two-tap feeding entry with bedding in the same step, weekly
+  amount following worm weight and what they actually finish,
+  moisture and temperature against the bin's range, dated
+  harvest steps with castings recorded by weight, castings
+  traced to the plants or beds they fed, value summary with
+  its price stated, on-device offline record with own-storage
+  backup, and free and paid ground stated ahead.
+  1 new source record (2537 total), opened and verified live.
 - Piano performance readiness and practice proof log row added in
   `catalog/patterns.md` — work backwards from the performance
   date with one sentence for what would pass today, per-
