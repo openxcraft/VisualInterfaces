@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Fencing bout scoring and competition day running row
+  added in `catalog/patterns.md` — individual and team
+  bouts scored for each weapon with clock, cards,
+  priority, and relay progress beside the touches, the
+  current season's rule set named and organiser
+  responsibility for rules and official results stated;
+  events, pools, and direct elimination managed with
+  access shared by code or link, referees seeing only
+  assigned bouts; publishing separated from starting
+  pools, with check-in by one tap and an undo for
+  starting too early; elimination bouts, barrages, and
+  round-robin finals planned onto pistes with a referee
+  for every bout and opt-in next-bout alerts; withdrawal
+  effects shown before confirming and a broken piste
+  moved without losing score or time; wrong scores
+  corrected only on organiser acceptance; a short-name
+  follower view apart from official controls; and free
+  hosting limits stated where events are listed.
+  1 new source record (2544 total), opened and verified live.
 - Archery scorecard and arrow plotting row extended in
   `catalog/patterns.md` — voice entry by holding to speak
   the end, checked arrow by arrow before saving, on phone
