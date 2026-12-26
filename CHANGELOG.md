@@ -7,6 +7,33 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Leather hide, project cost, and
+  stock deduction log row added in
+  `catalog/patterns.md` — each
+  hide and supply recorded with
+  source, type, thickness, finish,
+  colour, stock, and unit price,
+  project and ordered process
+  steps with photos and durations,
+  material cost from linked unit
+  prices beside labour at a stated
+  rate, suggested selling price
+  with margin, shipping, and fees
+  shown separately, stock deducted
+  only on completion with the
+  deduction named first, pattern
+  files kept with the build, tool
+  condition and wishlist records,
+  one-action spec card and
+  copyable spec list, on-device
+  records with no account, table
+  and full-archive export with
+  import, free ground and one-time
+  payment stated ahead, and
+  entered-figure limits stated
+  plainly. 1 new source record
+  (2572 total), opened and
+  verified live.
 - Locked action row added in
   `catalog/primitives.md` —
   button-shaped control that

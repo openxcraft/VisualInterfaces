@@ -20569,6 +20569,14 @@
       "type": "release notes",
       "accessed": "2026-12-26",
       "notes": "Release dated 22 December 2026, opened and verified live: a free base component for keyboard-focusable disabled actions with tooltip reasons and a refusal shake, shipped alongside copy tiles, bottom navigation, and a floating scroller for wide tables."
+    },
+    {
+      "title": "Leather hide, project, and cost log listing",
+      "url": "https://appshunter.io/ios/compare-apps/6761228683-6780418526/id6761228683-vs-hidelog",
+      "category": "patterns",
+      "type": "listing",
+      "accessed": "2026-12-26",
+      "notes": "Listing text opened and verified 26 December 2026 (page crawled 3 December 2026): hide and supply inventory with source, type, thickness, finish, colour, stock, unit price and purchase source for leather, thread, hardware and dye; project log with item type, cover photo, status and labour hours, free up to five projects; process steps for cutting, skiving, stitching and edge finishing with photo, notes and duration; material cost from linked unit prices plus labour at an hourly rate; suggested selling price with margin, shipping and fees; automatic stock deduction on completion; pattern files attached to projects; tool condition and maintenance records; shareable spec cards and copyable spec text; wishlist; table and full-archive export with import, free for everyone; records stored locally with no account; one-time payment for unlimited projects and unmarked share cards."
     }
   ]
 }
