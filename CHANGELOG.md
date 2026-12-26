@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Firewood seasoning stack and
+  winter fuel log row added in
+  `catalog/patterns.md` — batches
+  kept apart by species, storage
+  place, and split date, a batch
+  split without creating or losing
+  wood, moisture readings against
+  a hand-set target with coverage
+  shown, readiness confirmed by
+  the keeper alone, seasoning wood
+  hypothetical in the winter plan,
+  burns logged per batch with
+  no-entry days unknown rather
+  than zero, and a ledger where
+  mistakes are reversed, never
+  deleted.
 - Maple sugaring season and
   boil log row added in
   `catalog/patterns.md` — one
