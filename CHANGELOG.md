@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Scuba dive logbook, site memory, and trip planner pattern added to
+  `catalog/patterns.md` — hand entry in seconds or wireless download
+  from a dive computer with duplicates skipped and the verified share
+  of supported computers stated; every import previewed first, from
+  other logbooks, open exchange files, spreadsheets with columns
+  matched once, or a typed grid where no export exists, keeping
+  cylinders and depth profiles; each site remembering entry point,
+  usual conditions, lead that worked, and last visibility and
+  temperature, on a map that works with no signal; certification,
+  insurance, medical, and last dive on one offline screen; planning
+  aids labelled as aids and never a substitute for the instrument
+  worn; air use against the diver's own history; trips marked
+  confirmed, planned, or idea with cost per dive and a
+  likelihood-weighted forecast; offline logging syncing when signal
+  returns; logbook free with no dive cap and the exit guaranteed in
+  writing. 1 new source record (2511 total), opened and verified
+  live.
+
 - Guest order lookup pattern extended — three ways back to a guest order
   that need no account, named where the order is confirmed: a secure
   link on the confirmation page and in the confirmation email with its
