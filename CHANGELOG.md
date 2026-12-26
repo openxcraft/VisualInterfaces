@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Hot tub water test, dose, and drain record pattern added —
+  each tub described once by volume, sanitiser, and extras, the
+  test guided by the kit in hand with one tap per drop and strip
+  doses starting at half, one soak verdict on the home screen
+  and widget with days to drain day, an ordered plan from
+  alkalinity to sanitiser in the keeper's own products and units
+  moved in small steps with a retest timer and side effects
+  spelled out, the saturation index only once its four readings
+  are in, a trouble checker marking causes likely, possible, or
+  ruled out against the latest test, drain day counted from the
+  fill date and brought forward by soaks and dissolved solids,
+  doses and soaks logged beside tests with charts against target
+  ranges, care reminders, doses stated as estimates, and free
+  limits named with tests never deleted when a paid tier ends.
+  1 new source record (2500 total).
+
 - Candle pour, cure, and burn test record pattern added — each
   vessel described once by its water-fill weight with the wax
   density factor shown, fragrance load stated on a named basis

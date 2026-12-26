@@ -19993,6 +19993,14 @@
       "type": "article",
       "accessed": "2026-12-26",
       "notes": "Feature page opened and verified live 26 December 2026: vessel entered by water-fill weight with a named density factor per wax giving wax weight, fragrance weight, and target fill at a chosen fragrance load; batch scaling from wax on hand or from vessels to fill with totals, per-candle weights, and leftover wax; fragrance blends kept as named oils with exact percentages, a sum-to-one-hundred warning, per-oil weigh-out at pour time, and usage limits per oil; a pour log with vessel, batch size, pour and room temperatures, cure time, rating, and notes, prefilled from a recipe or the last pour, with optional stock deduction and an audit trail; a burn test log with hot and cold throw, melt-pool and burn time, tunnelling, mushrooming, soot, and even-burn toggles, timed multi-session burns, and wick suggestions drawn from the maker's own tests; a wick guide by vessel diameter as a starting point only and a wax guide with melt points, pour temperatures, typical loads, and cure guidance; cost per candle with margin and break-even, stock with reorder levels, and spreadsheet export of pour and burn history."
+    },
+    {
+      "title": "Hot tub water test listing, opened December 2026",
+      "url": "https://www.appbrain.com/app/tubwise-hot-tub-water-test/com.mufatech.tubwise",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-26",
+      "notes": "Listing opened and verified live 26 December 2026, first release: guided tests for drop kits, colour-match kits, strips, and photometers, one tap per drop turning the count into parts per million, strip doses starting at half, bromine read with a chlorine kit converted; a soak verdict on the home screen and widget with days to drain day; an ordered plan, alkalinity then acidity then calcium then sanitiser or shock, doses sized to tub volume in the keeper's own products and units, small steps with part of a balance dose first, acidity moved at most a little per addition, shock capped, a retest timer and side effects such as stabiliser added; saturation index once acidity, alkalinity, calcium, and temperature are in; a trouble checker marking causes likely, possible, or ruled out against the latest test; a drain countdown from fill date sized to volume and use, never more than ninety days, brought forward by logged soaks and high dissolved solids, with a drain-day checklist; charts against target ranges, doses and soaks beside tests, reminders for filter, cartridge, lamp, and drain day; free limits named, tests never deleted when a paid tier ends, no account, offline, one-file backup and spreadsheet export; doses stated as estimates with add part, run jets, test again."
     }
   ]
 }
