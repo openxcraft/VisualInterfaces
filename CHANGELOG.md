@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Home battery charge schedule and reserve pattern added — live
+  flow between grid, battery, home, and solar beside charge level,
+  state, and last-reading time with stale values never live, usage
+  history ahead of the live view with a week of not filling flagged,
+  charge windows taken from tariff documents and inset from cheap
+  hours with discharge covering the expensive stretch on one day
+  timeline, half-hourly prices followed or hand-set with clashes
+  against smart-charging hours warned, the reserve explained as
+  charge not used with its shifting, backup, and wear trade-off and
+  power-cut capability stated plainly, seasonal winter and summer
+  settings reviewed at clock, season, and tariff changes, savings
+  treated as a guide against the bill with export kept distinct,
+  flexibility sessions showing window, action, reward basis, and
+  per-session choice after a throughput check, and health, capacity,
+  cycle, and warranty counters with monthly and yearly review
+  prompts. 1 new source record (2485 total).
+
 - Heat pump performance dashboard pattern added — current state in
   plain words beside flow, return, outdoor, room, and tank
   temperatures with last-reading time and stale values never live,
