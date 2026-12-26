@@ -7,6 +7,38 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- American football down-and-
+  distance, play clock, and
+  timeout board row added in
+  `catalog/patterns.md` — rule
+  preset chosen before kick-
+  off (youth, high school,
+  college, professional, flag)
+  or own quarters, halves, and
+  minutes, plain score, clock,
+  and quarter board first with
+  the full board turned on
+  when the table can keep it,
+  tap-a-score keys for
+  touchdown, field goal,
+  safety, and the one- or two-
+  point try as separate taps,
+  one-button game clock moving
+  to the next quarter,
+  overtime, or a new game at
+  the horn, ball spotted by
+  tapping the field with first
+  downs and goal-to-go
+  following, play clock as its
+  own timer with a 40-second
+  tap, 25-second hold, and
+  whistle at zero, timeouts
+  per half and possession on
+  the same board, undo, and
+  free and paid ground stated
+  ahead. 1 new source record
+  (2566 total), opened and
+  verified live.
 - Tennis point-by-point
   scoring, serve side, and
   live scoreboard row added in
