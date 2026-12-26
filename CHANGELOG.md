@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Fly tying bench inventory,
+  recipe check, and hook
+  equivalence row added in
+  `catalog/patterns.md` — every
+  material carries its size,
+  colour, quantity, and drawer,
+  each recipe is checked against
+  stock with the missing items
+  named, and a missing hook finds
+  its closest equivalent with an
+  already-owned flag before any
+  purchase.
+
 - Paragliding vario, flight
   logbook, and live tracking row
   added in `catalog/patterns.md`
