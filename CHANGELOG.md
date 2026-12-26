@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Bird sighting log pattern extended in `catalog/patterns.md` — date
+  and place set once and held, so each further bird is a name and a
+  save; home-district area list marking species common, uncommon, or
+  rare, filling in when logged there, with district coverage stated
+  where it covers only some countries; timed day, month, and year
+  counts that every fitting sighting lands in, carrying a trip plan
+  with dated stops, one budget, and a packing list that says why each
+  item is there, companions sharing the plan while keeping their own
+  birds; place precision as exact, rounded, or none, rounded by
+  default for a home spot; the no-identification limit beside the
+  capture field; free ground and paid extras stated together. 1 new
+  source record (2513 total), opened and verified live.
+
 - Coffee roasting log and repeat profile pattern added to
   `catalog/patterns.md` — plan from named points or a past roast with
   drying, browning, and development shares stated, live curve read as
