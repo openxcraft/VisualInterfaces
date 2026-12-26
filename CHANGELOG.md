@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Miniature railway layout planner and stock roster pattern
+  extended — track laid from a catalogue of real pieces docking
+  to open ends with automatic connection keeping clearance, a
+  joint-by-joint plan check for radii, reverse curves, usable
+  lengths, gradients, turnouts on ramps, and curves starting on
+  downgrades with numbered findings, measurements, previewed
+  fixes, undo, and ignore, height anchors with worked-out ramps
+  and gradient profile, flat and three-dimensional views kept
+  in step, test driving and shunting with train fit shown, a
+  priced build list checked against owned stock, full-size
+  tiled print, share links that copy rather than change the
+  original, and free limits stated beside what they limit.
+  1 new source record (2498 total).
+
 - Wild mushroom identification and lookalike check pattern
   added — several photo views asked for before naming with the
   missing separating view stated, ranked matches at species,
