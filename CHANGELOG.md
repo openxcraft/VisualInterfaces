@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Candle pour, cure, and burn test record pattern added — each
+  vessel described once by its water-fill weight with the wax
+  density factor shown, fragrance load stated on a named basis
+  with the other basis beside it, blends kept as named oils with
+  percentages summing to one hundred and a per-oil weigh-out
+  checked against usage limits, batch scaling from vessels to
+  fill or from wax on hand with leftovers shown, a pour log
+  prefilled from the recipe with optional stock deduction and an
+  audit trail, a cure ready date with days-left countdown, wick
+  choice proved by timed burn tests linked to their pour with
+  melt-pool, throw, tunnelling, mushrooming, and soot recorded,
+  cost per candle with margin and break-even, stock warnings
+  before pouring day, and free limits named before reliance.
+  1 new source record (2499 total).
+
 - Miniature railway layout planner and stock roster pattern
   extended — track laid from a catalogue of real pieces docking
   to open ends with automatic connection keeping clearance, a

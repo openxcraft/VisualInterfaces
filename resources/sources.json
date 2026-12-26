@@ -19985,6 +19985,14 @@
       "type": "article",
       "accessed": "2026-12-26",
       "notes": "Listing opened and verified live 26 December 2026 (news item dated 1 December 2026): drag track from a manufacturer catalogue across many track systems and scales, pieces docking to open ends with angle and position worked out, and automatic connection that picks matching pieces without crossings and with clearance from neighbouring track. A plan check walks the plan joint by joint for radii, reverse curves, usable lengths, gradients, turnouts on a grade, and curves starting on a downgrade, each finding numbered with the same number marking the spot and the card giving measurement and reason; proposed rebuilds preview in the plan before applying, with undo and ignore. Height anchors set at single points with ramps and gradient profile worked out, drop shadows and supports showing what passes above or underneath; flat and three-dimensional views update together; trains can be driven, coupled, uncoupled, and shunted on the plan with train length and fit shown. Build plan parts list with article numbers, quantities, prices, and pack sizes, noting where a set is cheaper, checked against owned inventory with an owned-only catalogue view; full-size tiled print, share link opening without an account where editing copies the plan; free tier with uncapped track pieces, limited scenery and vehicles per plan, basic check and three-dimensional view, paid tier unlocking heights, terrain, calculating assistants, and export formats, with plans kept when a paid plan ends."
+    },
+    {
+      "title": "Candle making software features page, opened December 2026",
+      "url": "https://candlemath.com/features",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-26",
+      "notes": "Feature page opened and verified live 26 December 2026: vessel entered by water-fill weight with a named density factor per wax giving wax weight, fragrance weight, and target fill at a chosen fragrance load; batch scaling from wax on hand or from vessels to fill with totals, per-candle weights, and leftover wax; fragrance blends kept as named oils with exact percentages, a sum-to-one-hundred warning, per-oil weigh-out at pour time, and usage limits per oil; a pour log with vessel, batch size, pour and room temperatures, cure time, rating, and notes, prefilled from a recipe or the last pour, with optional stock deduction and an audit trail; a burn test log with hot and cold throw, melt-pool and burn time, tunnelling, mushrooming, soot, and even-burn toggles, timed multi-session burns, and wick suggestions drawn from the maker's own tests; a wick guide by vessel diameter as a starting point only and a wax guide with melt points, pour temperatures, typical loads, and cure guidance; cost per candle with margin and break-even, stock with reorder levels, and spreadsheet export of pour and burn history."
     }
   ]
 }
