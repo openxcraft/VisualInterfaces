@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Home weather station dashboard pattern added — measured readings kept
+  distinct from forecasts with station, sensor, and observation time
+  named, switching stations stating which measurements are missing
+  rather than showing zero, gauges with recent trends and the day's
+  highs, lows, and totals, possible fog, frost, or dew labelled derived,
+  offline and delayed stations marked on the dashboard with the last
+  observation time and stale values never shown as live, weather-event,
+  threshold, and station-status notifications kept apart with station,
+  service, and paid-tier limits stated beside the control, history by
+  day, week, month, or year with hourly or daily grids, visible gaps,
+  filled stretches labelled, and resumable archive downloads with backup
+  and restore, a climate view from the station's own records with span
+  and completeness stated, a standby display with chosen cards and a
+  scheduled night display, glanceable surfaces carrying freshness, and
+  map layers kept separate from station figures. 1 new source record
+  (2482 total).
+
 - Aquarium care and water log pattern extended —
   several tanks ordered preventively with urgent first,
   then attention, then healthy tanks carrying a current

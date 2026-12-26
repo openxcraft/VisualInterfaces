@@ -19849,6 +19849,14 @@
       "type": "release notes",
       "accessed": "2026-12-26",
       "notes": "Release notes opened and verified live 26 December 2026, entries dated 21 and 22 December 2026: a preventive overview order (urgent, then attention, then healthy with a current advisory, then no current data, then the rest), an informational advisory lifting a card without turning a healthy ecosystem into an alert, only current measurements lifting a card while stale data does not, a sensor that stops reporting keeping its top position, a suggested temperature range intersecting residents' recommended keeping ranges (highest minimum, lowest maximum) naming the resident setting each limit with cited references and catalogue version shown, recommended ranges distinguished from survival or safety limits, non-overlapping or narrowly overlapping ranges reported instead of an invented range, broad groups needing an exact kind, partial coverage labelled indicative with confirmation before applying and information-only use, complete coverage required for warnings, and the keeper's own limits taking precedence and never changed automatically."
+    },
+    {
+      "title": "Home weather station dashboard listing, December 2026",
+      "url": "https://apprank.aibit.im/en/app/6752262591?country=us",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-26",
+      "notes": "Product listing opened and verified live 26 December 2026, version dated 20 December 2026: live data, historical charts, and climate patterns from followed stations, with several station kinds and airport reports connectable; a real-time dashboard of gauges, recent trends, highs, lows, and totals that now shows when a station is offline or observations are delayed and can indicate possible fog, frost, or dew; notifications for weather events, measurement thresholds above or below a set value, and station status, limited to compatible stations and a paid tier; historical charts for the past day or a chosen day, week, month, or year with hourly or daily grids, more statistics, gap filling where data is available, tracked and resumable archive downloads, and backup, restore, and sharing of station history; a climate view of daily and seasonal patterns by hour, month, and season; a standby mode with chosen cards and a scheduled night display; widgets, watch cards opening a past-day chart, and menu-bar access; and a plain statement that available data, historical coverage, and notification options depend on the station, sensors, and connected service."
     }
   ]
 }
