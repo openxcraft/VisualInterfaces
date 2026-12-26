@@ -7,6 +7,31 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Ice hockey period clock, penalty
+  clocks, and power-play strength
+  board row added in
+  `catalog/patterns.md` — rule lengths
+  named before the first face-off,
+  countdown period clock with penalty
+  time running only while it runs and a
+  separate hold through a whistle,
+  minor, double-minor, major, and
+  misconduct penalties by shirt number
+  and infraction, power-play goal
+  releasing the shortest releasable
+  penalty or dropping a double minor
+  to two minutes while majors and
+  misconducts keep running, at most
+  two running penalties per team with
+  a third waiting at full length,
+  skater strength shown beside the
+  score, shots on goal, one
+  thirty-second timeout per team, goal
+  and penalty log with line score by
+  period, and free and paid limits
+  stated ahead. 1 new source record
+  (2560 total), opened and verified
+  live.
 - Handball match clock, suspension
   timers, and team timeout board row
   added in `catalog/patterns.md` — rule
