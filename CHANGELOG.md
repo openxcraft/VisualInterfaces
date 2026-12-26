@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Baseball pitch-by-pitch
+  scorebook, count, and base-runner
+  board row added in
+  `catalog/patterns.md` — one large
+  one-handed tap per pitch with the
+  count, outs, and base runners
+  following from the taps, every pitch
+  journaled on the device the moment
+  it is tapped so a quit or flat
+  battery restores the exact state,
+  instant undo, live box score with
+  season totals, wrist clicker and
+  dugout display, fully offline
+  working with no account, one-page
+  printable summary, and stated
+  limits. 1 new source record (2562
+  total), opened and verified live.
 - Basketball game clock, shot
   clock, and team foul board row
   added in `catalog/patterns.md` —

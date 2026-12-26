@@ -20489,6 +20489,14 @@
    "type": "product page",
    "accessed": "2026-12-26",
    "notes": "Opened and verified live 26 December 2026; rule values on the page read against governing rule books on 23 November 2026. A browser board for a laptop or tablet at the scorer's table shows a game clock by period with tenths in the last minute, a shot clock with full and short resets (24/14, 30/20, 35 with no short reset, or 12 in 3x3), +1/+2/+3 per team with take-back, team fouls with a penalty or bonus marker from the foul limit, timeouts left, a possession arrow, and overtime, across international, professional, college, school, and 3x3 presets or custom numbers where 0 turns a part off. One start/stop control or the space bar runs both clocks together; the shot clock blanks when the game clock shows less time, sounds a higher buzzer at zero while the game clock keeps running, and resets short after an attacking rebound off the ring and full on a change of possession, with the call left to the scorer. A timeout deducts one and stops the clocks, the arrow flips after a held ball, the clock can be typed over after a referee correction, and undo takes back the last score, foul, timeout, or setting change. A separate full-screen display window on a hall screen mirrors every tap from the control window on the same computer. The game is saved on the device as played, time comes from the wall clock so a hidden tab stays right, and a running clock counts time while the device sleeps. Stated limits: team fouls only, no player statistics, and not an official timing device."
+  },
+  {
+   "title": "Baseball pitch-by-pitch scorebook listing",
+   "url": "https://apps.apple.com/mm/app/inkpitch-baseball-scorebook/id6779951700",
+   "category": "patterns",
+   "type": "product page",
+   "accessed": "2026-12-26",
+   "notes": "Opened and verified live 26 December 2026; version 1.1 dated 12 December 2026. A pitch-by-pitch digital scorebook for baseball and softball scores every pitch at the field with no signal needed and saves the moment a control is tapped. Every pitch and play is journaled on tap, so an unexpected quit or a dead battery never costs an inning, and reopening at the bottom of the third with two outs and a full count restores the exact count and base runners. Balls, strikes, fouls, walks, outs, stolen bases, and in-play hits are logged with large one-handed controls and instant undo. A live offensive box score shows plate appearances, hits, home runs, walks, strikeouts, batting average, and on-base plus slugging, with season totals. A clean one-page summary sheet can be exported ready to print or share with a league. A wrist pitch and count clicker taps balls, strikes, outs, and pitch limits, and a dugout scoreboard can be shown on a television. It works fully offline with no account and no signal required, built for coaches, parent-scorers, and league keepers who want scoring that stays on their own device."
   }
  ]
 }
