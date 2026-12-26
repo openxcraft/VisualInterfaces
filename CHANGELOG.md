@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Wine cellar log and drinking window pattern extended —
+  provenance recorded in both directions (purchase, gift, or
+  inheritance in; opened, given away, sold, or swapped out)
+  with ratings and notes kept after the bottle is gone; a
+  described dish matched only to bottles already held, with
+  the reason stated; a chosen list shared by link opening
+  without an account and never showing where bottles are
+  kept, or as a downloadable document; a printable gift card
+  at a stated paper size with a personal message; front and
+  back labels photographed together with a one-tap improvement
+  for poor light before saving; a notice when a bottle reaches
+  its best years; and an export carrying photographs, prices,
+  notes, and bottles already given or sold, restored by
+  importing the same file. 1 new source record (2507 total).
 - Scale railway layout planner and running board pattern added —
   room and baseboards first with reach and daylight judged before
   track, scale and track library fixed with custom pieces defined
