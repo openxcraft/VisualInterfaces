@@ -7,6 +7,32 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Volleyball set scoring, rotation, and
+  libero control row added in
+  `catalog/patterns.md` — format and rule
+  set chosen before the toss and locked at
+  the first point, deciding set with its own
+  toss and change of ends at eight, per-set
+  line-up in serving order with up to two
+  liberos and a plain-scoreboard fallback
+  where no line-up is given, court zones
+  turning clockwise on winning the serve
+  back with the server marked, one tap per
+  rally with set and match point stated,
+  time-outs counted with a thirty-second
+  clock, six substitutions with the return
+  rule and exceptional substitutions outside
+  the count, libero replacements checked for
+  a completed rally, front row, and serve,
+  sanctions recorded by what they cost,
+  rotation and positional faults put right
+  by rule, log-based undo and earlier-line
+  correction, entries saved on the device
+  first with an offline waiting count and a
+  choose-a-log prompt, hall display from the
+  same record, and limits stated ahead. 1
+  new source record (2556 total), opened and
+  verified live.
 - Badminton rally scoring, service court, and
   interval prompts row added in
   `catalog/patterns.md` — scoring system
