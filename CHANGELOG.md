@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Pool race, straight-pool sheet, and league
+  scoresheet scoring row added in
+  `catalog/patterns.md` — every game scored by its
+  own rules rather than one generic counter, racks
+  to a per-player handicap race or straight-pool
+  points to a target with foul deductions and
+  re-racks, one tap per rack or ball by ball, the
+  league scoresheet reproduced with innings,
+  defensive shots, and time-outs, big totals
+  readable across the room, undo and repair of any
+  earlier entry with totals and the winner worked
+  out again, every tap saved on the device,
+  several unfinished games and one-tap rematch,
+  small tournaments with self-filling standings, a
+  tonight card in history, and free and paid ground
+  stated ahead with no account needed.
+  1 new source record (2551 total), opened and
+  verified live.
 - Kitesurf spot verdict, session log, and season
   review row added in `catalog/patterns.md` — every
   spot on one map with a seven-day verdict, the day
