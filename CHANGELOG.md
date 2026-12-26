@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Paragliding vario, flight
+  logbook, and live tracking row
+  added in `catalog/patterns.md`
+  — recording starts and stops
+  itself at take-off and landing,
+  the vario speaks in sound and
+  touch, wind stays labelled an
+  estimate, and every flight
+  replays over terrain with its
+  gear hours and contest score.
+
 - Fermentation temperature and
   pressure controller dashboard row
   added in `catalog/patterns.md`
