@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Fruit tree year-ring and picking window record pattern added —
+  each tree keeping its years as rings with every picking,
+  pruning cut, thinning, treatment, bloom, frost, and pest
+  on its day, pickings by weight or count in the keeper's
+  units, and a picking window derived from the keeper's own
+  seasons with the years behind it stated; a this-week view
+  separating the keeper's tasks, sourced care windows, and
+  trees entering their window, placed by zone or own frost
+  dates and hemisphere; tasks for one tree or the whole
+  orchard staying until ticked across the new year; an
+  orchard journal with photographs, rainfall, multi-tree
+  treatments, and weather events, searchable by variety,
+  rootstock, product, or note; guide lines quoted with
+  source and date and never suggesting a dose; on-device
+  records with a full backup file and spreadsheet export on
+  every tier; free tree limits named, paid tier adding
+  year-by-year rings, a year card, and further places.
 - Alpaca herd breeding, fibre, and sale record pattern added —
   a today dashboard putting overdue jobs, animals to treat,
   active withdrawal periods, births coming up, and weight loss
