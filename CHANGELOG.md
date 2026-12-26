@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Coffee roasting log and repeat profile row extended in
+  `catalog/patterns.md` — the hand-written route kept
+  first-class where no probe is fitted, with typed
+  temperatures, one large crack button landing a dot at
+  that second with undo, screen kept awake, and a plain
+  statement that the log records what happened without
+  picking a level, scoring the batch, or naming ideal
+  numbers; fan and power changes in one tap drawn as
+  stepped lines in their own lanes and repeated as a card
+  table, dials renamed with ranges set to the machine,
+  phase shares from yellowing and end-of-first-crack
+  marks, a practice roast replayed in a fraction of the
+  time with practice batches kept out of statistics and
+  overlays, several earlier batches stacked on one curve
+  with a replay guide beside the timer, no streaks or
+  missions, single-file export and re-import, one control
+  that wipes everything, no unneeded permission requests,
+  and one-off paid tools with what is free staying free.
+  1 new source record (2542 total), opened and verified live.
 - Sourdough starter feeding log row extended in
   `catalog/patterns.md` — discard logged at each feeding
   with a discard jar running total and oldest-discard age,
