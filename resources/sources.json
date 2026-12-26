@@ -20513,6 +20513,14 @@
    "type": "product page",
    "accessed": "2026-12-26",
    "notes": "Opened and verified live 26 December 2026. Six rugby codes (15s, sevens, 10s, league, touch, junior non-contact) each load their own scoring buttons, match clock, sin-bin length, and substitution rules, changeable for the competition. Score, clock, cards, and minutes sit on one one-handed screen; a yellow card starts a live sin-bin countdown for that player; minutes are counted for everyone on and off the field with a warning when a minimum-play rule is at risk; an on-field grid shows minutes, points, and cards beside a bench strip showing how long each replacement has waited. Taps queue on the phone without signal and sync when back in coverage, with undo on every action. A web scoring card on a laptop or tablet lets a second person keep score. Finalising sends the result to linked followers and leaves a box score of tries, conversions, penalty goals, tackles or tags, and substitutions. Free and paid ground stated: a trial period, then one team free, with paid tiers beyond."
+  },
+  {
+   "title": "Tennis point-by-point scoring and live scoreboard listing",
+   "url": "https://apps.apple.com/mr/app/tennistrike-tennis-score-live/id6831296439",
+   "category": "patterns",
+   "type": "product page",
+   "accessed": "2026-12-26",
+   "notes": "Opened and verified live 26 December 2026 (version 1.0.12, 12 December). Every format scored point by point: best of 3 or 5, pro set, no-ad, tiebreak and match tiebreak, singles and doubles with per-partner serving. Faults, double faults, aces, and undo for any point; warm-up, changeovers and set breaks with timers, medical timeouts, pauses with a reason, code violations; one-tap tags for winner, forced error, or unforced error. Live link or short code watched in any browser with nothing to install, viewers seeing scoreboard, timing, aces and winners, plus a spoken score. Statistics from the point log: points race, first and second serve points won, break points, longest run, game-by-game log with timing, and point-by-point replay. Suspended matches resume at the same score. Free and paid ground stated: unlimited private scoring and watching and 2 live online matches a month free, paid tier for unlimited live matches."
   }
  ]
 }

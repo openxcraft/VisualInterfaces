@@ -7,6 +7,37 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Tennis point-by-point
+  scoring, serve side, and
+  live scoreboard row added in
+  `catalog/patterns.md` —
+  format chosen before the
+  first serve (best of three
+  or five, pro set, no-ad,
+  tiebreak, match tiebreak)
+  loading its own scoring, one
+  tap per point with deuce,
+  advantage, games, and sets
+  worked out, server and serve
+  side always shown with
+  changeovers prompted and
+  timed, per-partner serving
+  in doubles, optional fault,
+  ace, and error tags, undo
+  for any point with repair
+  from the point log, pauses
+  recorded with their reason
+  and suspended matches
+  resuming at the exact score,
+  one live link watched in any
+  browser with nothing to
+  install, spoken score,
+  statistics and replay from
+  the point log, and free and
+  paid ground stated ahead. 1
+  new source record (2565
+  total), opened and verified
+  live.
 - Rugby match clock, sin-bin
   countdowns, and bench minutes
   board row added in
