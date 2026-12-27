@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Euchre makers, march,
+  and lone-hand scoring
+  row added in
+  `catalog/patterns.md` —
+  target and defending-alone
+  variant agreed before play,
+  each hand entered as makers
+  plus outcome so a euchre
+  lands on the defenders,
+  march and lone-hand values
+  priced beside the choices,
+  preview line before
+  committing, thrown-in hand
+  given nothing to enter,
+  correction and undo
+  including after the win,
+  and limits stated.
+
 - Farkle bank-or-bust turn,
   hot dice, and final round
   row added in
