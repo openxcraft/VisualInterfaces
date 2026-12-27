@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Brick set completion, loose piece scan, and
+  parts to buy row added in
+  `catalog/patterns.md` — piece in hand scanned
+  for number, name, and colour with consent for
+  recognition stated and withdrawable, box number
+  read on device, missing-from matches with
+  counts, progress to a dated completion, one
+  parts-to-buy list grouped by set, colour, or
+  type excluding loose stock, piece search with
+  its limit stated, loose pieces held apart with
+  set ideas and bin leftovers, find-a-set from a
+  few pieces, figure completeness, imported
+  parts lists tracked like sets, sell-a-set
+  summary with own price entry, store price
+  comparison with shipping excluded and
+  commission stated, offline catalogue, and free
+  limits counted plainly beside renewing and
+  lifetime terms.
 - Perfume wardrobe, scent diary, and wishlist
   pipeline row added in `catalog/patterns.md` —
   bottle record with note pyramid and searchable
