@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Miniature railway layout planner and stock roster
+  row extended in `catalog/patterns.md` — track
+  drawn on a room outline with walls, aisles, and a
+  room photograph, several decks with height,
+  ceiling clearance, reach from the aisle, and
+  hide or lock, out-of-reach and too-close findings
+  shown against their limits, a plan summary with
+  named versions compared side by side, and joiners,
+  feeders, and risers counted with an open spare
+  allowance.
+
 - Aquarium care and water log row extended in
   `catalog/patterns.md` — a dosing history with each
   product tied to the values it affects, dosing shown

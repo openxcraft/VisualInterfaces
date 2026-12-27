@@ -21065,6 +21065,14 @@
       "type": "product page",
       "accessed": "2026-12-27",
       "notes": "Opened and verified live 27 December 2026; published 3 December 2026. A dosing section below the water values records each product with the values it affects and a daily, every-few-days, or fixed-weekday schedule, single doses apart, and the old schedule kept in history when dosing changes. A value chart shows affecting products on a second axis as an average per day, hideable with one button. A product can link to a dosing pump head read over the home network so a new daily amount is picked up by itself, or attach to a reminder whose tick-off in the app, widget, or notification records the scheduled dose, with a planned day off not counted as missed. Readings can be backdated, and a spreadsheet import previews count, period, and unreadable lines before saving and skips duplicates. Photographs shared from the phone library go to a chosen aquarium and resident with location data stripped and only the date kept. Slow-moving values cap at a watch level with too-high or too-low labels, and residents group by kind."
+    },
+    {
+      "title": "Miniature railway layout planner listing",
+      "url": "https://play.google.com/store/apps/details?id=biz.egan",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-27",
+      "notes": "Opened and verified live 27 December 2026; listing updated 23 December 2026, free. The builder picks a scale and draws flex track and turnouts on a plan of the room, with the room outline set by draggable corners, walls and aisles marked, and a room photograph kept beside the outline. Several decks switch in one tap, each with its height, clearance to the ceiling, and reach distance from the aisle, and a deck can be hidden or locked while another is edited. Checks run while drawing and flag curves tighter than the minimum radius, grades that are too steep, tracks too close together, and track out of reach, each finding showing the value held against the limit. Every plan summarises track length, tightest curve, steepest grade, and findings; saved versions compare side by side. The parts list counts track, turnouts, joiners, feeders, and risers, nets off stock already owned to show the shortfall, and offers a ten percent spare allowance."
     }
   ]
 }
