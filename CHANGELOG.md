@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Table football goal, serve,
+  and possession-clock scoring
+  row added in
+  `catalog/patterns.md` — goal
+  target and win-by-two variant
+  agreed before play, own goals
+  and bounce-out goals counted
+  as entered, conceding side
+  shown as next server,
+  midfield and other-rod
+  possession clocks with expiry
+  as a possession change,
+  timeouts counted per game,
+  spin and dead-ball restarts
+  entered as events, and rod
+  duties named for doubles.
+
 - Disc-and-bottle drop scoring
   and catch defence row added
   in `catalog/patterns.md` —
