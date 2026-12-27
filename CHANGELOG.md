@@ -7,6 +7,30 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Korfball match clock, two-goal zone switch,
+  and match log row added in
+  `catalog/patterns.md` — match formats of
+  two by twenty-five, four by ten, or two
+  by twenty minutes for schools set before
+  the first throw-off and kept on the log,
+  goals counted across both teams towards
+  the zone change with the running count
+  shown beside the score, switch-zones
+  reminder raised on the second goal and
+  kept visible until the bench confirms,
+  switch written into the log at that
+  minute, goals and penalty goals recorded
+  with scorer name or number and match
+  time, yellow card as warning and red
+  card as sent off with sent-off players
+  out of later scorer picks, extra time
+  and golden goal as separate closing
+  states for a level knockout match,
+  six-character match code attaching the
+  result to its draw or league log, stream
+  overlay driven from the same state,
+  browser use with nothing to install, and
+  the free ground stated plainly.
 - Floorball match clock, penalty queue, and
   secretariat sheet row added in
   `catalog/patterns.md` — period formats of
