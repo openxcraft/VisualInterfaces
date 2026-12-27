@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Terrarium climate, species
+  compatibility, and shared
+  care row added in
+  `catalog/patterns.md` — each
+  enclosure's readings are shown
+  against the range its residents
+  share, a compatibility check
+  runs before a new species
+  arrives, and shared management
+  is by invitation only.
+
 - Calligraphy tracing worksheet
   and hardest-letter practice
   sheet row added in
