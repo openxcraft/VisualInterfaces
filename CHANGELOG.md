@@ -7,6 +7,34 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Floorball match clock, penalty queue, and
+  secretariat sheet row added in
+  `catalog/patterns.md` — period formats of
+  three by twenty, three by fifteen, or two
+  by twenty minutes set before the first
+  face-off and kept on the sheet, countdown
+  with tenths in the final minute beside
+  elapsed match time, intermission countdown
+  with quick skip, thirty-second timeout
+  countdown with buzzer, goals and assists
+  by jersey number validated against the
+  roster, every penalty kind with player
+  number and searchable infraction code, at
+  most two bench penalties running per team
+  on a full court and one on a small court
+  with a visible deferred queue ordered
+  shortest or hardest first, coincident
+  penalties paired automatically, running
+  penalty clocks agreed across control
+  screen, hall display, and local-network
+  stream overlay, one match sheet with
+  officials by role, a second-page annex for
+  incidents and protests, signatures
+  captured on the sheet, one-tap printing
+  and portable export, fully offline working
+  with state saved at every event, no
+  account, advertising, or tracking, and the
+  price ground stated plainly.
 - Rocket apogee prediction, recovery sizing,
   and flight log row added in
   `catalog/patterns.md` — offline field use
