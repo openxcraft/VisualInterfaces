@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Online air hockey match
+  clock, referee fouls, and
+  room entry row added in
+  `catalog/patterns.md` —
+  ranked, room-code, practice,
+  and one-phone entry kept
+  apart, goal width, puck
+  count, and length set before
+  play, the chosen minutes
+  mapped onto a nought-to-
+  ninety clock with sudden
+  death on a tie, corner-
+  holding escalating to a ten-
+  second freeze and then a
+  free shot, a warned growing
+  goal for camping, and only
+  ranked matches writing to
+  rating and history.
+
 - Candlepin and duckpin
   three-ball scoresheet row
   added in
