@@ -7,6 +7,13 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Rowing ergometer live split, stroke metronome, and pace race row
+  added to `catalog/patterns.md` — live split, rate, distance, and
+  heart rate from the machine, a drive-and-recovery metronome with
+  the target rate adjustable mid-piece, pace zones derived from a
+  2,000 metre test, and races against a best time, the last
+  session, or a pace boat.
+
 - Pool drill cards, coach walkthrough, and weakness stats row
   added to `catalog/patterns.md` — each drill dealt as layout,
   cue ball, and rule cards set up on a real table, a skill
