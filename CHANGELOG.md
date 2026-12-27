@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Ladder toss rung scoring and
+  exact-21 finish row added in
+  `catalog/patterns.md` — rounds scored
+  only once every bola has been thrown,
+  hanging bolas counted by rung with the
+  bonus shown separately, count-all or
+  cancellation and the finish agreed
+  before the first throw, bust and
+  overtime handling stated, round log,
+  undo, and limits stated plainly.
+
 - Cribbage pegging, hand and crib count
   order row added in
   `catalog/patterns.md` — points pegged
