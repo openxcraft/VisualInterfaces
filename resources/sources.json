@@ -21761,6 +21761,14 @@
       "type": "product listing",
       "accessed": "2026-12-28",
       "notes": "Opened and verified live 28 December 2026; version 1.0.3 listed. Two to eight players, target 300, 500, or 1,000 points or custom, positive and negative round scores entered per hand, live totals and current leader, tap any round to correct with totals recalculated, undo latest round after confirmation, table mode for large pass-around standings, finish only when there is one leader, completed games in on-device history, share finished scorecard as text or image, offline with no account, advertising, subscription, analytics, or tracking, one purchase with no in-app purchases, house rules and card values agreed by the table."
+    },
+    {
+      "title": "Tile rack zero-sum score keeper page",
+      "url": "https://thegamenighttally.com/rummikub/",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-28",
+      "notes": "Opened and verified live 28 December 2026; page updated 5 December 2026. Two to four players, pick who emptied their rack then tap chips one to thirteen and joker thirty once per tile left on each other rack, or type the total; each other player scores their rack as a minus and the winner gains the sum, so the round adds to zero. Pool empty and nobody can play: lowest rack total wins, others lose the difference from the winner and the winner gains the sum of differences. Opening meld of thirty or more from own rack does not affect score; joker in it counts as the tile it stands for, joker left on rack counts thirty. Round count setting or open-ended play, highest total wins, tap any round to correct, game saved on the device between sessions."
     }
   ]
 }

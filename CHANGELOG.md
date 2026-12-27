@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Tile rack zero-sum scoring
+  and blocked-pool difference
+  row added in
+  `catalog/patterns.md` — two
+  to four players, tile chips
+  one to thirteen with joker
+  at thirty, winner collects
+  other rack totals, round
+  balances to zero, blocked
+  pool scored by difference
+  from the lowest rack,
+  correction and saved game.
+
 - Meld-minus-hand target
   scoring row added in
   `catalog/patterns.md` — two
