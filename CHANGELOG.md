@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Dominoes pip count,
+  blocked round, and
+  partnership scoring row
+  added in
+  `catalog/patterns.md` —
+  variant and target settled
+  before play, seat-ordered
+  remaining-pip entry with a
+  tile-by-tile counter,
+  went-out and blocked
+  settlement previewed with
+  the arithmetic named,
+  partnership totals and
+  lowest-hand tie handling,
+  all-fives difference and
+  final-result rounding kept
+  apart from last-play
+  points, and round history
+  corrected entry by entry.
+
 - Riichi mahjong han, fu,
   and table points row added
   in `catalog/patterns.md` —
