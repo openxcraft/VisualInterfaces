@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Exact-bid trick game, dealer
+  rule, and deal ladder scoring
+  row added in `catalog/patterns.md`
+  — seating-order names, ladder
+  up and back down with the
+  trump-card cost, dealer bidding
+  last with the forbidden bid
+  blocked and explained, tricks
+  checked against cards dealt,
+  exact-bid bonus and per-trick
+  miss penalty re-scored across
+  all rounds when changed, seat
+  and rank views, manual entry,
+  and limits stated.
+
 - Gin rummy knock, deadwood,
   and undercut scoring row
   added in `catalog/patterns.md`

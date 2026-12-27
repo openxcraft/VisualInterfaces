@@ -21721,6 +21721,22 @@
    "type": "product page",
    "accessed": "2026-12-28",
    "notes": "Opened and verified live 28 December 2026. Names and target in settings, pick knock, gin, or big gin and enter deadwood values, tapping deadwood cards left in each hand; knocks up to ten deadwood, gin bonus 25 after discarding, big gin 31 without discarding, undercut detected when defender deadwood after laying off ties or beats the knocker, difference plus 25; box bonus per hand, game bonus, and doubled game bonus on a shutout all customisable; round history, hands won shown as boxes, game-over breakdown including box and game bonuses; saved in browser storage on the device, nothing sent to a server."
+  },
+  {
+   "title": "Exact-bid trick game score sheet page",
+   "url": "https://boerenbridge.mypompie.nl/",
+   "category": "patterns",
+   "type": "product page",
+   "accessed": "2026-12-28",
+   "notes": "Opened and verified live 28 December 2026. Exact bid scores ten plus points per trick, three by default; a miss loses that amount per trick of difference either way; changing points per trick re-scores every round played. Bids may not total the tricks in the round, dealer bids last and carries it, round will not save until a bid changes and it says whose bid is the problem. Rounds climb from one card and back down; turning a trump card costs one card so four players peak at twelve; next count suggested from what was actually dealt. Player list is seating order, dragged to fix; manual mode types points including negatives; free up to three cards a round, full ladder one payment, games stay on the phone, no account."
+  },
+  {
+   "title": "Exact-bid trick game score sheet listing",
+   "url": "https://apps.apple.com/sn/app/oh-hell-score-sheet/id6802690250",
+   "category": "patterns",
+   "type": "product listing",
+   "accessed": "2026-12-28",
+   "notes": "Opened and verified live 28 December 2026; version dated 19 December 2026. One tap per bid and per trick count, running scores stay on screen during entry, full sheet with leader column marked, sheet dragged up for history and down for entry room, deal climbs and returns, trump card or whole deck per game, game notes, everything on device with no account. Free games up to three cards a round, one payment unlocks the full ladder with no subscription."
   }
  ]
 }
