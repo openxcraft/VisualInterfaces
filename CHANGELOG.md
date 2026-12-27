@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Petanque and bocce end scoring and
+  held-end points row added in
+  `catalog/patterns.md` — only the side
+  holding the end scores, one point for
+  each of its balls inside the other
+  side's closest ball, count capped at
+  the balls thrown, format agreed first
+  (petanque to 13, bocce to 12 or 16),
+  board locking at the target, end log
+  with whole-end undo, and limits
+  stated plainly.
+
 - Horseshoe ringer cancellation scoring
   and exact-landing bust row added in
   `catalog/patterns.md` — shoes marked

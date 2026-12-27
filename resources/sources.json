@@ -21329,6 +21329,14 @@
       "type": "product page",
       "accessed": "2026-12-27",
       "notes": "Opened and verified live 27 December 2026; page last reviewed 27 December 2026. Free scoreboard for two players that works offline: enter both names, pick a target of 21 or the longer 40-shoe count-all match, and toggle cancellation and exact-landing rules before starting. Each inning both shoes per player are marked ringer, closer, or miss and submitted together; equal ringers cancel one for one, unequal ringers award only the net difference at 3 points each, and a tied inning scores only through a single closer shoe held by one player alone. With cancellation off both players bank every point. With must-land-exactly on, an inning passing the target busts and adds nothing. Undo pulls back the whole last inning for both players."
+    },
+    {
+      "title": "Petanque and bocce scoreboard with correct end scoring",
+      "url": "https://www.abracalc.com/sports/petanque-bocce-scoreboard/",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-27",
+      "notes": "Opened and verified live 27 December 2026; page last reviewed 27 December 2026. Free scoreboard: enter both team names and pick the format before starting (petanque to 13, bocce to 12 or 16), then after each end tap the team that held it and enter how many of their balls beat the opponent's closest ball, from 1 to 6. Only the holding team's total increases, by exactly that many points, and the end log records the result; the losing team always scores zero for the end. The board locks automatically the moment either team reaches the target, and undo pulls back the last end exactly."
     }
   ]
 }
