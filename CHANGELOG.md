@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Gin rummy knock, deadwood,
+  and undercut scoring row
+  added in `catalog/patterns.md`
+  — target and bonuses agreed
+  before play, hand entered
+  from both deadwood counts
+  with the defender after
+  laying off, knock, gin, big
+  gin, undercut, and dead hand
+  worked out with preview,
+  box and game bonuses as
+  named lines, correction and
+  undo, and limits stated.
+
 - Spades partnership bids, nil,
   and bag tally scoring row
   added in `catalog/patterns.md`

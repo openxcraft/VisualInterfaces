@@ -21705,6 +21705,22 @@
    "type": "guide page",
    "accessed": "2026-12-28",
    "notes": "Opened and verified live 28 December 2026. Standard four-player partnership scoring worked through hand by hand: partners' bids added into one contract, made at ten per trick bid plus one per overtrick, missed at minus ten per trick bid; bags accumulate across hands and ten cost 100 with the remainder carrying over, the units digit of the score doubling as the bag count while nothing else changes it; nil plus or minus 100 and blind nil 200 either way, scored in addition to the partner's contract so one can succeed while the other fails, blind nil usually only when behind by at least 100; a failed nil bidder's tricks not counting toward the partner's bid but counting as bags; first to 500, higher score winning when both pass it on the same hand; house-rule table covering target, losing threshold, bag penalty, minimum side bid, nil and blind nil availability, ten-or-more bid bonus, and taking all thirteen; a score sheet needs each side's bid beside its tricks every hand with bags kept visible."
+  },
+  {
+   "title": "Gin rummy score keeper page",
+   "url": "https://nepali.games/tools/gin-rummy-score/how-to-play",
+   "category": "patterns",
+   "type": "product page",
+   "accessed": "2026-12-28",
+   "notes": "Opened and verified live 28 December 2026. Two players, names in seating order, first dealer by tap or lot, dealer shown turn and turn about; tap who knocked and write both deadwood counts, the defender after laying off onto the knocker melds; knock scores the difference, undercut on a tie or lower defender count scores the difference plus bonus to the defender, gin at nought deadwood scores the defender whole count plus bonus with no laying off; dead hand control when the stock runs down; target 100 usual, 50 quick, 150 long; gin bonus 25 or 20, undercut bonus 25, 10, or 20; no box or game bonus; saved on the phone, no account or signal needed, share link and code for watchers, hand-over code for a new scorekeeper."
+  },
+  {
+   "title": "Gin rummy score keeper tool page",
+   "url": "https://playboard.gg/en/tools/gin-rummy-scorer",
+   "category": "patterns",
+   "type": "product page",
+   "accessed": "2026-12-28",
+   "notes": "Opened and verified live 28 December 2026. Names and target in settings, pick knock, gin, or big gin and enter deadwood values, tapping deadwood cards left in each hand; knocks up to ten deadwood, gin bonus 25 after discarding, big gin 31 without discarding, undercut detected when defender deadwood after laying off ties or beats the knocker, difference plus 25; box bonus per hand, game bonus, and doubled game bonus on a shutout all customisable; round history, hands won shown as boxes, game-over breakdown including box and game bonuses; saved in browser storage on the device, nothing sent to a server."
   }
  ]
 }
