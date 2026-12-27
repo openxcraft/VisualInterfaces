@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Watch accuracy, wear
+  rotation, and service
+  log row added to
+  `catalog/patterns.md` —
+  rate measured three ways
+  against atomic time with
+  a confidence score on
+  listening readings,
+  timing runs charted as
+  worn, wear logged by
+  swipe, and service warned
+  ahead from years since
+  the last visit and the
+  rate trend together.
+
 - Fountain pen ink
   rotation, flush
   reminder, and swatch

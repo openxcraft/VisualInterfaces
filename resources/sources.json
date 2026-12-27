@@ -20889,6 +20889,14 @@
    "type": "app listing",
    "accessed": "2026-12-27",
    "notes": "Listing opened and verified live 27 December 2026, version 1.4.3 dated 10 December 2026: free with a one-time paid tier unlocking shelf insights and the colour wheel, earlier installers keep both at no cost, pens, inks, inkings, flush reminders, journal, letters, and wrist companion stay free; inked list shows ink, paper, date inked, and days loaded, marking flushed moves the pairing to history for rating; flush-soon flag at 21 days by default, adjustable, local notification only after reminders are switched on and permission asked then; swatches drawn with base colour, darker pooling, sheen, and shimmer, wetness, dry time, and water resistance recorded per bottle; colour wheel plots hue and saturation with greys and blacks in the centre; pen cabinet with nib size, filling system, material, and price, each pen drawn in body and trim colours; writing journal samples grouped by month; wishlist with priority, estimated price, and running total; home-screen widget and wrist companion show inked pens and day counts; everything on device, no account, no advertising, no tracking, whole collection exportable as a file and importable elsewhere."
+  },
+  {
+   "title": "Watch accuracy and collection log app listing",
+   "url": "https://apps.apple.com/us/app/chronolog-watch-accuracy/id6452083510",
+   "category": "patterns",
+   "type": "app listing",
+   "accessed": "2026-12-27",
+   "notes": "Listing opened and verified live 27 December 2026, version 2.6.1 dated 17 December 2026: free with a one-time purchase unlocking everything, no subscription and no account; audio timing through the microphone reads rate in seconds per day in about 30 seconds with a confidence score on every reading, beat rates from 18,000 to 36,000 beats per hour detected automatically or set per watch, slow-beat and tuning-fork movements and clocks added in this version, bench timing-machine readings photographed in or entered by hand; readings grouped into timing runs charting daily rate as worn, with drift and magnetising visible, photo offset against atomic time and tap timing for any watch including quartz, tags for position, temperature, and activity; every measurement referenced to network atomic time rather than the device clock, with a live atomic clock and optional tick; per-watch report with health score and trend per run, shareable as a private link that expires; unlimited watches with photographs, maker, reference, calibre, serial number, service history, and notes; wear log by swipe with rotation as calendar, timeline, and statistics; moon phase with last and next full moon; full backup and restore and plain table export."
   }
  ]
 }
