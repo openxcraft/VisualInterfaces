@@ -21593,6 +21593,22 @@
    "type": "product page",
    "accessed": "2026-12-27",
    "notes": "Opened and verified live 27 December 2026; page updated 19 December 2026. A free scorecard for up to six players with real dice: fixed-score boxes offer only valid choices with zero meaning crossed out, the upper bonus of 35 at 63 and repeat five-of-a-kind bonuses of 100 are added automatically, and the winner, or a shared win, shows when every box is filled. Explains the bonus line as three of each number with a par view per upper box, the joker placement sequence, and the looser free-choice variant to agree before the first roll. One scorekeeper per table, typed dice totals double-checked, and everything runs in the browser with entries never leaving the device."
+  },
+  {
+   "title": "Bunco score keeper and table rotation page",
+   "url": "https://toolipedia.app/bunco-score-keeper",
+   "category": "patterns",
+   "type": "product page",
+   "accessed": "2026-12-27",
+   "notes": "Opened and verified live 27 December 2026; page updated 8 December 2026. A free browser keeper for 8, 12, or 16 players: random first seating with partners opposite, winning pair tapped at each table, buncos and wipeouts counted for prizes, and the next seating worked out with moving pairs split. States the scoring plainly, one point per die showing the round number, five for three of a kind of another number, 21 for three of the round number, the head table playing to 21 and ringing the bell that ends every table, and its rotation form with head-table winners staying, head-table losers going to the last table, and winners elsewhere moving up. Notes the ghost seat for a missing player, six rounds to a set, the wipeout house rule, and that everything stays in the browser with the tally saved across a refresh."
+  },
+  {
+   "title": "Bunco scoring and table rotation rules guide",
+   "url": "https://www.lumagamehub.com/en/guides/bunco-rules",
+   "category": "patterns",
+   "type": "guide",
+   "accessed": "2026-12-27",
+   "notes": "Opened and verified live 27 December 2026; guide updated 5 November 2026. Explains a 12-player, three-table, four-set form: partners opposite, table one as head table with the bell, six rounds per set with targets one through six, and the team tally kept apart from each player's wins, losses, and bunco count. A bunco scores 21 in total and is credited to the roller alone, three of a kind of another number scores five with no personal bunco, a scoring roll rolls again and a zero passes clockwise, and only the head table ends the round while the current roller elsewhere finishes the turn. Its rotation steps losers down one table, differing from other published forms, with one chair changed where a pair stays so partners change, and a roll-off offered as an optional house convention for ties."
   }
  ]
 }

@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Bunco head-table bell,
+  partner rotation, and
+  personal tally row added
+  in `catalog/patterns.md` —
+  table count, sets, target,
+  and rotation variant agreed
+  before play, random first
+  seating with a named ghost
+  seat, round target shown
+  large, team tally kept
+  apart from personal wins,
+  losses, and bunco counts,
+  only the head table ringing
+  the ending bell, winning
+  pairs confirmed before
+  anyone moves, and the next
+  seating given as a movement
+  list with partners split.
+
 - Five-dice scorecard,
   upper bonus, and joker
   placement row added in
