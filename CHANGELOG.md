@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Backgammon match score,
+  doubling cube, and shared
+  board row added in
+  `catalog/patterns.md` —
+  match length and cube
+  availability at match point
+  stated before the first
+  roll, plain, gammon, and
+  backgammon wins read from
+  the final position at the
+  cube value, legal landings
+  marked with hit rings and
+  bear-off tray state, undo
+  until the turn is confirmed,
+  and shared-board dice and
+  cube offers held in one
+  record both sides read,
+  with a visitor link that
+  watches without a seat.
+
 - Online air hockey match
   clock, referee fouls, and
   room entry row added in

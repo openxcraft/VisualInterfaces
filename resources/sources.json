@@ -21489,6 +21489,14 @@
    "type": "listing",
    "accessed": "2026-12-27",
    "notes": "Opened and verified live 27 December 2026; free listing, version 1.1.0 dated 19 September. Real-time one-to-one play by ranked random match near the player's rating, a six-digit friend room code, three solo practice levels, or one phone shared face to face. Goal options classic, narrow, wide, or two pucks; one, two, or three minutes mapped onto a nought-to-ninety scoreboard, leader wins at full time and ties go to sudden death. Live shots, possession, fastest shot, and connection delay; post-match comparison with rating, rank, leaderboard, and history for ranked games. Referee rules: corner-holding brings a ten-second freeze the second time and a free shot for the opponent the third, and camping in front of the goal makes it grow. Sound and touch feedback stay silent when the phone is muted; collected data is stated as not linked to the player."
+  },
+  {
+   "title": "Backgammon match, doubling cube, and shared board page",
+   "url": "https://labs.llc/backgammon/",
+   "category": "patterns",
+   "type": "article",
+   "accessed": "2026-12-27",
+   "notes": "Opened and verified live 27 December 2026; free in the browser, no account. Matches to one, three, five, or seven points against the computer, two at one screen, or a friend on a link, with a visitor link for watching. A game scores the cube value, twice for a gammon and three times for a backgammon; the cube is live in every game, dead in a one-point match, and stops at sixty-four, and a declined double scores the cube as it stood. Legal landings are marked, blots to be hit are ringed, undo is free until the turn is confirmed, and the record writes every roll and play in each side's own numbering. Across two devices neither browser draws the dice: the shared record holds rolls and cube offers, takes, and settled values, a game is swept a day after the last action, and an unfinished local match is remembered in the browser."
   }
  ]
 }
