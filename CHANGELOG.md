@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Disc-and-bottle drop scoring
+  and catch defence row added
+  in `catalog/patterns.md` —
+  only the throwing side scores
+  and only for what the defence
+  fails to catch, dropped disc,
+  dropped bottle, and both
+  entered by outcome, one-point-
+  per-drop variant kept apart,
+  finish and bust rule agreed
+  before play, low-disc and
+  live-bottle edge rules settled
+  in advance, cap, skunk, and
+  head-start options stated
+  plainly, and shared scoreboard
+  viewing kept apart from entry.
+
 - Washer toss cup-and-box
   cancellation scoring row added
   in `catalog/patterns.md` —
