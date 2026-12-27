@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Kiln-formed glass
+  compatibility, fusing
+  schedule, and anneal log row
+  added in `catalog/patterns.md`
+  — expansion figures are
+  checked before the kiln
+  closes, thickness sets the
+  anneal soak and cool rate,
+  and the thickest piece
+  governs a shared load.
+
 - Spinning wheel twist, draft
   length, and plyback sample row
   added in `catalog/patterns.md`
