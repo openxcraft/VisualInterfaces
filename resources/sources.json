@@ -20769,6 +20769,14 @@
    "type": "product listing",
    "accessed": "2026-12-27",
    "notes": "Opened and verified live 27 December 2026; updated 21 October 2026. Repeated weight logs build a moisture-loss decay curve and a weight plateau flags a blank as stable for final turning, with estimated moisture back-calculated from green weight and species-specific oven-dry ratios. A reference of about 60 species carries editable density parameters, photo attachments form a visual timeline per blank, and an unlimited weighing queue ranks blanks by days since last reading and recent loss rate. The interface is high contrast for workshop lighting, data stays local with no account or internet connection required, and support is limited to one mobile platform with no cross-platform sync."
+  },
+  {
+   "title": "Book signature imposition guide",
+   "url": "https://pdfpress.app/book",
+   "category": "patterns",
+   "type": "product guide",
+   "accessed": "2026-12-27",
+   "notes": "Opened and verified live 27 December 2026; guide updated 19 December 2026. Reading-order pages become folded signatures for glued, sewn, or stapled binding, with pages per side, pages per signature, blank placement, reading direction, sheet size, and a live front-and-back preview. A worked 48-page example in 16-page signatures shows three sections, sheet pairing restarting per signature, collating marks stepping down the spine, and print notes with flip edge and gathering order. Creep is set per nested sheet from paper stock or a measured shift and restarts each signature; the wraparound cover and spine remain a separate piece."
   }
  ]
 }

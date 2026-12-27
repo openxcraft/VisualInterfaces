@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Bookbinding signature
+  planning, imposition, and
+  creep check row added in
+  `catalog/patterns.md` —
+  pairing restarts in each
+  section, blanks and padding
+  are placed explicitly, and
+  creep and collating marks
+  are checked before printing.
+
 - Woodturning bowl blank
   drying, weight plateau, and
   weighing queue row added in
