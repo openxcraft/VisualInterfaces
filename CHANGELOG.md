@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Disc golf round scorecard row extended in
+  `catalog/patterns.md` — points scoring with a
+  picked-up hole scoring nought, one private note
+  per saved hole, putting games beside the round,
+  swapping a score typed for the wrong player,
+  what players behind need to tie on the last
+  three holes, format rules changed mid-round
+  with scored holes kept, a day summary and
+  badges from finished rounds, spoken next-hole
+  and throwing order, plain-text treatment of
+  text from files and other devices, merge and
+  replace restore that never lose the card, and
+  league tables that stay honest when a player
+  leaves.
+
 - Bonsai collection and care log row extended in
   `catalog/patterns.md` — frost, heat, and heavy-rain
   warnings for outdoor trees from a chosen city and
