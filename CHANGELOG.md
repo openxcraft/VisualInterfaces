@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Espresso shot and brew
+  dial-in log row added to
+  `catalog/patterns.md` —
+  live ratio as dose and
+  water are typed, one
+  named change from the
+  tasted cup, grind advice
+  in the person's own
+  clicks, and a bean shelf
+  with a freshness clock
+  and grams remaining.
+
 - Astrophotography framing,
   exposure plan, and
   integration log row added
