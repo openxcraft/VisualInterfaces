@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Horseshoe ringer cancellation scoring
+  and exact-landing bust row added in
+  `catalog/patterns.md` — shoes marked
+  as ringer, closer, or miss rather than
+  points entered, ringers cancelling one
+  for one with only the net difference
+  scoring, a tied inning decided only by
+  a single unmatched closer shoe, game
+  to 21 or the longer count-all match
+  agreed first, must-land-exactly bust
+  as a switch where an overshooting
+  inning adds nothing, whole-inning
+  scoring and undo for both players
+  together, and limits stated plainly.
+
 - Cornhole cancellation scoring and
   bust house rule row added in
   `catalog/patterns.md` — bags entered
