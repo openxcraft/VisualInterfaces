@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Origami diagram step
+  tracker and fold replay
+  row added in
+  `catalog/patterns.md` —
+  one fold fills each
+  screen, the saved resume
+  point survives looking
+  back, and a clip, where
+  one exists, covers that
+  step alone.
+
 - Speedcubing scramble,
   inspection timer, and
   session averages row

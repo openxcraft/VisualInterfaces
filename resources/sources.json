@@ -20785,6 +20785,14 @@
    "type": "product page",
    "accessed": "2026-12-27",
    "notes": "Opened and verified live 27 December 2026; page updated 24 December 2026. Solves are timed with random scrambles, a 15-second inspection phase, hold-and-release start by space bar or touch, and any-key stop, with each solve stored beside its scramble. Averages of 5 and 12 drop the best and worst attempts, one did-not-finish counts as the worst and two make the average not count, and inspection overruns add two seconds after 15 seconds or void the attempt after 17. The page states plainly that its scrambles are random-move practice sequences rather than the equal-chance random-state scrambles used in competition, shows a progress graph, keeps up to 2,000 solves per cube in the browser only, and warns that best singles fall with attempt count alone."
+  },
+  {
+   "title": "Origami step-by-step guide listing",
+   "url": "https://play.google.com/store/apps/details?id=com.jfm.fodly.origami",
+   "category": "patterns",
+   "type": "product page",
+   "accessed": "2026-12-27",
+   "notes": "Opened and verified live 27 December 2026; listing updated 9 November 2026. Guides for paper folding, paper cutting, and layered folding show difficulty, step count, and folding time up front, with search, filters, and favourites. Each screen holds one fold with arrows and dashed fold lines, a step strip jumps to any step, and progress is saved for resuming. Short clips cover single steps on some figures and replay in one tap, a basic-folds guide sits inside the folding screen, and every guide is open from the start. Guides load over a connection, finished-fold photos are optional and stay on the device, camera and reminder permissions are optional, and cutting guides carry a safety note."
   }
  ]
 }
