@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Book club pick vote and meeting,
+  Backpacking gear library and
+  pack weight, and Tide pool zone
+  guide and stamp logbook rows
+  added in `catalog/patterns.md` —
+  suggestions collected before a
+  counted vote with personal
+  progress kept apart from the
+  club finish, pack weight split
+  into base, consumables, worn,
+  and total from one gear library,
+  and shore zones drawn at the
+  current sea height with a go
+  signal and a stamp logbook that
+  never gives away the place.
+  Roadmap actions 917 to 919 added
+  (seed tray cell map, climbing
+  route logbook, radio-control
+  aircraft hangar).
+
 - Dominoes pip count,
   blocked round, and
   partnership scoring row

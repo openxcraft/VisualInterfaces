@@ -21537,6 +21537,30 @@
       "type": "guide",
       "accessed": "2026-12-27",
       "notes": "Opened and verified live 27 December 2026; dated 20 December 2026. In the all-fives form, when someone goes out the opponents' leftover pips are counted, but on a blocked hand the winning side's pips are subtracted first and only the final result is rounded to the nearest five; rounding each hand first can double the bonus. Both halves of each tile count, including both halves of a double. In solo play with three or four people, going out pools everyone else's pips and a block pays the lowest hand the pooled remainder minus its own pips, rounded, with a tie for lowest paying nothing. In partnerships, a partner going out counts both opponents' hands only, while a block combines each team's pips and awards the rounded difference to the team with fewer. The score keeper's tile counter taps each tile half, shows tile count and pip total, removes a mistaken tile by tapping it, and previews the rounded award before adding it; a posted entry is corrected from history. Points from the last play stay separate from the hand bonus, and only the hand bonus is rounded."
+    },
+    {
+      "title": "Seed tray cell map and germination tick-off page",
+      "url": "https://seedsio.com/",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-27",
+      "notes": "Opened and verified live 27 December 2026. A free seed tracker and garden journal for web and phone: varieties are dragged into seed tray cells so every seedling stays identifiable, cells are ticked off as they come up, and germination and potting up are tracked per cell. A seed bank states what seed is held and where it came from, plant records keep dated photographs and notes across seasons, and germination and season statistics show which seeds, sources, and spots did best. Logging works with no signal in the garden and syncs later, a tag on a pot opens that plant's history, and everything is stated as free with no plans or locked features."
+    },
+    {
+      "title": "Climbing route logbook, topo, and grade pyramid listing",
+      "url": "https://apps.apple.com/iq/app/chalk-climbing-logbook-topo/id1249836877",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-27",
+      "notes": "Opened and verified live 27 December 2026; version 4.219.0 dated three days before. A climbing logbook for gym and crag: participating gym routes sit on the real floor plan, sent routes stay ticked, new routes are announced the day they go up, and grades felt soft or stiff can be reported. Outdoor topos carry lines drawn on the rock across a large location catalogue, filtered by style with weather checked before going. Every climb logs grade, outcome, and attempts as flash, send, or project, grades convert between thirteen systems, and progress reads as a grade pyramid over time. Logging is free without limit; the paid tier adds offline crag and topo downloads, route search, and suggestions at the right grade."
+    },
+    {
+      "title": "Radio-control aircraft hangar, field timer, and battery history page",
+      "url": "https://www.rcflyerpro.com/blog/what-is-rc-flyer-pro",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-27",
+      "notes": "Opened and verified live 27 December 2026. A browser-based logbook and hangar for radio-control flying: every aircraft has its own page with photographs, specification, flights, and hours, linked to transmitter, batteries, and parts. A big-button field timer takes site, aircraft, and battery, then take-off and landed presses, with printed pack labels scanned instead of list picking, and every timed flight writes into that pack's history. Packs carry cycles, health, and age with storage reminders, maintenance falls due by date, flights, or hours, components carry history between aircraft, and checklists cover pre-flight, failsafe, range, new aircraft, and after-crash checks. Position logs replay over the field with a landing score and a last-known point, data exports at any time, and the free plan limit is stated in aircraft counts."
     }
   ]
 }
