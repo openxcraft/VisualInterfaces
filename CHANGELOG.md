@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Amateur radio contact log
+  row extended in
+  `catalog/patterns.md` —
+  a station spotted on the
+  tuned frequency fills the
+  entry in one tap, typing
+  shows place, distance,
+  heading, and new-country
+  standing, and contacts
+  others logged wait for
+  one-tap import, confirmed
+  only when both records
+  match.
+
 - Deep-sky observing planner
   and log row extended in
   `catalog/patterns.md` —
