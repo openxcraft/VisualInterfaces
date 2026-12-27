@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Candle pour, cure, and burn test record row
+  extended in `catalog/patterns.md` — how many
+  candles can be made right now from the shelf
+  with the limiting supply named, a planned
+  batch checked against every supply before
+  pouring, completed batches moving into
+  finished stock under their lot code with
+  cured, ready, sold, and shipped counts kept
+  separate, sales summarised by week, month,
+  or year beside expenses and event costs, a
+  to-ship list sorted by ship-by date with
+  tracking numbers saved, price tiers and the
+  free ground stated plainly beside renewing
+  terms, and on-device use without an account
+  with optional sync and deletion.
+
 - River paddle float-time, gauge, and daylight
   planner row added in `catalog/patterns.md`
   — float time as an honest range from current
