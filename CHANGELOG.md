@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Barbecue smoker cook log and serving-time
+  planner row added in `catalog/patterns.md`
+  — a plan worked backwards from serving time
+  by cut, weight, and how hot the pit runs,
+  cut templates with pit range, target, wrap,
+  rest, and wood, pit and internal readings
+  on one curve, stall detection across three
+  flat readings over twenty minutes with an
+  adjustable window and wrap reminder, a
+  trim-to-carve checklist adapted to the cut,
+  stage alerts, finished cooks kept with curve
+  and stage history, and the paid boundary
+  stated before the first cook is set up.
+
 - Home canning batch, tested process timer, and
   pantry shelf row added in `catalog/patterns.md`
   — batches shown as the jars they made on one

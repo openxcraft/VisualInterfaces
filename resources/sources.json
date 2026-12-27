@@ -21113,6 +21113,14 @@
       "type": "product page",
       "accessed": "2026-12-27",
       "notes": "Opened and verified live 27 December 2026; version 1.0.1 five days earlier, free with a one-time in-app purchase. Batches shown as jars on a visual shelf grouped by season with date, jar size, method, shelf, and count left, rough counts accepted for existing jars, one-tap used-one. Printed lid, square, side, and thermal labels with food, date, process, and a scannable code plus short typed code; scan to mark used, read a label from a photo, stock-take scan showing what is missing. Tested processing times quoted with source shown, altitude adjustment to 3,048 m for dial and weighted gauges, headspace and venting from the table, half-pint to half-gallon, raw or hot pack; never interpolates or invents a time, personal recipes timed with own number marked not a tested process. Step timer for venting, pressure, processing, cooling, resting with lock-screen activity; pressure drop restarts process time and logs it; seal-check reminder 12-24 hours later. Oldest jars flagged eat first near a year old with widget; next-season targets from actual use with recap card; household shelf sharing showing who took what; no account, offline. Free up to 12 batches with timer, tested processes, altitude adjustment, seal check; one-time purchase adds unlimited batches, labels and scanning, extra shelves, sharing, planning, widget, export."
+    },
+    {
+      "title": "Barbecue smoker cook log and serving-time planner listing",
+      "url": "https://apps.apple.com/in/app/bbq-smoker-meat-thermometer/id6771705834",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-27",
+      "notes": "Opened and verified live 27 December 2026; version 1.1.0 on 4 December 2026, free with in-app purchases. Planner works backwards from serving time by cut, weight, and how hot the pit runs to light-the-fire, meat-on, and resting times. Pit and internal temperatures logged by hand on one curve. Stall flagged when the internal reading flattens across three or more readings spanning at least twenty minutes, with an adjustable detection window and a wrap reminder past 165 degrees Fahrenheit (74 degrees Celsius) on cuts planned for wrapping. Cut templates carry pit range, target internal temperature, wrap or not, resting time, wood pairings, and notes, with own templates and search or filter by cut or wood. Trim-to-carve checklist adapts to the cut, stage alerts on moving to wrapped or resting, finished cooks kept with full curve, stage history, and total time. Fahrenheit or Celsius, dark interface readable in bright sunshine and at four in the morning, cooks stay on device. Logging a cook requires a paid unlock offered weekly, yearly, or one-time lifetime."
     }
   ]
 }
