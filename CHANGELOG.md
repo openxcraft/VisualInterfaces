@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Perfume wardrobe, scent diary, and wishlist
+  pipeline row added in `catalog/patterns.md` —
+  bottle record with note pyramid and searchable
+  notes, quick-fill with hand entry, decant split
+  tracking volume in both, finished-bottle
+  archive, daily pick from the person's own shelf
+  with reasons shown, rotate prompt, two-tap wear
+  log with backdating and a later staying-power
+  check-in, monthly diary by scent family, cost
+  per wear and projected empty date, wishlist
+  buying pipeline from curious to verdict with
+  sample wears, shelf-fit warning, layering
+  recipes with spray ratio, and the free bottle
+  limit, advertising, renewing terms, and sync
+  scope stated plainly.
 - Fishing catch log row extended in
   `catalog/patterns.md` — live session from a
   spot with a running bar showing elapsed time
