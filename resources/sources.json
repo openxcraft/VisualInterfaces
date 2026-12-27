@@ -21241,6 +21241,14 @@
    "type": "product page",
    "accessed": "2026-12-27",
    "notes": "Opened and verified live 27 December 2026; free with all features included, no subscription and no in-app purchases, on phones, tablets, desktop browsers, and a wrist device. Automatic lineup balances left to right and front to back with preferred sides honoured where possible, position weighed because the first and last benches tip the boat more than the middle, excluded sides never used, stroke paddlers kept on the first bench, pinned paddlers left in place, and rated power evened between sides before hand swaps. Roster built one by one or imported from a spreadsheet with weight and preferred side, entries pending until claimed, invitation by six-character code. Live speed, time, distance, and stroke rate saved for later review, club roles for owner, admin, trainer, and paddler with custom roles, several clubs from one account, emergency contacts, metric or imperial units, and a race calendar of upcoming events filterable by country, class, and distance with team voting on a shortlist."
+  },
+  {
+   "title": "Roller derby scoreboard and crew stations overview",
+   "url": "https://bout.day/",
+   "category": "patterns",
+   "type": "product page",
+   "accessed": "2026-12-27",
+   "notes": "Opened and verified live 27 December 2026; free flat-track roller derby scoreboard and non-skating official tools run from any browser on phones, tablets, or laptops, followed with a six-character bout code. Jam and period clocks, scores, timeouts, and penalties on the live scoreboard, with venue television, projector, large-wall, and stream overlay display modes. Separate crew stations for scoreboard operator, jam timer, scorekeepers, penalty and lineup trackers, and penalty box timer, joined by code with no account. Bench coach view with live penalty box countdowns and a next-jam lineup planner. Head official tools manage teams, rosters, sponsors, and bouts and share a bout with a co-head. Keeps working through brief connection drops and collects no personal information."
   }
  ]
 }

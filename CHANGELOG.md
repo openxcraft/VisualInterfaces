@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Roller derby jam clock, penalty box, and
+  crew stations row added in
+  `catalog/patterns.md` — bout setup with
+  teams and rosters checked before the first
+  jam, six-character code joining separate
+  scoreboard, jam timer, scorekeeper,
+  penalty, lineup, and penalty box stations
+  without an account, period, jam, and
+  lineup clocks in one sequence with lead
+  and call-off state, score per jam and per
+  scoring pass with correction and undo,
+  blocker and jammer box seats apart with
+  stand warning, jammer swap, and carry-over
+  between jams, bench countdowns and next-
+  jam lineup planner, venue and stream
+  displays and read-only spectator follow
+  from the same state, brief connection-drop
+  tolerance with queued entries and stale
+  figures marked, and no personal
+  information collected from volunteers.
 - Dragon boat crew lineup, balance, and
   session tracking row added in
   `catalog/patterns.md` — roster with role,
