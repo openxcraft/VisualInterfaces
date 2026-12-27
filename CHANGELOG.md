@@ -7,6 +7,13 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Pool drill cards, coach walkthrough, and weakness stats row
+  added to `catalog/patterns.md` — each drill dealt as layout,
+  cue ball, and rule cards set up on a real table, a skill
+  rating set from the first drills, a shot-by-shot coach
+  walkthrough on request, and stats by skill area showing
+  which part of the game is costing frames.
+
 - Scale kit shelf, build stages, and paint bench check row added
   to `catalog/patterns.md` — each kit in one shelf state by
   category and scale, builds moving through ten named stages
