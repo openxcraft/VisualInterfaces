@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Vinyl pressing catalogue,
+  shelf value, and spin log
+  row added to
+  `catalog/patterns.md` —
+  exact pressing found by
+  barcode, catalogue
+  number, or dead-wax
+  markings, value by
+  condition grade beside
+  price paid, wantlist
+  target prices, and an
+  offline owned check for
+  the record shop.
+
 - Espresso shot and brew
   dial-in log row added to
   `catalog/patterns.md` —
