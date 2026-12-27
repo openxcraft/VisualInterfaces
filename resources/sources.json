@@ -21657,6 +21657,22 @@
    "type": "product page",
    "accessed": "2026-12-28",
    "notes": "Opened and verified live 28 December 2026. Each player has plus-one, plus-five, and plus-thirteen buttons, a bar at the top shows how many of the hand total of 26 have been entered, tapping a score circle switches the buttons to subtract, undo removes the last entry and can undo an accidental next deal, a moon button on the shooter row applies others plus 26 by default or shooter minus 26 under house rules, pass direction and dealer are shown at the top with players listed in seating order and drag to reorder for three to six players, target is changeable, every tap is saved on the device at once, and starting over keeps players and house rules."
+  },
+  {
+   "title": "Pinochle score keeper product page",
+   "url": "https://www.meldscore.app/",
+   "category": "patterns",
+   "type": "product page",
+   "accessed": "2026-12-28",
+   "notes": "Opened and verified live 28 December 2026. Scores four-handed partnership and three-handed cutthroat with bidding, kitty, and bury; works out the run-and-marriage rule so a single marriage does not score twice beside a run while a double marriage scores in full; counters tapped in trick by trick with a running count of how many are still out; set and concession penalties applied to the right side; warns if the nine of trump was missed before trump is settled; meld values, game total, and bidding floor adjustable per house rules; followers join with a four-digit table code and can enter their own meld; camera reading of laid-down cards keeps every number editable, flags uncertain cards rather than guessing, and stores or sends nothing the camera sees; a side taking no counters loses its meld for the hand."
+  },
+{
+   "title": "Pinochle scorekeeper and group page",
+   "url": "https://gamenightcircle.com/pinochle-circle",
+   "category": "patterns",
+   "type": "product page",
+   "accessed": "2026-12-28",
+   "notes": "Opened and verified live 28 December 2026. Scorekeeper taps who took the bid and types the bid, each team's meld, and the bidding team's counters, with the other team's counters filled in as the rest of the hand total; made or set worked out with the bid taken off a set team; asks whether a team took a trick only when it took no counters; a threw-it-in tick covers giving up before playing; just-type-the-scores path, undo, and tap any saved hand to fix it; single deck of 48 cards or double deck of 80 without nines, small or big numbers with usual minimum bid, counters, and winning total filled in; house rules cover set cost, what saves meld, and who wins when both teams pass the winning score on the same hand; states it never deals, counts meld or cards, checks a bid, or referees."
   }
  ]
 }

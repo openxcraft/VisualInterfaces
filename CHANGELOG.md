@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Pinochle bid, meld, and counters
+  scoring row added in
+  `catalog/patterns.md` — deck and
+  number-scale preset, four-number
+  hand entry with the other side's
+  counters filled in, made or set
+  stated in words, no-counter meld
+  loss, threw-it-in and just-type-
+  the-scores paths, run-and-
+  marriage overlap, correction and
+  undo, shared table code, and
+  limits stated.
+
 - Hearts penalty total
   and shoot-the-moon scoring
   row added in
