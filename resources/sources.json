@@ -1,6 +1,6 @@
 {
  "version": "0.1.0",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "sources": [
   {
    "title": "Design trends overview for 2026",
@@ -21609,6 +21609,22 @@
    "type": "guide",
    "accessed": "2026-12-27",
    "notes": "Opened and verified live 27 December 2026; guide updated 5 November 2026. Explains a 12-player, three-table, four-set form: partners opposite, table one as head table with the bell, six rounds per set with targets one through six, and the team tally kept apart from each player's wins, losses, and bunco count. A bunco scores 21 in total and is credited to the roller alone, three of a kind of another number scores five with no personal bunco, a scoring roll rolls again and a zero passes clockwise, and only the head table ends the round while the current roller elsewhere finishes the turn. Its rotation steps losers down one table, differing from other published forms, with one chair changed where a pair stays so partners change, and a roll-off offered as an optional house convention for ties."
+  },
+  {
+   "title": "Farkle scorekeeper for real dice with hot dice and final round",
+   "url": "https://www.hopewellcreations.com/party-dice/",
+   "category": "patterns",
+   "type": "product page",
+   "accessed": "2026-12-28",
+   "notes": "Opened and verified live 28 December 2026. A free offline browser scorekeeper for two to ten players rolling real dice: tap the combinations set aside on a dice pad or switch to manual entry in 50-point steps with a dice-used stepper. States its form plainly, 1,000 to get on the board, 10,000 to win, bust losing the unbanked pile, hot dice resetting to six dice with banking not allowed, and a final round where every other player gets one last turn with no banking and keeps whatever the turn built, still owing the entry threshold if off the board. Its table prices three 1s at 1,000 and adds the triple value per extra die for four, five, and six of a kind. Offers 20-turn undo including from the winner screen, round history, late joiners, auto-save and resume, full-screen display, and scores kept on the device with no ads."
+  },
+  {
+   "title": "Farkle score keeper and counter listing",
+   "url": "https://apps.apple.com/ne/app/farkle-score-keeper-counter/id6842169328",
+   "category": "patterns",
+   "type": "product page",
+   "accessed": "2026-12-28",
+   "notes": "Opened and verified live 28 December 2026. A free scorekeeper for one to eight players with in-app purchases: tap each combination once, a 1, a 5, three of a kind, a straight, or three pairs, the turn total adding up by itself until it is banked or lost, with a keypad for typing the total instead, and an on-screen dice form where kept dice are tapped and hot dice, busts, and combinations are checked. House rules are editable, target 10,000, 5,000, or any value, entry threshold, three-bust penalty, last round for the others, and the scoring values themselves. Standings and score sheet update every turn, any turn can be fixed, players can be added or removed mid-game, and each game closes with a recap of winner, standings, the race turn by turn, and highlights such as biggest turn, most busts, and hot dice, with longer-term player statistics."
   }
  ]
 }

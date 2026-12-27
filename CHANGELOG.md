@@ -7,6 +7,27 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Farkle bank-or-bust turn,
+  hot dice, and final round
+  row added in
+  `catalog/patterns.md` —
+  target, entry threshold,
+  and scoring table agreed
+  before play since published
+  forms differ, one-tap
+  combination pad tracking
+  dice used, unbanked pile
+  shown apart from banked
+  score, bust as an explicit
+  control, hot-dice reset
+  with the banking question
+  stated, final round opened
+  in the open with turns
+  remaining named, correction
+  and undo including from
+  the winner screen, and an
+  end-of-game recap.
+
 - Bunco head-table bell,
   partner rotation, and
   personal tally row added
