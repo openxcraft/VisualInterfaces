@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Tchoukball event-log scoreboard
+  and shared match sheet row added
+  in `catalog/patterns.md` —
+  detail level from final score
+  alone to point-by-point chosen
+  before play, only teams and a
+  chronological log stored with
+  score, period, and phase derived
+  from it, point scored kept apart
+  from point given by a fault,
+  corrections appended rather than
+  history rewritten, replay to any
+  moment, versioned open sheet
+  with a checking schema, unknown
+  fields ignored, draft status
+  stated plainly, and offline hall
+  use with export between tools
+  without retyping.
+
 - Gateball and golf croquet hoop
   and clock scoring row added in
   `catalog/patterns.md` — branch

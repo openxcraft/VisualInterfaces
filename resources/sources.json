@@ -21417,6 +21417,14 @@
       "type": "product page",
       "accessed": "2026-12-27",
       "notes": "Store listing opened and verified live 27 December 2026; version 1.0.3 released one day earlier. Ten balls scored through gates 1 to 3 and the goal pole, 30-minute game clock and 10-second stroke clock with spoken and haptic cues, fouls, out-balls and absences logged with undo, time-up and tiebreak handling, hoop-by-hoop golf croquet scoring for 7, 13 and 19-point games with optional time limit and extension turns, tactics board with drawing tools and saved plays, teams, lineups, attendance and practice drills, wrist companion showing the count and current ball, offline rule cards and glossary, large numbers and high-contrast themes, records kept on device with single-file back-up, free with a one-off paid tier after a trial."
+    },
+    {
+      "title": "Shared open match sheet format for tchoukball scoreboards and archives",
+      "url": "https://tchouker.com/posts/01a238a4-f356-7110-8009-145cbe6b101e",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-27",
+      "notes": "Opened and verified live 27 December 2026; published 2 December 2026. Open match sheet format storing only the teams and a chronological event log, with score, period, and phase derived from the log; works from a final score alone through a match timeline to point-by-point entry including points given through a fault, corrections appended rather than history rewritten, each version carrying a checking schema at a stable address, unknown fields ignored, version 1 still a draft, first release covering teams, timing, and score with player detail, cards, timeouts, and substitutions as later candidates, worked examples checked against the schema."
     }
   ]
 }
