@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Falconry weight,
+  feeding, and hunt log
+  row added to
+  `catalog/patterns.md` —
+  separate flying and moult
+  targets, tomorrow's weight
+  estimated from the bird's
+  own records, and a
+  morning weigh-in that
+  names birds still to weigh.
+
 - Letterboxing clue,
   itinerary, and stamp find
   log row added to
