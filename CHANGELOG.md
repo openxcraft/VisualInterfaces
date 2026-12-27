@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Five-dice scorecard,
+  upper bonus, and joker
+  placement row added in
+  `catalog/patterns.md` —
+  single or triple-column
+  card and the joker rule
+  agreed before play, upper
+  boxes entered by count,
+  fixed boxes scored or
+  zero, typed dice totals
+  checked against the dice,
+  distance to the 63 bonus
+  line shown with a par
+  view, repeat five-of-a-kind
+  bonuses counted apart
+  from the box, and joker
+  placement guided step
+  by step.
+
 - Word-tile scorekeeper,
   challenge settlement, and
   unseen-tile tracker row
