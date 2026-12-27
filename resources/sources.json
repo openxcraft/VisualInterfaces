@@ -21425,6 +21425,14 @@
       "type": "article",
       "accessed": "2026-12-27",
       "notes": "Opened and verified live 27 December 2026; published 2 December 2026. Open match sheet format storing only the teams and a chronological event log, with score, period, and phase derived from the log; works from a final score alone through a match timeline to point-by-point entry including points given through a fault, corrections appended rather than history rewritten, each version carrying a checking schema at a stable address, unknown fields ignored, version 1 still a draft, first release covering teams, timing, and score with player detail, cards, timeouts, and substitutions as later candidates, worked examples checked against the schema."
+    },
+    {
+      "title": "Roundnet scoreboard with fixed serve order and rotation reminders",
+      "url": "https://indietower.com/apps/android/com.xiaoyifei.roundnetscoreboard",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-27",
+      "notes": "Listing opened and verified live 27 December 2026; launched 10 December 2026. Rally scoring by tapping the side that won the point with one-tap undo and big digits readable across the net, fixed serve order set before the first serve with the first server serving one point then two serves per side, four-player loop with rotation reminders after points 3, 7, 11 and onward, winner-serves or hidden-serving options for casual play, win by two with optional hard cap and deuce serving at 21-20, single game or best of three, statistics including points won on serve against receive, landscape high-contrast sunlight-readable layout with screen kept awake, fully offline with up to 200 matches on device and no account."
     }
   ]
 }

@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Roundnet fixed serve-order
+  scoreboard row added in
+  `catalog/patterns.md` —
+  one-tap rally winner with
+  one-tap undo, serve order fixed
+  before the first serve with a
+  four-player loop and rotation
+  reminders, winner-serves and
+  hidden-serving choices, win by
+  two with optional hard cap and
+  deuce serving, best of three,
+  serve against receive point
+  split, and a sunlight-readable
+  offline court layout.
+
 - Tchoukball event-log scoreboard
   and shared match sheet row added
   in `catalog/patterns.md` —
