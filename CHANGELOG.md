@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Street book exchange box,
+  Plant swap event, and
+  Jigsaw puzzle swap and loan
+  rows added in
+  `catalog/patterns.md` —
+  taking a book requires
+  nothing in return, swap
+  fairness is stated in the
+  invitation before anyone
+  arrives, and every puzzle
+  box carries its condition
+  on a slip. Roadmap actions
+  911 to 913 added (dollhouse
+  scale conversion, book club
+  pick vote, backpacking pack
+  weight).
+
 - Rowing ergometer live split, stroke metronome, and pace race row
   added to `catalog/patterns.md` — live split, rate, distance, and
   heart rate from the machine, a drive-and-recovery metronome with
