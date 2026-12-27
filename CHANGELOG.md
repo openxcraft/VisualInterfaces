@@ -7,6 +7,13 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Magnet fishing haul log and scrap disposal record row added
+  to `catalog/patterns.md` — each session tied to its water,
+  access point, and permission note, every haul sorted into
+  kept, scrapped, handed in, or left for collection, disposal
+  destination and weight removed recorded, and dangerous finds
+  treated as a stop with the place marked from a safe distance.
+
 - Queen rearing graft, cell calendar, and emergence window row added
   to `catalog/patterns.md` — a series planned from the transfer
   date and brood age, with laying worked out backwards, dated
