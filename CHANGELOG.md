@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Woodturning bowl blank
+  drying, weight plateau, and
+  weighing queue row added in
+  `catalog/patterns.md` —
+  repeated weights form a loss
+  curve, a plateau across
+  readings flags readiness, and
+  the queue ranks blanks by
+  days unweighed and loss rate.
+
 - Stained glass panel pattern,
   materials, and glass rack row
   added in `catalog/patterns.md`
