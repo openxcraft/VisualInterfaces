@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Surf session journal and board quiver row
+  added in `catalog/patterns.md` — a finished
+  surf saved from the spot name alone with gear,
+  rating, and conditions optional, suggested
+  recent gear reviewed before saving, resumable
+  drafts, an elapsed-time timer labelled as such,
+  board comparison only from rated single-board
+  sessions at one spot with no winner from thin
+  samples, conditions fetched only when asked, a
+  best-window aid withheld when evidence is thin,
+  and ride figures labelled estimates that never
+  override corrections on re-import.
+
 - Barbecue smoker cook log and serving-time
   planner row added in `catalog/patterns.md`
   — a plan worked backwards from serving time
