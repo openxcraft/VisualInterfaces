@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Astrophotography framing,
+  exposure plan, and
+  integration log row added
+  to `catalog/patterns.md` —
+  sensor drawn to scale on
+  the star chart, sampling
+  verdict with the binning
+  that fixes it, untracked
+  exposure rules beside a
+  drift slider, clean
+  stretches marked on the
+  dusk-to-dawn timeline, and
+  integration totalled per
+  target across sessions.
+
 - Watch accuracy, wear
   rotation, and service
   log row added to
