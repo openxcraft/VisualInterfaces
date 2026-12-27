@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Soap batch, mould, and cure record row extended in
+  `catalog/patterns.md` — the working behind every lye
+  figure shown oil by oil, water stated three
+  interchangeable ways, bar qualities previewed before
+  pouring, acids counted in the lye, similar-oil swaps
+  recalculated, a bench weigh mode with a correction
+  entry for mis-weighed ingredients, soap-day planning
+  across batches, recipe sharing without an account,
+  and a fault guide keyed to the cured bar.
+
 - Street book exchange box,
   Plant swap event, and
   Jigsaw puzzle swap and loan
