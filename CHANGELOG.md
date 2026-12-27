@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Ten-phase meld ladder and
+  leftover-card scoring row
+  added in `catalog/patterns.md`
+  — up to six players, advance
+  mode chosen before play
+  (complete to advance, all
+  advance, or free order),
+  current phase and requirement
+  per player, leftover-card
+  scores entered apart from the
+  phase-completed mark, board
+  ordered by phase then points,
+  tenth-phase finish with
+  early-stop settlement,
+  correction, saved history, and
+  offline terms stated.
+
 - Tile rack zero-sum scoring
   and blocked-pool difference
   row added in
