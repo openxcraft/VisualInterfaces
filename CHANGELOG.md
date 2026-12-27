@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Washer toss cup-and-box
+  cancellation scoring row added
+  in `catalog/patterns.md` —
+  scoring variant and finish rule
+  locked before play, cup, box,
+  and outside counts entered after
+  every washer is thrown, matched
+  washers cancelled in pairs with
+  the remainder awarded to one
+  side only, scoring side throwing
+  first at the next end, exact-21
+  and two-clear finishes, three-
+  hole board values kept apart,
+  and a setup and safety card for
+  distance and standing places.
+
 - Roundnet fixed serve-order
   scoreboard row added in
   `catalog/patterns.md` —
