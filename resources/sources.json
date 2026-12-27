@@ -21081,6 +21081,14 @@
       "type": "release-notes",
       "accessed": "2026-12-27",
       "notes": "Opened and verified live 27 December 2026; version dated 26 December 2026. Confirmation opportunities find unconfirmed contacts that could add a country, band, or grid credit. Incoming confirmation requests keep a stable request history, check local contacts against request-time and same-day evidence, and offer safer recovery and review paths, with clearer progress and failure handling for bulk email and automatic refresh. A station hub can import journal changes page by page with a saved cursor using a read-only token, with a saved login retained as fallback; manual sync requests wait for active log work and report what is holding them. Log, confirmation, and card workflows avoid overlapping operations that could change the active log during a sync. The release is a single-platform developer preview, not notarised by the platform, with live provider workflows and transmit behaviour untested for the release."
+    },
+    {
+      "title": "Tea journal and steep timer listing",
+      "url": "https://apps.apple.com/bh/app/tealytics-tea-journal/id6785983020",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-27",
+      "notes": "Opened and verified live 27 December 2026; version 1.4.0 four days earlier, free with in-app purchases. A tea journal, brewing timer, and tasting log for loose-leaf tea: each tea arrives with a suggested temperature, time, and leaf, and overriding the suggestion twice in a row makes the session follow the person's numbers instead of the suggested curve, with no settings screen or profile. Western steeps ring like an alarm even locked and on silent on the newest platform version, with five timer sounds, and stopping from the lock screen logs the real time after a late pour. Sessions can start from a control panel, hardware button, or spoken request. A shared session card carries leaf, infusion curve, and numbers in the tea colour, never notes or photographs. The collection records where a tea was got, what was paid, how it was brewed, and how it tasted, with rebuy sizes and prices on tea pages; an origin map and stamps cover varieties as they are brewed, a year summary stacks months by tea type, and habit views show regions returned to and what favourites share. A subscription unlocks label scanning and deeper statistics, renewing unless cancelled at least 24 hours before the period ends; purchases, contact info, user content, and identifiers may be collected and linked to identity."
     }
   ]
 }

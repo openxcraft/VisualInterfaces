@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Tea journal, steep timer, and tasting log row
+  added in `catalog/patterns.md` — a suggested
+  temperature, time, and leaf per tea that follows
+  the person's own numbers after two overrides in a
+  session, a lock-screen steep timer whose stop
+  logs the real elapsed time, shortcut starts, a
+  collection recording source, price paid, brewing,
+  and taste, origin stamps for varieties actually
+  brewed, habit and year summaries with counts
+  behind them, a share card that never carries
+  notes or photographs, and plain free, paid, and
+  data-linking terms.
+
 - Amateur radio contact log row extended in
   `catalog/patterns.md` — confirmation chances
   ranked by the country, band, or grid credit they
