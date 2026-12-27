@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Fountain pen ink
+  rotation, flush
+  reminder, and swatch
+  library row added to
+  `catalog/patterns.md` —
+  every loaded pen listed
+  with its ink and day
+  count, a flush-soon flag
+  at a threshold the owner
+  chooses, swatches drawn
+  the way the ink behaves,
+  and a colour wheel that
+  shows where the shelf
+  is thin.
+
 - Dog agility course map,
   build list, and timed
   runs row added to
