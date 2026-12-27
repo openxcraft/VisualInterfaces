@@ -20737,6 +20737,14 @@
       "type": "store listing",
       "accessed": "2026-12-27",
       "notes": "Opened and verified live 27 December 2026. Each terrarium is created with a photograph, size, and type (tropical, arid, or part-water) and the species kept in it; temperature and humidity are logged and followed on trend charts, with each reading shown against the ideal range shared by its species. Reminders cover feeding, misting, cleaning, and checks with push notifications, and an enclosure can be managed together with family or friends. A species catalogue covering reptiles, amphibians, invertebrates, and plants carries care sheets with climate parameters, size, and lifespan, a compatibility check runs before new species are added, and a missing species can be requested. Everyday tools include an enclosure volume calculator, unit conversions, and export of climate readings and the terrarium sheet as a table file or printable document. Community photographs and advice sit beside the record, and the paid tier unlocks unlimited terrariums, species, reminders, and charts plus shared management, with a seven-day trial."
+    },
+    {
+      "title": "Spinning twist per inch calculator page",
+      "url": "https://1stop.tools/tools/spinning-twist-per-inch-calculator/",
+      "category": "patterns",
+      "type": "reference page",
+      "accessed": "2026-12-27",
+      "notes": "Opened and verified live 27 December 2026; page last updated 23 December 2026. The ratio is wheel diameter divided by whorl diameter, checked by counting flyer turns per wheel turn because drive bands sit in grooves and can slip. Twist per inch is ratio times wheel turns divided by inches drafted, with twist angle from wraps per inch and a backwards figure for wheel turns needed at a target twist, for both the single and the ply. Plying runs the opposite way and removes roughly one turn from the singles, with a plyback sample as the practical guide. Results are averages: uneven drafting, take-up, wrapping firmness, and washing all shift the finished yarn, no fibre twist recommendation is built in, and spindle spinning with no fixed ratio is outside the scope."
     }
   ]
 }

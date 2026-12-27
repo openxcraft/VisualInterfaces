@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Spinning wheel twist, draft
+  length, and plyback sample row
+  added in `catalog/patterns.md`
+  — a counted ratio check beats
+  the diameter figures, twist is
+  worked forwards and backwards
+  from one measured draft, and
+  single and ply targets stay
+  separate.
+
 - Terrarium climate, species
   compatibility, and shared
   care row added in
