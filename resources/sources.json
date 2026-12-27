@@ -21497,6 +21497,22 @@
    "type": "article",
    "accessed": "2026-12-27",
    "notes": "Opened and verified live 27 December 2026; free in the browser, no account. Matches to one, three, five, or seven points against the computer, two at one screen, or a friend on a link, with a visitor link for watching. A game scores the cube value, twice for a gammon and three times for a backgammon; the cube is live in every game, dead in a one-point match, and stops at sixty-four, and a declined double scores the cube as it stood. Legal landings are marked, blots to be hit are ringed, undo is free until the turn is confirmed, and the record writes every roll and play in each side's own numbering. Across two devices neither browser draws the dice: the shared record holds rolls and cube offers, takes, and settled values, a game is swept a day after the last action, and an unfinished local match is remembered in the browser."
+  },
+  {
+   "title": "Duplicate bridge scoring app listing",
+   "url": "https://apps.apple.com/iq/app/duplicate-bridge-scoring/id606651615",
+   "category": "patterns",
+   "type": "listing",
+   "accessed": "2026-12-27",
+   "notes": "Opened and verified live 27 December 2026; paid listing, version 2.1.1 dated 4 December, one price with no subscription, identifiers and usage data stated as collected but not linked to identity. Pairs sessions for 4 to 36 pairs with the movement picked from the field size and a sit-out pair handled for odd numbers; printed table cards, one traveller per board with pairs filled in, and a movement overview, shared as a printable file. Entry one board at a time table by table or as a whole-board grid, by contract and tricks with vulnerability applied or by typed score with a warning for scores no contract can make; passed out, sat the wrong way, and director awards are single taps. Standings with percentages update as results arrive, ties share a place, the two directions rank separately in two-direction movements, and matchpoints or the small-field team scale can be chosen. Large buttons, in-app text size, light and dark themes, and screen-reader support are stated."
+  },
+  {
+   "title": "Social duplicate bridge club organiser page",
+   "url": "https://nucleo.build/apps/bridgeclub/",
+   "category": "patterns",
+   "type": "product page",
+   "accessed": "2026-12-27",
+   "notes": "Opened and verified live 27 December 2026; information reviewed 11 December 2026. Social duplicate sessions for 2 to 4 full tables on the organiser's device, with movements, board itineraries, contracts, and results in one game record and no remote play or synchronisation between phones. Contract, declarer, and tricks are recorded with a preview before saving, and corrections keep a history showing the previous result. Travellers and matchpoints can be checked during play, but final rankings appear only when all required results are complete. Completed evenings build a local club record with partnership averages, equal weight per evening, a minimum number of completed games before a rank is given, and tied averages sharing a place. A restorable backup export is kept apart from a spreadsheet export for analysis; limits are stated plainly, including no half tables or custom movements and no claim of federation certification or director approval."
   }
  ]
 }

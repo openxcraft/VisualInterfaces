@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Duplicate bridge movement,
+  traveller, and matchpoint
+  scoring row added in
+  `catalog/patterns.md` — field
+  size, movement, and sit-out
+  settled before the first
+  board, printed table cards and
+  travellers with pairs filled
+  in, entry by contract and
+  tricks with preview or by
+  typed score with impossible
+  scores warned, special scores
+  named in words, provisional
+  standings with percentages and
+  shared ties while final
+  rankings wait for every
+  result, and correction history
+  kept.
+
 - Backgammon match score,
   doubling cube, and shared
   board row added in
