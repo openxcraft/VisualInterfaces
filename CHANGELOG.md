@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Meld-minus-hand target
+  scoring row added in
+  `catalog/patterns.md` — two
+  to eight players, target of
+  three hundred, five hundred,
+  one thousand, or custom,
+  signed meld-minus-hand entry
+  with negative rounds kept,
+  live totals, leader, and
+  distance to target, finish
+  only with one leader, table
+  mode, correction, guarded
+  undo, on-device history,
+  share options, and offline
+  terms stated.
+
 - Rotating wild rank and
   leftover card scoring row
   added in `catalog/patterns.md`
