@@ -20873,6 +20873,14 @@
       "type": "app listing",
       "accessed": "2026-12-27",
       "notes": "Listing opened and verified live 27 December 2026, version 1.5 dated 3 December 2026: fully offline logbook with no account, latest weight with change since last weigh-in and 7-day average against separate flying and moult targets in colour, tomorrow's weight estimated from own weigh-ins and feeding amounts with daily burn rate and amount slider, labelled an estimate and never a feeding instruction, bird register with species, sex, hatch year, ring, microchip and passport numbers and photos, weigh-ins with trend chart, target deviation and equipment offset in grams or ounces, feeding log with amount, crop condition and casting, training log with locale-aware terms, duration and rating, hunt log with quarry, slips, place and optional location tag, season summaries on own season dates with success rate by quarry and place, morning weigh-in and document expiry reminders, free whole-log backup and restore as a file, voice weigh-in, lock-screen widget naming birds still to weigh, sharing one bird as a file whose import only adds new records, seven languages with right-to-left support, free tier covering two birds with 30 days of chart history and paid tier for unlimited birds, full history, past seasons, comparison, analysis and report export, data stated as not collected, and a plain statement that it is record-keeping, not veterinary advice, and does not buy or sell live birds."
+    },
+    {
+      "title": "Dog agility course map app listing",
+      "url": "https://apps.magmanet.app/en/apps/weavepole/",
+      "category": "patterns",
+      "type": "app listing",
+      "accessed": "2026-12-27",
+      "notes": "Listing opened and verified live 27 December 2026, version 1.0.0 updated 24 December 2026: free, no advertising, single phone platform stated up front with no version for the other platform yet; draw to scale with jumps, tunnels, dog walk, seesaw, frame, and weave poles, each new obstacle appearing in a free spot further along with the next number, drag, turn, bend a tunnel, give one obstacle two numbers, dog's path shown with estimated length and bendable by finger, mirror the course or run it from the end; checks against one rule book's regulations or another's advised spacing (obstacles too close, one sticking out of the ring) presented as hints with the judge deciding, or no rules for backyard and training, with a plain statement of no connection to either governing body; printable map to scale and a build list of how many obstacles to bring and how far to measure from two sides of the ring to each one; send a picture, a printable document, or a link that opens the course ready to change, receiver times their own dog, faults and refusals counted per run, runs listed best first, course time and score where the rule book defines them; metres or feet, works offline, no account."
     }
   ]
 }

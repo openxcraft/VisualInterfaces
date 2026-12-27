@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Dog agility course map,
+  build list, and timed
+  runs row added to
+  `catalog/patterns.md` —
+  course drawn to scale
+  with the dog's path and
+  its length, rule-book
+  findings kept as hints,
+  a build list measured
+  from two sides of the
+  ring, and runs timed
+  with faults and refusals
+  on the shared map.
+
 - Falconry weight,
   feeding, and hunt log
   row added to
