@@ -21737,6 +21737,22 @@
    "type": "product listing",
    "accessed": "2026-12-28",
    "notes": "Opened and verified live 28 December 2026; version dated 19 December 2026. One tap per bid and per trick count, running scores stay on screen during entry, full sheet with leader column marked, sheet dragged up for history and down for entry room, deal climbs and returns, trump card or whole deck per game, game notes, everything on device with no account. Free games up to three cards a round, one payment unlocks the full ladder with no subscription."
+  },
+  {
+   "title": "Rotating wild rank score keeper page",
+   "url": "https://thegamenighttally.com/five-crowns/",
+   "category": "patterns",
+   "type": "product page",
+   "accessed": "2026-12-28",
+   "notes": "Opened and verified live 28 December 2026; page updated 5 December 2026. Eleven rounds labelled with cards dealt and wild rank, from 3 cards with 3s wild to 13 cards with kings wild; leftover cards entered by tapping chips, 3 to 10 at face value, jack 11, queen 12, king 13, wild rank 20, joker 50, player who went out scores 0; round count can be lowered for a quick game, tap any round to fix it, game saved on the device, lowest total after the last round wins, ties share the win or play a 6-card tiebreak round."
+  },
+  {
+   "title": "Rotating wild rank scorekeeper listing",
+   "url": "https://apps.apple.com/mu/app/coronation-scorekeeper/id6789954552",
+   "category": "patterns",
+   "type": "product listing",
+   "accessed": "2026-12-28",
+   "notes": "Opened and verified live 28 December 2026; version dated 2 December 2026. Up to 6 players on one shared phone, scrolling scorecard grid with names and totals pinned across all 11 rounds, live rank badge, tap to mark who went out and lock the round at zero, end early or play out with low score winning, game stats for times went out and average round score, dated view-only past games, recap card sharing, optional dealer tracking, add, remove, rename, or reorder players mid-game, offline with no account and no ads, optional sync through the player's own account."
   }
  ]
 }

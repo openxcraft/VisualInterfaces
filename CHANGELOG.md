@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Rotating wild rank and
+  leftover card scoring row
+  added in `catalog/patterns.md`
+  — eleven rounds labelled with
+  cards dealt and wild rank,
+  leftover-card chips with the
+  wild rank at twenty and joker
+  at fifty, went-out marker
+  locking zero, pinned names
+  and totals with live rank,
+  dealer tracking, correction,
+  early finish, shared-win or
+  tiebreak handling, and offline
+  terms stated.
+
 - Exact-bid trick game, dealer
   rule, and deal ladder scoring
   row added in `catalog/patterns.md`
