@@ -7,6 +7,13 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Queen rearing graft, cell calendar, and emergence window row added
+  to `catalog/patterns.md` — a series planned from the transfer
+  date and brood age, with laying worked out backwards, dated
+  acceptance, capping, distribution, and emergence milestones,
+  emergence shown as an estimate window rather than a deadline,
+  and calendar export labelled a snapshot.
+
 - Herbarium press, bench queue, and mounted sheet row added
   to `catalog/patterns.md` — each specimen in one plain state
   with home counts for total, under press, on the bench, and

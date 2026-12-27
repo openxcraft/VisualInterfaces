@@ -20985,6 +20985,14 @@
       "type": "store listing",
       "accessed": "2026-12-27",
       "notes": "Store listing opened and verified live 27 December 2026, updated 7 August 2026, free: a specimen is dropped in with its name, where it was found, and when, and the collection grows from there; the home screen shows how many specimens there are in total, how many are still under press, how many are already mounted, what is currently on the bench and how long it has been sitting there, a look at species diversity, and a list of what needs turning or is already set to mount; an almanac calendar shows what is due today — check a press, turn a specimen, change the paper — with everything linked to a date so nothing slips through as the collection grows; aimed at naturalists, biologists, and amateur botanists keeping a herbarium."
+    },
+    {
+      "title": "Queen rearing calendar and emergence planner, December 2026",
+      "url": "https://www.beekeeperdiary.com/tools/queen-rearing-calendar",
+      "category": "patterns",
+      "type": "web tool",
+      "accessed": "2026-12-27",
+      "notes": "Web tool opened and verified live 27 December 2026, free with no sign-up and calculated in the browser with the plan not saved to an account: start from the grafting or transfer date and what is being transferred, with larval age counted from hatching rather than egg laying and age bands standing for representative ages; the transfer date is day zero for the work, not day zero of the queen's life, so estimated egg laying is calculated backwards from the selected brood age, subtracting the three-day egg stage for larvae; milestones shown with offsets include acceptance check at transfer plus two days, estimated cell capping at eight days from laying (commonly described around days eight to nine), pupal development around day ten with shocks, chilling, and unnecessary handling to be avoided, cell distribution at day fourteen and two days before the estimated emergence anchor, queen nearing emergence around day fifteen, and expected emergence at sixteen to seventeen days from laying; emergence is an estimate, not a deadline or guarantee, queens may emerge earlier, distribution should already be arranged, and emergence does not mean the queen is mated or laying, with mating and the start of egg laying deliberately not predicted; only calendar dates are displayed and changing an age band can move a date by a day; exports four all-day calendar entries (acceptance, capping, cell distribution, emergence window) as a snapshot rather than a live subscription, with notifications left to the calendar app and repeated imports able to create duplicates; the planner does not cover queen confinement or cell-starter preparation, while a kept series can connect the breeder queen and cell-builder colony, record counts, and select milestone tasks."
     }
   ]
 }
