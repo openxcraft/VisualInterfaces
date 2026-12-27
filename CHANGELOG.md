@@ -7,6 +7,31 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Canoe polo match clock, shot clock, and
+  card exclusion board row added in
+  `catalog/patterns.md` — match, team, and
+  player details imported and checked before
+  the opening sprint, two halves of up to ten
+  minutes with shorter club lengths named
+  ahead, five on the water from a squad of
+  up to ten, sixty-second shot clock with a
+  forty-second reset after a kept shot and a
+  free-shot flag on expiry, five-second
+  possession reminder kept apart from the
+  team clock, green, yellow, red, and black
+  cards entered by player with two-minute
+  sit-out timers, early return on the
+  qualifying goal, substitute release after a
+  red card, whole-game short-handed state and
+  next-game absence after a black card,
+  bench-card reduction of the on-water count,
+  rolling substitution check at the
+  substitutes area, live time, score, period,
+  and penalties sent to the tournament record,
+  pitch display with two shot clocks, break
+  screen kept apart from match state, and a
+  training shape controlled from a phone or
+  tablet.
 - Sepak takraw set scoring, three-serve turn,
   and tekong rotation row added in
   `catalog/patterns.md` — format picker for regu
