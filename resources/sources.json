@@ -20833,6 +20833,14 @@
       "type": "product page",
       "accessed": "2026-12-27",
       "notes": "Opened and verified live 27 December 2026; version 1.2.5 dated 17 December. Boulders and routes are logged at gym or outdoors with grade and result, wall angle and hold type, and attempts on one problem linked for comparison. Level is stated as the grade sent about half the time with how each session moved it, beside sends, attempts and send rate per grade, a grade pyramid, hardest sends, and every try on a project on one chart. Many grade systems plus a custom scale are offered and a grade is never converted from the system it was logged in; climbs without a grade count in totals but not grade charts or level. Height from air pressure is an estimate depending on the device, mixed disciplines in one session keep their own kind, and recording, logbook, totals, sync and export stay free with a one-time paid tier for rest analysis and longer charts."
+    },
+    {
+      "title": "Orienteering watch splits listing",
+      "url": "https://www.garminfans.com/apps/608a86f5-49e4-4d5a-b2fe-5a5f44ed1d3e/",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-27",
+      "notes": "Opened and verified live 27 December 2026; published 12 September 2026, updated 14 September 2026. A watch course runner deliberately shows no direction arrow and no distance countdown, only the next control code in large type with total and leg clocks, while position recording runs in the background for later route study. Punching is a manual press at the control so a drifting fix cannot credit a control never reached; legs punched are listed by time, legs ahead by course length, the split table stays on the watch, and one pause menu holds resume, skip, finish early, and discard, with an optional proximity buzz off by default for training. Courses can be recorded by walking the terrain and marking each control with confirmation, refusing marks with no usable fix, or typed in forgivingly with varied separators, comma decimals, bare position pairs, and comments, with unreadable parts listed by name. Each punch closes a lap carrying the control number, so the activity file doubles as the punch record, and nothing is collected or shared beyond the runner's own account sync."
     }
   ]
 }

@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Orienteering course with
+  virtual controls row
+  extended in
+  `catalog/patterns.md` —
+  the watch shows the next
+  code and the clocks but
+  no arrow and no distance,
+  punching is a deliberate
+  press, and a course can
+  be recorded by walking it
+  or typed in with every
+  unreadable line named.
+
 - Bouldering session log row
   extended in
   `catalog/patterns.md` —
