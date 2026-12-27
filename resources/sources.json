@@ -20953,6 +20953,14 @@
       "type": "guide",
       "accessed": "2026-12-27",
       "notes": "Guide opened and verified live 27 December 2026, updated 29 October 2026: writing contacts directly under a broad permission is being replaced by standard system routes that need no permission — a half-sheet editor for a new contact, search-and-add for an existing one, pre-filled fields including a photo checked before saving, and consistent behaviour across devices, including a back action that does not save by accident. Picking uses the system contact picker, returning only chosen contacts and only requested fields. Broad manage-contacts access arrives as a special app-access setting, not a runtime dialog, reserved for a small set whose core purpose is managing contacts — continuous background sync, bulk backup or transfer, dedicated contact managers — with a store declaration of why the standard routes are not enough; a custom editing screen alone does not qualify. Call or message actions move to a system directory instead of writing entries into contacts. No system route deletes a contact. Older systems keep the standard routes through the device contacts app, with any legacy permission scoped by version."
+    },
+    {
+      "title": "Paddling logbook and tracker store listing, December 2026",
+      "url": "https://apps.apple.com/ca/app/paddle-logger-sup-kayaking/id955311911",
+      "category": "patterns",
+      "type": "store listing",
+      "accessed": "2026-12-27",
+      "notes": "Store listing opened and verified live 27 December 2026, version 2026.16 dated 2 December 2026: one-button tracking for stand-up paddle boarding, kayaking, canoeing, outrigger and prone boards, with a countdown before launch, a wind, tide and weather sentence on the start screen, route plotting with off-course alerts, live location sharing with automatic alerts for family and friends, a detailed logbook with route maps, heart-rate zones, speed, pace and splits, crop and edit of a trip map when the finish was forgotten, pins that split a trip into legs, custom folders, race distances with halfway and finish alerts, yearly goals and a year review, a reorderable summary screen, metric, imperial and nautical units, watch recording with water lock and hardware button, and a stated free and subscription split covering live sharing, route planning, detailed data, graphs and satellite maps. Background location use and its battery effect are stated on the listing."
     }
   ]
 }

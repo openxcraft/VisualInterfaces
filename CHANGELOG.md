@@ -7,6 +7,13 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Paddling session logbook, route plan, and shore contact row added
+  to `catalog/patterns.md` — one-button start by craft, conditions
+  sentence labelled as a forecast, plotted route with off-course
+  alerts, live sharing to named shore contacts with an overdue time,
+  logbook with splits and an editable forgotten finish, and a year
+  review counted from recorded sessions.
+
 - Miniature railway throttle, track plan, and decoder workshop row added
   to `catalog/patterns.md` — roster with named function keys, one-tap
   emergency stop, tappable track plan, blocks and routes with a test
