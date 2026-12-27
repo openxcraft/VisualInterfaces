@@ -7,6 +7,31 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Sepak takraw set scoring, three-serve turn,
+  and tekong rotation row added in
+  `catalog/patterns.md` — format picker for regu
+  three a side, doubles two a side, or quadrant
+  four a side named before the first serve,
+  rally scoring to twenty-one won by two up to a
+  cap of twenty-five with two sets winning the
+  match, serve changing every three points with
+  the remaining serves shown and changing after
+  each point at deuce, tekong serving every turn
+  in regu or players taking turns named before
+  the turn changes, first server of each set and
+  how it was settled recorded with a
+  change-of-ends prompt in a deciding set,
+  substitutions counted per set with a line-up
+  carry-over choice between sets, red card
+  logged with its point and sending-off scope,
+  classic side-out, quick single-set, and
+  rally-winner-serves shapes kept apart by name,
+  team-event regu order attached to the series
+  of regus, rally log undo restoring score,
+  serve turn, and server together, spectator
+  link, television display, and stream overlay
+  driven from the same state, and the free
+  no-account ground stated plainly.
 - Korfball match clock, two-goal zone switch,
   and match log row added in
   `catalog/patterns.md` — match formats of
