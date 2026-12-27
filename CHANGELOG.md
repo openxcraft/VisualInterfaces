@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Bonsai collection and care log row extended in
+  `catalog/patterns.md` — frost, heat, and heavy-rain
+  warnings for outdoor trees from a chosen city and
+  alert time rather than continuous location, a home
+  screen widget naming trees due today, soil and
+  fertiliser inventory with its free cap stated,
+  free guides in every category with the paid
+  boundary marked ahead, reminders without guilt
+  wording, portrait journal photographs shown in
+  full, and a free archive export with a printable
+  card and original photographs per tree, with free,
+  one-time, and renewing limits stated plainly.
+
 - Tea journal, steep timer, and tasting log row
   added in `catalog/patterns.md` — a suggested
   temperature, time, and leaf per tea that follows
