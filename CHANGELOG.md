@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Calligraphy tracing worksheet
+  and hardest-letter practice
+  sheet row added in
+  `catalog/patterns.md` — any
+  typed word becomes a ruled
+  tracing sheet at the chosen
+  style's slant, each trace is
+  scored on named parts, and
+  the hardest letters retune
+  the next day's practice sheet.
+
 - Freediving breath-hold tables,
   dive log, and discipline
   records row added in
