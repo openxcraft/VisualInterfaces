@@ -7,6 +7,13 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Herbarium press, bench queue, and mounted sheet row added
+  to `catalog/patterns.md` — each specimen in one plain state
+  with home counts for total, under press, on the bench, and
+  mounted, days-in-press beside its place, a dated almanac for
+  checking, turning, and paper changes that keeps overdue jobs
+  visible, and a ready-to-mount queue ordered by waiting time.
+
 - Backyard poultry egg count, flock groups, and incubator log row added
   to `catalog/patterns.md` — a simple free count that grows into
   group and species records without re-entry, egg stock beside the
