@@ -7,6 +7,13 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Backyard poultry egg count, flock groups, and incubator log row added
+  to `catalog/patterns.md` — a simple free count that grows into
+  group and species records without re-entry, egg stock beside the
+  daily collection, bird cards with a stated leaving reason, feed
+  stock with days remaining, unpaid and pre-order notices, and an
+  incubator timeline held offline.
+
 - Cave survey shots, sketch, and way-out guide row added
   to `catalog/patterns.md` — instruments kept apart by role,
   agreeing shots grouped into legs with splays and backsights
