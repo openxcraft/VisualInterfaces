@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Kubb pitchside tap scoring and
+  king-last finish row added in
+  `catalog/patterns.md` — the half
+  being thrown at fills the screen,
+  fallen kubbs tapped where they
+  stood, turn, batons left, and
+  toss-back tracked, field before
+  baseline before king with an
+  early-king warning, optional
+  thrower detail, undo and past-turn
+  correction, plain-text score
+  sheet, replay, and limits stated
+  plainly.
+
 - Ladder toss rung scoring and
   exact-21 finish row added in
   `catalog/patterns.md` — rounds scored

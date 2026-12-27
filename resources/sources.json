@@ -21353,6 +21353,14 @@
       "type": "product page",
       "accessed": "2026-12-27",
       "notes": "Opened and verified live 27 December 2026. Rules and score sheet: score once every player has thrown all three bolas and only bolas still hanging count, top rung 3, middle 2, bottom 1, with an optional 1-point bonus for three on one rung or one on each rung and 10 the most a round can be worth. Exactly 21 wins, a round passing 21 counts for nothing, both sides on 21 in one round go to overtime until one ends a round 2 ahead, and sets differ on cancellation versus count-all, bust handling, bonus value, distance, throwing order, and bounces, so those are agreed before the first throw."
+    },
+    {
+      "title": "Kubb pitchside scoring page",
+      "url": "https://throwingwood.com/pitchside/",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-27",
+      "notes": "Opened and verified live 27 December 2026. Pitchside scoring: the half being thrown at fills the screen and each fallen kubb is tapped where it stood, a miss is one tap, the board tracks turn, batons left, and the toss-back phase, the view slides to the other end each turn with a tab for the other half and a whole-pitch view, and pinch enlarges a tight group. Undo and editing an old turn are offered, detail such as thrower and baton origin is optional between turns, and a finished game becomes a plain-text score sheet with a printable sheet, throw-by-throw replay, and hit-rate counts, saved on the device with no account."
     }
   ]
 }
