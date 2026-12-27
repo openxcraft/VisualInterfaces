@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Stained glass panel pattern,
+  materials, and glass rack row
+  added in `catalog/patterns.md`
+  — pieces are numbered and
+  measured at panel size, foil
+  and came come from piece
+  edges, and the rack is checked
+  against other active projects
+  before cutting.
+
 - Kiln-formed glass
   compatibility, fusing
   schedule, and anneal log row
