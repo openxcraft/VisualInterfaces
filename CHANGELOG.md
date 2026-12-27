@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Candle pour, cure, and
+  burn test record row
+  extended in
+  `catalog/patterns.md` —
+  the whole fill weight is
+  split into wax, fragrance,
+  and dye so the pour lands
+  on the line, each batch
+  keeps a lot code and an
+  unchanging recipe
+  snapshot, and a label
+  prints a burn time only
+  from the maker's own
+  burn tests.
+
 - Seed library borrowing and
   return, Clothing swap event,
   and Community choir joining
