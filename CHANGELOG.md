@@ -7,6 +7,13 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Cave survey shots, sketch, and way-out guide row added
+  to `catalog/patterns.md` — instruments kept apart by role,
+  agreeing shots grouped into legs with splays and backsights
+  attached, plan and profile sketched with a fixed symbol set,
+  a dark station screen showing the way out and nearest leads,
+  and the whole cave pack held offline.
+
 - Paddling session logbook, route plan, and shore contact row added
   to `catalog/patterns.md` — one-button start by craft, conditions
   sentence labelled as a forecast, plotted route with off-course
