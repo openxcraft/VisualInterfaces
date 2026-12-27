@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Crossword solving, pencil mode, and check or reveal, Sudoku notes,
+  candidates, and teaching hints, and Dollhouse scale conversion and
+  cut list rows added in `catalog/patterns.md` — checking stays free
+  while revealing shows its hint cost before the spend, a sudoku hint
+  teaches the move before giving the digit, and scale conversion
+  works in both directions with the nearest named scale and its
+  deviation stated. Roadmap actions 914 to 916 added (tide pool zone
+  guide, snorkelling site log, figure skating attempt log).
+
 - Ultimate game clock, pull countdown,
   calls, and spirit scoring row added in
   `catalog/patterns.md` — rule preset or
