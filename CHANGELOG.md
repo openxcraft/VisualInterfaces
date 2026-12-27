@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Mölkky pin-tap scoring and
+  exact-50 finish row added in
+  `catalog/patterns.md` — fallen pins
+  tapped as the entry, one pin scoring
+  its number and several scoring the
+  count, exact finish and drop-back
+  shown before confirming, miss streak
+  warned at two, house rules agreed
+  before the first throw, play on for
+  second and third, sunlight theme,
+  undo, history counts, result sharing,
+  and advertising and data-use terms
+  stated plainly.
+
 - Kubb pitchside tap scoring and
   king-last finish row added in
   `catalog/patterns.md` — the half

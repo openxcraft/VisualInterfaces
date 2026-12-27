@@ -21361,6 +21361,14 @@
       "type": "product page",
       "accessed": "2026-12-27",
       "notes": "Opened and verified live 27 December 2026. Pitchside scoring: the half being thrown at fills the screen and each fallen kubb is tapped where it stood, a miss is one tap, the board tracks turn, batons left, and the toss-back phase, the view slides to the other end each turn with a tab for the other half and a whole-pitch view, and pinch enlarges a tight group. Undo and editing an old turn are offered, detail such as thrower and baton origin is optional between turns, and a finished game becomes a plain-text score sheet with a printable sheet, throw-by-throw replay, and hit-rate counts, saved on the device with no account."
-    }
+    },
+    {
+        "title": "Mölkky pin-tap score keeper listing",
+        "url": "https://apps.apple.com/ao/app/fifty-m%C3%B6lkky-score-keeper/id6818517936?platform=ipad",
+        "category": "patterns",
+        "type": "store listing",
+        "accessed": "2026-12-27",
+        "notes": "Opened and verified live 27 December 2026; version 1.0.5 dated 18 December 2026. Pin-tap scoring: tap the fallen pins and the board applies one pin scoring its number, two or more scoring the count, exactly 50 winning, over 50 dropping to 25, and three misses in a row putting a side out, with a warning at two misses and a points-needed hint naming pins that finish. Solo or team play, house rules for target, drop value, miss-limit outcome and catching up, play on for second and third with a podium, rematch order, unlimited undo, saved history with wins, win rate, points per throw, misses and finishing throws, result picture sharing, voice announcements and sound, sunlight maximum-contrast theme, large one-handed targets, screen kept on, offline with no account and games on the phone, no-affiliation statement, free with advertising and identifier, usage, location and diagnostics collection stated in the listing."
+  }
   ]
 }
