@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Candlepin and duckpin
+  three-ball scoresheet row
+  added in
+  `catalog/patterns.md` — game
+  chosen and locked before
+  play so candlepin deadwood
+  and duckpin swept pins never
+  share averages, one tap per
+  ball capped at pins standing,
+  strike, spare, and ten-box
+  marks kept distinct because
+  only the first two earn
+  bonuses, running totals
+  filled in once bonus balls
+  are known, tenth box always
+  three balls with a fresh rack
+  after a strike or spare, and
+  a third ball recorded even
+  when it misses.
+
 - Nine-pin skittles hand and
   leg scoring row added in
   `catalog/patterns.md` — form
