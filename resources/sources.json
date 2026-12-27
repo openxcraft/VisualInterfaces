@@ -21249,6 +21249,22 @@
    "type": "product page",
    "accessed": "2026-12-27",
    "notes": "Opened and verified live 27 December 2026; free flat-track roller derby scoreboard and non-skating official tools run from any browser on phones, tablets, or laptops, followed with a six-character bout code. Jam and period clocks, scores, timeouts, and penalties on the live scoreboard, with venue television, projector, large-wall, and stream overlay display modes. Separate crew stations for scoreboard operator, jam timer, scorekeepers, penalty and lineup trackers, and penalty box timer, joined by code with no account. Bench coach view with live penalty box countdowns and a next-jam lineup planner. Head official tools manage teams, rosters, sponsors, and bouts and share a bout with a co-head. Keeps working through brief connection drops and collects no personal information."
+  },
+  {
+   "title": "Ultimate game clock, pull, calls, and scoresheet overview",
+   "url": "http://iona.ar/ultimateclock/en/",
+   "category": "patterns",
+   "type": "product page",
+   "accessed": "2026-12-27",
+   "notes": "Opened and verified live 27 December 2026; free with no advertising, in two languages, single-game mode with no account and everything saved on the device, event mode switched on by request. One screen holds game clock, teams and score, each team's call timer, pull, and timeouts; pull countdown starts by itself after a goal with whistles at 45, 60, and 75 seconds, a timeout before the pull pauses it, and one pause stops every clock while pull, call, timeout, and halftime otherwise run to their finish. Eight explained call categories recorded with a resume timer, with plain wording that the app records only and does not apply penalties or settle disputes. One-tap goals with optional assist and scorer from a typed roster, undo and correction, timeout quota renewed in the second half, scoresheet with every event and its minute exportable to print, spreadsheet, data file, or group chat summary. Event running adds spreadsheet import with review warnings, up to 64 teams, round robin or knockout fixtures, standings with adjustable points and tiebreakers, several devices at once with take-over, corrected results updating fixture and table, and a live public link publishing scorer and assist names only. Works without signal and syncs when it returns; light mode for sun and dark for night."
+  },
+  {
+   "title": "Spirit scoring for ultimate events overview",
+   "url": "https://sotg.info/",
+   "category": "patterns",
+   "type": "product page",
+   "accessed": "2026-12-27",
+   "notes": "Opened and verified live 27 December 2026; preparing for its first season of tournaments, free for pickup events up to eight teams, paid per event and per season above that. Each captain scores the opposing team after the final point through a per-game code or short link in the phone browser with nothing to install, in five categories scored nought to four with short guidance under each, saved on the phone without signal and sent when it returns. Live spirit table shows average received, average given, and games scored, with nudges for missing scores; any game scored seven or below goes to the spirit captain with the comment attached the same day. Captains also score their own team and the self-score is placed beside what opponents gave. Comment visibility chosen by the organiser, ties broken by rules chosen before the first pull, printable certificates, and every score and comment exportable."
   }
  ]
 }

@@ -7,6 +7,30 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Ultimate game clock, pull countdown,
+  calls, and spirit scoring row added in
+  `catalog/patterns.md` — rule preset or
+  custom times named before the first pull,
+  one-screen board with game clock, score,
+  call timers, pull, and timeouts,
+  automatic pull countdown with audible
+  marks paused by a pre-pull timeout, eight
+  explained call categories recorded with a
+  resume timer and plain wording that the
+  board decides no penalties in a
+  self-officiated game, one-tap goals with
+  optional assist and scorer, timeout quota
+  renewed at halftime, global pause,
+  scoresheet export, event fixtures with
+  import review, take-over between devices,
+  corrected results updating fixture and
+  table, live public link publishing scorer
+  and assist names only, and five-category
+  spirit scoring after the final point with
+  per-game code, offline saving, live
+  spirit table, low-score alerts, comment
+  visibility choice, and self-score beside
+  opponents' scores.
 - Roller derby jam clock, penalty box, and
   crew stations row added in
   `catalog/patterns.md` — bout setup with
