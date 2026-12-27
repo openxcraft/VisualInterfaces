@@ -7,6 +7,13 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Streaming household viewer profiles pattern extended — the four layers
+  named separately, every default inspected rather than assumed low, the
+  exceptions stated beside the control they weaken, and the setup check
+  playing a title rather than only reading the profile list; roadmap
+  action 905 corrected to describe the crossword row its title already
+  named, and actions 908 to 910 added to the roadmap plan.
+
 - Ant colony diary,
   worker count, and
   nest-move prompt row

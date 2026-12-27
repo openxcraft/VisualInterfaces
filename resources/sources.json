@@ -20929,6 +20929,30 @@
       "type": "app listing",
       "accessed": "2026-12-27",
       "notes": "Listing opened and verified live 27 December 2026, version 1.2.0 released three days earlier: free download, paid tier by monthly or yearly subscription with a fourteen-day trial for eligible customers, prices shown in the reader's currency before buying. Colonies added by species and setup, with a diary of worker numbers, stages, photographs, and notes, and a prompt when a test-tube colony is ready to move into a nest; the colonies home view shows colony photographs, latest counts, and today's reminders together, with a job markable done for the day. Feeding, watering, checking, and heating reminders set for species and setup, each switchable on its own. Identification from a close photograph suggests a species with its care guide. Counting from one photograph numbers every ant found and looks for the queen; a ten-second video, filmed at once or chosen from the library, follows each ant to find ones a photograph would miss, with marks checkable and ants addable or removable before saving to the diary. Care guides cover one hundred popular species with temperature, humidity, food, and moving-into-a-nest guidance. A worldwide nuptial flight map shows flights near the reader and accepts reports all year, free for everyone. Viewing own colonies, diary, and photographs always stays free; everything else sits behind the subscription, with monthly allowances of identification checks, counts, and questions renewing on the first of the month, a smaller fixed trial allowance, and using the trial allowance up never starting a payment."
+    },
+    {
+      "title": "Streaming parental controls setup guide, November 2026",
+      "url": "https://www.fetv.com/parental-controls-streaming-complete-guide/",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-27",
+      "notes": "Guide opened and verified live 27 December 2026, settings current as of November 2026: four layers — a child profile or maturity limit, a PIN on every adult profile, a lock on creating new profiles, and a check on the device actually used — with the gaps between services named as where children get through. Defaults differ and must be inspected: one service starts adult profiles at the highest rating, another starts a new child profile at the PG band, a third documents no creation lock, a fourth no rating selector, and viewing restrictions on a fifth cover only the devices they were set for while purchase restrictions cover the account. Exceptions stated beside the controls: downloads from an adult profile can open inside a child profile, an extra-member profile cannot hold a lock, older devices ask for the PIN at playback rather than at the profile screen, and some browsers reopen the last profile. Title blocking beside the ceiling, with only the first hundred blocked titles listed back; a device may need a profile switch or fresh sign-in to pick up a change. Household check: search above the ceiling in the child profile, try each adult profile, try creating a profile, reopen after adult viewing, attempt a purchase and cancel, repeat on every device and after updates."
+    },
+    {
+      "title": "Self-install broadband step-by-step guide, October 2026",
+      "url": "https://www.switchmybroadband.com/self-install-broadband/",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-27",
+      "notes": "Guide opened and verified live 27 December 2026, provider instructions checked October 2026: self-install means no engineer, remote activation on go-live day, and steps decided by what is on the wall — phone socket, cable socket, or the optical network terminal a full-fibre line ends in — with cable, microfilter rule, and ready-light meaning per case. The provider checks the address at order and decides remote activation against an engineer visit. Before go-live: find the activation date, check the box against the leaflet, confirm the fibre box is powered, declare anything relying on the line such as a health pendant or alarm, and do not cancel the old service separately under a one-contact switch. Router sits where the line enters, in the open with clear space, the fibre box itself never moved and its fibre cable never unplugged; a phone running through the router plugs into the router and may not work in a power cut. Activation can take until midnight, so offline at lunchtime is not yet a fault; fault checks run clock, power and cables, internal wiring, fibre-box lights, one restart, then the provider, with automatic compensation for a missed start date stated per day."
+    },
+    {
+      "title": "Reliable contact adding, editing, and picking guide, October 2026",
+      "url": "https://developer.android.com/blog/posts/reliable-way-to-add-and-edit-contacts-android",
+      "category": "patterns",
+      "type": "guide",
+      "accessed": "2026-12-27",
+      "notes": "Guide opened and verified live 27 December 2026, updated 29 October 2026: writing contacts directly under a broad permission is being replaced by standard system routes that need no permission — a half-sheet editor for a new contact, search-and-add for an existing one, pre-filled fields including a photo checked before saving, and consistent behaviour across devices, including a back action that does not save by accident. Picking uses the system contact picker, returning only chosen contacts and only requested fields. Broad manage-contacts access arrives as a special app-access setting, not a runtime dialog, reserved for a small set whose core purpose is managing contacts — continuous background sync, bulk backup or transfer, dedicated contact managers — with a store declaration of why the standard routes are not enough; a custom editing screen alone does not qualify. Call or message actions move to a system directory instead of writing entries into contacts. No system route deletes a contact. Older systems keep the standard routes through the device contacts app, with any legacy permission scoped by version."
     }
   ]
 }

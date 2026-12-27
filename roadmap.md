@@ -16448,28 +16448,28 @@ hen
    when the row passes all quality gates.
 
 905. Add a Crossword solving, pencil mode, and check or reveal row to
-   `catalog/patterns.md`: record each sighting with date, place, and
-   an optional photo or sound, marking the first record of each
-   species and subspecies as a lifer, with sex, age, and flock noted
-   where known. The full species list works offline, searchable by
-   common name, scientific name, or code, so a record can be made in
-   the field with no signal. Lists are built from the same records
-   rather than kept apart: smart lists filtered by place, family,
-   date, and tags, a year list and a life list counted from first
-   records, and target lists of species still wanted, with offline
-   reference photo and song for recognition and progress shown
-   against the target. Import merges history without deleting or
-   duplicating records, and export in an open format keeps the list
-   from being trapped. State plainly where records live, whether an
-   account is needed, and whether sightings are reported anywhere or
-   stay private. Distinct from a species identification row, which
-   names a bird from a photo or sound, and from a nature journal row,
-   which records a day rather than a counted list. Sources so far are
-   a birding journal listing opened and verified live on 27 December
-   2026, with the lifer-marking rule, the offline species list rule,
-   the target list rule, and the merge-on-import rule, recorded as a
-   new source record. Done when the row passes all quality gates.
-
+   `catalog/patterns.md`: show each puzzle's state before it is opened —
+   solved with its time and stars, in progress, or new — and state the
+   grid size and the puzzle language separately from the menu languages,
+   since a solver choosing by language needs the puzzle's own. Checking
+   a word or the whole grid is free and unlimited, while revealing a
+   letter or a whole word spends one of the hints the puzzle starts
+   with, with the remaining count shown before the spend so the cost is
+   never discovered afterwards. Pencil mode marks unsure guesses in a
+   visibly lighter style, error highlighting as letters are typed is a
+   switch the solver controls rather than a default judgement, and
+   typing advances to the next square and then the next word without a
+   tap. A daily puzzle missed can still be played from a stated archive
+   window, progress saves as the solver goes so leaving mid-grid loses
+   nothing, and the whole set works offline with no account needed.
+   Distinct from the sudoku notes, candidates, and teaching hints row,
+   which fills digits under row, column, and box rules, and from a
+   word-game row, which scores letters against an opponent. Sources so
+   far are a crossword listing updated 11 December 2026, opened and
+   verified live on 27 December 2026, with the check-free-reveal-costs
+   rule, the pencil-mode rule, the archive-window rule, and the
+   puzzle-language-stated rule, recorded as a new source record. Done
+   when the row passes all quality gates.
 906. Add a Sudoku notes, candidates, and teaching hints row to
    `catalog/patterns.md`: candidates sit in fixed spots inside each
    cell, entering a digit can clear that note from its row, column,
@@ -16521,6 +16521,85 @@ hen
    December 2026, with the emergency-stop rule, the occupied-block
    rule, the test-run rule, and the import-report rule, recorded as
    a new source record. Done when the row passes all quality gates.
+
+
+908. Extend the Streaming household viewer profiles row in
+   `catalog/patterns.md` with the full pattern depth the row now lacks:
+   name the four layers separately — rating ceiling inside one profile,
+   lock on the other profiles, lock on creating a fresh unrestricted
+   profile, and device controls for time, other apps, and purchases —
+   inspect every default instead of assuming it is low, and state the
+   exceptions beside the control they weaken, including downloads taken
+   under an adult profile opening inside a child profile, viewing
+   restrictions covering only the device they were set on, a profile
+   that can hold no lock, and older devices asking for the lock only
+   when playback starts, so the setup check plays a title rather than
+   only reading the profile list. Add title blocking beside the ceiling
+   with any limit on the blocked list stated, the forgotten-lock reset
+   route at the lock itself, and a repeated check after a new device, a
+   change of account owner, and a major update, including a purchase
+   attempt from the child profile cancelled before paying. Sources so
+   far are a streaming parental-controls guide current as of November
+   2026, opened and verified live on 27 December 2026, with the
+   four-layers rule, the inspect-the-default rule, the
+   exceptions-beside-the-control rule, and the check-by-playing rule,
+   recorded as a new source record. Done when the row passes all quality
+   gates. (Implemented this run.)
+
+909. Extend the Home broadband installation and router setup row in
+   `catalog/patterns.md` with the full pattern depth the row now lacks:
+   let what is already on the wall decide the steps — phone socket,
+   cable socket, or the small box a full-fibre line ends in — with the
+   cable, the filter rule, and the ready-light meaning shown for that
+   case only, and state that the provider, not the person ordering,
+   decides whether remote activation is possible or an engineer must
+   come. Before go-live day, show the activation date, a box-contents
+   check against the leaflet, whether the fibre box is powered, and a
+   prompt to declare anything that relies on the line, such as a health
+   pendant or an alarm, plus a plain warning not to cancel the old
+   service separately where a one-contact switch applies. Router
+   placement follows the line entry point, in the open with clear space
+   around it, never moving the fibre box itself and never unplugging the
+   fibre cable; where a home phone runs through the router, state that
+   it plugs into the router and may not work in a power cut. On the day,
+   activation may take until midnight and offline at lunchtime is not
+   yet a fault; the fault route checks in order — clock, power and
+   cables, internal wiring, fibre-box lights, one restart — before
+   contacting the provider, with any automatic compensation for a missed
+   start date stated in numbers. Sources so far are a self-install
+   broadband guide checked against provider instructions in October
+   2026, opened and verified live on 27 December 2026, with the
+   wall-decides-the-steps rule, the declare-what-relies-on-the-line
+   rule, the activation-until-midnight rule, and the
+   fault-checks-in-order rule, recorded as a new source record. Done
+   when the row passes all quality gates.
+
+910. Extend the Contact picker row in `catalog/patterns.md` with the
+   full pattern depth the row now lacks: the system picker needs no
+   permission at all, returns only the chosen contacts and only the
+   fields asked for, and states its selection limit before choosing,
+   with a single requested field letting the person pick the specific
+   number or address and several fields together picking the whole
+   contact. Access to the result is temporary, so what the task needs is
+   copied at once and the rest is never retained; a custom picker built
+   on the whole address book is named as no justification for broad
+   access. Adding or editing a contact goes through the standard system
+   editor — a quick half-sheet for a new entry, search-and-add for an
+   existing one, pre-filled fields checked before saving — again with no
+   permission, and a back action that never saves by accident. Broad
+   contact access is reserved for work whose core purpose is managing
+   contacts, such as continuous background sync, bulk backup or
+   transfer, or a dedicated contact manager, is switched on in a
+   special-access settings place rather than a runtime dialog, and
+   carries a declaration of why the picker and editor are not enough;
+   deleting a contact has no system route and stays in the contacts app.
+   On older systems the fallback picker still grants only the chosen
+   row, and every route keeps manual entry. Sources so far are a
+   platform contacts guide updated 29 October 2026, opened and verified
+   live on 27 December 2026, with the picker-needs-no-permission rule,
+   the temporary-access rule, the system-editor rule, and the
+   broad-access-reserved rule, recorded as a new source record. Done
+   when the row passes all quality gates.
 
 ## Review notes
 
@@ -22901,6 +22980,28 @@ hen
   661, 762, 763, 764, 765, 766, 767, 768, 769, 770, 771, 772, 773, 774,
   775, 777, 778, 792, 793, 839, 840, 841, 842, 843, 844, 884, 885, 886,
   890, 891, 892, 894, 895, 899, 900, 901, 902, 903, 904.
+
+
+- Completed this review (daily planning 2026-12-27): reviewed the
+  roadmap, changelog, coverage matrix, and private log since the
+  2026-12-26 daily run; completed light and deep items are already
+  recorded in `CHANGELOG.md`, with nothing further to move. Action 905
+  was corrected in place: its body described a sighting log under a
+  crossword title, and now describes the crossword row its title, gap
+  entry, and source record already named. Three new improvement actions
+  added (908 streaming household viewer profiles extension, 909 home
+  broadband installation and router setup extension, 910 contact picker
+  extension), the thinnest pattern rows without an open action at 1472,
+  1508, and 1511 characters against a median of 2648, ordered by
+  coverage impact and deduplicated by text search of the catalogue and
+  this roadmap; action 908 was implemented in the same run, and 909 and
+  910 are left to the deep cycle. Research was four searches (streaming
+  household profiles, home broadband self-install, contact picker
+  permission design, and December platform and accessibility updates);
+  the platform items were single-product release notes with no new
+  substantive finding. 3 new source records, guides opened and verified
+  live. Coverage matrix unchanged, since all three rows already sit in
+  the Full cell.
 
 ## Pre-publish checklist
 
