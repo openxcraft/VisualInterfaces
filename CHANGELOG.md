@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Aquarium care and water log row extended in
+  `catalog/patterns.md` — a dosing history with each
+  product tied to the values it affects, dosing shown
+  on a second chart axis as a daily average, pump-head
+  amounts read over the home network or reminder
+  tick-offs recording the scheduled dose, backdated
+  readings and a previewed spreadsheet import that
+  skips duplicates, shared photographs stripped of
+  location data, and watch-level caps for slow-moving
+  values.
+
 - Soap batch, mould, and cure record row extended in
   `catalog/patterns.md` — the working behind every lye
   figure shown oil by oil, water stated three

@@ -21051,12 +21051,20 @@
       "notes": "Opened and verified live 27 December 2026. A free pack weight planner keeps one gear library with advertised and scale-measured weights apart, builds each trip from it with consumables scaling by nights, and shows base weight, consumables, worn weight, and pack total separately with category totals. Switching items or groups off shows the saving, two trips compare side by side, packing is ticked off on the phone, and a finished trip keeps its original list and weights. Lists are private by default, shared links are read-only without private notes and can be disabled, and gear and trips export in open formats."
     },
     {
-        "title": "Soap lye calculator and batch log listing",
-        "url": "https://apps.apple.com/sn/app/lye-calc-soap-recipes/id6842673420",
-        "category": "patterns",
-        "type": "product page",
-        "accessed": "2026-12-27",
-        "notes": "Opened and verified live 27 December 2026; version 1.0.2 dated three days earlier. Oils and butters entered by weight or percent give exact lye, water, fragrance, and batch-total weights with every step of the arithmetic shown, for sodium hydroxide, potassium hydroxide, or both, with lye purity, superfat, and water as concentration, ratio, or share of oils. Bar qualities and the fatty-acid profile preview the finished bar, acids are counted in the lye, similar oils list closest swaps with figures recalculated, and a weigh mode shows large amounts one tap per ingredient with the screen kept awake. Entering a mis-weighed amount shows the true superfat and the correction. The batch log holds cure countdowns and ready-day reminders, recipes share as text, code, or link and paste in from elsewhere, label ingredients list heaviest first, and paid use adds unlimited recipes, cost and sale pricing, resizing, soap-day planning across batches with one oil list and one lye solution, and own oils with supplier values. Free use covers the whole calculator, weigh mode, batch log, and five saved recipes, offline with no account and a backup file the maker controls; paid terms are a one-time lifetime purchase or a yearly subscription with a free trial. Safety wording states hydroxide burns, protective wear, adding lye to water, and checking each new recipe with a second calculator."
+      "title": "Soap lye calculator and batch log listing",
+      "url": "https://apps.apple.com/sn/app/lye-calc-soap-recipes/id6842673420",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-27",
+      "notes": "Opened and verified live 27 December 2026; version 1.0.2 dated three days earlier. Oils and butters entered by weight or percent give exact lye, water, fragrance, and batch-total weights with every step of the arithmetic shown, for sodium hydroxide, potassium hydroxide, or both, with lye purity, superfat, and water as concentration, ratio, or share of oils. Bar qualities and the fatty-acid profile preview the finished bar, acids are counted in the lye, similar oils list closest swaps with figures recalculated, and a weigh mode shows large amounts one tap per ingredient with the screen kept awake. Entering a mis-weighed amount shows the true superfat and the correction. The batch log holds cure countdowns and ready-day reminders, recipes share as text, code, or link and paste in from elsewhere, label ingredients list heaviest first, and paid use adds unlimited recipes, cost and sale pricing, resizing, soap-day planning across batches with one oil list and one lye solution, and own oils with supplier values. Free use covers the whole calculator, weigh mode, batch log, and five saved recipes, offline with no account and a backup file the maker controls; paid terms are a one-time lifetime purchase or a yearly subscription with a free trial. Safety wording states hydroxide burns, protective wear, adding lye to water, and checking each new recipe with a second calculator."
+    },
+    {
+      "title": "Aquarium dosing history and old readings update",
+      "url": "https://blubhub.ohhi.nl/en/blog/dosing-photo-sharing-and-old-readings",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-27",
+      "notes": "Opened and verified live 27 December 2026; published 3 December 2026. A dosing section below the water values records each product with the values it affects and a daily, every-few-days, or fixed-weekday schedule, single doses apart, and the old schedule kept in history when dosing changes. A value chart shows affecting products on a second axis as an average per day, hideable with one button. A product can link to a dosing pump head read over the home network so a new daily amount is picked up by itself, or attach to a reminder whose tick-off in the app, widget, or notification records the scheduled dose, with a planned day off not counted as missed. Readings can be backdated, and a spreadsheet import previews count, period, and unreadable lines before saving and skips duplicates. Photographs shared from the phone library go to a chosen aquarium and resident with location data stripped and only the date kept. Slow-moving values cap at a watch level with too-high or too-low labels, and residents group by kind."
     }
   ]
 }
