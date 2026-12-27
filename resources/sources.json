@@ -20857,6 +20857,14 @@
       "type": "product page",
       "accessed": "2026-12-27",
       "notes": "Opened and verified live 27 December 2026; page updated 13 December 2026. A station spotted on the frequency already tuned is offered as a one-tap suggestion filling callsign, frequency, mode, and report pair. Typing a callsign shows the station, distance, heading, local time, zones, and whether the country is new; a connected radio supplies frequency and mode, and the log keeps working without a network and syncs later. Contacts sit on a turnable globe with worked countries and station statistics, and closing an operation replays the log as a video. Import accepts a standard log file shared from elsewhere; export splits one file per operating reference or takes everything at once, with uploads to linked outside log services. A station summary covers day, week, month, and year, with weekly and monthly summaries arriving on their own. Contacts others logged against the callsign wait on sign-in for one-tap import, confirmed when both logs match. The full log with sync, uploads, statistics, globe, and replay is stated as free across phone, tablet, and browser under one account."
+    },
+    {
+      "title": "Letterboxing clue tracker store listing",
+      "url": "https://apps.apple.com/mu/app/clue-tracker-for-letterboxing/id349060603?platform=tv",
+      "category": "patterns",
+      "type": "app listing",
+      "accessed": "2026-12-27",
+      "notes": "Listing opened and verified live 27 December 2026, version 5.0.5 dated 27 October 2026: nearby letterboxes from current position, search by location, box name, planter, and box number, detail with last found date, series details, and comments, map with directions, built-in compass where the device supports it, quick find recording, clues saved for offline use, saved boxes organised into lists and reordered into custom itineraries, list sharing with another user or transfer to another device, sort and filter, changing a saved box location, word-of-mouth boxes, own photos and personal notes, custom box names, one-time price stated, usage data stated as not linked to identity, and a plain statement of no affiliation with the public listings it reads."
     }
   ]
 }

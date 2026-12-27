@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Letterboxing clue,
+  itinerary, and stamp find
+  log row added to
+  `catalog/patterns.md` —
+  clues saved offline,
+  boxes reordered into a
+  day itinerary, word-of-
+  mouth boxes kept beside
+  listed ones, and finds
+  recorded at the box.
+
 - Amateur radio contact log
   row extended in
   `catalog/patterns.md` —
