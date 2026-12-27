@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Disc deflection goal scoring and
+  instant slot win row added in
+  `catalog/patterns.md` — finish and
+  bust rule agreed before the first
+  throw, each throw entered by named
+  outcome rather than bare points,
+  the instant slot win kept on its
+  own confirmed control apart from
+  the 0 to 3 entry, points still
+  needed and bust-triggering outcomes
+  named near the finish, the bust
+  rule applied on the board or its
+  absence stated plainly, undo and
+  past-throw correction, shared
+  viewing or scoring by scanned
+  code, and offline, no-account,
+  affiliate-link, and no-affiliation
+  terms stated plainly.
+
 - Crokinole round scoring and
   centre-hole 20s row added in
   `catalog/patterns.md` — scoring
