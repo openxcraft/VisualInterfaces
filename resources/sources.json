@@ -20825,6 +20825,14 @@
       "type": "product page",
       "accessed": "2026-12-27",
       "notes": "Opened and verified live 27 December 2026; version 4.0 dated 22 November 2026. The fill weight is split into wax, fragrance, and dye so the pour stays at the fill line, with recipes saved under the earlier method keeping their weights until switched. Density can be a common factor, a supplier figure, or calibrated from one test pour, and the maker's own maximum fragrance load drives warnings. Each pour log carries an automatic lot code and recipe snapshot, large orders split into pitcher-sized pour runs with quality checkpoints, and burn tests record weights before and after, time to full melt pool, pool depth, flame height, and a pass, adjust, or fail verdict. Projected burn time counts only wax above the last half inch, labels print a burn time only from the maker's own tests, and backup restore skips a damaged record and can be undone."
+    },
+    {
+      "title": "Climbing logbook with grade pyramid and half-send level listing",
+      "url": "https://apps.apple.com/us/app/bloclog-track-your-climbing/id6818148374",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-27",
+      "notes": "Opened and verified live 27 December 2026; version 1.2.5 dated 17 December. Boulders and routes are logged at gym or outdoors with grade and result, wall angle and hold type, and attempts on one problem linked for comparison. Level is stated as the grade sent about half the time with how each session moved it, beside sends, attempts and send rate per grade, a grade pyramid, hardest sends, and every try on a project on one chart. Many grade systems plus a custom scale are offered and a grade is never converted from the system it was logged in; climbs without a grade count in totals but not grade charts or level. Height from air pressure is an estimate depending on the device, mixed disciplines in one session keep their own kind, and recording, logbook, totals, sync and export stay free with a one-time paid tier for rest analysis and longer charts."
     }
   ]
 }

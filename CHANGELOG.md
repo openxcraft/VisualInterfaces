@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Bouldering session log row
+  extended in
+  `catalog/patterns.md` —
+  grades stay in the system
+  logged, a pyramid and a
+  plain-words half-send level
+  sit beside the attempt
+  history, and every try on
+  a project reads on one
+  chart from first fall to
+  send.
+
 - Candle pour, cure, and
   burn test record row
   extended in
