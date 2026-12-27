@@ -20777,6 +20777,14 @@
    "type": "product guide",
    "accessed": "2026-12-27",
    "notes": "Opened and verified live 27 December 2026; guide updated 19 December 2026. Reading-order pages become folded signatures for glued, sewn, or stapled binding, with pages per side, pages per signature, blank placement, reading direction, sheet size, and a live front-and-back preview. A worked 48-page example in 16-page signatures shows three sections, sheet pairing restarting per signature, collating marks stepping down the spine, and print notes with flip edge and gathering order. Creep is set per nested sheet from paper stock or a measured shift and restarts each signature; the wraparound cover and spine remain a separate piece."
+  },
+  {
+   "title": "Speedcube timer and scrambles page",
+   "url": "https://www.absurdtools.com/speedcube-timer/",
+   "category": "patterns",
+   "type": "product page",
+   "accessed": "2026-12-27",
+   "notes": "Opened and verified live 27 December 2026; page updated 24 December 2026. Solves are timed with random scrambles, a 15-second inspection phase, hold-and-release start by space bar or touch, and any-key stop, with each solve stored beside its scramble. Averages of 5 and 12 drop the best and worst attempts, one did-not-finish counts as the worst and two make the average not count, and inspection overruns add two seconds after 15 seconds or void the attempt after 17. The page states plainly that its scrambles are random-move practice sequences rather than the equal-chance random-state scrambles used in competition, shows a progress graph, keeps up to 2,000 solves per cube in the browser only, and warns that best singles fall with attempt count alone."
   }
  ]
 }

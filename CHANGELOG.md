@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Speedcubing scramble,
+  inspection timer, and
+  session averages row
+  added in
+  `catalog/patterns.md` —
+  scramble kind and holding
+  orientation are stated,
+  inspection penalties apply
+  in words, and progress is
+  judged by trimmed
+  averages with the solve
+  count behind each figure.
+
 - Bookbinding signature
   planning, imposition, and
   creep check row added in
