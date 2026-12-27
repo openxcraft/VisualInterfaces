@@ -7,6 +7,12 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Miniature railway throttle, track plan, and decoder workshop row added
+  to `catalog/patterns.md` — roster with named function keys, one-tap
+  emergency stop, tappable track plan, blocks and routes with a test
+  run, read-first decoder programming with backups, and an import
+  report before trains run.
+
 - Streaming household viewer profiles pattern extended — the four layers
   named separately, every default inspected rather than assumed low, the
   exceptions stated beside the control they weaken, and the setup check
