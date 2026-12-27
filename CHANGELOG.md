@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Word-tile scorekeeper,
+  challenge settlement, and
+  unseen-tile tracker row
+  added in `catalog/patterns.md` —
+  word list and challenge rule
+  agreed before play, bonus and
+  blank marks entered per tile,
+  cross words scored as named
+  words, no checking while
+  typing so a word is looked up
+  only on challenge, a failed
+  challenge removing the whole
+  play, unseen tiles tracked
+  apart from the bag, and
+  leftover settlement previewed
+  before it is applied.
+
 - Book club pick vote and meeting,
   Backpacking gear library and
   pack weight, and Tide pool zone

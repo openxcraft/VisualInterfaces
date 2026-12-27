@@ -21561,6 +21561,22 @@
       "type": "product page",
       "accessed": "2026-12-27",
       "notes": "Opened and verified live 27 December 2026. A browser-based logbook and hangar for radio-control flying: every aircraft has its own page with photographs, specification, flights, and hours, linked to transmitter, batteries, and parts. A big-button field timer takes site, aircraft, and battery, then take-off and landed presses, with printed pack labels scanned instead of list picking, and every timed flight writes into that pack's history. Packs carry cycles, health, and age with storage reminders, maintenance falls due by date, flights, or hours, components carry history between aircraft, and checklists cover pre-flight, failsafe, range, new aircraft, and after-crash checks. Position logs replay over the field with a landing score and a last-known point, data exports at any time, and the free plan limit is stated in aircraft counts."
+    },
+    {
+      "title": "Word-tile scorekeeper, challenge check, and tile tracker page",
+      "url": "https://tileside.app/faq",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-27",
+      "notes": "Opened and verified live 27 December 2026. A free scorekeeper, word checker, and tile tracker for a tile word game played in person: each word is typed, then letters needing a mark are tapped for a bonus square, a blank, or a tile already on the board, letter and word multipliers and the 50-point all-seven-tiles bonus are applied, and end-of-game leftovers are settled. Challenges are settled against a named word list, with a school list option and extra two-letter words as settings. Words are never checked while typed and spelling correction is suppressed, so a word is looked up only on challenge or after the game. The tracker counts every tile played and shows which letters and blanks are still unseen. Scoring, timer, challenges, tracker, past games, and the two-letter list are free with no ads and no account, working offline after the first visit; a one-time paid tier adds longer word lists, statistics, scorecard links, on-board scoring, and a room display. Rated play is stated to require hand scoring, and independence from the game publisher is stated plainly."
+    },
+    {
+      "title": "Word-tile companion scoring, board entry, and bag tracker page",
+      "url": "https://www.nabbleit.app/features/",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-27",
+      "notes": "Opened and verified live 27 December 2026. A companion for a tile word game covering scoring, checking, and tracking: a word can be typed or spoken and placed by tapping its starting square and direction, finding bonus squares and every cross word, counting blanks as nothing and adding the all-tiles bonus, with each player's tiles in their own colour. Quick scoring taps a tile for double or triple letter, switches double or triple word, and holds a tile to mark a blank. The word checker gives a valid or invalid verdict with optional definitions and a per-table limit on checks. The tile bag tracks every letter played, highlights high-value tiles still out, and shows a full letter grid. Challenges remove an invalid word with its points, series play runs best of three, five, or seven, a bigger 200-tile board with quadruple bonuses is supported, and independence from any game publisher is stated plainly."
     }
   ]
 }
