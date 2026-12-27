@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Deep-sky observing planner
+  and log row extended in
+  `catalog/patterns.md` —
+  picks are fitted to the
+  person's own telescopes
+  and eyepieces with field
+  and exit pupil drawn to
+  scale, the red surface
+  carries its own keyboard
+  and voice capture with no
+  white flash, and programme
+  exports are checked
+  against each programme's
+  rules before submission.
+
 - Orienteering course with
   virtual controls row
   extended in

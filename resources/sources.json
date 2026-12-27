@@ -20841,6 +20841,14 @@
       "type": "product page",
       "accessed": "2026-12-27",
       "notes": "Opened and verified live 27 December 2026; published 12 September 2026, updated 14 September 2026. A watch course runner deliberately shows no direction arrow and no distance countdown, only the next control code in large type with total and leg clocks, while position recording runs in the background for later route study. Punching is a manual press at the control so a drifting fix cannot credit a control never reached; legs punched are listed by time, legs ahead by course length, the split table stays on the watch, and one pause menu holds resume, skip, finish early, and discard, with an optional proximity buzz off by default for training. Courses can be recorded by walking the terrain and marking each control with confirmation, refusing marks with no usable fix, or typed in forgivingly with varied separators, comma decimals, bare position pairs, and comments, with unreadable parts listed by name. Each punch closes a lap carrying the control number, so the activity file doubles as the punch record, and nothing is collected or shared beyond the runner's own account sync."
+    },
+    {
+      "title": "Telescope observing log and tonight planner product page",
+      "url": "https://trueframedigital.app/darksite/",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-27",
+      "notes": "Opened and verified live 27 December 2026; page updated 5 December 2026. Targets are picked to fit the person's own telescopes, eyepieces, and filters, with true field, magnification, and exit pupil worked out and drawn to scale, and each pick explained in plain words. A wide planning desk and a one-handed red field view share the same on-device records with no account; the red surface has a brightness floor, its own red keyboard, big-step controls, and voice capture, with no white flash. Sessions carry a round eyepiece sketch, seeing and transparency, naked-eye limiting magnitude, and a sky-brightness reading. Observing programmes are tracked as a completion matrix toward a certificate, with exports formatted to each programme's required fields and checked against its rules. Cloud, geomagnetic activity, and visible station passes sit beside the plan; only approximate coordinates are sent for weather, and site coordinates are rounded in exports unless turned off. The free tier keeps an unlimited log, the gear locker, part of one programme list, and backup, restore, and export; a one-time payment unlocks the full programme library, checked exports, week-ahead planning, statistics, photos, and more sketch pens, with no subscription."
     }
   ]
 }
