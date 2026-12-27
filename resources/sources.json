@@ -20713,6 +20713,14 @@
       "type": "product page",
       "accessed": "2026-12-27",
       "notes": "Opened and verified live 27 December 2026. Inventory records hooks, threads, dubbing, hackle, feathers, beads, wire, and flash with sizes, colours, quantities, and the box each item is in; saved fly recipes are checked against stock to show what can be tied and exactly what is missing. A hook finder searches more than 700 hooks from 16 makers by shank, wire, gape, and eye and shows the closest match from other makers. A shopping list built at the bench flags items already owned and can be ticked off in a shop; spreadsheet import and full export are supported. Everything works offline on the device and syncs between phone and tablet through the cloud or directly over local wireless; free download with usage limits and an upgrade."
+    },
+    {
+          "title": "Freediving breath-hold training and dive log product page",
+          "url": "https://www.apnio.health/",
+          "category": "patterns",
+          "type": "product page",
+          "accessed": "2026-12-27",
+          "notes": "Opened and verified live 27 December 2026. Carbon-dioxide and oxygen tables run eight rounds with progressive holds, one shrinking rest and one holding rest constant; rounds, durations, and rest periods are customisable, alongside square breathing with adjustable phases, a longest-hold test, and multi-week plans set from current level and goals. A watch companion gives haptic guidance and live heart rate with average, peak, and zone readings, and session history filters by type or date range with export. The dive log covers depth and pool disciplines separately with depth or distance, blood-oxygen reading, photographs, and place pins on a site map, and switching between dry and pool modes repaints the whole screen. Progress shows hold trends, training mix by kind, and streaks; free download with a stated trial period."
     }
   ]
 }

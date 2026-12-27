@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Freediving breath-hold tables,
+  dive log, and discipline
+  records row added in
+  `catalog/patterns.md` — each
+  table is built from the current
+  longest hold with its round
+  changes stated first, dry and
+  in-water modes repaint the
+  whole screen, and every dive
+  keeps its own discipline,
+  depth or distance, and place
+  with bests never merged.
+
 - Fly tying bench inventory,
   recipe check, and hook
   equivalence row added in
