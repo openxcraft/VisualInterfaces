@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Ant colony diary,
+  worker count, and
+  nest-move prompt row
+  added to
+  `catalog/patterns.md` —
+  each colony kept by
+  species and setup,
+  numbered photo and
+  video counts checked
+  before saving, and a
+  plain prompt when a
+  test-tube colony is
+  ready for a nest.
+
 - Vinyl pressing catalogue,
   shelf value, and spin log
   row added to
