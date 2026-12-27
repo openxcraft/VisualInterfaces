@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Spades partnership bids, nil,
+  and bag tally scoring row
+  added in `catalog/patterns.md`
+  — seating-order names with
+  partners opposite, bids saved
+  before the hand, tricks
+  checked to thirteen, combined
+  side contract with preview,
+  nil and blind nil scored
+  apart, bag tally carried and
+  warned near ten, correction
+  and undo, and limits stated.
+
 - Canasta canastas, red threes,
   and opening minimum scoring
   row added in

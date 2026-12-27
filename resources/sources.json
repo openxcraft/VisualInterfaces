@@ -21689,6 +21689,22 @@
    "type": "product page",
    "accessed": "2026-12-28",
    "notes": "Opened and verified live 28 December 2026. Scorekeeper taps plus and minus counters for clean, dirty, and wild books and red threes and types two card-point numbers per team, melded and still held, stepping in fives; who went out tapped, or nobody when the cards ran out; the first-meld minimum shown before every round and never checked; just-type-the-totals path, undo, and tap any saved round to fix it; three forms with usual values filled in and changeable or clearable, four rounds of hand and foot with minimums 50, 90, 120, 150, classic play to 5,000, and a longer form to 8,500 with canastas of sevens or aces and threes counting for or against by canastas made; tables stay or move with partners drawn again and an odd number seated as one table of three; states it never deals, counts cards, or referees and that no money changes hands in it."
+  },
+  {
+   "title": "Spades score keeper page",
+   "url": "https://nepali.games/tools/spades-score/how-to-play",
+   "category": "patterns",
+   "type": "product page",
+   "accessed": "2026-12-28",
+   "notes": "Opened and verified live 28 December 2026. Four names in seating order with partners opposite, first dealer by tap or lot, draw-partners shuffle; bids written in before the hand and saved on the board while it is played, nought for nil; tricks per player must add to thirteen before the hand saves; side contract from partners' bids added, ten per trick bid plus a point per overtrick, minus ten per trick bid when short; nil plus or minus 100 scored apart, broken nil bidder's tricks counting as bags and not toward the partner's bid; bags carried by side and shown above the hand, ten bags costing 100 with the count dropping by ten; target 300, 200, or 500, both past it and level means another hand; house rules for nil on or off and the ten-bag penalty; share link and code for watchers, hand-over code for a new scorekeeper, no account and no signal needed."
+  },
+  {
+   "title": "Spades scoring guide page",
+   "url": "https://fivebar.bartstudio.io/guides/how-to-score-spades/",
+   "category": "patterns",
+   "type": "guide page",
+   "accessed": "2026-12-28",
+   "notes": "Opened and verified live 28 December 2026. Standard four-player partnership scoring worked through hand by hand: partners' bids added into one contract, made at ten per trick bid plus one per overtrick, missed at minus ten per trick bid; bags accumulate across hands and ten cost 100 with the remainder carrying over, the units digit of the score doubling as the bag count while nothing else changes it; nil plus or minus 100 and blind nil 200 either way, scored in addition to the partner's contract so one can succeed while the other fails, blind nil usually only when behind by at least 100; a failed nil bidder's tricks not counting toward the partner's bid but counting as bags; first to 500, higher score winning when both pass it on the same hand; house-rule table covering target, losing threshold, bag penalty, minimum side bid, nil and blind nil availability, ten-or-more bid bonus, and taking all thirteen; a score sheet needs each side's bid beside its tricks every hand with bags kept visible."
   }
  ]
 }
