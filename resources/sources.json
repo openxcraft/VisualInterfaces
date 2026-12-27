@@ -21305,6 +21305,22 @@
    "type": "product page",
    "accessed": "2026-12-27",
    "notes": "Opened and verified live 27 December 2026. Scorekeeper in beta for the table game only, deck shuffleboard not supported: race to 15 or 21, singles or doubles with partners at opposite ends, counting pucks recorded after all eight shots and zones added without cancellation, tied leading pucks washing the round, no-score rounds recorded deliberately, first and last shot shown every round, and undo to correct a round. States its limits plainly: players judge line clearance, fouls, and tied leading pucks at the table, the record holds the agreed result rather than puck positions, and there is no per-shot accuracy. League standings keep games to 15 apart from games to 21 and singles apart from doubles, doubles points go to the partner who shot that round, house-rule games stay out of league reports, and paid league creation is named with players joining free by invite code."
+  },
+  {
+   "title": "Cornhole scoreboard with cancellation scoring and bust house rule",
+   "url": "https://1stop.tools/tools/cornhole-scoreboard/",
+   "category": "patterns",
+   "type": "product page",
+   "accessed": "2026-12-27",
+   "notes": "Opened and verified live 27 December 2026; page last updated 13 December 2026. Free browser scoreboard: name two teams, set the target (21 by default), and after each round enter bags in the hole (3 points) and on the board (1 point) for both sides; round totals cancel and only the difference is added, an equal round scores for neither side. Exact-21 bust back to 15 offered as a house-rule switch, off by default; changing a rule or the player list starts a new game while renaming keeps the score, with undo restoring the old game. Round table lists bag points and running scores. States its limits plainly: no judging of foot faults, ground-touched bags, or throwing order, hole plus board counts capped at four per side, game saved in the browser only with no sync between devices."
+  },
+  {
+   "title": "Cornhole scoreboard with cancellation scoring to 21",
+   "url": "https://www.abracalc.com/party/cornhole-scoreboard/",
+   "category": "patterns",
+   "type": "product page",
+   "accessed": "2026-12-27",
+   "notes": "Opened and verified live 27 December 2026; page last reviewed 27 December 2026. Free scoreboard: enter both team names, decide the exact-21 bust rule before starting, then after each round enter bags on the board (1 point) and in the hole (3 points) for each team; cancellation is applied automatically so only the higher round total gains the difference and matched points count for neither side. With the bust rule on, passing 21 resets a team to 15 and exactly 21 wins; with it off, reaching 21 or more wins at once, shown by an automatic winner banner. Undo removes the last round and reverses any bust reset."
   }
  ]
 }

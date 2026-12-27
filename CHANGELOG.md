@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Cornhole cancellation scoring and
+  bust house rule row added in
+  `catalog/patterns.md` — bags entered
+  as hole and board counts rather than
+  points, round totals cancelled so
+  only the difference is added and an
+  equal round is a wash, hole plus
+  board capped at the four bags thrown,
+  target of 21 reached or passed by
+  default, exact-21 bust back to 15 as
+  a house-rule switch left off by
+  default, rule changes starting a new
+  game while renaming keeps the score,
+  round history with undo reversing any
+  bust reset, and limits stated plainly.
+
 - Table shuffleboard frame scoring and
   hammer turn row added in
   `catalog/patterns.md` — table game
