@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Fishing catch log row extended in
+  `catalog/patterns.md` — live session from a
+  spot with a running bar showing elapsed time
+  and fish count, one-thumb logging of casts,
+  bites, missed bites, and lost fish with the
+  bite graph kept in view, ending a session
+  opening what was caught, a closing report of
+  what caught, what blanked, and what to change
+  with the first report free, next-session
+  planning from the angler's own log with up to
+  three venues compared and starter questions
+  where history is thin, a net of small fish
+  logged as one catch, peg history kept per
+  peg, spreadsheet and photograph import with
+  undo, river level and bite windows per spot
+  with alerts and close-season reminders, and
+  the free spot limit stated as a number.
 - Candle pour, cure, and burn test record row
   extended in `catalog/patterns.md` — how many
   candles can be made right now from the shelf

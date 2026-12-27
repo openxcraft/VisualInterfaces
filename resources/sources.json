@@ -21145,6 +21145,14 @@
       "type": "product page",
       "accessed": "2026-12-27",
       "notes": "Opened and verified live 27 December 2026; version 1.0.2 four days earlier, free with in-app purchases, no account needed to start. Supplies tracked with costs, suppliers, stock levels, reorder points, and a shopping list, plus how many candles can be made right now from the shelf. Creating a batch from a recipe shows whether enough of everything is on hand; completing a batch updates supplies and adds finished candles; cure followed with days-left countdown and reminders; lot codes trace each candle. Sales recorded quickly with revenue, profit, and units by week, month, or year, expenses and craft fairs or events tracked, and a to-ship list sorted by ship-by date with saved tracking numbers. Free ground up to 25 supplies with calculators, recipes, batches, and guides; renewing plan unlocks unlimited supplies, sales by scent, and wholesale and fair price tiers, with a seven-day trial and renewal until cancelled. Workshop stays on the device without an account, optional account backup and sync, account and synced data deletable from settings, backup file restore, no advertising or tracking."
+    },
+    {
+      "title": "Fishing logbook release notes",
+      "url": "https://tightlog.com/release-notes",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-27",
+      "notes": "Opened and verified live 27 December 2026; releases dated 5, 11, 21, and 24 December 2026. Logbook saves weather, pressure, moon phase, and tide with every catch, works offline, no advertising, free with a paid plan. Start a session or log a catch straight from a spot; running session sits in a bar above the tabs with time and fish count; bite and missed bite graph stays in view; ending a session opens what was caught. Log casts, bites, missed and lost fish with one thumb; closing report shows what caught, what blanked, and what to change, first report free. Plan a day from the week strip comparing up to three venues with a morning reminder; fewer than four sessions logged prompts four starter questions. A net of small fish logs as one catch with total weight; pegs keep their own history. Import from a spreadsheet file or years of catch photographs sorted into sessions on the phone, with undo; a photograph that cannot be named stays on the catch. River levels with alerts on river spots, close-season reminders, calendar swiped month by month with an empty day tappable to log a catch, free spots raised from three to six."
     }
   ]
 }
