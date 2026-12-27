@@ -7,6 +7,28 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Dragon boat crew lineup, balance, and
+  session tracking row added in
+  `catalog/patterns.md` — roster with role,
+  preferred and excluded side, weight, and
+  power rating, pending entries until claimed,
+  recurring sessions with one-tap replies,
+  answer deadlines, guests, and absences,
+  ten- and twenty-paddler seating by drag
+  and drop with left-right and bow-stern
+  balance updating on every move,
+  position-weighted trim, automatic lineup
+  from those attending with excluded sides,
+  stroke seats, and pinned seats held,
+  saved lineups per boat, seating chart
+  shared without weights, live distance,
+  pace, stroke rate, and metres per stroke
+  with wrist heart rate and splits, route
+  and split review beside the lineup that
+  paddled, interrupted recording recovery,
+  race calendar with lanes, results, and a
+  start notice, club roles, emergency
+  contacts, and wind safety level.
 - Canoe polo match clock, shot clock, and
   card exclusion board row added in
   `catalog/patterns.md` — match, team, and
