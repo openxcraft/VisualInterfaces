@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Cribbage pegging, hand and crib count
+  order row added in
+  `catalog/patterns.md` — points pegged
+  as they happen during play, hand and
+  crib counts entered separately, strict
+  count order with an immediate finish
+  at 121 or 61, skunk lines flagged
+  rather than weighted silently, house
+  rules agreed before the first deal,
+  match tally, editable past scores,
+  undo, on-device saving, and limits
+  stated plainly.
+
 - Petanque and bocce end scoring and
   held-end points row added in
   `catalog/patterns.md` — only the side

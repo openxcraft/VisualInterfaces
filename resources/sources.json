@@ -21337,6 +21337,14 @@
       "type": "product page",
       "accessed": "2026-12-27",
       "notes": "Opened and verified live 27 December 2026; page last reviewed 27 December 2026. Free scoreboard: enter both team names and pick the format before starting (petanque to 13, bocce to 12 or 16), then after each end tap the team that held it and enter how many of their balls beat the opponent's closest ball, from 1 to 6. Only the holding team's total increases, by exactly that many points, and the end log records the result; the losing team always scores zero for the end. The board locks automatically the moment either team reaches the target, and undo pulls back the last end exactly."
+    },
+    {
+      "title": "Cribbage score keeper with pegboard and scoring rules",
+      "url": "https://thegamenighttally.com/cribbage/",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-27",
+      "notes": "Opened and verified live 27 December 2026; page updated 5 December 2026. Free score keeper for two or three players or two teams, to 121 or 61, with one-tap pegging steps, a number pad for hand and crib counts, distance to the finish, skunk and double-skunk flags, a games-won tally, editable past scores, undo, and saving on the device. States count order (non-dealer hand, dealer hand, then crib), immediate win on reaching the finish even mid-play, and that claiming missed points is an optional house rule to agree before the first deal."
     }
   ]
 }
