@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- River paddle float-time, gauge, and daylight
+  planner row added in `catalog/patterns.md`
+  — float time as an honest range from current
+  flow, wind, stops, and portages with stretch
+  times and own-pace calibration stated, every
+  gauge number carrying source and age with
+  plain flow bands, latest launch and turn-back
+  times worked back from darkness with a live
+  daylight margin, offline launches, portages,
+  and dams with low-head dams highlighted where
+  mapped, a private float plan with overdue
+  alert and one press-and-hold off-water
+  confirmation, and safety features never
+  placed behind payment.
+
 - Surf session journal and board quiver row
   added in `catalog/patterns.md` — a finished
   surf saved from the spot name alone with gear,
