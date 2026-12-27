@@ -7,6 +7,12 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Scale kit shelf, build stages, and paint bench check row added
+  to `catalog/patterns.md` — each kit in one shelf state by
+  category and scale, builds moving through ten named stages
+  with sub-assemblies and editable cure timers, paint bottles
+  checked before a stage starts, and on-device terms stated plainly.
+
 - Magnet fishing haul log and scrap disposal record row added
   to `catalog/patterns.md` — each session tied to its water,
   access point, and permission note, every haul sorted into
