@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Home canning batch, tested process timer, and
+  pantry shelf row added in `catalog/patterns.md`
+  — batches shown as the jars they made on one
+  shelf, processing times quoted only from tested
+  tables with the source shown and altitude and
+  gauge adjustment, no invented times, a step
+  timer that restarts processing after a pressure
+  drop, a seal check before jars count as stock,
+  printed labels with scannable codes, eat-first
+  flags for the oldest jars, next-season targets
+  from actual use, and a shared household shelf.
+
 - Disc golf round scorecard row extended in
   `catalog/patterns.md` — points scoring with a
   picked-up hole scoring nought, one private note
