@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Gateball and golf croquet hoop
+  and clock scoring row added in
+  `catalog/patterns.md` — branch
+  between ten balls through three
+  gates and a goal pole and
+  hoop-by-hoop golf croquet agreed
+  before the first stroke, each
+  point entered by ball and gate
+  or hoop, 30-minute match and
+  10-second stroke clocks with
+  spoken and wrist cues, foul,
+  out-ball and absence log with
+  undo, time-up, extension and
+  tiebreak handling stated before
+  play, tactics board and saved
+  plays kept apart from the live
+  score, offline rule cards and
+  glossary, and offline and
+  no-account terms stated plainly.
+
 - Quoits and ring toss ringer and
   leaner scoring row added in
   `catalog/patterns.md` — branch
