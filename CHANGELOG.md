@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Freezer inventory, use-first order, and
+  printed label scan row added in
+  `catalog/patterns.md` — every freezer with
+  its own compartments and colour, item record
+  with quantity, unit, photograph, category,
+  notes, and expiry date, use-first grouping
+  by expiry priority with compact counts
+  following search and filters, expiring-soon
+  and expired marks in words, reminders on
+  the day or 1, 3, or 7 days ahead at a
+  chosen time, printed scannable labels for
+  bags and containers with a typed fallback,
+  product barcode scan recognised next time
+  beside equal hand entry, household sharing
+  showing who took what, sync under an
+  account or offline keeping with no account,
+  backup, export, import, and permanent
+  deletion, metric or imperial units, and
+  free terms with no advertising or
+  subscription stated plainly.
 - Brick set completion, loose piece scan, and
   parts to buy row added in
   `catalog/patterns.md` — piece in hand scanned
