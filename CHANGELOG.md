@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Amateur radio contact log row extended in
+  `catalog/patterns.md` — confirmation chances
+  ranked by the country, band, or grid credit they
+  would add, stable incoming-request history matched
+  on request-time and same-day evidence with a review
+  and recovery path, manual sync waiting on active
+  log work and naming its holder, no overlapping
+  workflows changing the active log mid-sync, paged
+  journal import with a saved cursor and read-only
+  token, and preview limits stated ahead of use.
+
 - Miniature railway layout planner and stock roster
   row extended in `catalog/patterns.md` — track
   drawn on a room outline with walls, aisles, and a

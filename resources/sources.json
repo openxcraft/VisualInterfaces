@@ -21073,6 +21073,14 @@
       "type": "product page",
       "accessed": "2026-12-27",
       "notes": "Opened and verified live 27 December 2026; listing updated 23 December 2026, free. The builder picks a scale and draws flex track and turnouts on a plan of the room, with the room outline set by draggable corners, walls and aisles marked, and a room photograph kept beside the outline. Several decks switch in one tap, each with its height, clearance to the ceiling, and reach distance from the aisle, and a deck can be hidden or locked while another is edited. Checks run while drawing and flag curves tighter than the minimum radius, grades that are too steep, tracks too close together, and track out of reach, each finding showing the value held against the limit. Every plan summarises track length, tightest curve, steepest grade, and findings; saved versions compare side by side. The parts list counts track, turnouts, joiners, feeders, and risers, nets off stock already owned to show the shortfall, and offers a ten percent spare allowance."
+    },
+    {
+      "title": "Amateur radio logbook confirmation and sync update",
+      "url": "https://machamradio.com/blog/2026/12/26/yaam-yet-another-adif-manager-version-1-37-92-released/",
+      "category": "patterns",
+      "type": "release-notes",
+      "accessed": "2026-12-27",
+      "notes": "Opened and verified live 27 December 2026; version dated 26 December 2026. Confirmation opportunities find unconfirmed contacts that could add a country, band, or grid credit. Incoming confirmation requests keep a stable request history, check local contacts against request-time and same-day evidence, and offer safer recovery and review paths, with clearer progress and failure handling for bulk email and automatic refresh. A station hub can import journal changes page by page with a saved cursor using a read-only token, with a saved login retained as fallback; manual sync requests wait for active log work and report what is holding them. Log, confirmation, and card workflows avoid overlapping operations that could change the active log during a sync. The release is a single-platform developer preview, not notarised by the platform, with live provider workflows and transmit behaviour untested for the release."
     }
   ]
 }
