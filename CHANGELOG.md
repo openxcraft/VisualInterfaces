@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Crokinole round scoring and
+  centre-hole 20s row added in
+  `catalog/patterns.md` — scoring
+  branch agreed before the first
+  disc, dedicated centre-hole
+  controls tapped as 20s are sunk,
+  ring entry with line-touching
+  discs scoring lower, round
+  differential and match points
+  shown before confirming,
+  alternating starter, large
+  landscape table display, undo
+  and past-round correction,
+  history and head-to-head counts,
+  live spectating terms, offline
+  scoring, and price, advertising,
+  and data-use terms stated
+  plainly.
+
 - Mölkky pin-tap scoring and
   exact-50 finish row added in
   `catalog/patterns.md` — fallen pins
