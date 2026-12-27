@@ -21666,13 +21666,29 @@
    "accessed": "2026-12-28",
    "notes": "Opened and verified live 28 December 2026. Scores four-handed partnership and three-handed cutthroat with bidding, kitty, and bury; works out the run-and-marriage rule so a single marriage does not score twice beside a run while a double marriage scores in full; counters tapped in trick by trick with a running count of how many are still out; set and concession penalties applied to the right side; warns if the nine of trump was missed before trump is settled; meld values, game total, and bidding floor adjustable per house rules; followers join with a four-digit table code and can enter their own meld; camera reading of laid-down cards keeps every number editable, flags uncertain cards rather than guessing, and stores or sends nothing the camera sees; a side taking no counters loses its meld for the hand."
   },
-{
+  {
    "title": "Pinochle scorekeeper and group page",
    "url": "https://gamenightcircle.com/pinochle-circle",
    "category": "patterns",
    "type": "product page",
    "accessed": "2026-12-28",
    "notes": "Opened and verified live 28 December 2026. Scorekeeper taps who took the bid and types the bid, each team's meld, and the bidding team's counters, with the other team's counters filled in as the rest of the hand total; made or set worked out with the bid taken off a set team; asks whether a team took a trick only when it took no counters; a threw-it-in tick covers giving up before playing; just-type-the-scores path, undo, and tap any saved hand to fix it; single deck of 48 cards or double deck of 80 without nines, small or big numbers with usual minimum bid, counters, and winning total filled in; house rules cover set cost, what saves meld, and who wins when both teams pass the winning score on the same hand; states it never deals, counts meld or cards, checks a bid, or referees."
+  },
+  {
+   "title": "Canasta score keeper and score sheet page",
+   "url": "https://score-all.com/sports/canasta",
+   "category": "patterns",
+   "type": "product page",
+   "accessed": "2026-12-28",
+   "notes": "Opened and verified live 28 December 2026. A hand is scored in two layers, bonuses for canastas, red threes, and going out plus card points melded minus cards left in hand; natural canasta 500, mixed 300, each red three 100 and all four 800, every value changeable; the minimum each side needs for its first meld is shown and rises as its score climbs; ready-made classic partners and two-player forms to 5,000, three players each for themselves also supported; tie at the target settled by another hand or a shared win; any earlier hand tappable to fix with later totals updated; dealer and standings shown, followable on a match link or television; no card and no download."
+  },
+  {
+   "title": "Canasta scorekeeper and group page",
+   "url": "https://gamenightcircle.com/canasta-circle",
+   "category": "patterns",
+   "type": "product page",
+   "accessed": "2026-12-28",
+   "notes": "Opened and verified live 28 December 2026. Scorekeeper taps plus and minus counters for clean, dirty, and wild books and red threes and types two card-point numbers per team, melded and still held, stepping in fives; who went out tapped, or nobody when the cards ran out; the first-meld minimum shown before every round and never checked; just-type-the-totals path, undo, and tap any saved round to fix it; three forms with usual values filled in and changeable or clearable, four rounds of hand and foot with minimums 50, 90, 120, 150, classic play to 5,000, and a longer form to 8,500 with canastas of sevens or aces and threes counting for or against by canastas made; tables stay or move with partners drawn again and an odd number seated as one table of three; states it never deals, counts cards, or referees and that no money changes hands in it."
   }
  ]
 }

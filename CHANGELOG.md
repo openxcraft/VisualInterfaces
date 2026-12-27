@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Canasta canastas, red threes,
+  and opening minimum scoring
+  row added in
+  `catalog/patterns.md` — game
+  preset with usual values
+  filled in, two-layer hand
+  entry of tapped bonuses and
+  typed card points, red-three
+  sign shown before commit,
+  first-meld minimum per side
+  shown and never checked,
+  nobody-went-out control,
+  just-type-the-totals path,
+  correction and undo, and
+  limits stated.
+
 - Pinochle bid, meld, and counters
   scoring row added in
   `catalog/patterns.md` — deck and
