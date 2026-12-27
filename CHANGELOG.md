@@ -7,6 +7,27 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Rocket apogee prediction, recovery sizing,
+  and flight log row added in
+  `catalog/patterns.md` — offline field use
+  with no account, predicted apogee and top
+  speed always shown with their error band,
+  altitude and velocity charts over time,
+  parachute sizing both ways with a safe-band
+  check in words and a wind-drift estimate,
+  field elevation and temperature refinement
+  with inputs shown, certified motor list held
+  on the device and date-stamped, flight log
+  with predicted beside measured apogee and
+  motor taken from inventory, landing place,
+  highest and fastest flight, total impulse,
+  certification progress, ground tracking
+  estimate that does not replace an onboard
+  altimeter, one-page proof report with
+  assumptions printed and labelled
+  self-reported, safety code wording, and free
+  rocket and flight counts stated before the
+  renewing paid terms.
 - Freezer inventory, use-first order, and
   printed label scan row added in
   `catalog/patterns.md` — every freezer with
