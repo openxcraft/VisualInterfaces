@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Nine-pin skittles hand and
+  leg scoring row added in
+  `catalog/patterns.md` — form
+  chosen and locked before
+  play, thrown form scored by
+  throws taken with a single
+  left pin adding one and five
+  for pins standing after four
+  throws, three-ball form
+  scored by plain pin sum with
+  an early clearance resetting
+  the diamond toward a 27
+  hand, front-pin-first rule
+  settled and shown on the
+  sheet, and pin-setter duty
+  kept in rotation.
+
 - Table football goal, serve,
   and possession-clock scoring
   row added in
