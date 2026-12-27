@@ -7,6 +7,27 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Quoits and ring toss ringer and
+  leaner scoring row added in
+  `catalog/patterns.md` — branch
+  between a single hob and a
+  numbered peg board agreed before
+  the first ring, each ring entered
+  by outcome, end scoring worked
+  out from the rings with stacked
+  ringers and cancellation at the
+  hob and a live leaner knocked
+  home by a later ring on the
+  board, impossible scores refused
+  with the reason, house rules as
+  non-contradictory switches,
+  set-up drawing with distances
+  and substitutes, argument
+  answers, undo even after the
+  winning end, result card, and
+  offline and no-account terms
+  stated plainly.
+
 - Disc deflection goal scoring and
   instant slot win row added in
   `catalog/patterns.md` — finish and
