@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Hearts penalty total
+  and shoot-the-moon scoring
+  row added in
+  `catalog/patterns.md` —
+  target and house rules
+  agreed before play, lowest
+  total wins, moon rule stated
+  in advance with both results
+  previewed when the shooter
+  may choose, hand checked
+  against twenty-six entered
+  so far, pass direction and
+  dealer shown, correction
+  and undo, saved game, and
+  limits stated.
+
 - Euchre makers, march,
   and lone-hand scoring
   row added in

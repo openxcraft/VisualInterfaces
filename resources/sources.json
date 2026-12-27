@@ -21641,6 +21641,22 @@
    "type": "product page",
    "accessed": "2026-12-28",
    "notes": "Opened and verified live 28 December 2026; page updated 17 December 2026. Enter the makers, the tricks they took, and whether they went alone; a line above the button shows who scores what before committing. Targets of 10, 5, 7, and 11, undo of the last hand even after the game is won, printing of every hand with running score and blank rows or a blank sheet, and the game saved in the browser on the device with nothing uploaded. States that a hand where everyone passes twice is thrown in with nothing to enter, and that defending alone is left out as a house rule."
+  },
+  {
+   "title": "Hearts rules and score keeper",
+   "url": "https://thegamenighttally.com/hearts/",
+   "category": "patterns",
+   "type": "product page",
+   "accessed": "2026-12-28",
+   "notes": "Opened and verified live 28 December 2026; page updated 26 December 2026. Free keeper for three to six players: type penalty points per player or tap shot the moon, hand checked against a total of 26, or 16 with the jack of diamonds at minus ten, game limit 100 by default and settable from 25 to 500, moon rule as others plus 26, shooter minus 26, or shooter choice asked on that hand, lowest total announced when anyone reaches the limit, and any hand tappable to correct it. Notes the choice matters near the end because adding 26 can end the game while subtracting may not, and states which low cards leave the deck for three or five players."
+  },
+  {
+   "title": "Hearts scoreboard support page",
+   "url": "https://objectivejellyfish.com/hearts-scoreboard/",
+   "category": "patterns",
+   "type": "product page",
+   "accessed": "2026-12-28",
+   "notes": "Opened and verified live 28 December 2026. Each player has plus-one, plus-five, and plus-thirteen buttons, a bar at the top shows how many of the hand total of 26 have been entered, tapping a score circle switches the buttons to subtract, undo removes the last entry and can undo an accidental next deal, a moon button on the shooter row applies others plus 26 by default or shooter minus 26 under house rules, pass direction and dealer are shown at the top with players listed in seating order and drag to reorder for three to six players, target is changeable, every tap is saved on the device at once, and starting over keeps players and house rules."
   }
  ]
 }
