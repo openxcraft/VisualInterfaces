@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Table shuffleboard frame scoring and
+  hammer turn row added in
+  `catalog/patterns.md` — table game
+  stated apart from the deck game, target
+  of 15 or 21 agreed first, only the side
+  with the furthest puck scores and only
+  for pucks beyond the opponent's best,
+  zone values with the lower zone on a
+  touched line and 4 for a hanger, blank
+  frames entered deliberately, hammer
+  passing to the side that did not score
+  and switching after a blank frame,
+  frame history with correction and undo,
+  read-only live link, and league
+  standings kept apart by target and
+  format.
+
 - Crossword solving, pencil mode, and check or reveal, Sudoku notes,
   candidates, and teaching hints, and Dollhouse scale conversion and
   cut list rows added in `catalog/patterns.md` — checking stays free

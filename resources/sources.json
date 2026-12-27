@@ -21289,6 +21289,22 @@
    "type": "product page",
    "accessed": "2026-12-27",
    "notes": "Opened and verified live 27 December 2026. Practice log planning sessions by element and repetitions, then logging every attempt in one tap at the boards with landed, not clean, or fell always present and further jump outcomes switchable on. Elements carry score-sheet code, name, and base value with a personal note shown in plans and sessions; combinations chain two to five jumps and a spin builder shows level, code, and base value as features are ticked. Clean rate per element by month, one mark per attempt and one column per session, with detail settings changing the view rather than what is logged. Programs run through in a plan and marked element by element; ice time accumulates into blade hours with a sharpening reminder; off-ice training keeps its own time. Logging free forever, paid tier priced yearly with a free trial, plans shareable as a link or printable sheet readable without the app."
+  },
+  {
+   "title": "Table shuffleboard scoreboard with frame scoring and hammer tracking",
+   "url": "https://boardbylink.com/shuffleboard-scoreboard",
+   "category": "patterns",
+   "type": "product page",
+   "accessed": "2026-12-27",
+   "notes": "Opened and verified live 27 December 2026. Frame-by-frame scoring for table shuffleboard: after all eight weights are down only the side with the puck closest to the far end scores, counting its pucks beyond the opponent's best at 1, 2, or 3 by zone and 4 for a hanger, with a puck touching a line taking the lower zone. Frame entered as a total or counted puck by puck, with an explicit blank-frame entry. Target of 15 or 21 agreed before the first frame; the scoring side shoots first next so the hammer passes to the other side, and a blank frame switches it too. Running totals in large numerals with a full-screen display, frame history correctable with later totals following, undo, team names and colours, and a read-only live link or code for the room. States plainly that this is the table game, not deck shuffleboard, and that tables marked 1-2-3-4 count a hanger as 5. Described as free."
+  },
+  {
+   "title": "Table shuffleboard scorekeeper with counting pucks and league standings",
+   "url": "https://bagtrax.app/sports/shuffleboard",
+   "category": "patterns",
+   "type": "product page",
+   "accessed": "2026-12-27",
+   "notes": "Opened and verified live 27 December 2026. Scorekeeper in beta for the table game only, deck shuffleboard not supported: race to 15 or 21, singles or doubles with partners at opposite ends, counting pucks recorded after all eight shots and zones added without cancellation, tied leading pucks washing the round, no-score rounds recorded deliberately, first and last shot shown every round, and undo to correct a round. States its limits plainly: players judge line clearance, fouls, and tied leading pucks at the table, the record holds the agreed result rather than puck positions, and there is no per-shot accuracy. League standings keep games to 15 apart from games to 21 and singles apart from doubles, doubles points go to the partner who shot that round, house-rule games stay out of league reports, and paid league creation is named with players joining free by invite code."
   }
  ]
 }
