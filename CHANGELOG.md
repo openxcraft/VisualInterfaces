@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Seed library borrowing and
+  return, Clothing swap event,
+  and Community choir joining
+  and trial rehearsal rows
+  added in
+  `catalog/patterns.md` —
+  returning seed is encouraged
+  and never required, swap
+  fairness is named in the
+  invitation before anyone
+  packs, and a trial rehearsal
+  comes before any choir
+  commitment. Roadmap actions
+  905 to 907 added
+  (crossword solving, sudoku
+  teaching hints, miniature
+  railway control).
+
 - Origami diagram step
   tracker and fold replay
   row added in
