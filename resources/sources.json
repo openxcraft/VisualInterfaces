@@ -21513,6 +21513,14 @@
    "type": "product page",
    "accessed": "2026-12-27",
    "notes": "Opened and verified live 27 December 2026; information reviewed 11 December 2026. Social duplicate sessions for 2 to 4 full tables on the organiser's device, with movements, board itineraries, contracts, and results in one game record and no remote play or synchronisation between phones. Contract, declarer, and tricks are recorded with a preview before saving, and corrections keep a history showing the previous result. Travellers and matchpoints can be checked during play, but final rankings appear only when all required results are complete. Completed evenings build a local club record with partnership averages, equal weight per evening, a minimum number of completed games before a rank is given, and tied averages sharing a place. A restorable backup export is kept apart from a spreadsheet export for analysis; limits are stated plainly, including no half tables or custom movements and no claim of federation certification or director approval."
+  },
+  {
+   "title": "Riichi mahjong score calculator listing",
+   "url": "https://play.google.com/store/apps/details?id=jp.softlit.mahjong",
+   "category": "patterns",
+   "type": "listing",
+   "accessed": "2026-12-27",
+   "notes": "Opened and verified live 27 December 2026; updated 12 December 2026, free with a one-time premium purchase and no subscription, no advertising stated, records stated as stored on the device. Calculator turns han and fu into points for dealer or non-dealer and discard win or self-draw, for four players or three, with repeat counters, declared-ready sticks, named limit tiers up to double top hands, and toggles for rounding up to the limit and counted top hands. Fu walkthrough takes each set as sequence, triplet, or four of a kind, open or concealed, terminal or honour, plus pair, wait, and win way, with a full breakdown and the no-points, open no-points shape, seven pairs, and four-of-a-kind cases handled, sent to the calculator in one tap. Payment table cell loads the calculator and a payment can be looked up backwards; yaku and bonus-tile picker adds han with concealed-only patterns disabled for an open hand. Game mode tracks points, repeat counters, sticks, and dealer rotation, with declaration, win, exhaustive draw ready payments, abortive draw, and one-tap undo, resuming after closing; log gives placing with placing and return points configurable, average placing, first and last rates, head-to-head records, spreadsheet export, and backup export and restore. Free use saves up to three games; premium removes the limit and unlocks statistics. Stated as a scoring and record helper, not for gambling."
   }
  ]
 }

@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Riichi mahjong han, fu,
+  and table points row added
+  in `catalog/patterns.md` —
+  table rules settled before
+  the first hand, quick han
+  and fu entry showing what
+  each player pays, fu
+  walkthrough by set, pair,
+  and wait with every item
+  explained, winning-pattern
+  helper with concealed-only
+  patterns disabled for an
+  open hand, payment table
+  checked both ways, and
+  table tracker moving
+  points, sticks, repeat
+  counters, and the deal in
+  one confirmed step with
+  draw settlement and undo.
+
 - Duplicate bridge movement,
   traveller, and matchpoint
   scoring row added in
