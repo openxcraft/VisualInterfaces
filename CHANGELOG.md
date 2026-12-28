@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Experiment result primitive added in `catalog/primitives.md` —
+  one card per split test with two bell curves for the original
+  and the challenger narrowing and separating as days are
+  scrubbed or played, the verdict in plain words under a stated
+  chance threshold and minimum-days rule, measure switching
+  reshaping the same curves with lower-is-better stated, a value
+  probe reading each side's chance of reaching a chosen figure,
+  lift in absolute and relative terms with visitor counts, and
+  the same result as a plain table.
+  1 new source record.
+
 - Customer swarm primitive added in `catalog/primitives.md` —
   one dot per customer sized by spend and coloured by standing,
   regrouped by plan, country, or standing with the same dots

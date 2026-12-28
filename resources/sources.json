@@ -22473,6 +22473,14 @@
       "type": "component page",
       "accessed": "2026-12-28",
       "notes": "Component page published 23 December 2026 and updated 28 December 2026, opened and verified live 28 December 2026: every customer as one dot sized by spend and coloured by standing (healthy, watch, or risk), grouped by plan, country, or health with the same dots moving into new clusters, or spread by spend against activity in the last 30 days, with a picked dot giving that customer's details."
+    },
+    {
+      "title": "Experiment result component: split test as two bell curves over its days",
+      "url": "https://uibrik.com/components/experiment-result",
+      "category": "primitives",
+      "type": "component page",
+      "accessed": "2026-12-28",
+      "notes": "Component page published 23 December 2026 and updated 28 December 2026, opened and verified live 28 December 2026: a split test drawn as two bell curves that narrow and pull apart as visitors arrive, scrubbing or playing through the days with lift, chance to win, and verdict following, pointing at a value filling the part of each curve beyond it, switching measure reshaping the same curves, a stated chance threshold and minimum days before a winner is called, and lower-is-better measures supported."
     }
   ]
 }
