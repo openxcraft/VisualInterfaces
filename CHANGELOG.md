@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Bump chart primitive added in `catalog/primitives.md` — one
+  line per item across named period columns with first place
+  at the top and evenly spaced rank rows that show order, not
+  gap size, ranks or scores ranked per column with a stated
+  tie rule, names level with each last point, one line picked
+  out with the rest muted, gaps where an item was unranked,
+  a standings table following the column being read with
+  places gained or lost, one tab stop walking lines and
+  periods with each step announced, and reduced-motion
+  landing without draw-in. 2 new source records.
+
 - Scatter chart primitive added in `catalog/primitives.md` — one
   dot per item placed by two named measures with units, sized
   dots for a third value with its scale in words, distinct dot

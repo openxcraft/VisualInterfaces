@@ -22177,6 +22177,22 @@
       "type": "component documentation",
       "accessed": "2026-12-28",
       "notes": "Page opened and verified live 28 December 2026, updated 14 December 2026: plot measures its own width so tick labels never scale; round-number ticks from zero; surface ring keeps dense clusters legible; pointing finds the nearest point, grows it, fades other series, and runs dashed guides to both axes; legend buttons toggle series always leaving at least one, with pressed state and outline swatch; arrow keys step points left to right with polite announcements; reduced motion removes pop-in, trend draw, and tooltip glide."
+    },
+    {
+      "title": "Bump chart component with keyboard line walk and final-rank names",
+      "url": "https://ui.tirahq.com/docs/bump-chart",
+      "category": "primitives",
+      "type": "component documentation",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026: rank over time, one line per item with smooth crossings; not for gap size, more than about twelve items, or two periods; rank one at top, empty rank where unranked, first five coloured and rest grey; chart name carries first and last rank of every item; arrow keys walk line and period, Home and End jump, Escape clears, each step announced with places moved; names at last rank; reduced motion removes draw-in."
+    },
+    {
+      "title": "Bump chart component with standings table and picked-out line",
+      "url": "https://panelui.dev/docs/web/charts/bump-chart",
+      "category": "primitives",
+      "type": "component documentation",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026: evenly spaced rank rows show order not distance; one line picked out in colour on top with rest muted; scores ranked per column highest first with equal scores keeping declared order; names level with last point, pressing picks or clears; standings table follows column being read with places gained or lost; missing value leaves a gap and a stopped line is named where it stopped; column reading by pointer or sideways touch drag; arrow, Home, End, Escape keys; reduced motion removes draw-in and skeleton sweep."
     }
   ]
 }
