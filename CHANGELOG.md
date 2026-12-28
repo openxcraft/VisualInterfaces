@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Data table toolbar primitive added in `catalog/primitives.md` —
+  one bar above a table holding search, facet filters, a
+  filter builder entry, a sort menu, saved views, view
+  options, and active-filter chips in a stable order, the
+  result count stated in words once typing pauses, every
+  active filter readable and removable as a chip, sort
+  levels listed in order with directions in words, saved
+  views marked modified when they no longer match, facets
+  collapsing into one counted Filters button and sheet on
+  narrow containers with nothing essential dropped, and
+  focus returned to each trigger on close, distinct from
+  the data table, filter builder, saved-filter view, and
+  bulk selection rows.
+  1 new source record.
+
 - Metric card primitive added in `catalog/primitives.md` —
   one headline figure with plain label, period, and unit,
   comparison stated against a named baseline in words,
