@@ -7,6 +7,13 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Voice-state orb and listening pill pattern added in
+  `catalog/patterns.md` — one compact resting control opening in
+  place into a pill, a bar wave tied to the actual voice level, a
+  plain state label for listening, working, and speaking, separate
+  stop and mute controls, a correctable transcript line, permission
+  and no-microphone states with a typing route, and a steady
+  reduced-motion form.
 - Snorkelling site log and marine life collection pattern added in
   `catalog/patterns.md` — snorkelling kept as its own activity type
   beside deeper diving, species collection with first and last

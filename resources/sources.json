@@ -21865,6 +21865,14 @@
       "type": "product page",
       "accessed": "2026-12-28",
       "notes": "Opened and verified live 28 December 2026. One record per day and one per fish, the fly picked from the person's own box so pattern, hook size, and type fill in, extra fish counted on the day, hatch records building a month-by-month calendar per water, good-day flow and temperature ranges learned per water, fly box stock against target turning into a tie-or-buy list, warm-water and air-time warnings, and spots kept private in a file the person owns."
+    },
+    {
+      "title": "Voice orb opening into a listening pill with a wave of bars",
+      "url": "https://ui.aceternity.com/changelog",
+      "category": "patterns",
+      "type": "component changelog",
+      "accessed": "2026-12-28",
+      "notes": "Opened and verified live 28 December 2026; entry dated 17 December 2026. A small glowing orb for voice features that opens on click into a pill with a soft wave of bars showing that it is listening."
     }
   ]
 }
