@@ -21881,6 +21881,14 @@
       "type": "product page",
       "accessed": "2026-12-28",
       "notes": "Opened and verified live 28 December 2026; release 0.7.0 dated 26 December 2026. Layout by available room rather than device, two home pages side by side when open, each screen keeping its own layout, sheets and rows moved off the crease when half folded, and a standby clock changed in place with a face for each pose, large snooze and stop under a ringing alarm, call answering, a thin dim idle clock, chosen night hours, and a light under the tent pose."
+    },
+    {
+      "title": "Folding-phone home screen locked to one inner half with fine alignment",
+      "url": "https://explainingandroid.com/duo-launcher-for-foldables-android-review-setup/",
+      "category": "patterns",
+      "type": "product review",
+      "accessed": "2026-12-28",
+      "notes": "Opened and verified live 28 December 2026. Cover layout and wallpaper sharing one physical coordinate space with the right inner half, half-millimetre alignment calibration for differing bezels and hinge offsets, revealed left half holding up to six resizable widgets, dock in the thumb zone, layout lock, local backup file, and the aligned core staying free after a trial."
     }
   ]
 }

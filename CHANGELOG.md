@@ -7,6 +7,11 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Foldable home screen spatial continuity pattern added in
+  `catalog/patterns.md` — cover layout locked to one inner half in
+  the same physical place, half-millimetre alignment calibration,
+  the revealed half given to widgets, a continuous wallpaper
+  across the hinge, and a local backup file.
 - Foldable standby clock by pose pattern added in
   `catalog/patterns.md` — each folded pose keeping its own clock
   face chosen from hinge angle, in-place clock editing under the
