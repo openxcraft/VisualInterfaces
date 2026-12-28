@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Field map markup and digitising panel pattern added in
+  `catalog/patterns.md` — freehand lines, areas, and points sketched
+  over a field map in named collections beside the layer list, each
+  sketch anchored to map coordinates with an editable description,
+  sketching allowed on read-only projects, a digitising panel naming
+  the layer and shape kind being drawn into with an in-place layer
+  switcher, restricted-area entry warnings by vibration, alarm, or
+  spoken area name with a context-filtered restricted set, honest
+  pending-upload history with sync badges and per-change undo before
+  upload, and open-format export of a collection.
 - Uptime chart primitive added in `catalog/primitives.md` — one bar
   for each day oldest first with working, slow, down, and not
   measured states in words, a trouble segment whose height grows

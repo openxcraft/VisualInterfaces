@@ -21985,6 +21985,14 @@
       "type": "component documentation",
       "accessed": "2026-12-28",
       "notes": "Component page opened and verified live 28 December 2026; the component was added in a changelog entry dated 26 December 2026. One bar for each day as on a status page, states working, slow, down, and not measured, the trouble part at the top of the bar growing with the minutes but not in proportion, the share of the time it worked rounded down so it never reads as the whole time after an outage, pointing or sliding a finger showing the day, state, duration, and note, arrow keys moving day by day with up and down jumping between days with trouble, one tab stop with a summary in words and a live region, and no growing under reduced motion."
+    },
+    {
+      "title": "Field mapping release: map markup collections, digitising panel, and restricted-area audio alerts",
+      "url": "https://planet.qgis.org/tags/qfield/",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-28",
+      "notes": "Release notes dated 17 December 2026, opened and verified live 28 December 2026. Freehand lines, areas, and points sketched over the map canvas, anchored to the project, with an editable description, available on read-only projects and standalone datasets; sketches grouped in collections beside the layer list, switchable, exportable in an open geographic format. Restricted-area entry warns by vibration and optionally by alarm sound or spoken message naming the area, each switchable in project preparation, with the restricted set filterable by context such as signed-in person or team. A digitising panel names the layer and shape kind being drawn into with a layer switcher. Attachment upload history with pending and processed entries, sync badges on unsent items, and undo of individual local changes before upload."
     }
   ]
 }
