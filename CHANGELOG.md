@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Changelog feed primitive added in `catalog/primitives.md` —
+  release notes down a rail that fills as the reader scrolls,
+  each change marked New, Improved, or Fixed in words, a filter
+  that previews by dimming before it is picked, dates staying
+  beside their release, long releases opening in place from a
+  short preview, and a copyable link for each release.
+  1 new source record.
+
 - One-time code input primitive added in `catalog/primitives.md` —
   a row of per-character slots over one real input holding the
   whole code, platform autofill and paste filling every slot,
