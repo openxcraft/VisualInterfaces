@@ -7,6 +7,41 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Checkbox tree with
+  running total
+  pattern added in `
+  catalog/patterns.m
+  d` — whole
+  branches or single
+  end items ticked
+  with mixed branch
+  marks, a running
+  count and weight
+  total kept visible
+  while the tree
+  scrolls, a summary
+  sentence whose
+  branch names jump
+  to each branch,
+  search and only-
+  chosen views,
+  must-stay items
+  with their reason
+  kept in the total
+  and in what is
+  sent, lazy
+  branches carrying
+  counts until
+  loaded with
+  loading and retry
+  lines, chosen
+  items in unloaded
+  branches counted
+  and sent, and
+  required, error,
+  and disabled
+  states with locale
+  formatting.
 - Resizable split pane
   primitive added in
   `catalog/primitives.md` —
