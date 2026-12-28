@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Inbox shortcut link primitive added in `catalog/primitives.md` — a
+  destination-labelled link on the check-your-email step that reads
+  the provider from the entered address domain, opens the inbox
+  already searched for the sender across all folders where the
+  webmail supports a shared search address, opens it plainly where
+  it does not, and falls back for unknown, custom, or work domains
+  to the address used, a copyable sender address, a spam prompt,
+  and the resend and change-address routes, resolved on the device
+  with no address or domain sent to a lookup service.
 - Progress list primitive added in `catalog/primitives.md` — a
   non-interactive ordered list of named steps for a multi-step
   process, each step carrying its status in words (completed,
