@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Weekly hours editor pattern added in `catalog/patterns.md` — all
+  seven days shown at once with open or closed stated in words,
+  aligned 24-hour coverage bars on one scale, several split shifts
+  per day with overlap, reversed, and past-midnight guards flagged in
+  place without discarding fields, a stated overnight rule, copy to
+  weekdays naming exactly which days change, typed times in the
+  reader's hour form with noon and midnight as words, dated
+  exceptions kept apart from the recurring rule, the time zone named
+  where readers may be elsewhere, and a plain summary line that
+  updates as fields change. 1 new source record.
 - Disappearing messages pattern extended — the timer states whether time
   runs from sending or from viewing and what each choice does to a
   message sent to a device that is off, notification previews stay free
