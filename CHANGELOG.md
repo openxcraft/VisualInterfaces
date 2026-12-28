@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Context meter primitive added in `catalog/primitives.md` —
+  a compact pill or ring stating the share of a fixed token
+  budget in use in words, opening a panel with one stacked
+  bar split by kind, a legend listing each part and what
+  sits in it, the amount left, and a deliberate compact
+  action that says what it will summarise, reports how
+  much it freed and what was kept, and can be undone.
+  2 new source records.
+
 - Activity ribbon primitive added in `catalog/primitives.md` —
   a compact line chart read by scrubbing from sample to
   sample, with the readout naming a real timestamp, its

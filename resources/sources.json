@@ -22313,6 +22313,22 @@
       "type": "component documentation",
       "accessed": "2026-12-28",
       "notes": "Page opened and verified live 28 December 2026, with the changelog entry dated 13 December 2026: scrubbing a line chart to read the value at each timestamp and compare it with the previous sample."
+    },
+    {
+      "title": "Context meter component documentation",
+      "url": "http://faderui.pages.dev/components/context-meter",
+      "category": "primitives",
+      "type": "component documentation",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026, updated 22 December 2026: used and limit token counts with a breakdown by source and anything unaccounted shown as other, warning and full shares, ring or short bar forms, a compact action in the breakdown with progress and failure states, the button reading the share in words with its standing, a polite status for standing changes and compacting rather than every count, the breakdown opening on keyboard focus without moving focus, and reduced-motion behaviour."
+    },
+    {
+      "title": "Context meter component documentation",
+      "url": "https://www.designme.dev/components/context-meter",
+      "category": "primitives",
+      "type": "component documentation",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026: a pill with a ring and percentage opening a panel with one bar split by kind, a legend whose rows list what sits in each part, and a compact action that frees room and states how much, with undo after compacting, a warning message past a stated share, placement flipping when the opening side is clipped, and escape closing the panel."
     }
   ]
 }
