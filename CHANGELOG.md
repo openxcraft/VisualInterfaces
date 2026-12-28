@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Activity grid primitive added in `catalog/primitives.md` —
+  one square per day in week columns with a less-to-more
+  legend and stated shade thresholds, nothing-recorded
+  kept distinct from no-data and future days, one tab stop
+  with arrow keys moving a day or a week and each landing
+  announced with date and count, the same readout for hover,
+  tap, and focus, today marked beyond colour, and a table
+  or list carrying the same days without colour.
+  1 new source record.
+
 - Source stack primitive added in `catalog/primitives.md` —
   a compact stack of source marks with a stated count,
   opening previews that name each source in text with a

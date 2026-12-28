@@ -22361,6 +22361,14 @@
       "type": "release-notes",
       "accessed": "2026-12-28",
       "notes": "Page opened and verified live 28 December 2026: source stack listed among the 13 December 2026 additions as a compact stack of citations opening into source previews and links."
+    },
+    {
+      "title": "Component library changelog, December 2026 additions",
+      "url": "https://ui.ily2a.net/docs/changelog",
+      "category": "primitives",
+      "type": "release-notes",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026: activity grid listed among the 26 December 2026 additions as days shown as squares, brighter the more was done, with arrow keys moving a day or a week at a time; right-to-left layouts open on the latest week."
     }
   ]
 }
