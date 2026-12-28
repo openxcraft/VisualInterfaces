@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Wheel picker primitive added in `catalog/primitives.md` — turning
+  columns of ordered rows around one centre selection band for a
+  time, duration, quantity, or year, with linked columns and unit
+  words, looped only where values wrap, momentum settling exactly
+  on a row, the value reported once at rest rather than per row
+  passed, disabled rows visible yet skipped by every input,
+  linked-column clamping, each column named and announced as one
+  adjustable control, and reduced-motion settling without the
+  long glide. 2 new source records.
 - Filter builder primitive added in `catalog/primitives.md` — rule
   rows of field, comparison, and value, with comparisons matched to
   the field type (text contains or starts with, number more or less

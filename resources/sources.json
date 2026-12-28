@@ -22057,6 +22057,22 @@
       "type": "component",
       "accessed": "2026-12-28",
       "notes": "Component page opened and verified live 28 December 2026, added 26 December 2026: a rule is a field, a comparison, and a value, with comparisons by field type — text contains, does not contain, is, is not, starts with; number is, is not, more than, less than, between; date is, before, after, between, compared by whole day; choice any of or none of; yes-or-no is yes or no; any field empty or not empty with no value control. The first row opens the group, the second carries the all-or-any selector holding for its whole group, later rows repeat the word; a nested group sits in its own box, starts with two rules and the opposite word, and goes when its last rule goes, with depth stated (default two, one allowing no groups). Changing the field keeps the value only when the type stays the same. An unfinished rule lets everything through so the list never flashes empty while typing, and the summary sentence under the builder omits unfinished rules, brackets a multi-rule nested group, writes units after numbers and choice labels rather than stored values, and is a polite status. Choice values are toggle buttons, controls wrap on narrow screens with the joining word above its rule, every control is named for its rule, and the filter is plain structured data that can be applied to rows or sent elsewhere."
+    },
+    {
+      "title": "Wheel picker component with looped columns and a selection band",
+      "url": "https://goodui.dev/native/wheel-picker",
+      "category": "primitives",
+      "type": "component",
+      "accessed": "2026-12-28",
+      "notes": "Component page opened and verified live 28 December 2026: rows on a turning drum follow the finger, keep fling momentum, and settle exactly on a row with a tick for each row passing the centre; several columns compose into one picker for hours, minutes, and period, with loop for values that wrap, visible rows of three, five, or seven, disabled rows skipped by every input, value reported once when the wheel rests, reduced motion settling without the long glide, and each wheel exposed as one adjustable element named per column."
+    },
+    {
+      "title": "Wheel picker columns with spinbutton behaviour and disabled options",
+      "url": "https://vega-ui.dev/components/wheel-picker/",
+      "category": "primitives",
+      "type": "component",
+      "accessed": "2026-12-28",
+      "notes": "Component page opened and verified live 28 December 2026: columns of options turn around one selection band for a time, duration, or value with its unit, each column keeping its own value and turning by swipe, mouse wheel, or keys, looped or bounded, with disabled options skipped and a stop on one moving to the nearest enabled option, value reported once scrolling stops, removal of the selected option moving to its replacement, no form input rendered so values are mirrored into hidden fields, and the picker and each column named for assistive technology."
     }
   ]
 }
