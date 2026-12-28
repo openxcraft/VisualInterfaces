@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Disappearing messages pattern extended — the timer states whether time
+  runs from sending or from viewing and what each choice does to a
+  message sent to a device that is off, notification previews stay free
+  of message text while the timer is on, older messages keep the rule
+  they were sent with, and turning the timer off never brings back
+  anything that already vanished; in a group, who may change the timer
+  is stated before anyone relies on it and each member's copy expires on
+  its own without showing the sender who still holds one; a default
+  timer for new chats is a separate, plainly labelled choice, turning a
+  timer on prompts a warning to save anything needed later, and the
+  kept-copy warning names quoted replies, backups taken before expiry,
+  and offline linked devices beside screenshots and second-device
+  photos; photos, videos, and voice messages may carry their own shorter
+  timer or view-once rule, stated separately. Three new improvement
+  actions added (923 disappearing messages extension, implemented in
+  this run, 924 pass and ticket display extension, and 925 service
+  status notice extension), the thinnest rows without an open action.
+  Coverage matrix unchanged. 3 new source records (2752 total), opened
+  and verified live.
+
 - Field map markup and digitising panel pattern added in
   `catalog/patterns.md` — freehand lines, areas, and points sketched
   over a field map in named collections beside the layer list, each

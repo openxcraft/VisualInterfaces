@@ -16696,6 +16696,85 @@ hen
    tie-or-buy rule, recorded as a new source record. Done when the row
    passes all quality gates.
 
+923. Extend the Disappearing messages row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: state whether the time runs
+   from sending or from viewing and what each choice does to a message
+   sent to a device that is off, keep notification previews free of
+   message text while the timer is on, leave older messages under the
+   rule they were sent with, and state that turning the timer off never
+   brings back anything that already vanished. In a group, state who may
+   change the timer before anyone relies on it, and where the count runs
+   from viewing, each member's copy expires on its own without showing
+   the sender who still holds one. A default timer for new chats is a
+   separate, plainly labelled choice, turning a timer on prompts a
+   warning to save anything needed later, and the kept-copy warning
+   names quoted replies, backups taken before expiry, and linked devices
+   that stay offline beside screenshots and second-device photos, with
+   any screenshot notice stating that it cannot catch every capture.
+   Photos, videos, and voice messages may carry their own shorter timer
+   or a view-once rule, stated separately and never longer than the text
+   timer, and people are steered away from the timer where a record will
+   be needed. Sources so far are a disappearing-messages guide published
+   16 December 2026, opened and verified live, with the
+   new-messages-only rule, the change-notice rule, the sent-based
+   against read-based rule, and the copies-that-hide rule, recorded as a
+   new source record. Done when the row passes all quality gates.
+   (Implemented this run.)
+
+924. Extend the Pass and ticket display row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: give the pass one job
+   and put the value needed at the door in the most prominent field,
+   keep front text short enough to read at arm's length in a few
+   seconds, and put terms, opening hours, and a contact route on the
+   back rather than the front. Keep wording in real text fields, never
+   baked into an image, so it stays readable, translatable, and
+   available to assistive technology with a plain description of what
+   the pass is. Choose text and background colours that stay readable in
+   sunlight and at reduced brightness, and size any image for the wallet
+   it will sit in rather than reusing one crop everywhere. Pick the code
+   format for the scanner at the door — a square code for phone cameras,
+   a one-line code for laser scanners — give every pass a unique, plain
+   value, show that value as readable text for typing when scanning
+   fails, and look the value up in the record behind the pass instead of
+   trusting what is printed on it. State that updates can arrive late or
+   be switched off, so the pass is a way to reach the record rather than
+   the record itself, and send a lock-screen notice only for
+   time-sensitive changes, within a stated daily cap. Personal values
+   such as a name, balance, or seat stay short, and a missing value is
+   handled plainly rather than shown as a blank or broken field. Sources
+   so far are a wallet pass design guide checked against platform
+   documentation on 29 September 2026, opened and verified live, with
+   the one-job rule, the short-front-text rule, the
+   code-format-by-scanner rule, and the pass-is-not-the-record rule,
+   recorded as a new source record. Done when the row passes all quality
+   gates.
+
+925. Extend the Service status notice row in `catalog/patterns.md` with
+   the full pattern depth the row now lacks: name the parts of the
+   service as the people using it name them, grouped by what a person is
+   doing, keep the list short enough to read at a glance, and merge
+   parts that always fail together. Show recent history over the same
+   window for every part, and work any share-of-time figure out from the
+   same incidents the page shows, so the history and the figure never
+   disagree. Write each incident as a short run of timestamped updates
+   in fixed stages — investigating, identified, monitoring, resolved —
+   saying what changed and what a person will notice, and close with the
+   affected window so anyone who missed the event can tell whether they
+   were hit. Post planned maintenance ahead of time with the window in a
+   stated time zone and local time, the parts affected, what a person
+   will see, the reason in one plain sentence, and what happens if the
+   work over-runs. Offer a subscribe route on the page itself rather
+   than behind a dialog, confirm each subscription before it starts, put
+   an unsubscribe route in every message, send notices from the status
+   route rather than the affected service, and use the list for service
+   notices only. Never mark a degraded part as working, never fill the
+   page with internal measures, blame, or promotion, and keep internal
+   systems on a separate private page. Sources so far are a status page
+   guide opened and verified live, with the customer-named-parts rule,
+   the four-stage timestamped update rule, the maintenance-ahead rule,
+   and the subscribe-on-the-page rule, recorded as a new source record.
+   Done when the row passes all quality gates.
+
 ## Review notes
 
 - Completed this review (deep editorial 2026-11-18): three new
@@ -23137,6 +23216,26 @@ hen
   implemented names move from Gap to Full and the three new names join
   the Page pattern Gap cell. Research: Morse copy training, juggling
   practice, and fly fishing journals assessed for the new actions.
+
+- Completed this review (daily planning 2026-12-28): reviewed the
+  roadmap, changelog, coverage matrix, and private log since the
+  2026-12-27 daily run; completed light and deep items are already
+  recorded in `CHANGELOG.md`, with nothing further to move. Three new
+  improvement actions added (923 disappearing messages extension, 924
+  pass and ticket display extension, 925 service status notice
+  extension), the thinnest pattern rows without an open action at 1512,
+  1513, and 1514 characters against a median of 2677, ordered by
+  coverage impact and deduplicated by text search of the catalogue and
+  this roadmap, setting aside rows added in the last two days and the
+  data table density row already extended once; action 923 was
+  implemented in the same run, taking its row from 1512 to 2958
+  characters, and 924 and 925 are left to the deep cycle. Research was
+  four searches (disappearing messages, wallet pass display, service
+  status pages, and December platform and accessibility updates); the
+  platform items were already recorded or held, with no new substantive
+  finding. 3 new source records (2752 total), guides opened and verified
+  live. Coverage matrix unchanged, since all three rows already sit in
+  the Full cell.
 
 ## Pre-publish checklist
 
