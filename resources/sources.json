@@ -21809,6 +21809,14 @@
    "type": "article",
    "accessed": "2026-12-28",
    "notes": "Opened and verified live 28 December 2026; measurements dated 23 December 2026. Paging buttons and marker dots supplied from style rules, dots announced as links by default with one tab stop each and no current state, or as tabs with a single tab stop and inactive items hidden; fallback needed where support is absent, names, target size, focus, and a pause control remain the page author's duties."
+  },
+  {
+   "title": "Headless primitive libraries compared, December 2026",
+   "url": "https://juas.dev/blog/headless-react-ui-dec-2026-base-ui-1-10-radix-ui-1-9-react-aria-1-23",
+   "category": "primitives",
+   "type": "article",
+   "accessed": "2026-12-28",
+   "notes": "Opened and verified live 28 December 2026; published 25 December 2026. Compares three unstyled primitive sets at their December 2026 releases, noting a number field among the primitives one set supplies that others omit, alongside a combobox, a drawer, an autocomplete, and a preview listbox covered elsewhere; render-prop and state-attribute conventions differ between sets, so migrating selectors needs deliberate testing."
   }
  ]
 }

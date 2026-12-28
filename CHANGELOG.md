@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Number field primitive
+  added in
+  `catalog/primitives.md` —
+  typing and paste as the
+  primary route with
+  steppers as a secondary
+  nudge, unit, step, and
+  bounds stated beside the
+  field, locale formatting
+  for reading with lenient
+  parsing on commit, empty
+  kept distinct from zero,
+  out-of-bounds values kept
+  visible with the crossed
+  bound named rather than
+  silently clamped, and
+  native form behaviour for
+  submission, reset, and
+  disabled fieldsets.
 - Scroll-marker carousel
   controls primitive added
   in `catalog/primitives.md`
