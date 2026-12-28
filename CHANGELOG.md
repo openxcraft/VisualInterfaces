@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Live line chart primitive added in `catalog/primitives.md` —
+  a scrolling line over a stated recent window with the
+  current value, unit, and latest-reading time in text, a
+  pause control and an arriving, paused, delayed, or stopped
+  status line, gradual rescaling without invented peaks,
+  scrubbing that pauses the live edge and reads real samples
+  only, gaps shown rather than carried forward, named series
+  with toggle chips, sparing polite announcements, and the
+  same readings as a list or table, distinct from the
+  activity ribbon and metric unfold rows.
+  1 new source record.
+
 - Popover panel primitive added in `catalog/primitives.md` —
   a small non-modal panel anchored beside a real button
   trigger for a menu, picker, share set, or short
