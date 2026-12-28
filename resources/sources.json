@@ -22305,6 +22305,14 @@
       "type": "component documentation",
       "accessed": "2026-12-28",
       "notes": "Page opened and verified live 28 December 2026: how long every item's stock lasts on one day axis starting today, each bar the stock on hand with orders on the way adding their days and one landing after the shelf is empty leaving a hatched gap first, a diamond for the last day to reorder and a caret where an order placed today would land, every row stating overdue, reorder now, reorder soon, or on track in words, sorting by urgency, cover, or name, one tab stop with arrow, home, end, enter, and space keys, rows read as a sentence with cover, lead time, status, and run-out day, a polite note on a single status change, reduced-motion behaviour, and the same figures available without the bar."
+    },
+    {
+      "title": "Activity ribbon component documentation",
+      "url": "https://reactbits.dev/micro/activity-ribbon",
+      "category": "primitives",
+      "type": "component documentation",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026, with the changelog entry dated 13 December 2026: scrubbing a line chart to read the value at each timestamp and compare it with the previous sample."
     }
   ]
 }

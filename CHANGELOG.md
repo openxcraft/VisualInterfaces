@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Activity ribbon primitive added in `catalog/primitives.md` —
+  a compact line chart read by scrubbing from sample to
+  sample, with the readout naming a real timestamp, its
+  value and unit, and the change from the previous sample
+  in words, gaps shown as breaks with no reading carried
+  forward, one-tab-stop keyboard stepping, a pinnable
+  reading, and the same readings available as a plain list.
+  1 new source record.
+
 - Stock runway primitive added in `catalog/primitives.md` —
   many steadily used supplies compared on one day axis from
   today, with stock on hand, arrivals extending cover or
