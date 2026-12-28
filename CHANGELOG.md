@@ -7,6 +7,13 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Password field primitive added in `catalog/primitives.md` — a
+  masked entry field with a labelled show and hide toggle that
+  never moves focus, clears the value, or submits the form,
+  re-hiding on submit and returning to its starting visibility
+  on reset, with paste left unblocked, requirements stated
+  before typing, and the value never echoed into helper text,
+  errors, summaries, or logs.
 - Flow band chart primitive added in `catalog/primitives.md` — stages
   of named nodes joined by bands whose width carries the quantity,
   with node names and totals labelled directly, a summary before
