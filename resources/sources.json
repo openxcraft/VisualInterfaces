@@ -22609,6 +22609,14 @@
       "type": "component documentation",
       "accessed": "2026-12-28",
       "notes": "Page opened and verified live 28 December 2026, published 18 December 2026 and updated 23 December 2026: a volume control rests as a small dot filled to the level and opens into a long pill, dragging anywhere sets the level, a flick carries it on, pulling past either end stretches it, the number rides the edge of the fill, phones tick at either end, and the wheel, arrow keys and number keys all work; the same pill fits any nought-to-one-hundred setting with a label naming it."
+    },
+    {
+      "title": "Marking menu component: a radial menu opened over a surface",
+      "url": "https://lumeo.nativ.sh/components/marking-menu/",
+      "category": "primitives",
+      "type": "component documentation",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026, published 22 December 2026: a radial menu opens over any surface, holding still briefly opens a ring of at most eight sectors clockwise from the top, moving lights a sector and releasing picks it while the centre dead zone cancels, a flick past a short distance picks by direction without the ring appearing, right-click keeps the ring open, keyboard opening walks the ring with arrows and Home and End, one outer ring holds children of a sector that is not itself pickable, disabled sectors cannot be lit or chosen, the ring shifts to stay in view near edges, and reduced motion skips the opening animation."
     }
   ]
 }

@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Marking menu primitive added in `catalog/primitives.md` —
+  a ring of up to eight labelled sectors opened over the
+  surface it acts on, held open to browse or flicked by
+  direction to pick, the centre cancelling, one outer ring
+  for children, disabled sectors keeping their place, and
+  the same actions reachable without the gesture.
+  1 new source record.
+
 - Volume dot primitive added in `catalog/primitives.md` —
   a level control resting as a small dot filled to the
   level and opening into a pill while it is changed,
