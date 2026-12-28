@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Stock runway primitive added in `catalog/primitives.md` —
+  many steadily used supplies compared on one day axis from
+  today, with stock on hand, arrivals extending cover or
+  leaving a hatched empty gap, the last safe order day and
+  today's landing day marked, status in words on every row,
+  urgency sorting, one-tab-stop keyboard selection, and the
+  same figures available without the bar.
+  1 new source record.
+
 - Draggable cash runway sentence pattern added in
   `catalog/patterns.md` — how long money lasts stated as one
   plain sentence whose hiring, growth, and spending values can

@@ -22297,6 +22297,14 @@
       "type": "component changelog",
       "accessed": "2026-12-28",
       "notes": "Page opened and verified live 28 December 2026: entry dated 28 December 2026 describing how long money lasts written as a sentence that can be dragged, changing hiring, growth, or spending so the bars and end date follow, pointing at a month for its money in and out, pulling the end date itself, and keeping a plan to compare with the next one."
+    },
+    {
+      "title": "Stock runway component documentation",
+      "url": "https://uistacks.dev/components/stock-runway",
+      "category": "primitives",
+      "type": "component documentation",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026: how long every item's stock lasts on one day axis starting today, each bar the stock on hand with orders on the way adding their days and one landing after the shelf is empty leaving a hatched gap first, a diamond for the last day to reorder and a caret where an order placed today would land, every row stating overdue, reorder now, reorder soon, or on track in words, sorting by urgency, cover, or name, one tab stop with arrow, home, end, enter, and space keys, rows read as a sentence with cover, lead time, status, and run-out day, a polite note on a single status change, reduced-motion behaviour, and the same figures available without the bar."
     }
   ]
 }
