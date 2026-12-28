@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Trigger menu primitive added in `catalog/primitives.md` — a
+  typed trigger character opens caret-anchored suggestions that
+  narrow as typing continues, each trigger listing its own kind
+  of item, choosing replaces the trigger and query as one undo
+  step, focus stays in the field with arrow-key highlight,
+  Escape dismisses a match with a shortcut to reopen it,
+  start-only command triggers ask for arguments in order,
+  loaded items keep last results while newer queries cancel
+  older loads, counts and loading are announced through a
+  polite status, and changes from elsewhere never open it.
+  1 new source record.
+
 - Focus group primitive added in `catalog/primitives.md` — one
   Tab stop for a set of related controls with arrow-key movement
   inside, behaviour declared for toolbar, tab list, radio group,

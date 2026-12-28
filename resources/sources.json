@@ -22225,6 +22225,14 @@
       "type": "platform guidance",
       "accessed": "2026-12-28",
       "notes": "Page opened and verified live 28 December 2026, published 5 March 2026: a declarative attribute gives composite widgets such as toolbars, tab lists, menus, and list boxes arrow-key navigation, a single Tab stop, and last-focused memory without hand-written roving-focus script; behaviour tokens cover toolbar, tablist, radiogroup, listbox, menu, and menubar, with inline or block axis, wrap or nowrap, nomemory, a marked entry item, and an opt-out value for segments that stay Tab-reachable; roles are inferred for generic elements while selection and other state remain page logic, and the shape may still change with feedback."
+    },
+    {
+      "title": "Trigger menu component documentation",
+      "url": "https://github.com/vercel-labs/ui/blob/main/apps/docs/content/docs/react/components/trigger-menu.mdx",
+      "category": "primitives",
+      "type": "component documentation",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026: a typed trigger such as @, /, or # opens suggestions at the caret, narrows as typing continues, and inserts the choice in place of the trigger and query; triggers are data with their own items, groups, loaders, and visible caps, command triggers can match only at the start and ask for arguments in order, loaded items abort superseded queries and keep last results, focus stays in the field with arrow-key highlight and a polite status for counts and loading, Escape dismisses a match with a shortcut to reopen, and insertion keeps native undo history."
     }
   ]
 }
