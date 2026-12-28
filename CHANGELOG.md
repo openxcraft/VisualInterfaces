@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Pairwise rank primitive added in `catalog/primitives.md` —
+  a short list ordered by answering which of two items
+  matters more, each answer narrowing where the new item
+  can land, sides alternating so neither is favoured,
+  undo and start over beside the pair, the ranking so
+  far shown with items still to place, and the finished
+  list left open to reordering before it is confirmed.
+  1 new source record.
+
 - Duration field primitive added in `catalog/primitives.md` —
   a length of time entered as a part for each unit or as one
   short text, overfull parts carried into the larger unit when
