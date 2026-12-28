@@ -7,6 +7,13 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Exact-landing setback and lowest-total scoring pattern added in
+  `catalog/patterns.md` — one keypad for the whole round in seating
+  order, a shared progress track with marked totals, an automatic
+  25-point drop on landing exactly on 50 or 100, the game ending
+  when any total passes 100 with the lowest total winning,
+  tie-breaker or shared tie, team sums, correction re-applying the
+  rules from that round, and undo even after the finish.
 - Foldable home screen spatial continuity pattern added in
   `catalog/patterns.md` — cover layout locked to one inner half in
   the same physical place, half-millimetre alignment calibration,

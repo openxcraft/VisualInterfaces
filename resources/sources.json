@@ -21889,6 +21889,14 @@
       "type": "product review",
       "accessed": "2026-12-28",
       "notes": "Opened and verified live 28 December 2026. Cover layout and wallpaper sharing one physical coordinate space with the right inner half, half-millimetre alignment calibration for differing bezels and hinge offsets, revealed left half holding up to six resizable widgets, dock in the thumb zone, layout lock, local backup file, and the aligned core staying free after a trial."
+    },
+    {
+      "title": "Scorekeeper with exact-landing setback at 50 and 100 and lowest-total finish",
+      "url": "https://www.nexttap.net/app/klabim",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-28",
+      "notes": "Opened and verified live 28 December 2026; version 2.0 dated 8 December 2026. One keypad for the whole round in seating order, progress track toward the limit, minus 25 on landing exactly on 50 or 100 and at later hundreds in endless play, game ending over 100 with the lowest total winning, tie-breaker or shared tie, two-partner teams, correction re-applying rules, undo after the finish, saved after every round, no account."
     }
   ]
 }
