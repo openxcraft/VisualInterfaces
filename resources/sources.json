@@ -22209,6 +22209,14 @@
       "type": "case study",
       "accessed": "2026-12-28",
       "notes": "Page opened and verified live 28 December 2026: radial sunburst starts at the centre and works outward, slice size shows share, only a few rings shown at once, choosing a branch zooms it to fill the circle and choosing the centre zooms back out; a structured list beside the chart and a search by name, title, or department give other routes to the same structure, list and chart stay in step, search states how many match and keeps ancestors in view, and the list uses standard buttons so the chart need not carry hundreds of tab stops."
+    },
+    {
+      "title": "Web controls with animated moves that show what is happening",
+      "url": "https://ux-ui-radar.cz/en/a/2026-12-25-moveset-ui/",
+      "category": "patterns",
+      "type": "component release summary",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026, dated 25 December 2026: each control has an animated response that explains the state, covering delete with undo, submit, password, save, refresh, press-and-hold publish, expire, transfer, snooze, sort, toggle, volume slider, and appearance change; controls build on real buttons, inputs, or lists that work with a keyboard, effects reduce when less motion is requested, sound plays only after a tap or key press and can be muted, timing and quiet behaviour are adjustable, and effects extending beyond the element can be clipped by overflow-hidden parents."
     }
   ]
 }

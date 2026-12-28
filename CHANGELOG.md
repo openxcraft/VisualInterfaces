@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- State-explaining control animation pattern added in
+  `catalog/patterns.md` — each control answers with a brief
+  movement that maps literally to its outcome, such as a
+  deleted row leaving the list with undo in place, a save
+  settling into its saved state, and publishing held to
+  confirm, always paired with a plain text status, real
+  keyboard-operable controls, sound only after interaction
+  with a mute and quiet setting, a distinct failure
+  response, room reserved so effects are not clipped, and
+  a reduced-motion landing on the final state.
+  1 new source record.
+
 - Sunburst chart primitive added in `catalog/primitives.md` — a
   centre root with one ring per hierarchy level and arcs sized by
   share of parent, breadcrumb drill path with centre to zoom back
