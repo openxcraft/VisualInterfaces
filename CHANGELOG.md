@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Inspection sheet pattern added in `catalog/patterns.md` —
+  one decision record inspected with its verdict first in a
+  pinned callout stated in words, facts grouped in flat
+  hairline sections with key and value pairs, an approval
+  timeline with completed steps solid and upcoming steps
+  hollow, dashed, and labelled, the same record inline or
+  in a slide-over sheet with focus kept inside and returned
+  on close, decision actions kept apart from reset, verdict
+  changes announced without moving focus, and motion only
+  when a step resolves after the sheet is shown.
+  1 new source record.
+
 - Slot matrix board primitive added in `catalog/primitives.md` —
   fixed row slots crossing ordered columns with a multi-line
   entry at each crossing, both axes pinned while cells scroll,
