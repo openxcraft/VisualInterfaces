@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Segmented list primitive added in `catalog/primitives.md` —
+  related rows gathered into separate rounded containers under
+  plain group headings, corner rounding following first,
+  middle, last, and lone-row position, gaps or inset dividers
+  between rows, present values and switch states stated in
+  words, corners worked out again when rows change, and the
+  whole list kept as a plain ordered list for assistive
+  technology, distinct from the list and segmented control
+  rows.
+  1 new source record.
+
 - Rolling number primitive added in `catalog/primitives.md` —
   changed digits roll into place digit by digit with the
   currency, unit, and grouping kept steady, the settled

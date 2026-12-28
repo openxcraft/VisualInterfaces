@@ -22689,6 +22689,14 @@
       "type": "changelog",
       "accessed": "2026-12-28",
       "notes": "Page opened and verified live 28 December 2026: a release dated 28 December 2026 added a rolling number that rolls to a new value digit by digit, in any currency, unit, or language, alongside other new components."
+    },
+    {
+      "title": "Floating bottom bars and grouped settings checklist, December 2026",
+      "url": "https://pengwinsolutions.com/blog/floating-bottom-navigation-bar-mobile-app-ui-design",
+      "category": "primitives",
+      "type": "article",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026: published 8 December 2026, reporting a settings redesign reported on 2 December 2026 that gathers related settings into rounded, segmented containers in light and dark schemes, with clear group headings making long settings pages easier to scan."
     }
   ]
 }
