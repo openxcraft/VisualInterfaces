@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Dashboard grid primitive added in `catalog/primitives.md` —
+  widget cards on shared columns and rows with a useful
+  default arrangement, every move and resize possible
+  without dragging by picking a widget up from its grip,
+  placing it in a named cell, and stepping its span with
+  a size control, Escape restoring the starting cell,
+  keyboard pick-up and placement with the new position
+  stated in words, neighbours shifting without overlap,
+  narrow containers stacking widgets in reading order
+  with up and down controls, and locked, empty, and
+  failed-widget forms keeping their place, distinct from
+  the home-screen widget pattern, metric card, and
+  sortable list rows.
+  1 new source record.
+
 - Data table toolbar primitive added in `catalog/primitives.md` —
   one bar above a table holding search, facet filters, a
   filter builder entry, a sort menu, saved views, view
