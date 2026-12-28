@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Popover panel primitive added in `catalog/primitives.md` —
+  a small non-modal panel anchored beside a real button
+  trigger for a menu, picker, share set, or short
+  explanation, light dismissal on outside press, Escape, or
+  another panel opening, persistent and hint forms, panel
+  placed after its trigger in reading order, honest naming
+  for the content inside, anchored placement with a plain
+  fallback and viewport caps, focus returning to the trigger
+  on every close path, and at most one nested level,
+  distinct from the tooltip, dialog, and sheet rows.
+  1 new source record.
+
 - Calendar heatmap primitive added in `catalog/primitives.md` —
   a grid of day squares in week columns shaded by daily count,
   fixed or data-split levels with each step's range stated in

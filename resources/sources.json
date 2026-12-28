@@ -22729,6 +22729,14 @@
       "type": "documentation",
       "accessed": "2026-12-29",
       "notes": "Page opened and verified live 29 December 2026: a grid of day squares in week columns shaded by daily count, missing dates counting as zero, four levels from the non-zero days or explicit thresholds, one readout line under the grid naming the focused or hovered day and count in words instead of a tip per day, roving focus with arrow, home, end, and page keys, a year scrolling sideways inside the component opened on the newest week with weekday captions pinned, and void cells outside the range that are never focusable."
+    },
+    {
+      "title": "Popover pattern best practices, December 2026",
+      "url": "https://sapphirekit.com/blog/popover-pattern-best-practices/",
+      "category": "primitives",
+      "type": "documentation",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026, updated 28 December 2026: a real button invoker with an auto popover so outside clicks and Escape close it lightly, the panel kept non-modal and placed right after its invoker so reading order matches focus order, manual state needing a visible close control and a reason to stay open, the popover attribute adding layering and dismissal but never a widget role, anchoring near the trigger with a fallback position, width capped to the viewport, and focus returning to the trigger on close."
     }
   ]
 }
