@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Announcement bar primitive
+  added in
+  `catalog/primitives.md` —
+  slim strip above the main
+  content for one short
+  notice, rotating messages
+  that pause on hover, focus,
+  and reduced motion, every
+  message reachable through
+  controls, reserved height
+  so content does not jump,
+  and dismissal remembered
+  per message with a route
+  back.
 - Copy tile primitive
   added in
   `catalog/primitives.md` —
