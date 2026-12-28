@@ -22161,6 +22161,22 @@
       "type": "app listing",
       "accessed": "2026-12-28",
       "notes": "Listing opened and verified live 28 December 2026: a trick library by style and difficulty with prerequisite mounts and starting and ending positions, filterable to find what to practise next; quick-tap attempts and successes with notes, hit rate worked out automatically, and mastery marked at a consistent stated rate; level, streak, weekly sessions, and tier progress with next-trick suggestions from mastered prerequisites; all data on device with no account."
+    },
+    {
+      "title": "Scatter chart component with grouped shapes, sized dots, and table toggle",
+      "url": "https://kairos.miquelgomis.es/docs/components/scatter-chart",
+      "category": "primitives",
+      "type": "component documentation",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026, last updated 18 December 2026: dots for the relationship between two measures, optionally sized by a third and grouped by category with distinct shapes; more than three groups folded into a remainder or faceted; named axes read in tooltips, table, and summary; reference thresholds; one tab stop with arrow keys walking points left to right, each read with name, group, and values; surface ring on each dot; reduced-motion respect."
+    },
+    {
+      "title": "Scatter chart component with nearest-point guides and toggling legend",
+      "url": "https://layq.dev/en/library/controls/scatter-chart/",
+      "category": "primitives",
+      "type": "component documentation",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026, updated 14 December 2026: plot measures its own width so tick labels never scale; round-number ticks from zero; surface ring keeps dense clusters legible; pointing finds the nearest point, grows it, fades other series, and runs dashed guides to both axes; legend buttons toggle series always leaving at least one, with pressed state and outline swatch; arrow keys step points left to right with polite announcements; reduced motion removes pop-in, trend draw, and tooltip glide."
     }
   ]
 }

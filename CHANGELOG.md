@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Scatter chart primitive added in `catalog/primitives.md` — one
+  dot per item placed by two named measures with units, sized
+  dots for a third value with its scale in words, distinct dot
+  shapes past two groups with further groups folded into a named
+  remainder, surface rings on overlapping dots, nearest-dot
+  pointing with dashed guides to both axes, one tab stop with
+  arrow keys walking dots left to right and each announced with
+  name, group, and values, legend toggles always leaving one
+  group shown, a summary naming direction, strength, and any
+  outlier, and a full data table. 2 new source records.
+
 - Morse code copy practice and keying trainer, Juggling trick steps
   and practice journal, and Fly fishing day log, hatch calendar, and
   fly box pattern rows added in `catalog/patterns.md` — code learnt
