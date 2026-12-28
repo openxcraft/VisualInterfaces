@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Footnote walk primitive added in `catalog/primitives.md` —
+  numbered note chips in running text opening a source card
+  that names the cited work, its writer, and its year with
+  the passage relied on and a real source link, pinning to
+  walk the notes in numbered order by arrow keys or previous
+  and next controls, escape returning focus to the chip, and
+  the same notes as a plain numbered list.
+  1 new source record.
+
 - Task step strand primitive added in `catalog/primitives.md` —
   one named task as a vessel with a strand pulled down into one
   named bead per step, a stated most-steps limit, suggested

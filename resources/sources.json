@@ -22489,6 +22489,14 @@
       "type": "component page",
       "accessed": "2026-12-28",
       "notes": "Component page published 24 December 2026 and updated 28 December 2026, opened and verified live 28 December 2026: a task drawn as a small vessel, drawing a drop down from it forming beads on a strand, one for every step, pulling back rejoining them, finishing a step sending its colour up into the vessel until the task is done and the steps fold away, dragging a bead to change the order, a stated most-steps limit, and suggested step titles given to new steps in order."
+    },
+    {
+      "title": "Footnote walk component: numbered notes read in order from a pinned source card",
+      "url": "https://uibrik.com/components/footnote-walk",
+      "category": "primitives",
+      "type": "component page",
+      "accessed": "2026-12-28",
+      "notes": "Component page published 21 December 2026 and updated 28 December 2026, opened and verified live 28 December 2026: each cited phrase ends in a numbered chip, pointing at a chip growing a source card naming the writer and washing the backed phrase, moving to another chip gliding the same card there, and pressing a chip pinning the card so the notes can be walked with arrow keys or previous and next buttons."
     }
   ]
 }
