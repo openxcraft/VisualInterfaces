@@ -22449,6 +22449,14 @@
    "type": "component page",
    "accessed": "2026-12-28",
    "notes": "Component page updated 24 December 2026, opened and verified live 28 December 2026: a date range drawn as a shaped band over daily numbers, ends dragged or the whole range slid, preset lengths of 7, 14, or 30 days, a compare action splitting it into this period and the one before with resizing one matching the other, the earlier period draggable away to any stretch of the same length, and pointing at a day reading it beside the same day of the other period."
+  },
+  {
+   "title": "Metric tree component: headline figure split into adjustable drivers",
+   "url": "https://uibrik.com/components/metric-tree",
+   "category": "primitives",
+   "type": "component page",
+   "accessed": "2026-12-28",
+   "notes": "Component page published 23 December 2026 and updated 28 December 2026, opened and verified live 28 December 2026: a headline figure taken apart into the numbers that drive it, branches growing from their parent, dragging any driver sideways sending the change up the lines while every number recounts, children combining by sum or product, one-tap what-if scenarios as a factor per driver, and a stated largest change a driver can be dragged to."
   }
  ]
 }

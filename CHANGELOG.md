@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Metric tree primitive added in `catalog/primitives.md` —
+  a headline figure branching into the numbers that drive it,
+  each branch stating whether children add or multiply into
+  their parent, driver drags within a stated limit recounting
+  every ancestor with typed and keyboard equivalents, parent
+  drags sharing the change by a stated rule, named what-if
+  scenarios applying several factors at once and clearing back
+  to the recorded figures, missing drivers blocking recounts
+  rather than counting as zero, and the same tree as a plain
+  nested list.
+  1 new source record.
+
 - Compare range primitive added in `catalog/primitives.md` —
   a date-range control drawn over the daily values it selects,
   with preset lengths, drag ends and sliding with typed and
