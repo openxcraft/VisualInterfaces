@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Listbox primitive added in `catalog/primitives.md` — an
+  always-visible scrollable option list for choices worth comparing
+  without opening a popup, one tab stop with arrow, type-ahead, and
+  page keys, active highlight kept distinct from the selected mark,
+  selection-on-move versus explicit confirmation stated plainly,
+  multiple-select toggling and ranges with a chosen count, grouped and
+  disabled options explained, stable empty and loading frames, and a
+  caution where a library still marks the primitive as a preview.
 - Hold-to-delete with timed undo pattern added in `catalog/patterns.md`
   — a sustained hold with a sweeping fill and changed label replacing
   the confirmation dialog for one valued item, early release cancelling
