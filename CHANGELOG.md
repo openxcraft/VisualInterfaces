@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Confetti burst primitive added in `catalog/primitives.md` — one
+  shared drawing surface over the view with centre, side-cannon,
+  and firework bursts in themed colours and shapes, fired only for
+  a completed positive outcome, never covering or intercepting
+  what must be read or tapped, hidden from assistive technology
+  with the outcome stated in words, replaced under reduced motion,
+  switchable off, short and self-ending with no loops, replays, or
+  stacking, and capped for small screens and low-power devices.
 - Exact-landing setback and lowest-total scoring pattern added in
   `catalog/patterns.md` — one keypad for the whole round in seating
   order, a shared progress track with marked totals, an automatic
