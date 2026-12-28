@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Image palette primitive added in `catalog/primitives.md` —
+  a picture beside its dominant colour and extracted
+  swatches, each value in text and copyable on its own
+  or as a set, notation switched for every swatch at
+  once, count changeable within a stated range, a locked
+  form for embedding beside a record, and an unreadable
+  picture leaving the previous palette labelled.
+  1 new source record.
+
 - Pairwise rank primitive added in `catalog/primitives.md` —
   a short list ordered by answering which of two items
   matters more, each answer narrowing where the new item
