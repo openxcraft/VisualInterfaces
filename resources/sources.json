@@ -21873,6 +21873,14 @@
       "type": "component changelog",
       "accessed": "2026-12-28",
       "notes": "Opened and verified live 28 December 2026; entry dated 17 December 2026. A small glowing orb for voice features that opens on click into a pill with a soft wave of bars showing that it is listening."
+    },
+    {
+      "title": "Folding-phone home screen with a standby clock for each pose",
+      "url": "https://foliolauncher.com/",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-28",
+      "notes": "Opened and verified live 28 December 2026; release 0.7.0 dated 26 December 2026. Layout by available room rather than device, two home pages side by side when open, each screen keeping its own layout, sheets and rows moved off the crease when half folded, and a standby clock changed in place with a face for each pose, large snooze and stop under a ringing alarm, call answering, a thin dim idle clock, chosen night hours, and a light under the tent pose."
     }
   ]
 }

@@ -7,6 +7,13 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Foldable standby clock by pose pattern added in
+  `catalog/patterns.md` — each folded pose keeping its own clock
+  face chosen from hinge angle, in-place clock editing under the
+  live clock, thin dim idle state within chosen night hours, large
+  snooze and stop controls under a ringing alarm, call answering
+  without leaving the clock, and an optional soft light under the
+  tent pose.
 - Voice-state orb and listening pill pattern added in
   `catalog/patterns.md` — one compact resting control opening in
   place into a pill, a bar wave tied to the actual voice level, a
