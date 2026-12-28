@@ -22529,6 +22529,22 @@
       "type": "component page",
       "accessed": "2026-12-28",
       "notes": "Component page opened and verified live 28 December 2026: coins added by denomination buttons or dragged and thrown into the jar mouth, a running total counting up as coins land, custom currency and denominations, pre-filled settled coins, a stated coin capacity disabling add buttons when full, polite total announcements with decorative jar artwork hidden, a named jar control removing the last coin, and instant settling under reduced motion."
+    },
+    {
+      "title": "Signature pad component: strokes kept as points with exact undo and a typed alternative",
+      "url": "https://layq.dev/en/library/controls/signature-pad/",
+      "category": "primitives",
+      "type": "component page",
+      "accessed": "2026-12-28",
+      "notes": "Component page updated 3 December 2026, opened and verified live 28 December 2026: strokes stored as points with width following speed and pen pressure, exact undo, sharp redraw at any display density, rescaling with pad width, a dashed baseline, undo and clear buttons hidden while empty, a focusable pad named with signed state and stroke count, keyboard undo and clear, page scroll held while signing, and a typed-name alternative for anyone who cannot draw."
+    },
+    {
+      "title": "Signature field component: pen pressure, typed name, and undo and clear",
+      "url": "https://componentator.com/components/signaturepad/",
+      "category": "primitives",
+      "type": "component page",
+      "accessed": "2026-12-28",
+      "notes": "Component page published 15 December 2026, opened and verified live 28 December 2026: a pad drawn with pointer, pen pressure, or finger with smoothed strokes thinning at speed, an optional typed name that drawing replaces and that replaces drawing, undo removing the last stroke or typed name and clear removing everything, a stored copy with dark ink on a clear background for printing, the pad named with its state for assistive technology, and dark and forced-colour support."
     }
   ]
 }

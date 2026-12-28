@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Signature pad primitive added in `catalog/primitives.md` —
+  a bordered drawing area with a baseline, undo and clear
+  controls, and a typed-name alternative beside it, strokes
+  kept as points so undo is exact and the drawing rescales
+  sharply, signed state stated in words for assistive
+  technology, and a read-only form for a saved signature.
+  2 new source records.
+
 - Tip jar primitive added in `catalog/primitives.md` —
   a glass jar filling with coins from denomination buttons,
   the running total in figures beside it, drag-and-throw as a
