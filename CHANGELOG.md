@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Rating primitive added in `catalog/primitives.md` — native
+  single-choice group underneath so it submits under its name
+  with one tab stop and arrow keys moving by one step, each
+  step named in words, fill up to the chosen step with a
+  pointer preview that restores on leave, half steps as two
+  full-size targets per shape named in words, clearing by
+  pressing the chosen step again or with Backspace and Delete
+  only where no score is valid and with an empty value still
+  submitted, no pre-filled score, a word label beside the row
+  following hover, focus, and choice, read-only averages such
+  as 4.3 shown by clipping the last shape and named as one
+  image with the number and rating count in real text, a
+  compact single-shape form for lists, filled and empty kept
+  apart by outline and fill together, and the row mirrored in
+  right-to-left layouts. 2 new source records.
 - Diff viewer primitive added in `catalog/primitives.md` — earlier
   and later sides named in the header and column headings, totals
   stated in words, added and removed carried by marker, underline

@@ -22105,6 +22105,22 @@
       "type": "component",
       "accessed": "2026-12-28",
       "notes": "Component page opened and verified live 28 December 2026: unified view marking removed and added lines with minus and plus signs and both line-number columns, split view aligned by change run with named columns and a fall back to unified below a minimum width, word highlights only for truly changed fragments of paired lines while unequal replacement runs stay line-level, unchanged runs folded with expand-all and collapse-all resetting when data changes, whitespace ignored for matching while original text displays, a cap on comparison work degrading to block replacement with a notice, viewport-only rendering past a row threshold, empty and identical states without empty grid semantics, and one tab stop with arrow, Home, End, page, Enter, and Space keys."
+    },
+    {
+      "title": "Rating component with star, heart, and face shapes on native radio buttons",
+      "url": "https://railsblocks.com/changelog",
+      "category": "primitives",
+      "type": "component",
+      "accessed": "2026-12-28",
+      "notes": "Changelog entry dated 7 December 2026 and component page opened and verified live 28 December 2026: rating inputs are native radio buttons in a labelled group so they submit in any form with keyboard and screen reader support, fill and hover preview need no script, pressing the selected shape again or Backspace clears where allowed with a hidden empty value keeping the cleared state in the submission, a word label names the hovered or selected option, half ratings split each shape into two radios worth half and whole, and read-only averages clip a filled copy of each shape to the right share with the row named as one image, plus a compact form and a per-step breakdown summary."
+    },
+    {
+      "title": "Rating row for picking or showing a score in whole or half steps",
+      "url": "http://ds-agent-react-docs.vercel.app/docs/changelog",
+      "category": "primitives",
+      "type": "component",
+      "accessed": "2026-12-28",
+      "notes": "Registry changelog dated 16 December 2026 and component page opened and verified live 28 December 2026: a row of stars picks or shows a score, the maximum sets the shape count, a half step adds half stars, pressing the checked star can clear the score, the read-only form shows any score such as 4.2 as a named image, a name submits the score with a form, and underneath it is a single-choice group with one tab stop, one choice per score named in words, and arrow keys changing the score by one step, with filled, partial, checked, highlighted, disabled, and read-only states exposed."
     }
   ]
 }
