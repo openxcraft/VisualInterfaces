@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Draggable cash runway sentence pattern added in
+  `catalog/patterns.md` — how long money lasts stated as one
+  plain sentence whose hiring, growth, and spending values can
+  be dragged, typed, or stepped, with month bars and the end
+  date moving together, month detail in words, the end date
+  pullable to a target with the changed assumption named, a
+  kept earlier plan for comparison, and exhausted, no-spending,
+  and never-runs-out states named.
+  1 new source record.
+
 - Evidence-first identification pattern added in `catalog/patterns.md` —
   a living thing named only as precisely as the visible evidence
   supports, with the subject boxed first, marks seen and not seen
