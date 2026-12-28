@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Bullet chart primitive added in `catalog/primitives.md` —
+  one row per measure with a bar for the actual value, a tick
+  for the target, and shaded bands naming poor, fair, and
+  good ranges in words, value, target, and band stated for
+  every row, missing values and targets marked plainly
+  rather than drawn at zero, and the same figures given as
+  a table, distinct from the gauge and dumbbell chart rows.
+  1 new source record.
+
 - Dumbbell chart primitive added in `catalog/primitives.md` —
   one row per item with two dots on a shared scale joined by
   a linking bar, hollow and solid ends told apart by shape
