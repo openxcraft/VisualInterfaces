@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Key reveal primitive added in `catalog/primitives.md` —
+  a masked secret value with a visible identifying prefix
+  or suffix, hold-to-reveal or timed click-to-reveal with
+  a countdown, escape and focus-loss hiding, copy that
+  works while masked with a polite confirmation, hidden
+  characters kept out of the page while masked, and
+  reduced-motion instant reveal. 2 new source records.
+
 - Context meter primitive added in `catalog/primitives.md` —
   a compact pill or ring stating the share of a fixed token
   budget in use in words, opening a panel with one stacked

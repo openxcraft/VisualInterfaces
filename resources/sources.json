@@ -22329,6 +22329,22 @@
       "type": "component documentation",
       "accessed": "2026-12-28",
       "notes": "Page opened and verified live 28 December 2026: a pill with a ring and percentage opening a panel with one bar split by kind, a legend whose rows list what sits in each part, and a compact action that frees room and states how much, with undo after compacting, a warning message past a stated share, placement flipping when the opening side is clipped, and escape closing the panel."
+    },
+    {
+      "title": "Key reveal component documentation",
+      "url": "https://lumeo.nativ.sh/components/key-reveal/",
+      "category": "primitives",
+      "type": "component documentation",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026, published 22 December 2026: masked secret revealed character by character while a button is held or for a few seconds after a click, with a countdown and copy that works while masked; prefix and suffix stay visible with at least one character always masked; hidden characters absent from the page while masked; escape, release, pointer leave, and focus loss hide it; pressed state and hidden wording for assistive technology; reduced-motion instant reveal."
+    },
+    {
+      "title": "Reveal key interaction component documentation",
+      "url": "https://gelatinui.com/components/reveal-key-interaction",
+      "category": "primitives",
+      "type": "component documentation",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026, added 9 December 2026: a secret shown as dots until asked for, resolving into the value with a copy control beside it, composed from separate value, toggle, and copy parts."
     }
   ]
 }
