@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Snorkelling site log and marine life collection pattern added in
+  `catalog/patterns.md` — snorkelling kept as its own activity type
+  beside deeper diving, species collection with first and last
+  sighting dates and a not-seen-yet view, offline logging and site
+  pages, secret sites, per-entry visibility, and a full-copy export.
+- Figure skating attempt log and practice plan pattern added in
+  `catalog/patterns.md` — session planned by element and repetition,
+  one-tap honest attempt outcomes at the boards, code, name, and base
+  value per element, clean-rate progress, program run-through, and
+  blade hours with a sharpening reminder.
+- Seed tray cell map and germination tick-off pattern added in
+  `catalog/patterns.md` — the tray itself as a cell grid matching the
+  physical tray, day-zero sowing record with honest germination
+  windows, per-cell tick-off, the record following the plant to
+  harvest, and a seed bank beside the tray.
+
 - Listbox primitive added in `catalog/primitives.md` — an
   always-visible scrollable option list for choices worth comparing
   without opening a popup, one tab stop with arrow, type-ahead, and
