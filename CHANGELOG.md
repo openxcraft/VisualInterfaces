@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Transfer list primitive added in `catalog/primitives.md` — two
+  standing panes for the items not chosen and the items chosen,
+  each with a task-worded heading, a checked-of-total count, and
+  its own filter once a pane grows past a dozen items, checked
+  kept distinct from chosen, move-checked and move-everything
+  controls in both directions with move-everything respecting
+  the filter, double-click or Enter moving one item, disabled
+  items staying put with the reason stated, one tab stop per
+  pane with range checking and focus held on the nearest
+  remaining item after a move, every move announced by item or
+  count and destination, a stated order rule for the chosen
+  pane, one submitted entry per chosen value with reset and
+  disabled-fieldset behaviour, and panes stacking with
+  horizontal controls on narrow screens. 2 new source records.
 - Wheel picker primitive added in `catalog/primitives.md` — turning
   columns of ordered rows around one centre selection band for a
   time, duration, quantity, or year, with linked columns and unit

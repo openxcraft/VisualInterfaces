@@ -22073,6 +22073,22 @@
       "type": "component",
       "accessed": "2026-12-28",
       "notes": "Component page opened and verified live 28 December 2026: columns of options turn around one selection band for a time, duration, or value with its unit, each column keeping its own value and turning by swipe, mouse wheel, or keys, looped or bounded, with disabled options skipped and a stop on one moving to the nearest enabled option, value reported once scrolling stops, removal of the selected option moving to its replacement, no form input rendered so values are mirrored into hidden fields, and the picker and each column named for assistive technology."
+    },
+    {
+      "title": "Transfer list dual listbox with searchable panes and live counts",
+      "url": "https://arcui.dev/docs/components/transfer-list/",
+      "category": "primitives",
+      "type": "component",
+      "accessed": "2026-12-28",
+      "notes": "Component page opened and verified live 28 December 2026: every option shows in an available pane or a selected pane with renamable headings and a live checked-of-total count, items checked then moved with buttons between the panes or one at a time by double-click or Enter, each pane with its own case-insensitive filter that move-all respects, disabled options dimmed and unmovable, value kept in options order and submitted one entry per selected value with form reset and disabled fieldset support, read-only panes staying focusable and filterable, one tab stop per pane with arrows, space, and select-all, focus staying on the nearest remaining item after a move, moves announced politely, panes stacking below about 560px, and guidance to use it for roughly five to a hundred items rather than a handful or thousands."
+    },
+    {
+      "title": "Transfer list with range selection, per-list filters, and move announcements",
+      "url": "https://truss.ruck.io/docs/transfer-list/",
+      "category": "primitives",
+      "type": "component",
+      "accessed": "2026-12-28",
+      "notes": "Component page opened and verified live 28 December 2026: two listboxes with renamable headings and a filter on each, click or space selecting, shift with click or arrows selecting a range, select-all shortcut, buttons moving the selection or everything that shows, Enter, the arrow towards the other list, or double-click moving the selection or the active item, disabled items staying where they are, value holding the target list in the order items were moved, one hidden input per chosen value for a native form post, label, hint, and error wiring with the error announced, and translatable texts including move controls named by destination, a moved announcement naming the item or the count, and empty and no-matches wording."
     }
   ]
 }
