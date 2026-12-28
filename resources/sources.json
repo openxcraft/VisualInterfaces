@@ -21905,6 +21905,22 @@
       "type": "component changelog",
       "accessed": "2026-12-28",
       "notes": "Changelog entry dated 7 December 2026, opened and verified live 28 December 2026: a free confetti component set with bursts, side cannons, fireworks, custom colours, and star and pictorial shapes, drawn on a single canvas with no dependency, also offered in two component forms with the same options and examples."
+    },
+    {
+      "title": "Foldable top window handle for split screen and bubble full-screen shortcut",
+      "url": "https://mobilesyrup.com/2026/12/01/december-android-drop",
+      "category": "patterns",
+      "type": "platform update report",
+      "accessed": "2026-12-28",
+      "notes": "Report published 1 December 2026, opened and verified live 28 December 2026: foldable devices gain a top app handle for quick split-screen access in the December platform release, and floating bubbles gain a full-screen shortcut."
+    },
+    {
+      "title": "Foldable window handle, bubble repositioning, and rollout timing",
+      "url": "https://news.gsm6.com/2026/12/android-17-december-update-foldable-window-handle-auracast-theming/",
+      "category": "patterns",
+      "type": "platform update report",
+      "accessed": "2026-12-28",
+      "notes": "Report dated 21 December 2026, opened and verified live 28 December 2026: dragging or tapping the top window handle pulls the current app into split screen or full screen without going through recents, floating bubbles gain a move-to-full-screen shortcut, the handle can reposition bubbles, opening a bubbled app from the launcher dismisses the bubble, and the update rolls out in stages over the following months."
     }
   ]
 }

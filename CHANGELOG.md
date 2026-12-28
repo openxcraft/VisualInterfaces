@@ -7,6 +7,13 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Foldable window handle and floating bubble promotion pattern
+  added in `catalog/patterns.md` — one handle at the top of the
+  window moving the current app between full screen, split
+  screen, and a floating bubble by tap menu or drag, with the
+  second app chosen in place, state preserved across every
+  rearrangement, bubble promotion and dismissal rules, and
+  unavailable arrangements stated rather than failing silently.
 - Confetti burst primitive added in `catalog/primitives.md` — one
   shared drawing surface over the view with centre, side-cannon,
   and firework bursts in themed colours and shapes, fired only for
