@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Task step strand primitive added in `catalog/primitives.md` —
+  one named task as a vessel with a strand pulled down into one
+  named bead per step, a stated most-steps limit, suggested
+  step names editable in place, finishing steps filling the
+  vessel with the finished count in text, keyboard equivalents
+  for pulling, reordering, and folding, all-done folding that
+  leaves the count and a reopen control, and the same task as
+  a plain ordered checklist.
+  1 new source record.
+
 - Experiment result primitive added in `catalog/primitives.md` —
   one card per split test with two bell curves for the original
   and the challenger narrowing and separating as days are
