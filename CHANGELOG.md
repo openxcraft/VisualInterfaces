@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Wallet stack primitive added in `catalog/primitives.md` —
+  overlapping cards fanned in a stack with a stated count,
+  each named in text with its masked ending, one card
+  lifted to show its recent activity in a fixed place,
+  keyboard lifting and escape return, frozen or expired
+  cards stated in words, a plain list of the same cards
+  always reachable, and reduced-motion instant movement.
+  1 new source record.
+
 - Activity grid primitive added in `catalog/primitives.md` —
   one square per day in week columns with a less-to-more
   legend and stated shade thresholds, nothing-recorded

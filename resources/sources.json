@@ -22369,6 +22369,14 @@
       "type": "release-notes",
       "accessed": "2026-12-28",
       "notes": "Page opened and verified live 28 December 2026: activity grid listed among the 26 December 2026 additions as days shown as squares, brighter the more was done, with arrow keys moving a day or a week at a time; right-to-left layouts open on the latest week."
+    },
+    {
+      "title": "Component library overview, December 2026 update",
+      "url": "https://github.com/kuratlielia/uiarc",
+      "category": "primitives",
+      "type": "component-library",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026; page states last updated 28 December 2026 and lists a wallet stack that fans a stack of cards and lifts one out to see its activity, with reduced-motion paths and keyboard support stated for the library."
     }
   ]
 }
