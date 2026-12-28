@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Morse code copy practice and keying trainer, Juggling trick steps
+  and practice journal, and Fly fishing day log, hatch calendar, and
+  fly box pattern rows added in `catalog/patterns.md` — code learnt
+  by ear at full character speed from two characters with wider gaps,
+  mistakes returning more often, head-copy grading after the word,
+  and keying timed from the touch; juggling steps animated from the
+  same notation that catalogues the trick, self-rated attempts, and a
+  review-before-rusty home view; and day and fish records kept apart
+  so a blank day still teaches, the fly picked from the person's own
+  box, a hatch calendar per water, and a tie-or-buy list from stock
+  against target. Three new roadmap actions added for locksport
+  practice, yo-yo trick progression, and backyard flock keeping.
+  2 new source records.
 - JSON viewer primitive added in `catalog/primitives.md` — a
   collapsible tree of a structured data value for reading
   rather than editing, opening one or two levels at first

@@ -22145,6 +22145,22 @@
       "type": "component",
       "accessed": "2026-12-28",
       "notes": "Component page updated 24 December 2026 and opened and verified live 28 December 2026: objects and arrays render as toggle buttons with expanded state reported, scalars as one line coloured by type, array indexes as keys, and a folded branch summarised with its child count so the shape stays visible; initial openness comes from a depth budget; changing the data can keep stale open flags where keys line up, so a reset is advised; very large arrays need paging or visible-row rendering."
+    },
+    {
+      "title": "Locksport practice tracker with timed sessions, lock collection, and belt progress",
+      "url": "https://apps.apple.com/ng/app/picklog/id6758851976",
+      "category": "patterns",
+      "type": "app listing",
+      "accessed": "2026-12-28",
+      "notes": "Listing opened and verified live 28 December 2026: timed sessions logging picking method, tension technique, and binding-order notes, with average times, success rates, and hardest locks; a lock collection tagged by belt level, pin count, and security pin types with gutted-and-reassembled state and full pick history per lock; a belt ladder showing current rank, completed milestones, and next-belt requirements; all data on device with no account, sync, or tracking."
+    },
+    {
+      "title": "Yo-yo trick progression tracker with prerequisite mounts and hit-rate mastery",
+      "url": "https://apps.apple.com/ng/app/throwlog/id6758835651",
+      "category": "patterns",
+      "type": "app listing",
+      "accessed": "2026-12-28",
+      "notes": "Listing opened and verified live 28 December 2026: a trick library by style and difficulty with prerequisite mounts and starting and ending positions, filterable to find what to practise next; quick-tap attempts and successes with notes, hit rate worked out automatically, and mastery marked at a consistent stated rate; level, streak, weekly sessions, and tier progress with next-trick suggestions from mastered prerequisites; all data on device with no account."
     }
   ]
 }
