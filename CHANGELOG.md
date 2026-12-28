@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Metric card primitive added in `catalog/primitives.md` —
+  one headline figure with plain label, period, and unit,
+  comparison stated against a named baseline in words,
+  compact values keeping the full figure reachable and
+  copyable, one consistent route to the full report, a
+  definition control stating what is included, how the
+  figure is worked out, and when it was updated for
+  figures from another source, and loading, empty, and
+  error states that never read as a real zero, distinct
+  from the metric unfold, metric tree, and currency
+  summary rows.
+  1 new source record.
+
 - Live line chart primitive added in `catalog/primitives.md` —
   a scrolling line over a stated recent window with the
   current value, unit, and latest-reading time in text, a
