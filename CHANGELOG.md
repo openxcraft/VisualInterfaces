@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Evidence-first identification pattern added in `catalog/patterns.md` —
+  a living thing named only as precisely as the visible evidence
+  supports, with the subject boxed first, marks seen and not seen
+  shown beside the answer, alternatives with confidence in plain
+  words, the one further photo that would settle it, the person's
+  own identification kept first, indirect signs capped at a broader
+  name, and an offline first look marked unconfirmed while the
+  fuller reading queues.
+  1 new source record.
+
 - Preflight dialog pattern added in `catalog/patterns.md` —
   live checks before a hard-to-reverse action, with the exact
   target named first, blockers, knock-on effects, and warnings

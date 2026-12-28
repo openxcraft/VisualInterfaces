@@ -22281,6 +22281,14 @@
       "type": "component documentation",
       "accessed": "2026-12-28",
       "notes": "Page opened and verified live 28 December 2026: safety checks run row by row before a guarded action, each check pending, checking, passed, or needing the person, one check may require ticking a confirmation line, the action stays disabled until every check is through, status is carried in hidden text as well as icons with a polite running summary, and the finished list folds into a one-line receipt with show and hide controls."
+    },
+    {
+      "title": "Evidence-first nature identification listing",
+      "url": "https://apps.apple.com/pl/app/fieldmark-naturalist-journal/id6840258346",
+      "category": "patterns",
+      "type": "app listing",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026: a name only as precise as the evidence supports, species where possible and genus, family, or no answer where not, the marks seen and not seen with the photo that would settle it, alternatives beside the answer with confidence in plain words, the person's own identification leading with the offered reading beside it, tap or box the subject to choose what is read first, a quick first-look match marked not checked, sign reading capped at genus and marked not yet measured, sound as a first listen never confirmed, unresolved finds kept with a safe next step, and offline saving with an on-device first look marked unconfirmed while the fuller reading queues."
     }
   ]
 }
