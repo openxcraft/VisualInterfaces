@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Preflight dialog pattern added in `catalog/patterns.md` —
+  live checks before a hard-to-reverse action, with the exact
+  target named first, blockers, knock-on effects, and warnings
+  kept in separate labelled groups, confirm blocked while a
+  blocker stands with the reason announced, long groups folded
+  behind a counted show-all control, a failed check retried
+  rather than confirmed past, and a reversible fallback offered
+  in the same dialog.
+  2 new source records.
+
 - Token input primitive added in `catalog/primitives.md` —
   multi-line editable text with inline tokens for references
   such as a person, file, tag, or skill, the value kept as

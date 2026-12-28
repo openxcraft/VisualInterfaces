@@ -22265,6 +22265,22 @@
       "type": "component documentation",
       "accessed": "2026-12-28",
       "notes": "Page opened and verified live 28 December 2026: editable text mixed with tokens for files, people, tags, and other references, the value held as an array of text and token objects with kind, value, and label, a multi-line editor named by label with a placeholder while empty, tokens inserted by choosing from a trigger menu placed inside, each token moving, deleting, and copying as one piece with arrow keys stepping over it and backspace removing it whole, selecting it first, or reverting it to typed text, custom token rendering by kind, Enter submitting with Shift+Enter for a new line or the reverse, tokens inserted, updated, and removed from elsewhere through a controller, plain-text conversion both ways and form submission, and selected, pending, and unresolved token states."
+    },
+    {
+      "title": "Preflight dialog component documentation",
+      "url": "https://knowns-ui.com/docs/preflight-dialog",
+      "category": "patterns",
+      "type": "component documentation",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026: checks blockers, cascade effects, and warnings before a destructive action, for workspace or tenant deletion, credential revocation, and disabling billing accounts with scheduled payouts; target identity slot, loading, ready, error with retry, and submitting states with a fresh session on reopen, categorised findings folded after five items behind show-all, confirm blocked while blockers stand with an announced reason, confirming past a failed check off by default, a reversible alternative such as archiving, focus trapping with Escape locked while submitting, and inline submission failures without closing."
+    },
+    {
+      "title": "Preflight checks component documentation",
+      "url": "https://uistacks.dev/components/preflight-checks",
+      "category": "patterns",
+      "type": "component documentation",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026: safety checks run row by row before a guarded action, each check pending, checking, passed, or needing the person, one check may require ticking a confirmation line, the action stays disabled until every check is through, status is carried in hidden text as well as icons with a polite running summary, and the finished list folds into a one-line receipt with show and hide controls."
     }
   ]
 }
