@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Filter builder primitive added in `catalog/primitives.md` — rule
+  rows of field, comparison, and value, with comparisons matched to
+  the field type (text contains or starts with, number more or less
+  than or between, date before or after or between by whole day,
+  choice any of or none of, yes-or-no, and empty or not empty with
+  no value control), one all-or-any joining word holding for its
+  whole group, nested groups in their own box starting with two
+  rules and the opposite word and removed with their last rule,
+  nesting capped at a stated depth, a value kept on field change
+  only when the type stays the same, unfinished rules letting every
+  row through so the list never flashes empty while typing, and one
+  plain summary sentence under the builder with brackets around
+  multi-rule groups, units after numbers, and choice labels rather
+  than stored values. 1 new source record.
 - Org chart primitive added in `catalog/primitives.md` — hierarchy
   drawn as cards joined by connector lines, accepting nested
   children, a flat list naming each parent key, or both, with

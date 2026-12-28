@@ -22049,6 +22049,14 @@
       "type": "component",
       "accessed": "2026-12-28",
       "notes": "Component page opened and verified live 28 December 2026: draws a hierarchy such as reporting lines as boxes joined by lines, top down or left to right; accepts nested children, a flat list where each item names its parent key, or both, with several roots side by side and several people side by side in one node under a shared label; nodes show a mark or initials, name and title or custom content, collapse with a toggle showing the child count while collapsed, load children when first opened, and can be selected singly or multiply; zoom between stated limits with fit and reset, pan by dragging, modifier wheel and pinch zoom, keyboard operation, reveal expanding ancestors and scrolling a node into view, and an empty state; long hierarchies in a list are directed to a treeview instead."
+    },
+    {
+      "title": "Filter builder component with nested rule groups and a summary sentence",
+      "url": "https://www.supermotionui.com/components/filter-builder",
+      "category": "primitives",
+      "type": "component",
+      "accessed": "2026-12-28",
+      "notes": "Component page opened and verified live 28 December 2026, added 26 December 2026: a rule is a field, a comparison, and a value, with comparisons by field type — text contains, does not contain, is, is not, starts with; number is, is not, more than, less than, between; date is, before, after, between, compared by whole day; choice any of or none of; yes-or-no is yes or no; any field empty or not empty with no value control. The first row opens the group, the second carries the all-or-any selector holding for its whole group, later rows repeat the word; a nested group sits in its own box, starts with two rules and the opposite word, and goes when its last rule goes, with depth stated (default two, one allowing no groups). Changing the field keeps the value only when the type stays the same. An unfinished rule lets everything through so the list never flashes empty while typing, and the summary sentence under the builder omits unfinished rules, brackets a multi-rule nested group, writes units after numbers and choice labels rather than stored values, and is a polite status. Choice values are toggle buttons, controls wrap on narrow screens with the joining word above its rule, every control is named for its rule, and the filter is plain structured data that can be applied to rows or sent elsewhere."
     }
   ]
 }
