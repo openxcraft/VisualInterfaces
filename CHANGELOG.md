@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Whittling, macramé, and skateboard patterns added in
+  `catalog/patterns.md` — a whittling project tied to its
+  blank, grain, cuts, and strop count with safety stated
+  before technique; a macramé piece built as a band stack
+  so cord length follows every change, mounting counted
+  honestly and multipliers kept as ranges; and a skateboard
+  trick ladder with learn-first links, a placement step, a
+  goal path, and three plain standing states marked by the
+  skater alone. Roadmap actions 929-931 completed, actions
+  932-934 added, coverage matrix updated.
+  3 new source records.
+
 - Liquid drag carousel primitive added in `catalog/primitives.md` —
   image and title slides pulled sideways by dragging and
   bending near the pointer while held, then settling flat,

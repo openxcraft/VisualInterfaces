@@ -22641,6 +22641,30 @@
       "type": "component documentation",
       "accessed": "2026-12-28",
       "notes": "Changelog entry dated 19 December 2026, opened and verified live 28 December 2026: dragging through a carousel of images and titles that bend like glass under the pointer."
+    },
+    {
+      "title": "Snowboard journal listing with season days and trick wishlist",
+      "url": "https://apps.apple.com/us/app/slushbook-snowboard-journal/id6752580671",
+      "category": "patterns",
+      "type": "app listing",
+      "accessed": "2026-12-28",
+      "notes": "Listing opened and verified live 28 December 2026, free, version 3.6.0 dated 21 December 2026: a snow day logs spot, snow conditions, weather, powder depth, board and bindings, tricks landed, cost, and notes, fast enough for a chairlift with a like-last-time repeat; streaks, season day goals, favourite spots, gear usage, and trick progression read back from the days; a wishlist holds spots to ride and tricks to learn; backcountry days record avalanche danger, zone, height climbed, and days turned around; several sessions on one date count as one day; everything lives on the device, works offline, and needs no account."
+    },
+    {
+      "title": "Natural dye bath calculator listing with weight-of-fibre doses",
+      "url": "https://apps.apple.com/ca/app/dyebathratio-wof-dye-lab/id6838330105",
+      "category": "patterns",
+      "type": "app listing",
+      "accessed": "2026-12-28",
+      "notes": "Listing opened and verified live 28 December 2026, free with in-app purchases: an offline dyeing calculator takes dry fibre weight and fibre kind, protein or cellulose, and gives dye dose as a share of fibre weight, liquor ratio and bath volume, and mordant amounts across natural, acid, and fibre-reactive systems; scouring and mordant steps are planned with temperature and time limits and a fibre-weakening warning above a stated iron share; small doses convert to measured stock solution; recipes and dyelot logs sit in an offline vault with no account and no advertising, in metric or imperial units."
+    },
+    {
+      "title": "Boxing training page with round timer, camp phases, and log",
+      "url": "https://fightwise.app/",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026: a round timer with bell, ten-second warning, and rest called aloud keeps time with the screen off and works offline, with ready-made rounds for bag, shadow, skipping, and bout lengths; a booked bout counts down through base, build, peak, and taper phases while weekly fitness keeps the same log; daily targets climb, skip rest and ill days, and taper before the date; sessions log in seconds or from templates with morning check-ins, calendar, volume, and weight read back, plus export; the paid tier is bought once with no subscription, and training stays on the phone with no account, advertising, or tracking."
     }
   ]
 }
