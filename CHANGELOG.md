@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Metric unfold primitive added in `catalog/primitives.md` —
+  two to four headline figures with small daily lines, picking
+  one growing its line in place into a full chart with axes
+  and the prior period while the rest move to a rail and trade
+  places when picked, span dragging totalling days against the
+  prior period with typed and keyboard equivalents, line and
+  bars keeping the same dates and totals, highest and lowest
+  days named in figures, missing days marked rather than drawn
+  as zero, and the same card as a plain table.
+  1 new source record.
+
 - Metric tree primitive added in `catalog/primitives.md` —
   a headline figure branching into the numbers that drive it,
   each branch stating whether children add or multiply into
