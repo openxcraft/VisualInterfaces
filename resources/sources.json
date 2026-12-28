@@ -22041,6 +22041,14 @@
       "type": "component",
       "accessed": "2026-12-28",
       "notes": "Component guide opened and verified live 28 December 2026: about 244 entries covering every international calling code, country names in a chosen display language, search ignoring accents and matching former names; preferred countries pinned above a divider, deduplicated, and added even when absent from a restricted list; a leading plus sign switches country by longest matching calling code, shared codes keep the current country, digits already present are never stripped, and an unoffered code is left alone; shape validation strips separators and enforces fifteen digits including the calling code, an empty field is never marked invalid, and a well-formed incomplete number counts as valid shape rather than proof of reachability; combobox keyboard handling with focus moving to the number field on choice and returning to the selector on Escape."
+    },
+    {
+      "title": "Org chart component with flat and nested hierarchy data",
+      "url": "https://bcq-ui.brandcompete.com/ui/org-chart/",
+      "category": "primitives",
+      "type": "component",
+      "accessed": "2026-12-28",
+      "notes": "Component page opened and verified live 28 December 2026: draws a hierarchy such as reporting lines as boxes joined by lines, top down or left to right; accepts nested children, a flat list where each item names its parent key, or both, with several roots side by side and several people side by side in one node under a shared label; nodes show a mark or initials, name and title or custom content, collapse with a toggle showing the child count while collapsed, load children when first opened, and can be selected singly or multiply; zoom between stated limits with fit and reset, pan by dragging, modifier wheel and pinch zoom, keyboard operation, reveal expanding ancestors and scrolling a node into view, and an empty state; long hierarchies in a list are directed to a treeview instead."
     }
   ]
 }

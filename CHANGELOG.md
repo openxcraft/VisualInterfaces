@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Org chart primitive added in `catalog/primitives.md` — hierarchy
+  drawn as cards joined by connector lines, accepting nested
+  children, a flat list naming each parent key, or both, with
+  several roots side by side, shared cards for people holding one
+  post together, collapse toggles showing the child count, children
+  loading on first opening, bounded zoom with fit and reset, panning
+  that never traps page scrolling, full keyboard movement to parent,
+  child, and siblings with a reveal action, and the same hierarchy
+  offered as a nested list or table on narrow screens. 1 new source
+  record.
 - Phone input primitive added in `catalog/primitives.md` — calling
   code shown in digits beside the field and never as a flag alone,
   country list searchable by localised name, two-letter code, and
