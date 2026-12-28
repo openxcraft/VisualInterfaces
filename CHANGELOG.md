@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Sunburst chart primitive added in `catalog/primitives.md` — a
+  centre root with one ring per hierarchy level and arcs sized by
+  share of parent, breadcrumb drill path with centre to zoom back
+  out, tiny siblings folded into a named remainder that still
+  opens in a synced branch list, search stating match count with
+  ancestors kept in view, one tab stop moving between siblings
+  and rings with path, value, and share announced, focus restored
+  after zoom, and reduced-motion landing without ring movement.
+  2 new source records.
+
 - Bump chart primitive added in `catalog/primitives.md` — one
   line per item across named period columns with first place
   at the top and evenly spaced rank rows that show order, not

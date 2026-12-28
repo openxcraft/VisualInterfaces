@@ -22193,6 +22193,22 @@
       "type": "component documentation",
       "accessed": "2026-12-28",
       "notes": "Page opened and verified live 28 December 2026: evenly spaced rank rows show order not distance; one line picked out in colour on top with rest muted; scores ranked per column highest first with equal scores keeping declared order; names level with last point, pressing picks or clears; standings table follows column being read with places gained or lost; missing value leaves a gap and a stopped line is named where it stopped; column reading by pointer or sideways touch drag; arrow, Home, End, Escape keys; reduced motion removes draw-in and skeleton sweep."
+    },
+    {
+      "title": "Sunburst chart accessibility with roving segment focus and drill path",
+      "url": "https://help.syncfusion.com/chart-sdk/blazor/sunburst-chart/accessibility",
+      "category": "primitives",
+      "type": "component documentation",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026, published 15 December 2026: segment reads hierarchy path and value, breadcrumb reads drill path from root, legend toggles a branch; single roving tab stop, arrows move within and between rings, Home and End jump in the ring, Enter drills in; focus restored to the equivalent segment after drill or refresh; readout announced for keyboard focus; reduced motion honoured; selection and focus shown by more than colour and kept in forced colours; narrow widths suppress inner labels while segments stay reachable by legend, keyboard, and summary."
+    },
+    {
+      "title": "Accessible radial hierarchy with synced list and search",
+      "url": "https://www.jonathanmiller.co/work/accessible-org-chart/",
+      "category": "primitives",
+      "type": "case study",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026: radial sunburst starts at the centre and works outward, slice size shows share, only a few rings shown at once, choosing a branch zooms it to fill the circle and choosing the centre zooms back out; a structured list beside the chart and a search by name, title, or department give other routes to the same structure, list and chart stay in step, search states how many match and keeps ancestors in view, and the list uses standard buttons so the chart need not carry hundreds of tab stops."
     }
   ]
 }
