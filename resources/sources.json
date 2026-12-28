@@ -21961,6 +21961,14 @@
    "type": "component documentation",
    "accessed": "2026-12-28",
    "notes": "Opened and verified live 28 December 2026: nodes and links between stages in horizontal or vertical flow, band colour from source, target, or a blend, node names and totals beside each node, arrow keys walking the links with Home and End jumps and Escape clearing the highlight, each move announcing source, target, value, and share of the source, a data table listing every flow with its share, whole-path highlighting on hover, and reduced-motion settings showing bands and labels in place."
+  }  ,
+  {
+   "title": "December 2026 primitive releases: progress list for multi-step processes",
+   "url": "https://juas.dev/blog/headless-react-ui-dec-2026-base-ui-1-10-radix-1-9-react-aria-1-23",
+   "category": "primitives",
+   "type": "article",
+   "accessed": "2026-12-28",
+   "notes": "Opened and verified live 28 December 2026: a December 2026 primitive release (2 December) added a progress list and a wizard for multi-step processes, the progress list serving as the non-interactive overview of where a person is and which steps are complete, while the wizard covers navigation between steps already reached; the release report was published 21 December 2026."
   }
  ]
 }

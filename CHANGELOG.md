@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Progress list primitive added in `catalog/primitives.md` — a
+  non-interactive ordered list of named steps for a multi-step
+  process, each step carrying its status in words (completed,
+  current, upcoming, skipped, or blocked) as well as by marker,
+  the position stated as a count, upcoming steps kept readable,
+  a compact form on narrow screens that keeps the full list
+  reachable, and step changes announced without moving focus;
+  navigation between steps stays with the wizard pattern.
 - Password field primitive added in `catalog/primitives.md` — a
   masked entry field with a labelled show and hide toggle that
   never moves focus, clears the value, or submits the form,
