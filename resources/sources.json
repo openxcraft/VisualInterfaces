@@ -22089,6 +22089,22 @@
       "type": "component",
       "accessed": "2026-12-28",
       "notes": "Component page opened and verified live 28 December 2026: two listboxes with renamable headings and a filter on each, click or space selecting, shift with click or arrows selecting a range, select-all shortcut, buttons moving the selection or everything that shows, Enter, the arrow towards the other list, or double-click moving the selection or the active item, disabled items staying where they are, value holding the target list in the order items were moved, one hidden input per chosen value for a native form post, label, hint, and error wiring with the error announced, and translatable texts including move controls named by destination, a moved announcement naming the item or the count, and empty and no-matches wording."
+    },
+    {
+      "title": "Diff viewer with unified and split views, folded context, and change navigation",
+      "url": "https://monarchui.dev/components/diff-viewer/",
+      "category": "primitives",
+      "type": "component",
+      "accessed": "2026-12-28",
+      "notes": "Component page opened and verified live 28 December 2026: two versions of a text or document compared side by side or unified, with named earlier and later sides, added and removed totals read in words, changed words highlighted inside paired lines, unchanged runs folded beyond three context lines, previous and next controls moving focus to each change and announcing its position, added and removed marked with spoken prefixes and plus or minus signs rather than colour alone, a no-changes message, unified rows wrapping on narrow screens while split keeps a minimum width and scrolls sideways, and forced-colour settings dropping tints while keeping underline and strike-through."
+    },
+    {
+      "title": "Read-only diff viewer with word highlights, folding, and large-input limits",
+      "url": "https://www.oas-ui.dev/en/components/diff-viewer",
+      "category": "primitives",
+      "type": "component",
+      "accessed": "2026-12-28",
+      "notes": "Component page opened and verified live 28 December 2026: unified view marking removed and added lines with minus and plus signs and both line-number columns, split view aligned by change run with named columns and a fall back to unified below a minimum width, word highlights only for truly changed fragments of paired lines while unequal replacement runs stay line-level, unchanged runs folded with expand-all and collapse-all resetting when data changes, whitespace ignored for matching while original text displays, a cap on comparison work degrading to block replacement with a notice, viewport-only rendering past a row threshold, empty and identical states without empty grid semantics, and one tab stop with arrow, Home, End, page, Enter, and Space keys."
     }
   ]
 }

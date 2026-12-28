@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Diff viewer primitive added in `catalog/primitives.md` — earlier
+  and later sides named in the header and column headings, totals
+  stated in words, added and removed carried by marker, underline
+  or strike-through, and a spoken prefix rather than colour alone,
+  word highlights only inside paired replacement lines with unequal
+  runs staying at whole-line marking, a few unchanged lines kept
+  around each change and longer runs folded behind a counted
+  button that resets when the text changes, previous and next
+  change controls wrapping and announcing position, plain text or
+  document blocks compared rather than raw markup, whitespace
+  ignored only for matching while original text stays on screen,
+  a stated comparison cap falling back to whole-block replacement
+  with a notice, unified view wrapping on narrow screens and split
+  view degrading to unified below its minimum width, one tab stop
+  with row, page, and fold keys, and identical or empty sides
+  stated without an empty table structure. 2 new source records.
 - Transfer list primitive added in `catalog/primitives.md` — two
   standing panes for the items not chosen and the items chosen,
   each with a task-worded heading, a checked-of-total count, and
