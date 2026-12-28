@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Character count primitive added in `catalog/primitives.md` —
+  a short count beside a text field measured against a
+  stated limit, written plainly as used or remaining in
+  one consistent form, read to assistive technology as a
+  sentence with units and translated as a whole, spoken
+  only on pause or near, at, or past the limit rather
+  than on every keystroke, counting spaces, line breaks,
+  and pasted text the same way the submit check counts,
+  overage kept and marked in words with the amount to
+  remove, and minimum and maximum ends named separately,
+  distinct from the text input, context meter, and
+  progress bar rows.
+  Existing source record updated.
+
 - Dashboard grid primitive added in `catalog/primitives.md` —
   widget cards on shared columns and rows with a useful
   default arrangement, every move and resize possible
