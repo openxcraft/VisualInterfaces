@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Schedule year primitive added in `catalog/primitives.md` —
+  twelve small month grids for one year with a dot under each
+  busy day and the reason in its spoken name, pressing a day
+  opening that day and a month name opening that month, each
+  month one tab stop with arrow keys carrying across month
+  boundaries, weekday order and spoken dates following the
+  reader's locale, and chosen day and today kept distinct
+  from busy marks.
+  1 new source record.
+
 - Inspection sheet pattern added in `catalog/patterns.md` —
   one decision record inspected with its verdict first in a
   pinned callout stated in words, facts grouped in flat

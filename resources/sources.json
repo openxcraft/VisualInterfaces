@@ -22249,6 +22249,14 @@
       "type": "component documentation",
       "accessed": "2026-12-28",
       "notes": "Page opened and verified live 28 December 2026: a decision-first review record for release approvals, access requests, billing disputes, and incident escalations, rendering inline as a structured card or in a slide-over sheet with focus trapping, Escape close, and focus return; a pinned verdict callout in five semantic tones, flat hairline sections with key-value metadata in definition-list markup, a connected approval timeline with solid completed markers, hollow dashed upcoming steps, and quoted decision notes, a decision action strip, polite announcement of verdict changes, and motion only when an upcoming step resolves after first render."
+    },
+    {
+      "title": "Schedule year component documentation",
+      "url": "https://rift-ds.com/components/schedule-year",
+      "category": "primitives",
+      "type": "component documentation",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026: twelve months laid out as small date grids, as many to a row as fit, with a dot under every busy day; pressing a day opens that day and pressing a month name opens that month, each month is one tab stop and arrow keys carry on from one month into the next, with home, end, and page keys moving by week and by month in both reading directions; month names, weekday headers, spoken dates, and the first day of the week follow the stated locale, a marked day can carry extra words in its spoken name, today can be supplied rather than read from the device, and a bare form drops the frame for a surface that already draws one; a single-month date picker is preferred for choosing a form date and a month view for reading events themselves."
     }
   ]
 }
