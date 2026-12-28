@@ -21929,6 +21929,22 @@
       "type": "component changelog",
       "accessed": "2026-12-28",
       "notes": "Changelog entry dated 23 December 2026, opened and verified live 28 December 2026: three free charts for parts of a whole, how a number got where it is, and what flows where, each with a table view, alongside three app controls that work with the keyboard alone. The treemap component page was also opened the same day: tiles sized by share, one level of groups, zero and negative values left out, smallest groups combined into a remainder past five groups, names kept reachable where a tile is too small, and a view-as-table control listing group, name, value, and share."
+    },
+    {
+      "title": "Waterfall chart steps, connectors, and ordering caveat",
+      "url": "https://ui.misoto22.com/components/waterfall-chart/llms.txt",
+      "category": "primitives",
+      "type": "component documentation",
+      "accessed": "2026-12-28",
+      "notes": "Opened and verified live 28 December 2026: floating step bars from the previous running total to the next, connectors joining closing edges to the next start, a required zero baseline, signed step labels, direction carried by sign and texture as well as colour, a table of change and running total per step, the closing total computed from the steps, no netting of opposing movements into one step, and a printed caveat where step order is editorial because connectors imply a sequence."
+    },
+    {
+      "title": "Waterfall bridge chart with keyboard movement and data table",
+      "url": "https://shadcn-explorer.inaridiy.com/c/bjork-ui/waterfall-chart",
+      "category": "primitives",
+      "type": "component documentation",
+      "accessed": "2026-12-28",
+      "notes": "Opened and verified live 28 December 2026: a starting total moving through positive and negative steps to a net total, an optional dashed comparison total beside the closing bar, an intermediate total step resetting the running level, arrow-key movement between bars with each bar announced by label, signed change, and running total, a full data table available without hovering, and motion respecting reduced-motion settings."
     }
   ]
 }

@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Waterfall chart primitive added in `catalog/primitives.md` — an
+  opening total, floating signed step bars joined by connectors, and
+  a closing total worked out from the steps, with signed labels on
+  every step, direction carried by sign and texture as well as
+  colour, a printed caveat where step order is editorial rather
+  than sequential, an optional dashed comparison total, keyboard
+  movement between bars, a table view of change and running total,
+  and a plain no-data state.
 - Treemap chart primitive added in `catalog/primitives.md` — one
   rectangle divided into tiles sized by share of the whole, group
   headings with their share, smallest groups combined into a named
