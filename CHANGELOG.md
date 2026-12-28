@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Meter primitive added in `catalog/primitives.md` — a
+  measurement against a known maximum where too high or too
+  low can matter, kept apart from task progress and from
+  values the person sets, with the amount and limit in real
+  text as the spoken value, the best end named, poor and
+  critical standings carried by distinct shape marks and
+  words rather than colour alone, honest low and high
+  threshold marks, over-limit readings stated with the
+  excess, stacked parts in legend order with every part
+  listed in text, a read-only bar that is not a tab stop,
+  tabular numbers, no bar animation under reduced motion,
+  and fill and track kept apart in forced-colour settings.
+  1 new source record.
 - Rating primitive added in `catalog/primitives.md` — native
   single-choice group underneath so it submits under its name
   with one tab stop and arrow keys moving by one step, each
