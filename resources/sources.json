@@ -22505,6 +22505,14 @@
       "type": "component page",
       "accessed": "2026-12-28",
       "notes": "Component page published 21 December 2026 and updated 28 December 2026, opened and verified live 28 December 2026: a code under a foil panel that comes away along the stroke with a rough edge and sheds flakes, the rest lifting away once most of it is gone, one press copying the code, and Enter scratching it off for keyboard users; offer title, detail, small print, a stated share of foil to clear before the rest lifts, and stroke width are settable."
+    },
+    {
+      "title": "Add to Calendar component: one button with a menu of calendar destinations and a calendar file download",
+      "url": "https://www.gooseui.pro/docs/components/add-to-calendar",
+      "category": "primitives",
+      "type": "component page",
+      "accessed": "2026-12-28",
+      "notes": "Component page opened and verified live 28 December 2026: a button with a menu opening the event in a web calendar or downloading a calendar file for destinations with no web link, the menu working without scripting, one event record with title, start, end or duration, description, place, link, reminder, stable identifier, revision count and cancelled flag feeding every destination, and all-day events carrying dates only with an inclusive last day."
     }
   ]
 }

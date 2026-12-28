@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Add to calendar primitive added in `catalog/primitives.md` —
+  one button beside the event details in plain text, a menu of
+  calendar destinations in a set order, web destinations opening
+  a pre-filled event and the rest downloading the same calendar
+  file, one event record feeding every destination, all-day
+  dates with an inclusive last day, and a stable identifier so
+  changed or cancelled events update the saved copy.
+  1 new source record.
+
 - Scratch coupon primitive added in `catalog/primitives.md` —
   a promotional code under a foil panel cleared along the
   stroke, the rest lifting away past a stated share, one-press
