@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Compare range primitive added in `catalog/primitives.md` —
+  a date-range control drawn over the daily values it selects,
+  with preset lengths, drag ends and sliding with typed and
+  keyboard equivalents, a comparison band of equal length that
+  resizes with the chosen period and may be moved away with
+  both ranges still stated, day-by-day paired readings with
+  the difference in figures, missing days marked rather than
+  drawn as zero, and settled changes announced with the new
+  dates and totals.
+  1 new source record.
+
 - Day strip primitive added in `catalog/primitives.md` — one
   line for a single day that swells into labelled event spans,
   drag creation and end-pulling with typed equivalents for

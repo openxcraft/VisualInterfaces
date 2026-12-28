@@ -22441,6 +22441,14 @@
    "type": "component changelog",
    "accessed": "2026-12-28",
    "notes": "Changelog entry dated 24 December 2026, opened and verified live 28 December 2026: a day planned on one line where each event is a place the line swells, drag to draw an event and name it, pull either end to lengthen it, slide it so neighbours squeeze then move over, and removal drops the event back into the line with an undo."
+  },
+  {
+   "title": "Compare range component: date range over daily values with an equal-length comparison period",
+   "url": "https://uibrik.com/components/compare-range",
+   "category": "primitives",
+   "type": "component page",
+   "accessed": "2026-12-28",
+   "notes": "Component page updated 24 December 2026, opened and verified live 28 December 2026: a date range drawn as a shaped band over daily numbers, ends dragged or the whole range slid, preset lengths of 7, 14, or 30 days, a compare action splitting it into this period and the one before with resizing one matching the other, the earlier period draggable away to any stretch of the same length, and pointing at a day reading it beside the same day of the other period."
   }
  ]
 }
