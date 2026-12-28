@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Tooltip primitive extended in `catalog/primitives.md` —
+  hint popover form preferred beside an open menu or panel,
+  closing other hints only and leaving the open surface in
+  place, trigger kept inside that surface, no actions or
+  task-essential content in the hint, and a hide-on-leave or
+  support-check fallback where the form is treated as manual.
+  1 new source record.
+
 - Segmented control primitive added in `catalog/primitives.md` —
   two to five options in one container switching how the same
   content is presented, exactly one chosen at all times, short

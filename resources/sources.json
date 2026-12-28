@@ -22673,6 +22673,14 @@
       "type": "documentation",
       "accessed": "2026-12-28",
       "notes": "Page opened and verified live 28 December 2026: a segmented control switches how content is presented with one of two to five options always chosen, set apart from tabs, which change which content is shown and can be linked to, and from a toggle group, which applies an action or filter with several or none chosen; options carry icon and text, text only, or icon only, with subtle or bold emphasis, hug or fill width, and rectangular or pill shape; labels stay to one or two words, icon-only suits universally recognisable symbols, and where horizontal space runs out the control is replaced by a select, which also serves more than five options."
+    },
+    {
+      "title": "December 2026 HTML updates: dialog dismissal, hint popovers, and heading offsets",
+      "url": "https://visualhtmleditor.com/blog/december-2026-html-updates-dialog-closedby-popover-hint-headingoffset",
+      "category": "primitives",
+      "type": "documentation",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026: the hint popover form became newly available across the major engines on 14 December 2026; a hint opens without closing an open auto popover when its button sits inside that popover, while clicking a button outside can dismiss the surface first; content needed to complete a task belongs in the page rather than hidden in a hint."
     }
   ]
 }
