@@ -22521,6 +22521,14 @@
       "type": "component page",
       "accessed": "2026-12-28",
       "notes": "Component page updated 2 November 2026, opened and verified live 28 December 2026: a header search field or icon button morphing through shared layout into a command palette and back, fuzzy matching with highlighted letters, grouped results, a sliding selection, arrow keys, Enter, Escape and a global shortcut, an optional preview pane from 640px up, combobox and listbox semantics with a polite result-count announcement, and instant change under reduced motion."
+    },
+    {
+      "title": "Tip jar component: coins dropped into a glass jar with a running total",
+      "url": "https://shadcn-explorer.inaridiy.com/c/xevrion/tip-jar",
+      "category": "primitives",
+      "type": "component page",
+      "accessed": "2026-12-28",
+      "notes": "Component page opened and verified live 28 December 2026: coins added by denomination buttons or dragged and thrown into the jar mouth, a running total counting up as coins land, custom currency and denominations, pre-filled settled coins, a stated coin capacity disabling add buttons when full, polite total announcements with decorative jar artwork hidden, a named jar control removing the last coin, and instant settling under reduced motion."
     }
   ]
 }

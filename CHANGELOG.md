@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Tip jar primitive added in `catalog/primitives.md` —
+  a glass jar filling with coins from denomination buttons,
+  the running total in figures beside it, drag-and-throw as a
+  pointer extra only, remove-last and a named jar control,
+  a stated coin capacity with a full status in words, and
+  instant settling under reduced motion.
+  1 new source record.
+
 - Command morph primitive added in `catalog/primitives.md` —
   a header search field or icon button growing in place into
   a command palette and folding back into the same trigger,
