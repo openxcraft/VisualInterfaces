@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Slot matrix board primitive added in `catalog/primitives.md` —
+  fixed row slots crossing ordered columns with a multi-line
+  entry at each crossing, both axes pinned while cells scroll,
+  every cell named by its column and slot, editing and
+  read-only forms keeping the same widths so switching modes
+  shifts nothing, unsaved edits marked per cell against the
+  saved entries with a filled count per column, validation
+  problems inside their own cell with a route that moves focus
+  straight there, add controls after the cells in tab order,
+  and stacked cards with visible slot labels on narrow screens.
+  1 new source record.
+
 - Trigger menu primitive added in `catalog/primitives.md` — a
   typed trigger character opens caret-anchored suggestions that
   narrow as typing continues, each trigger listing its own kind

@@ -22233,6 +22233,14 @@
       "type": "component documentation",
       "accessed": "2026-12-28",
       "notes": "Page opened and verified live 28 December 2026: a typed trigger such as @, /, or # opens suggestions at the caret, narrows as typing continues, and inserts the choice in place of the trigger and query; triggers are data with their own items, groups, loaders, and visible caps, command triggers can match only at the start and ask for arguments in order, loaded items abort superseded queries and keep last results, focus stays in the field with arrow-key highlight and a polite status for counts and loading, Escape dismisses a match with a shortcut to reopen, and insertion keeps native undo history."
+    },
+    {
+      "title": "Slot matrix board component documentation",
+      "url": "https://knowns-ui.com/docs/slot-matrix-board",
+      "category": "primitives",
+      "type": "component documentation",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026: an editable two-axis planning board with pinned column and slot headers, per-cell unsaved marks against a saved baseline, filled counts per column, inline validation tied to each cell with focus routing to the problem cell, a read-only published form reserving the add-column track so mode switching causes no layout shift, add controls after the cells in tab order, and stacked cards on narrow screens; used for weekly editorial plans, shift rosters, and multi-track schedules, and set apart from status-column boards and timeline bars."
     }
   ]
 }
