@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Scroll-marker carousel
+  controls primitive added
+  in `catalog/primitives.md`
+  — scrollable row built
+  first as a plain list,
+  paging arrows and marker
+  dots added only where
+  supported, dots as links
+  for multi-item rows and
+  as tabs only for
+  single-slide views,
+  scripted fallback where
+  support is absent, named
+  arrows and dots checked
+  by announcement, current
+  dot shown beyond colour,
+  focus kept when an arrow
+  disables, and a separate
+  pause control where the
+  row moves on its own.
 - Announcement bar primitive
   added in
   `catalog/primitives.md` —

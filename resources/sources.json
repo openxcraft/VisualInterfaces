@@ -21801,6 +21801,14 @@
    "type": "release notes",
    "accessed": "2026-12-28",
    "notes": "Opened and verified live 28 December 2026; entry dated 24 December 2026. Adds two free launch components: an announcement bar whose messages take turns, and a countdown timer whose digits roll, flip, or sit in rings."
+  },
+  {
+   "title": "CSS carousel with scroll-marker: what screen readers say",
+   "url": "https://www.bfsg-experte.de/en/blog/css-carousel-scroll-marker-scroll-button-accessibility/",
+   "category": "primitives",
+   "type": "article",
+   "accessed": "2026-12-28",
+   "notes": "Opened and verified live 28 December 2026; measurements dated 23 December 2026. Paging buttons and marker dots supplied from style rules, dots announced as links by default with one tab stop each and no current state, or as tabs with a single tab stop and inactive items hidden; fallback needed where support is absent, names, target size, focus, and a pause control remain the page author's duties."
   }
  ]
 }
