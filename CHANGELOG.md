@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Segmented control primitive added in `catalog/primitives.md` —
+  two to five options in one container switching how the same
+  content is presented, exactly one chosen at all times, short
+  labels, icon-only only for widely known symbols, one tab stop
+  with arrow keys choosing, and the whole control replaced by a
+  select with the same label and value where the row no longer
+  fits, distinct from tabs, toggle groups, and radio groups.
+  1 new source record.
+
 - Whittling, macramé, and skateboard patterns added in
   `catalog/patterns.md` — a whittling project tied to its
   blank, grain, cuts, and strop count with safety stated

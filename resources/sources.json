@@ -22665,6 +22665,14 @@
       "type": "product page",
       "accessed": "2026-12-28",
       "notes": "Page opened and verified live 28 December 2026: a round timer with bell, ten-second warning, and rest called aloud keeps time with the screen off and works offline, with ready-made rounds for bag, shadow, skipping, and bout lengths; a booked bout counts down through base, build, peak, and taper phases while weekly fitness keeps the same log; daily targets climb, skip rest and ill days, and taper before the date; sessions log in seconds or from templates with morning check-ins, calendar, volume, and weight read back, plus export; the paid tier is bought once with no subscription, and training stays on the phone with no account, advertising, or tracking."
+    },
+    {
+      "title": "Segmented control documentation with select fallback",
+      "url": "https://sanomalearning.design/categories/components/segmented-control/",
+      "category": "primitives",
+      "type": "documentation",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026: a segmented control switches how content is presented with one of two to five options always chosen, set apart from tabs, which change which content is shown and can be linked to, and from a toggle group, which applies an action or filter with several or none chosen; options carry icon and text, text only, or icon only, with subtle or bold emphasis, hug or fill width, and rectangular or pill shape; labels stay to one or two words, icon-only suits universally recognisable symbols, and where horizontal space runs out the control is replaced by a select, which also serves more than five options."
     }
   ]
 }
