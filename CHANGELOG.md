@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- One-time code input primitive added in `catalog/primitives.md` —
+  a row of per-character slots over one real input holding the
+  whole code, platform autofill and paste filling every slot,
+  one insertion rule for pasted, suggested, and composed text,
+  completion signalled once, and a wrong code stated in words
+  on the input itself.
+  2 new source records.
+
 - Signature pad primitive added in `catalog/primitives.md` —
   a bordered drawing area with a baseline, undo and clear
   controls, and a typed-name alternative beside it, strokes

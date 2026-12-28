@@ -22545,6 +22545,22 @@
       "type": "component page",
       "accessed": "2026-12-28",
       "notes": "Component page published 15 December 2026, opened and verified live 28 December 2026: a pad drawn with pointer, pen pressure, or finger with smoothed strokes thinning at speed, an optional typed name that drawing replaces and that replaces drawing, undo removing the last stroke or typed name and clear removing everything, a stored copy with dark ink on a clear background for printing, the pad named with its state for assistive technology, and dark and forced-colour support."
+    },
+    {
+      "title": "One-time code field component: one real input over slots, paste and autofill",
+      "url": "https://fasla.smicolon.com/en/docs/components/input-otp/",
+      "category": "primitives",
+      "type": "component page",
+      "accessed": "2026-12-28",
+      "notes": "Component page opened and verified live 28 December 2026: one real input over per-character slots holding the whole code, one-time-code autocomplete with a numeric keyboard, slots hidden from assistive technology, invalid state on the input with the error message linked to it, paste filling every slot, characters failing the pattern ignored, digits from another digit set stored in the expected form, and right-to-left filling from the right with arrows moving as they point."
+    },
+    {
+      "title": "One-time passcode input component: insertion rules, completion, and slot sizing",
+      "url": "https://mantle.ngrok.com/components/forms/otp-input",
+      "category": "primitives",
+      "type": "component page",
+      "accessed": "2026-12-28",
+      "notes": "Component page opened and verified live 28 December 2026: a short fixed-length code with one box per character, one native input taking paste, message fill, and password-manager fill, every insertion dropping spaces, dashes, and rejected characters before filling from the active slot, completion firing only when the value grows to full length, slots shrinking to fit narrow containers, validation stated on the input for assistive technology, and slot characters kept out of page translation."
     }
   ]
 }
