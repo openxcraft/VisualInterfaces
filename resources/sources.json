@@ -22025,6 +22025,22 @@
       "type": "component",
       "accessed": "2026-12-28",
       "notes": "Component page opened and verified live 28 December 2026 (page crawled 4 December 2026): a recurring Monday-to-Sunday operating and availability hours editor with split shifts, aligned 24-hour coverage bars, overlap guards, and a copy-to-weekdays action."
+    },
+    {
+      "title": "Phone number input component with searchable country selector",
+      "url": "https://componentator.com/components/phoneinput/",
+      "category": "primitives",
+      "type": "component",
+      "accessed": "2026-12-28",
+      "notes": "Component page opened and verified live 28 December 2026 (published 15 December 2026): a country button showing flag and calling code opens a searchable list of about 245 countries and territories, names in the page language sorted by its rules, search matching word starts without accents plus two-letter and calling codes; digits grouped while typing; a typed or pasted international prefix selects the country, shared calling codes keep the current country then a preferred one; a leading trunk zero is not stored except where it belongs to the number; length checked per country for about 35 common countries and four to fifteen digits otherwise; keyboard opening, paging, home and end, choosing, and Escape; backspace over a group space deletes the digit before it; telephone field type and autofill."
+    },
+    {
+      "title": "International phone input component guide",
+      "url": "https://elements.babelize.co/docs/components/inputs/phone-input",
+      "category": "primitives",
+      "type": "component",
+      "accessed": "2026-12-28",
+      "notes": "Component guide opened and verified live 28 December 2026: about 244 entries covering every international calling code, country names in a chosen display language, search ignoring accents and matching former names; preferred countries pinned above a divider, deduplicated, and added even when absent from a restricted list; a leading plus sign switches country by longest matching calling code, shared codes keep the current country, digits already present are never stripped, and an unoffered code is left alone; shape validation strips separators and enforces fifteen digits including the calling code, an empty field is never marked invalid, and a well-formed incomplete number counts as valid shape rather than proof of reachability; combobox keyboard handling with focus moving to the number field on choice and returning to the selector on Escape."
     }
   ]
 }

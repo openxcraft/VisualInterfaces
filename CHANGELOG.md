@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Phone input primitive added in `catalog/primitives.md` — calling
+  code shown in digits beside the field and never as a flag alone,
+  country list searchable by localised name, two-letter code, and
+  calling code with accents ignored, preferred countries pinned
+  without leaving the full list, digits grouped in the chosen
+  country's usual form with a stable caret, a pasted international
+  number switching the selector by longest calling code while shared
+  codes keep the current country, trunk zero kept only where it
+  belongs to the number, one stored international form of at most
+  fifteen digits, shape-only validation that never marks an empty
+  optional field invalid, telephone autofill, and full keyboard
+  handling with focus returning to the selector on Escape and moving
+  to the number field on choice. 2 new source records.
 - Weekly hours editor pattern added in `catalog/patterns.md` — all
   seven days shown at once with open or closed stated in words,
   aligned 24-hour coverage bars on one scale, several split shifts
