@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Locksport practice log, lock collection, and belt progress and
+  Yo-yo trick ladder, prerequisite mounts, and hit-rate practice
+  pattern rows added in `catalog/patterns.md`, and the Home
+  broadband installation and router setup row extended — timed
+  sessions logged against a lock from the person's own collection
+  with method, tension, and binding-order notes, a belt ladder
+  naming the next rank's requirements, and the own-or-permitted
+  boundary stated at the start; yo-yo tricks ordered by
+  prerequisite mounts with quick-tap attempts, mastered only at a
+  stated hit rate, and responsive against unresponsive equipment
+  stated per trick; and broadband steps decided by what is already
+  on the wall, with box-contents and line-dependence checks before
+  go-live, activation that may run to midnight, and fault checks
+  in a fixed order. Three new roadmap actions added for whittling,
+  macramé cord planning, and skateboard trick progression.
+  3 new source records.
+
 - Storage scan meter primitive added in `catalog/primitives.md` —
   a disk-usage card with space drawn as category blocks,
   capacity, used, and free space stated in figures, a
