@@ -22513,6 +22513,14 @@
       "type": "component page",
       "accessed": "2026-12-28",
       "notes": "Component page opened and verified live 28 December 2026: a button with a menu opening the event in a web calendar or downloading a calendar file for destinations with no web link, the menu working without scripting, one event record with title, start, end or duration, description, place, link, reminder, stable identifier, revision count and cancelled flag feeding every destination, and all-day events carrying dates only with an inclusive last day."
+    },
+    {
+      "title": "Command palette morph component: a search field that grows into a fuzzy command menu",
+      "url": "https://goodui.dev/components/navigation/command-palette-morph",
+      "category": "primitives",
+      "type": "component page",
+      "accessed": "2026-12-28",
+      "notes": "Component page updated 2 November 2026, opened and verified live 28 December 2026: a header search field or icon button morphing through shared layout into a command palette and back, fuzzy matching with highlighted letters, grouped results, a sliding selection, arrow keys, Enter, Escape and a global shortcut, an optional preview pane from 640px up, combobox and listbox semantics with a polite result-count announcement, and instant change under reduced motion."
     }
   ]
 }

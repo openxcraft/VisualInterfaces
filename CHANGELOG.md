@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Command morph primitive added in `catalog/primitives.md` —
+  a header search field or icon button growing in place into
+  a command palette and folding back into the same trigger,
+  wording and typed text carried into the input row, grouped
+  results with matched letters marked, a gliding selection
+  highlight, an optional preview pane on wide screens, one
+  global shortcut per page, and instant change under reduced
+  motion.
+  1 new source record.
+
 - Add to calendar primitive added in `catalog/primitives.md` —
   one button beside the event details in plain text, a menu of
   calendar destinations in a set order, web destinations opening
