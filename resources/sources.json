@@ -22625,6 +22625,14 @@
       "type": "component documentation",
       "accessed": "2026-12-28",
       "notes": "Page opened and verified live 28 December 2026, updated 22 December 2026: a native button carries busy and disabled semantics while its work runs with a hidden progressbar, Enter or Space starts it, Escape cancels an active run, repeated activation is ignored, a polite status announces start, completion and cancellation, and the button stays focusable while running; reduced motion snaps movement to its end state while timing-based controls keep their required duration."
+    },
+    {
+      "title": "Component changelog 24 December 2026: text as a glowing tube sign",
+      "url": "https://reactbits.dev/get-started/changelog",
+      "category": "primitives",
+      "type": "component documentation",
+      "accessed": "2026-12-28",
+      "notes": "Changelog entry dated 24 December 2026, opened and verified live 28 December 2026: any text shown as a realistic glowing tube sign, with flicker and an optional backing panel."
     }
   ]
 }

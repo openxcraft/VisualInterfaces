@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Neon sign text primitive added in `catalog/primitives.md` —
+  short display words drawn as glowing tubes on a plain or
+  backed panel, the same words kept as ordinary readable
+  text, gentle flicker only and never strobing, flicker
+  stopped under reduced-motion settings, and the glow
+  dropping away in forced-colour settings.
+  1 new source record.
+
 - Action progress button primitive added in `catalog/primitives.md` —
   one button whose fill, label, and figure show the work it
   started, further presses ignored while it runs, a percentage
