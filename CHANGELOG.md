@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- JSON viewer primitive added in `catalog/primitives.md` — a
+  collapsible tree of a structured data value for reading
+  rather than editing, opening one or two levels at first
+  with the person's own folds winning afterwards, folded
+  branches showing kind and child count, types told apart
+  by quotes and literal words as well as colour, search
+  marking hits and opening branches that hold one without
+  overriding hand-folded branches, a copyable path from a
+  named root confirmed in place, one row in the tab order
+  with arrow, home, end, enter and space keys, long values
+  truncated with the full value reachable, and very large
+  values paged or rendered by visible rows only.
 - Meter primitive added in `catalog/primitives.md` — a
   measurement against a known maximum where too high or too
   low can matter, kept apart from task progress and from
