@@ -21921,6 +21921,14 @@
       "type": "platform update report",
       "accessed": "2026-12-28",
       "notes": "Report dated 21 December 2026, opened and verified live 28 December 2026: dragging or tapping the top window handle pulls the current app into split screen or full screen without going through recents, floating bubbles gain a move-to-full-screen shortcut, the handle can reposition bubbles, opening a bubbled app from the launcher dismisses the bubble, and the update rolls out in stages over the following months."
+    },
+    {
+      "title": "Treemap, waterfall, and flow charts with table views, plus keyboard-operable app controls",
+      "url": "https://www.supermotionui.com/changelog",
+      "category": "primitives",
+      "type": "component changelog",
+      "accessed": "2026-12-28",
+      "notes": "Changelog entry dated 23 December 2026, opened and verified live 28 December 2026: three free charts for parts of a whole, how a number got where it is, and what flows where, each with a table view, alongside three app controls that work with the keyboard alone. The treemap component page was also opened the same day: tiles sized by share, one level of groups, zero and negative values left out, smallest groups combined into a remainder past five groups, names kept reachable where a tile is too small, and a view-as-table control listing group, name, value, and share."
     }
   ]
 }

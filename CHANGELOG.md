@@ -7,6 +7,12 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Treemap chart primitive added in `catalog/primitives.md` — one
+  rectangle divided into tiles sized by share of the whole, group
+  headings with their share, smallest groups combined into a named
+  remainder past a small number, labels and values kept reachable
+  where a tile is too small to hold them, stable group colours and
+  order, a table view of every tile, and a plain no-data state.
 - Foldable window handle and floating bubble promotion pattern
   added in `catalog/patterns.md` — one handle at the top of the
   window moving the current app between full screen, split
