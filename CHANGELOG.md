@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Calendar heatmap primitive added in `catalog/primitives.md` —
+  a grid of day squares in week columns shaded by daily count,
+  fixed or data-split levels with each step's range stated in
+  the key, one readout line naming the picked day and count in
+  words, one tab stop with arrow-key movement, sideways
+  scrolling inside its frame on narrow screens, and the same
+  counts given as a list or table, distinct from the waffle
+  lattice row. 1 new source record.
+
 - Bullet chart primitive added in `catalog/primitives.md` —
   one row per measure with a bar for the actual value, a tick
   for the target, and shaded bands naming poor, fair, and

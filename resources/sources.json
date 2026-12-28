@@ -22721,6 +22721,14 @@
       "type": "documentation",
       "accessed": "2026-12-29",
       "notes": "Page opened and verified live 29 December 2026: first release 3 December 2026, describing a bullet chart with one row per measure, a bar for the actual value, a tick for the target, and two or three shaded ranges named poor, fair, and good, each row on its own stated scale, one tab stop with arrow keys moving between rows, a table carrying every measure with value, target, and range, and reduced-motion settings making changes instant."
+    },
+    {
+      "title": "Calendar heatmap component documentation, December 2026",
+      "url": "https://f0rbit.github.io/ui/components/calendar-heatmap/",
+      "category": "primitives",
+      "type": "documentation",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026: a grid of day squares in week columns shaded by daily count, missing dates counting as zero, four levels from the non-zero days or explicit thresholds, one readout line under the grid naming the focused or hovered day and count in words instead of a tip per day, roving focus with arrow, home, end, and page keys, a year scrolling sideways inside the component opened on the newest week with weekday captions pinned, and void cells outside the range that are never focusable."
     }
   ]
 }
