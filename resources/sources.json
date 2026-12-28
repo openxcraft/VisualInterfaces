@@ -22345,6 +22345,22 @@
       "type": "component documentation",
       "accessed": "2026-12-28",
       "notes": "Page opened and verified live 28 December 2026, added 9 December 2026: a secret shown as dots until asked for, resolving into the value with a copy control beside it, composed from separate value, toggle, and copy parts."
+    },
+    {
+      "title": "Source stack component documentation",
+      "url": "https://reactbits.dev/micro/source-stack",
+      "category": "primitives",
+      "type": "component documentation",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026: a compact stack of citations that opens into source previews and links."
+    },
+    {
+      "title": "Component library changelog, December 2026 additions",
+      "url": "https://reactbits.dev/get-started/changelog",
+      "category": "primitives",
+      "type": "release-notes",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026: source stack listed among the 13 December 2026 additions as a compact stack of citations opening into source previews and links."
     }
   ]
 }

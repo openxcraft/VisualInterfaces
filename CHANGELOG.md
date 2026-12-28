@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Source stack primitive added in `catalog/primitives.md` —
+  a compact stack of source marks with a stated count,
+  opening previews that name each source in text with a
+  real link to the full source, keyboard and touch access
+  equal to hover, escape returning focus, an honest empty
+  state, and reduced-motion instant opening.
+  2 new source records.
+
 - Key reveal primitive added in `catalog/primitives.md` —
   a masked secret value with a visible identifying prefix
   or suffix, hold-to-reveal or timed click-to-reveal with
