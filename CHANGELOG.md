@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Dumbbell chart primitive added in `catalog/primitives.md` —
+  one row per item with two dots on a shared scale joined by
+  a linking bar, hollow and solid ends told apart by shape
+  as well as colour, both values and the signed gap stated
+  in words and figures, equal and missing readings marked
+  plainly rather than drawn at zero, and the same figures
+  given as a table, distinct from the slope chart row.
+  1 new source record.
+
 - Waffle lattice primitive added in `catalog/primitives.md` —
   a fixed grid of equal cells showing shares of a whole,
   headline share and one-cell value stated in words and

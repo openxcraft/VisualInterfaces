@@ -22705,6 +22705,14 @@
    "type": "article",
    "accessed": "2026-12-29",
    "notes": "Page opened and verified live 29 December 2026: published 28 December 2026, describing a data display and chart library whose chart set includes a waffle lattice among fourteen chart types, with every chart wrapped in a figure giving caption, source, and data table, and text alternatives and cues that do not rely on colour alone."
+  },
+  {
+   "title": "Charts and stats component set, December 2026",
+   "url": "https://astrocomponents.dev/components/charts/",
+   "category": "primitives",
+   "type": "documentation",
+   "accessed": "2026-12-29",
+   "notes": "Page opened and verified live 29 December 2026: chart component set listing a dumbbell chart with two connected dots per row showing the gap between before and after or two groups, alongside bullet, slope, and lollipop forms, each with a shared chart frame giving caption, legend, and data-table fallback."
   }
  ]
 }
