@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Storage scan meter primitive added in `catalog/primitives.md` —
+  a disk-usage card with space drawn as category blocks,
+  capacity, used, and free space stated in figures, a
+  deliberate scan that counts only measured totals and
+  stamps when it was taken, removable space marked apart
+  from kept space with the reclaimable amount stated
+  before clearing, clearing that removes only removable
+  blocks and restates what was actually freed, and a
+  plain category list carrying the same facts.
+  1 new source record.
+
 - Deploy status card primitive added in `catalog/primitives.md` —
   one card following a deploy from queued to ready, with the
   environment, change, and branch named in the header, each
