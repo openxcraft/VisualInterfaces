@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Token input primitive added in `catalog/primitives.md` —
+  multi-line editable text with inline tokens for references
+  such as a person, file, tag, or skill, the value kept as
+  ordered text and token parts with kind, value, and label
+  apart, each token moving, copying, and deleting as one
+  piece under a stated deletion rule, insertion through a
+  trigger menu or an outside control without moving the
+  caret, selected, pending, and unresolved states stated in
+  words, and the submit and new-line keys stated and kept
+  consistent with the form.
+  1 new source record.
+
 - Schedule year primitive added in `catalog/primitives.md` —
   twelve small month grids for one year with a dot under each
   busy day and the reason in its spoken name, pressing a day

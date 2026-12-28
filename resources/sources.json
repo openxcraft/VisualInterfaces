@@ -22257,6 +22257,14 @@
       "type": "component documentation",
       "accessed": "2026-12-28",
       "notes": "Page opened and verified live 28 December 2026: twelve months laid out as small date grids, as many to a row as fit, with a dot under every busy day; pressing a day opens that day and pressing a month name opens that month, each month is one tab stop and arrow keys carry on from one month into the next, with home, end, and page keys moving by week and by month in both reading directions; month names, weekday headers, spoken dates, and the first day of the week follow the stated locale, a marked day can carry extra words in its spoken name, today can be supplied rather than read from the device, and a bare form drops the frame for a surface that already draws one; a single-month date picker is preferred for choosing a form date and a month view for reading events themselves."
+    },
+    {
+      "title": "Token input component documentation",
+      "url": "https://ds-agent-react-docs.vercel.app/components/token-input",
+      "category": "primitives",
+      "type": "component documentation",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026: editable text mixed with tokens for files, people, tags, and other references, the value held as an array of text and token objects with kind, value, and label, a multi-line editor named by label with a placeholder while empty, tokens inserted by choosing from a trigger menu placed inside, each token moving, deleting, and copying as one piece with arrow keys stepping over it and backspace removing it whole, selecting it first, or reverting it to typed text, custom token rendering by kind, Enter submitting with Shift+Enter for a new line or the reverse, tokens inserted, updated, and removed from elsewhere through a controller, plain-text conversion both ways and form submission, and selected, pending, and unresolved token states."
     }
   ]
 }
