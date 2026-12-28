@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Liquid drag carousel primitive added in `catalog/primitives.md` —
+  image and title slides pulled sideways by dragging and
+  bending near the pointer while held, then settling flat,
+  with previous and next controls, arrow keys, and a plain
+  list reaching every slide, the current position stated in
+  words, vertical swipes still scrolling the page, and the
+  bend removed under reduced-motion settings.
+  1 new source record.
+
 - Neon sign text primitive added in `catalog/primitives.md` —
   short display words drawn as glowing tubes on a plain or
   backed panel, the same words kept as ordinary readable

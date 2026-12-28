@@ -22633,6 +22633,14 @@
       "type": "component documentation",
       "accessed": "2026-12-28",
       "notes": "Changelog entry dated 24 December 2026, opened and verified live 28 December 2026: any text shown as a realistic glowing tube sign, with flicker and an optional backing panel."
+    },
+    {
+      "title": "Component changelog 19 December 2026: drag carousel with bending slides",
+      "url": "https://reactbits.dev/get-started/changelog",
+      "category": "primitives",
+      "type": "component documentation",
+      "accessed": "2026-12-28",
+      "notes": "Changelog entry dated 19 December 2026, opened and verified live 28 December 2026: dragging through a carousel of images and titles that bend like glass under the pointer."
     }
   ]
 }
