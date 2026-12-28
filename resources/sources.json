@@ -22393,6 +22393,14 @@
       "type": "release-notes",
       "accessed": "2026-12-28",
       "notes": "Page opened and verified live 28 December 2026: 28 December 2026 entry lists features as petals of a flower, the pale petal for everyone who tried a feature and the full one for who still uses it, spinning the flower or picking a petal to see that feature week by week, playing the weeks, and switching plan to watch the shape change."
+    },
+    {
+      "title": "Deploy status component documentation",
+      "url": "https://21st.dev/@aadixc0de/components/deploy-status",
+      "category": "primitives",
+      "type": "component-docs",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026: a deploy card from queued to ready with install, build, test, and deploy steps, a live log tail for the running step, timings per step and in total, the preview address at the end, and cancel and retry built in; header carries environment, commit, commit message, and branch."
     }
   ]
 }

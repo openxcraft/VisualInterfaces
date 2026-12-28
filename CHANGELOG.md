@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Deploy status card primitive added in `catalog/primitives.md` —
+  one card following a deploy from queued to ready, with the
+  environment, change, and branch named in the header, each
+  step carrying its own status word and duration, a live log
+  tail under the running step that pauses when read back,
+  honest elapsed totals without invented percentages, polite
+  announcements for standing changes only, cancel and retry
+  with their scope stated, and the resulting address as a
+  real link once ready.
+  1 new source record.
+
 - Feature reach petals primitive added in `catalog/primitives.md` —
   one petal per feature with a pale outer petal for everyone
   who tried it and a fuller inner petal for those who still
