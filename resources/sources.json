@@ -21833,6 +21833,14 @@
       "type": "component documentation",
       "accessed": "2026-12-28",
       "notes": "Opened and verified live 28 December 2026; added 27 December 2026, version 3.70.0. Whole branches or single end items ticked under a running total of count and weight, summary sentence at the foot jumping to each branch, search and only-chosen views, must-stay items carrying their reason, lazy branches carrying count and chosen count and weight until loaded with loading and retry lines, chosen items in unloaded branches counted and sent, unknown identifiers dropped once all is loaded, required and error and disabled states, locale formatting of numbers, sizes, and the summary list."
+    },
+    {
+      "title": "Hold-to-delete with timed undo emerging from the same control",
+      "url": "https://interfacewire.com/articles/hold-to-delete-button-trades-pop-ups-for-1-6-seconds-and-five",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-28",
+      "notes": "Opened and verified live 28 December 2026; published 27 December 2026. Sustained hold of about 1.6 seconds with sweeping fill and changed label, early release cancelling quietly, keyboard hold driving the same fill with hidden undo skipped in tab order, undo emerging from the same control with a five-second countdown ring, the item held back for the whole window, undo reversing the sequence in place, text and icons kept on a separate layer above the shape effect, and stated boundaries against bulk deletion and truly permanent actions."
     }
   ]
 }

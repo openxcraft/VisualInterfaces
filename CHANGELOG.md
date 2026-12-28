@@ -7,6 +7,13 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Hold-to-delete with timed undo pattern added in `catalog/patterns.md`
+  — a sustained hold with a sweeping fill and changed label replacing
+  the confirmation dialog for one valued item, early release cancelling
+  quietly, keyboard hold driving the same fill, undo emerging from the
+  same control with a five-second countdown ring while the item is
+  genuinely held back, undo reversing in place, and stated boundaries
+  against bulk deletion and truly permanent actions.
 - Checkbox tree with
   running total
   pattern added in `
