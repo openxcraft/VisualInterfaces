@@ -21777,6 +21777,14 @@
       "type": "product listing",
       "accessed": "2026-12-28",
       "notes": "Opened and verified live 28 December 2026; version 26.12.20 listed 20 December 2026. Up to six players, scores and phases tracked every round with phases completed, points, and round count kept automatically and the leaderboard updated as rounds are entered. Three advance modes: classic, where players advance only on completing their current phase; all advance, where everyone moves to the next phase each round regardless of completion; and free order, where the ten phases are completed in any order chosen. Finished games saved automatically with full history, game recaps, and per-player statistics covering win rate, average score, best game, and phases completed. Results card can be shared, early finish supported, games can be saved to a file with an automatic backup copy, works fully offline with no account or sign-in, light and dark appearance following the system."
+    },
+    {
+      "title": "Component library release notes, December 2026",
+      "url": "https://github.com/knowns-dev/knowns-ui/releases/tag/v0.17.0",
+      "category": "primitives",
+      "type": "release notes",
+      "accessed": "2026-12-28",
+      "notes": "Opened and verified live 28 December 2026; release dated 22 December 2026. Adds a floating scroller among four free base components, described as synced horizontal scrollbars on tall wide tables, alongside copy tile, locked action, and bottom navigation items covered in separate rows."
     }
   ]
 }

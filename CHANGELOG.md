@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Floating scroller primitive
+  added in
+  `catalog/primitives.md` —
+  viewport-pinned synced
+  horizontal scrollbar for
+  tall wide tables, shown only
+  while the region's own
+  scrollbar is off screen,
+  two-way sync with wheel,
+  touch, and keyboard
+  scrolling, space reserved so
+  rows and pinned bars stay
+  uncovered, and removal where
+  the layout wraps instead.
+
 - Ten-phase meld ladder and
   leftover-card scoring row
   added in `catalog/patterns.md`
