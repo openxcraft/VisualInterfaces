@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Rolling number primitive added in `catalog/primitives.md` —
+  changed digits roll into place digit by digit with the
+  currency, unit, and grouping kept steady, the settled
+  figure present as ordinary text and received once by
+  assistive technology, newer values interrupting the roll,
+  width held steady, and instant changes under
+  reduced-motion settings.
+  1 new source record.
+
 - Tooltip primitive extended in `catalog/primitives.md` —
   hint popover form preferred beside an open menu or panel,
   closing other hints only and leaving the open surface in
