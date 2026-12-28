@@ -22217,6 +22217,14 @@
       "type": "component release summary",
       "accessed": "2026-12-28",
       "notes": "Page opened and verified live 28 December 2026, dated 25 December 2026: each control has an animated response that explains the state, covering delete with undo, submit, password, save, refresh, press-and-hold publish, expire, transfer, snooze, sort, toggle, volume slider, and appearance change; controls build on real buttons, inputs, or lists that work with a keyboard, effects reduce when less motion is requested, sound plays only after a tap or key press and can be muted, timing and quiet behaviour are adjustable, and effects extending beyond the element can be clipped by overflow-hidden parents."
+    },
+    {
+      "title": "Declarative arrow-key navigation for composite widgets",
+      "url": "https://developer.chrome.com/blog/focusgroup-rfc",
+      "category": "primitives",
+      "type": "platform guidance",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026, published 5 March 2026: a declarative attribute gives composite widgets such as toolbars, tab lists, menus, and list boxes arrow-key navigation, a single Tab stop, and last-focused memory without hand-written roving-focus script; behaviour tokens cover toolbar, tablist, radiogroup, listbox, menu, and menubar, with inline or block axis, wrap or nowrap, nomemory, a marked entry item, and an opt-out value for segments that stay Tab-reachable; roles are inferred for generic elements while selection and other state remain page logic, and the shape may still change with feedback."
     }
   ]
 }

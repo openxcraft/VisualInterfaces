@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Focus group primitive added in `catalog/primitives.md` — one
+  Tab stop for a set of related controls with arrow-key movement
+  inside, behaviour declared for toolbar, tab list, radio group,
+  list box, menu, and menu bar forms, inline or block axis
+  following writing direction, wrapping or edge-stopping stated,
+  last-focused memory or a marked fixed entry, disabled and
+  hidden items skipped, nested groups kept independent, opted-out
+  segments staying Tab-reachable, inferred roles not carrying
+  selected or pressed state, and a scripted or native-control
+  fallback kept while support stays limited.
+  1 new source record.
+
 - State-explaining control animation pattern added in
   `catalog/patterns.md` — each control answers with a brief
   movement that maps literally to its outcome, such as a
