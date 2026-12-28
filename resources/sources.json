@@ -22377,6 +22377,14 @@
       "type": "component-library",
       "accessed": "2026-12-28",
       "notes": "Page opened and verified live 28 December 2026; page states last updated 28 December 2026 and lists a wallet stack that fans a stack of cards and lifts one out to see its activity, with reduced-motion paths and keyboard support stated for the library."
+    },
+    {
+      "title": "Component library changelog, December 2026 additions",
+      "url": "https://uibrik.com/docs/changelog",
+      "category": "primitives",
+      "type": "release-notes",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026: 28 December 2026 entry lists review topics gathered from hundreds of reviews, one seed per review, a ring showing how many are complaints, a topic opened to read its reviews seed by seed, and dragging across months to see change."
     }
   ]
 }

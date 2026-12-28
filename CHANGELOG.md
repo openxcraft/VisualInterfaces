@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Review theme seeds primitive added in `catalog/primitives.md` —
+  one cluster per review topic with one seed mark per
+  review, a complaint-share ring with counts stated in
+  figures, a topic opened to read its reviews one by one,
+  month narrowing by drag or by typed start and end,
+  ungrouped reviews kept in their own labelled cluster,
+  and a plain topic table carrying the same facts.
+  1 new source record.
+
 - Wallet stack primitive added in `catalog/primitives.md` —
   overlapping cards fanned in a stack with a stated count,
   each named in text with its masked ending, one card
