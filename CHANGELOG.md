@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Uptime chart primitive added in `catalog/primitives.md` — one bar
+  for each day oldest first with working, slow, down, and not
+  measured states in words, a trouble segment whose height grows
+  with how long trouble lasted without being to scale, not-measured
+  days kept out of the share, the share rounded down so it never
+  reads as the whole time after an outage, a day detail card by
+  pointer, finger slide, or arrow keys with jumps between days
+  with trouble, and still bars under reduced motion.
 - Inbox shortcut link primitive added in `catalog/primitives.md` — a
   destination-labelled link on the check-your-email step that reads
   the provider from the entered address domain, opens the inbox
