@@ -22569,6 +22569,14 @@
       "type": "component page",
       "accessed": "2026-12-28",
       "notes": "Component page published 21 December 2026 and updated 28 December 2026, opened and verified live 28 December 2026: release notes down a rail that fills as the reader scrolls and lights each release dot, every change marked New, Improved, or Fixed, pointing at a filter previewing it by dimming the rest and picking it fading the others where they stand while the remainder glide up, dates staying beside their release while it scrolls, long releases opening in place, and a button on each release copying its link."
+    },
+    {
+      "title": "Marquee text component: one clipped line that scrolls on hover or focus",
+      "url": "https://tanrei.chnotchy.com/components/marquee-text/",
+      "category": "primitives",
+      "type": "component documentation",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026: one line in a place too narrow for it rests cut with an ellipsis and scrolls sideways at a steady pace in pixels per second while the pointer is over it or the control it stands in has keyboard focus, then returns to its start; text that fits never moves; a repeating pass carries a copy hidden from assistive technology, a bounce pass rests at the end before returning, text set to move by itself carries its own pause button, movement follows the writing direction, and under reduced motion the hidden part is shown in still views instead of travelling."
     }
   ]
 }

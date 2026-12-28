@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Marquee text primitive added in `catalog/primitives.md` —
+  one line clipped to a fixed-width place, resting with an
+  ellipsis, moving at a steady pace only while hover or
+  focus holds, text that fits never moving, a pause control
+  where it moves by itself, direction following the writing
+  direction, and still stepped views under reduced motion.
+  1 new source record.
+
 - Changelog feed primitive added in `catalog/primitives.md` —
   release notes down a rail that fills as the reader scrolls,
   each change marked New, Improved, or Fixed in words, a filter
