@@ -21817,6 +21817,14 @@
    "type": "article",
    "accessed": "2026-12-28",
    "notes": "Opened and verified live 28 December 2026; published 25 December 2026. Compares three unstyled primitive sets at their December 2026 releases, noting a number field among the primitives one set supplies that others omit, alongside a combobox, a drawer, an autocomplete, and a preview listbox covered elsewhere; render-prop and state-attribute conventions differ between sets, so migrating selectors needs deliberate testing."
+  },
+  {
+   "title": "Resizable split pane sizes, redistribution, and separator behaviour",
+   "url": "https://www.undolog.com/p/drag-it-then-undo-it",
+   "category": "primitives",
+   "type": "article",
+   "accessed": "2026-12-28",
+   "notes": "Release dated 26 December 2026: pane sizes held in surrounding state and reported together when a change ends, undo and presets as named size sets, space taken from further panes when a neighbour reaches its minimum, separator role with position and limits, reading-direction dragging and keys."
   }
  ]
 }

@@ -7,6 +7,26 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Resizable split pane
+  primitive added in
+  `catalog/primitives.md` —
+  sizes held by the
+  surrounding view so undo
+  and presets are named
+  size sets, every size
+  reported together when a
+  change ends, space taken
+  from further panes once a
+  neighbour reaches its
+  minimum, each divider a
+  named separator with
+  position and limits,
+  dragging and keys
+  following reading
+  direction, and stacking
+  instead of shrinking
+  below a readable minimum
+  on narrow screens.
 - Number field primitive
   added in
   `catalog/primitives.md` —
