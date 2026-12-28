@@ -22497,6 +22497,14 @@
       "type": "component page",
       "accessed": "2026-12-28",
       "notes": "Component page published 21 December 2026 and updated 28 December 2026, opened and verified live 28 December 2026: each cited phrase ends in a numbered chip, pointing at a chip growing a source card naming the writer and washing the backed phrase, moving to another chip gliding the same card there, and pressing a chip pinning the card so the notes can be walked with arrow keys or previous and next buttons."
+    },
+    {
+      "title": "Scratch coupon component: a promotional code uncovered from under a foil panel",
+      "url": "https://uibrik.com/components/scratch-coupon",
+      "category": "primitives",
+      "type": "component page",
+      "accessed": "2026-12-28",
+      "notes": "Component page published 21 December 2026 and updated 28 December 2026, opened and verified live 28 December 2026: a code under a foil panel that comes away along the stroke with a rough edge and sheds flakes, the rest lifting away once most of it is gone, one press copying the code, and Enter scratching it off for keyboard users; offer title, detail, small print, a stated share of foil to clear before the rest lifts, and stroke width are settable."
     }
   ]
 }

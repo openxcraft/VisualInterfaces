@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Scratch coupon primitive added in `catalog/primitives.md` —
+  a promotional code under a foil panel cleared along the
+  stroke, the rest lifting away past a stated share, one-press
+  reveal for keyboard users and anyone who cannot make the
+  stroke, terms and closing date in plain text outside the
+  foil, copy with polite confirmation, and expired or used
+  codes stated in words.
+  1 new source record.
+
 - Footnote walk primitive added in `catalog/primitives.md` —
   numbered note chips in running text opening a source card
   that names the cited work, its writer, and its year with
