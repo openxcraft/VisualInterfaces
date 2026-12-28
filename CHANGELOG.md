@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Copy tile primitive
+  added in
+  `catalog/primitives.md` —
+  whole-tile button for a
+  labelled value copied as a
+  whole, one tab stop, other
+  actions kept outside the
+  tile, confirmation shown
+  inside the tile without
+  moving neighbours, full
+  value copied where the
+  tile shortens it, masked
+  secret form, and a plain
+  value with separate copy
+  control where part of the
+  value must be selected.
+
 - Floating scroller primitive
   added in
   `catalog/primitives.md` —

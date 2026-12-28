@@ -21785,6 +21785,14 @@
       "type": "release notes",
       "accessed": "2026-12-28",
       "notes": "Opened and verified live 28 December 2026; release dated 22 December 2026. Adds a floating scroller among four free base components, described as synced horizontal scrollbars on tall wide tables, alongside copy tile, locked action, and bottom navigation items covered in separate rows."
+    },
+    {
+      "title": "Copy tile component: click-to-copy key-value tiles with inline confirmation",
+      "url": "https://github.com/knowns-dev/knowns-ui/releases/tag/v0.17.0",
+      "category": "primitives",
+      "type": "release notes",
+      "accessed": "2026-12-28",
+      "notes": "Opened and verified live 28 December 2026; release dated 22 December 2026. Adds a copy tile among four free base components, described as click-to-copy key-value tiles with inline confirmation, alongside a locked action, bottom navigation, and a floating scroller covered in separate rows."
     }
   ]
 }
