@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Waffle lattice primitive added in `catalog/primitives.md` —
+  a fixed grid of equal cells showing shares of a whole,
+  headline share and one-cell value stated in words and
+  figures, steady fill order with pattern as well as colour,
+  rounding to whole cells stated with exact figures kept in
+  the legend, and the same shares given as a list or table
+  with caption, source, and counting note, distinct from
+  the unit matrix and progress bar rows.
+  1 new source record.
+
 - Segmented list primitive added in `catalog/primitives.md` —
   related rows gathered into separate rounded containers under
   plain group headings, corner rounding following first,
