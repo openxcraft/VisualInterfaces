@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Feature reach petals primitive added in `catalog/primitives.md` —
+  one petal per feature with a pale outer petal for everyone
+  who tried it and a fuller inner petal for those who still
+  use it, counts and share kept stated in figures, one
+  feature opened week by week with pausable week play,
+  plan or group switching that restates every count,
+  untried and no-longer-used features stated plainly,
+  keyboard stepping and escape return, and a plain feature
+  table carrying the same facts.
+  1 new source record.
+
 - Review theme seeds primitive added in `catalog/primitives.md` —
   one cluster per review topic with one seed mark per
   review, a complaint-share ring with counts stated in

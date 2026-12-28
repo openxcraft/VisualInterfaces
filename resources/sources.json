@@ -22385,6 +22385,14 @@
       "type": "release-notes",
       "accessed": "2026-12-28",
       "notes": "Page opened and verified live 28 December 2026: 28 December 2026 entry lists review topics gathered from hundreds of reviews, one seed per review, a ring showing how many are complaints, a topic opened to read its reviews seed by seed, and dragging across months to see change."
+    },
+    {
+      "title": "Component library changelog, December 2026 additions",
+      "url": "https://uibrik.com/docs/changelog",
+      "category": "primitives",
+      "type": "release-notes",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026: 28 December 2026 entry lists features as petals of a flower, the pale petal for everyone who tried a feature and the full one for who still uses it, spinning the flower or picking a petal to see that feature week by week, playing the weeks, and switching plan to watch the shape change."
     }
   ]
 }
