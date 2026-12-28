@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Action progress button primitive added in `catalog/primitives.md` —
+  one button whose fill, label, and figure show the work it
+  started, further presses ignored while it runs, a percentage
+  only where a real share is known, the button staying reachable
+  by keyboard with a stated cancel route where cancelling is
+  possible, and failure returning it to its original label with
+  the error beside it.
+  1 new source record.
+
 - Marking menu primitive added in `catalog/primitives.md` —
   a ring of up to eight labelled sectors opened over the
   surface it acts on, held open to browse or flicked by
