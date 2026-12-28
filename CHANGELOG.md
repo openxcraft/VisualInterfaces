@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Flow band chart primitive added in `catalog/primitives.md` — stages
+  of named nodes joined by bands whose width carries the quantity,
+  with node names and totals labelled directly, a summary before
+  the chart, keyboard movement between bands announcing source,
+  target, value, and share, whole-path highlighting beyond colour
+  alone, small flows combined into a named remainder, unbalanced
+  stage differences shown as their own band, a flow table of every
+  band, and a plain no-data state.
 - Waterfall chart primitive added in `catalog/primitives.md` — an
   opening total, floating signed step bars joined by connectors, and
   a closing total worked out from the steps, with signed labels on
