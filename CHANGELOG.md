@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Customer swarm primitive added in `catalog/primitives.md` —
+  one dot per customer sized by spend and coloured by standing,
+  regrouped by plan, country, or standing with the same dots
+  moving into named, counted clusters, or spread by spend
+  against recent activity, a picked dot opening that customer's
+  details in a fixed place, a one-tab-stop keyboard walk with
+  announced landings, small groups folded into a named
+  remainder, and the same customers as a plain list.
+  1 new source record.
+
 - Metric unfold primitive added in `catalog/primitives.md` —
   two to four headline figures with small daily lines, picking
   one growing its line in place into a full chart with axes

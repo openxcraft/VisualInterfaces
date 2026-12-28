@@ -22465,6 +22465,14 @@
       "type": "component page",
       "accessed": "2026-12-28",
       "notes": "Component page published 23 December 2026 and updated 28 December 2026, opened and verified live 28 December 2026: two to four headline figures with small daily lines, picking one growing its line into a full chart with axes and the prior period while the others move to a rail and trade places when picked, dragging across days to total a span against the previous period, switching the open chart between line and bars, and finding the highest and lowest day."
+    },
+    {
+      "title": "Customer swarm component: one dot per customer, regrouped by plan, country, or standing",
+      "url": "https://uibrik.com/components/customer-swarm",
+      "category": "primitives",
+      "type": "component page",
+      "accessed": "2026-12-28",
+      "notes": "Component page published 23 December 2026 and updated 28 December 2026, opened and verified live 28 December 2026: every customer as one dot sized by spend and coloured by standing (healthy, watch, or risk), grouped by plan, country, or health with the same dots moving into new clusters, or spread by spend against activity in the last 30 days, with a picked dot giving that customer's details."
     }
   ]
 }
