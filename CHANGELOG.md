@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Duration field primitive added in `catalog/primitives.md` —
+  a length of time entered as a part for each unit or as one
+  short text, overfull parts carried into the larger unit when
+  focus leaves, empty kept distinct from zero, limits stated
+  in the hint and refused in words, common lengths as toggle
+  buttons below, and a finer stored value kept exact until a
+  person changes it.
+  1 new source record.
+
 - Marquee text primitive added in `catalog/primitives.md` —
   one line clipped to a fixed-width place, resting with an
   ellipsis, moving at a steady pace only while hover or

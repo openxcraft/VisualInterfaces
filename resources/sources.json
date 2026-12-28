@@ -22577,6 +22577,14 @@
       "type": "component documentation",
       "accessed": "2026-12-28",
       "notes": "Page opened and verified live 28 December 2026: one line in a place too narrow for it rests cut with an ellipsis and scrolls sideways at a steady pace in pixels per second while the pointer is over it or the control it stands in has keyboard focus, then returns to its start; text that fits never moves; a repeating pass carries a copy hidden from assistive technology, a bounce pass rests at the end before returning, text set to move by itself carries its own pause button, movement follows the writing direction, and under reduced motion the hidden part is shown in still views instead of travelling."
+    },
+    {
+      "title": "Duration field component: a length of time in parts or as one text",
+      "url": "https://glowyx-ui.com/docs/components/duration-field/",
+      "category": "primitives",
+      "type": "component documentation",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026: a length of time typed as a number for each unit or as one text such as 1h 30m, ninety minutes carried to one hour thirty when focus leaves, empty distinct from zero, limits refused in words, arrow keys stepping to the next full step, common lengths as toggle chips in one tab stop, a finer stored value kept exact until changed, each part a spinbutton named after its unit, and months and years not offered since their lengths vary."
     }
   ]
 }
