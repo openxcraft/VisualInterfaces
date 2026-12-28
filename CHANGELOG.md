@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Volume dot primitive added in `catalog/primitives.md` —
+  a level control resting as a small dot filled to the
+  level and opening into a pill while it is changed,
+  dragging anywhere to set the level with the number at
+  the edge of the fill, wheel, arrow and number keys
+  changing the same value, and the settled level stated
+  in figures.
+  1 new source record.
+
 - Image palette primitive added in `catalog/primitives.md` —
   a picture beside its dominant colour and extracted
   swatches, each value in text and copyable on its own

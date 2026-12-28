@@ -22601,6 +22601,14 @@
       "type": "component documentation",
       "accessed": "2026-12-28",
       "notes": "Page opened and verified live 28 December 2026; public repository created 27 November 2026 under a permissive licence. A small component extracts the dominant colour and a configurable palette of two to twenty swatches from an artwork image, photograph, or canvas, switches values between hex, rgb, and hsl, copies one swatch or the whole set, accepts a picture by address, existing element, or local file picker, validates file kind and size, and offers a locked embedded form hiding the picker, count, and theme controls beside a record."
+    },
+    {
+      "title": "Volume dot component: a level control resting as a dot and opening into a pill",
+      "url": "https://uibrik.com/components/volume-dot",
+      "category": "primitives",
+      "type": "component documentation",
+      "accessed": "2026-12-28",
+      "notes": "Page opened and verified live 28 December 2026, published 18 December 2026 and updated 23 December 2026: a volume control rests as a small dot filled to the level and opens into a long pill, dragging anywhere sets the level, a flick carries it on, pulling past either end stretches it, the number rides the edge of the fill, phones tick at either end, and the wheel, arrow keys and number keys all work; the same pill fits any nought-to-one-hundred setting with a label naming it."
     }
   ]
 }
