@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Day strip primitive added in `catalog/primitives.md` — one
+  line for a single day that swells into labelled event spans,
+  drag creation and end-pulling with typed equivalents for
+  every move, neighbours squeezed only as a preview and never
+  silently shortened, removal with in-place undo, overlapping
+  events in separate lanes, keyboard moves announced with the
+  new times, and the same day as a plain ordered list.
+  1 new source record.
+
 - Locksport practice log, lock collection, and belt progress and
   Yo-yo trick ladder, prerequisite mounts, and hit-rate practice
   pattern rows added in `catalog/patterns.md`, and the Home

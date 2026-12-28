@@ -22433,6 +22433,14 @@
    "type": "product page",
    "accessed": "2026-12-28",
    "notes": "Listing opened and verified live 28 December 2026, free with in-app purchases: over 400 tricks in 10 levels, each linked to the tricks usually learnt first, placement by ticking what can already be done, next-up and goal views, learning, landed, and landed-every-time states marked by the skater with no proof or leaderboards."
+  },
+  {
+   "title": "Day strip component: one line for a day, events as swells in the line",
+   "url": "https://uibrik.com/docs/changelog",
+   "category": "primitives",
+   "type": "component changelog",
+   "accessed": "2026-12-28",
+   "notes": "Changelog entry dated 24 December 2026, opened and verified live 28 December 2026: a day planned on one line where each event is a place the line swells, drag to draw an event and name it, pull either end to lengthen it, slide it so neighbours squeeze then move over, and removal drops the event back into the line with an undo."
   }
  ]
 }
