@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Fur text primitive added in
+  `catalog/primitives.md` — short
+  display words formed by fine
+  strands that part and lean where
+  a pointer or finger passes, then
+  settle back: the words stay real
+  text and readable with the strands
+  removed, combing changes no state
+  and never intercepts presses or
+  traps scrolling, and still strands
+  or plain text replace the effect
+  under reduced motion and on narrow
+  screens, unlike neon sign text or
+  flip dot text. Source record
+  extended.
+
 - Scroll curtain overlay primitive added in
   `catalog/primitives.md` — a decorative
   curtain of light or flat colour bands
