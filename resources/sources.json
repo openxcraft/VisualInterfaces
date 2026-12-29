@@ -23169,6 +23169,14 @@
       "type": "pattern proposal",
       "accessed": "2026-12-29",
       "notes": "Issue opened 17 December 2026 and read 29 December 2026: a multi-level drilldown navigation component (two to five or more levels, two columns on desktop and one column on mobile) proposes adding arrow-key and Home/End navigation as a progressive enhancement alongside the existing Tab and Shift+Tab order, without menu roles or a roving tabindex that would remove items from the tab sequence; the inline-end arrow drills into a child level or the open secondary column, the inline-start arrow steps back and restores focus to the trigger, horizontal directions mirror in right-to-left layouts, Escape dismisses the whole overlay, and arrow keys are not intercepted inside nested controls or with modifier keys held."
+    },
+    {
+      "title": "Movable magnifier lens component, December 2026",
+      "url": "https://reactbits.dev/micro/focus-lens",
+      "category": "primitives",
+      "type": "component page",
+      "accessed": "2026-12-29",
+      "notes": "Component page opened and verified live 29 December 2026, listed in its changelog under 13 December 2026: a movable magnifier for inspecting fine detail, with the image bending near the rim of the lens; install options are offered in two language and two styling forms."
     }
   ]
 }

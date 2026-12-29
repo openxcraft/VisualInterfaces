@@ -58,6 +58,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Movable magnifier lens
+  primitive added in
+  `catalog/primitives.md` — a
+  lens follows the pointer,
+  finger, or keyboard focus
+  over fine detail and shows
+  the part beneath enlarged in
+  place, with the surface fully
+  usable with the lens off,
+  touch dragging that does not
+  fight scrolling, arrow-key
+  movement with position
+  announced, and a plain
+  enlarged view kept for exact
+  reading. Source record added.
+
 - Drilldown navigation pattern
   added in `catalog/patterns.md`
   — nested sections open one
