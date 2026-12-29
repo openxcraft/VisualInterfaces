@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Match highlight primitive added in `catalog/primitives.md` —
+  text with the parts that matched a query marked in place,
+  matching without regard to case or accents while the mark
+  stays over the original letters, every-word, exact-phrase,
+  and letters-in-order rules with the best alignment marked,
+  one matcher shared by filtering, ranking, and marking,
+  several queries marked at once, a snippet window opening
+  before the first match and snapping to whole words, native
+  mark semantics with full contrast in both themes, marks
+  widening in place as the query grows, and no wash-in
+  movement under reduced motion, distinct from find-in-page
+  and the command palette. One source record added.
+
 - Motion curve picker primitive added in `catalog/primitives.md` —
   a list of named movement curves with a live preview of
   the surface being tuned, a recommended starting curve

@@ -22785,6 +22785,14 @@
       "type": "changelog",
       "accessed": "2026-12-29",
       "notes": "Changelog dated 1 December 2026, opened and verified live 29 December 2026: a new page for choosing how something should move, where a sheet, a toast, a menu, and a dialog each open on a recommended easing with one line on why it fits, another can be picked, its time and bounce adjusted, or the curve or spring shaped by hand or with exact numbers while it plays as the curve draws itself, the result including the closing movement can be copied out, and a custom easing stays in the page address so it can be shared."
+    },
+    {
+      "title": "Highlight match component: marking why text matched a query",
+      "url": "https://www.baseford.com/ui/highlight-match",
+      "category": "primitives",
+      "type": "component page",
+      "accessed": "2026-12-29",
+      "notes": "Component page opened and verified live 29 December 2026: text rendered with query matches marked in place, matching case, accent, and ligature insensitive with marks mapped back over the original letters and decomposed accents never split, three rules (every word in any order, the phrase as typed, or letters in order with gaps favouring consecutive letters and word starts), several queries marked at once, precomputed ranges accepted so a list does not match twice, a snippet of a stated length opening a few words before the first match and snapping to word boundaries, soft wash or stronger weight variants keeping full contrast in both themes, native mark element with snippet ellipses hidden from assistive technology, marks widening in place as typing grows the match, and the wash-in removed under reduced motion."
     }
   ]
 }
