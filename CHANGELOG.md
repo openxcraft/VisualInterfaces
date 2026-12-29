@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- Text input primitive
+  extended in
+  `catalog/primitives.md` —
+  tapping into a field on a
+  phone must not zoom the
+  page in or shift it
+  sideways, every field kind
+  including search, filter,
+  and sign-in is checked for
+  steady focus, and pinch
+  zoom stays available
+  instead of being switched
+  off page-wide. Source
+  record notes extended.
+
 - Language and locale
   selection pattern extended
   in `catalog/patterns.md` —
