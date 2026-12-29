@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Inline suggestion composer
+  primitive added in
+  `catalog/primitives.md` — a reply
+  field showing a suggested
+  continuation in dimmer text after
+  the caret, accepted a word at a
+  time or in full, never part of the
+  value until accepted, with a
+  non-conflicting accept route,
+  touch buttons, and suggestions
+  kept out of the reading order
+  until taken. 1 new source record.
+
 - Flip dot text primitive added in
   `catalog/primitives.md` — a short
   heading or status phrase formed by
