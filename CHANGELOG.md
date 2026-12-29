@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Snowboard, natural dye, and boxing patterns added in
+  `catalog/patterns.md` — a snowboard day logged in a few
+  taps on the lift and finished in the evening, with a
+  season read-back, a wishlist, and backcountry fields kept
+  apart; a dye bath where dry fibre weight sets dose,
+  liquor, and mordant amounts, with ordered steps and a
+  dyelot vault; and a boxing round timer called aloud with
+  the screen off, one log from fitness to a booked bout,
+  and camp phases that climb and taper. Roadmap actions
+  932-934 completed, actions 935-937 added, coverage
+  matrix updated. 3 new source records.
+
 - Chapter rail primitive added in `catalog/primitives.md` —
   a slim fixed rail along one edge of a long page with one
   mark per section in reading order and the current section
