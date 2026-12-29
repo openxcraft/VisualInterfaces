@@ -23056,7 +23056,7 @@
       "category": "primitives",
       "type": "release-notes",
       "accessed": "2026-12-29",
-      "notes": "Page opened and verified live 29 December 2026: the 26 December 2026 fixes state that on the password page the field locks while the password is checked and keeps the focus, where it previously stayed open so the caret and the keys still acted as if typing were possible."
+      "notes": "Page opened and verified live 29 December 2026: the 26 December 2026 fixes state that on the password page the field locks while the password is checked and keeps the focus, where it previously stayed open so the caret and the keys still acted as if typing were possible. The same page, opened and verified live 29 December 2026, also records in its 25 December 2026 fixes that in a right-to-left language a toast follows the finger in the direction swiped rather than moving the other way, and in its 26 December 2026 fixes that a hover colour on a toast and other controls waits for a mouse or trackpad so it cannot stick after a tap on a touch screen."
     },
     {
       "title": "Design system release notes, December 2026 standalone checkbox examples",

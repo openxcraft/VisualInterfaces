@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Toast primitive extended in
+  `catalog/primitives.md` — the short
+  message row now covers pausing the
+  dismissal timer while the pointer or
+  keyboard focus is on the message,
+  errors and the only undo route staying
+  until closed, announcing once without
+  moving focus, a capped stack with
+  repeats merged, swipe dismissal
+  following the finger in right-to-left
+  layouts as well, and hover styling
+  that waits for a real pointer so a tap
+  leaves no stuck hover colour.
+  Source record updated.
+
 - Timeline view pattern extended in
   `catalog/patterns.md` — the
   scheduling-chart form now covers a
