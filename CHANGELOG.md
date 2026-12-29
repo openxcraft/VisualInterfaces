@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- Radio group primitive
+  extended in
+  `catalog/primitives.md` —
+  an optional group with no
+  sensible none label may
+  use a press-again-to-clear
+  form where pressing the
+  chosen option again by
+  pointer, touch, or Space
+  clears it, stated in
+  helper text, announced,
+  and submitted as no
+  answer, with arrow-key
+  movement never clearing
+  a choice by passing over
+  it
+
 - Toast primitive extended in
   `catalog/primitives.md` —
   an auto-dismissing toast may

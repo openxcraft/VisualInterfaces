@@ -22912,7 +22912,7 @@
       "category": "primitives",
       "type": "release notes",
       "accessed": "2026-12-29",
-      "notes": "Release notes dated 22 December 2026, opened and verified live 29 December 2026: fixes for status dot tooltips, and a standalone status dot with a tooltip becoming a focus stop, listed beside linked-item focus rings and hover card focus fixes in the same release. Re-opened and verified live 29 December 2026: the same release fixes hover card focus handling, including support inside shadow roots and no longer swallowing the next trigger focus after close, and removes the hover card when a linked timestamp is tapped, so the tap follows the link."
+      "notes": "Release notes dated 22 December 2026, opened and verified live 29 December 2026: fixes for status dot tooltips, and a standalone status dot with a tooltip becoming a focus stop, listed beside linked-item focus rings and hover card focus fixes in the same release. Re-opened and verified live 29 December 2026: the same release fixes hover card focus handling, including support inside shadow roots and no longer swallowing the next trigger focus after close, and removes the hover card when a linked timestamp is tapped, so the tap follows the link. Re-opened and verified live 29 December 2026: the same release adds a clearable radio list form in which the checked option is cleared by click, tap, or Space, with the change reported as an empty value."
     },
     {
       "title": "Destructive actions: prefer undo, confirm only the irreversible",
