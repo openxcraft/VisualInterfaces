@@ -23073,6 +23073,14 @@
       "type": "release-notes",
       "accessed": "2026-12-29",
       "notes": "Page opened and verified live 29 December 2026: the 8 December 2026 entry puts previous and next record controls last on the page header title row, after a divider, where they never move, after they had shifted with each record's buttons when placed among the header actions."
+    },
+    {
+      "title": "Selectable card label field, December 2026 release notes",
+      "url": "https://starstruk.ai/repository/meta/astryx/release/v0.7.35",
+      "category": "primitives",
+      "type": "release-notes",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026: the release dated 24 December 2026 adds a label field to its selectable card, placing a single-line or multi-line text field inside the option label itself."
     }
   ]
 }

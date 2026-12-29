@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Write-in option primitive added
+  in `catalog/primitives.md` — one
+  option in a choice group carries
+  its own text field in its label:
+  pressing into the field or typing
+  in it chooses the option, choosing
+  another option keeps the words
+  visible but out of the answer, an
+  empty required field errors on
+  that field, and arrow keys move
+  between options until focus enters
+  the field, where they edit text.
+  1 new source record.
+
 - Detail view pattern extended
   in `catalog/patterns.md` — where
   people work through records one
