@@ -22619,12 +22619,12 @@
       "notes": "Page opened and verified live 28 December 2026, published 22 December 2026: a radial menu opens over any surface, holding still briefly opens a ring of at most eight sectors clockwise from the top, moving lights a sector and releasing picks it while the centre dead zone cancels, a flick past a short distance picks by direction without the ring appearing, right-click keeps the ring open, keyboard opening walks the ring with arrows and Home and End, one outer ring holds children of a sector that is not itself pickable, disabled sectors cannot be lit or chosen, the ring shifts to stay in view near edges, and reduced motion skips the opening animation."
     },
     {
-      "title": "Component accessibility matrix: action button that becomes its own progress",
+      "title": "Component accessibility matrix: action button progress and hold-to-confirm button",
       "url": "https://elloraui.vercel.app/resources/reference/accessibility-matrix",
       "category": "primitives",
       "type": "component documentation",
-      "accessed": "2026-12-28",
-      "notes": "Page opened and verified live 28 December 2026, updated 22 December 2026: a native button carries busy and disabled semantics while its work runs with a hidden progressbar, Enter or Space starts it, Escape cancels an active run, repeated activation is ignored, a polite status announces start, completion and cancellation, and the button stays focusable while running; reduced motion snaps movement to its end state while timing-based controls keep their required duration."
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 28 December 2026, updated 22 December 2026: a native button carries busy and disabled semantics while its work runs with a hidden progressbar, Enter or Space starts it, Escape cancels an active run, repeated activation is ignored, a polite status announces start, completion and cancellation, and the button stays focusable while running; reduced motion snaps movement to its end state while timing-based controls keep their required duration. Re-opened and verified live 29 December 2026: a hold-to-confirm button is a native button with busy state and a hidden progressbar valued 0 to 100 while holding, holding space or enter confirms, release, escape, or window blur cancels, a polite live region announces hold start, cancellation, and confirmation, the width stays stable, escape cancels the gesture without closing a surrounding dialog, and reduced motion keeps the required duration."
     },
     {
       "title": "Component changelog 24 December 2026: text as a glowing tube sign",

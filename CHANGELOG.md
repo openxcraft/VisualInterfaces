@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Hold-to-confirm button primitive added in `catalog/primitives.md` —
+  a button that confirms a consequential action only while
+  held for a stated duration, with progress filling inside
+  its fixed width, the same timer for pointer, touch,
+  space, and enter, release, escape, or window blur
+  cancelling cleanly with nothing done, progress exposed
+  as a value and start, cancellation, and confirmation
+  announced once each, the duration kept under reduced
+  motion, the action run once only, and a plain
+  alternative where holding is not possible, distinct
+  from the button row and a confirmation dialog.
+  Existing source record updated.
+
 - Named content slot primitive added in `catalog/primitives.md` —
   a named place inside a component where the caller
   supplies the content, every slot listed in one table
