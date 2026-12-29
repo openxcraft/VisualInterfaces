@@ -23193,6 +23193,14 @@
       "type": "release notes summary",
       "accessed": "2026-12-29",
       "notes": "Page opened and verified live 29 December 2026, covering a component library release dated 28 December 2026: typing and deleting in segmented date and time fields repaired for phone keyboards that report keystrokes differently from desktop keyboards, arrow keys wrapping at the end of the month actually typed, the day period switching only on its own key, and 29 February surviving a change to another leap year."
+    },
+    {
+      "title": "Component library changelog, December 2026 menubar addition",
+      "url": "https://ui.ily2a.net/docs/changelog",
+      "category": "primitives",
+      "type": "release-notes",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026: menubar listed among the 22 December 2026 additions as the menus of an application in a row, with a marker that slides under the open one."
     }
   ]
 }

@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- Menubar primitive added in
+  `catalog/primitives.md` — the
+  commands of an application or
+  document sit in a row of named
+  menus in a fixed order, one
+  tab stop reaches the bar,
+  arrow keys move between menus
+  and within panels, unavailable
+  commands stay visible with
+  their reason, and narrow
+  screens fold overflow menus
+  into one named menu instead
+  of shrinking the names
+
 - Segmented date and time
   field primitive added in
   `catalog/primitives.md` —
