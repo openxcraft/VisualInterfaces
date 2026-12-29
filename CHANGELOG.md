@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Long-document navigation pattern
+  extended in `catalog/patterns.md` —
+  an automatically built page outline
+  reads only the main content
+  headings and blocks container-level
+  headings from layout wrappers,
+  cards, banners, side panels, and
+  footers, so jump links list the
+  sections of the piece rather than
+  every boxed part of the page.
+  1 new source record.
+
 - Translated content pattern extended
   in `catalog/patterns.md` — a
   longer-word layout check before a

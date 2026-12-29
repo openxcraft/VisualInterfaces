@@ -23041,6 +23041,14 @@
       "type": "release-notes",
       "accessed": "2026-12-29",
       "notes": "Page opened and verified live 29 December 2026: sources listed among the 25 December 2026 additions as numbers in an answer that preview their page, with the whole list folded under the answer; the 26 December 2026 entry notes that on a phone a tap on a source number opens the preview, with the link to its page inside it."
+    },
+    {
+      "title": "Design system updates page, December 2026 on-this-page navigation",
+      "url": "https://designsystem.ny.gov/about/updates/all",
+      "category": "patterns",
+      "type": "release-notes",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026: the 9 December 2026 release enhanced the on-this-page navigation block to block container-level headings, after the block was introduced on 27 November 2026 as page-level navigation that reads headings and creates its links dynamically."
     }
   ]
 }
