@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- Primary navigation pattern
+  extended in
+  `catalog/patterns.md` —
+  pressing the bottom-bar
+  destination a person is
+  already in returns to that
+  section's first page and
+  its top, keeping other
+  sections' stacks and drafts,
+  never discarding unsaved
+  work, and only scrolling to
+  the top when already there
+
 - Radio group primitive
   extended in
   `catalog/primitives.md` —
