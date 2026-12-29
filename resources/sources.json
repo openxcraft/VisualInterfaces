@@ -22913,6 +22913,30 @@
    "type": "release notes",
    "accessed": "2026-12-29",
    "notes": "Release notes dated 22 December 2026, opened and verified live 29 December 2026: fixes for status dot tooltips, and a standalone status dot with a tooltip becoming a focus stop, listed beside linked-item focus rings and hover card focus fixes in the same release."
+  },
+  {
+   "title": "Destructive actions: prefer undo, confirm only the irreversible",
+   "url": "https://motif.asv-labs.com/guides/app-destructive-actions-undo-vs-confirm/",
+   "category": "patterns",
+   "type": "design guidance",
+   "accessed": "2026-12-29",
+   "notes": "Guide opened and verified live 29 December 2026: classify destructive actions by scope, reversibility, and frequency; reversible frequent actions act at once with an undo offer visible six to ten seconds, paused while focused, announced and held at least twenty seconds or until dismissed with a screen reader, one offer at a time with a new action committing the previous, position and selection restored; irreversible or bulk actions confirm with verb-and-object labels; never confirm and offer undo for the same action; delay remote deletion until the undo window closes; a timed offer always needs the trash as a second recovery path."
+  },
+  {
+   "title": "Call screening update for unknown callers, 15 December 2026",
+   "url": "https://wabetainfo.com/whatsapp-is-rolling-out-a-call-screening-update-on-android/",
+   "category": "patterns",
+   "type": "release report",
+   "accessed": "2026-12-29",
+   "notes": "Report dated 15 December 2026, opened and verified live 29 December 2026: unknown-caller handling becomes three choices in the call privacy settings — ring normally, screen calls, or silence; screening asks the caller why they are calling and shows the response as a transcript before answering; transcription runs on the device with downloadable language packs, six regional packs at first, keeping the call private; screening covers one-to-one voice calls, not video or group calls; silenced calls still appear in the calls list and notifications; arrival is gradual over coming weeks."
+  },
+  {
+   "title": "Phone-first walk-in and booking queues",
+   "url": "https://dev.to/vartanbg/queues-dont-need-kiosks-building-a-phone-first-walk-in-and-booking-system-5coa",
+   "category": "patterns",
+   "type": "design notes",
+   "accessed": "2026-12-29",
+   "notes": "Design note published 21 December 2026, opened and verified live 29 December 2026: joining a queue from a code or short link in the phone browser with no install; walk-ins and appointments share one queue and one set of states; each phone sees only its own entry with people ahead and a rounded wait estimate rather than false precision, updated live with a fallback for weak connections; public displays show ticket numbers only, never names or phone numbers; reminders state who is ahead and what to do if plans change, with a live status page where no contact route was left."
   }
  ]
 }

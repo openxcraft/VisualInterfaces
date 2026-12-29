@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Undo and trash recovery row extended in
+  `catalog/patterns.md` — each destructive
+  action classified by scope, reversibility,
+  and frequency with one protection layer per
+  action, the undo offer naming the item or
+  count and held six to ten seconds, paused
+  under focus and announced and held far
+  longer with a screen reader, one offer at a
+  time, position and selection restored,
+  synced deletion delayed until the window
+  closes, and destructive controls kept away
+  from frequent controls. 3 new source
+  records, also covering the call screening
+  and appointment check-in extensions planned
+  in the roadmap.
+
 - Status dot primitive added in
   `catalog/primitives.md` — a small mark
   showing one current state on a portrait

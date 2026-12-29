@@ -16891,7 +16891,75 @@ hen
    recorded as a new source record. Done when the row passes all quality
    gates.
 
+938. Extend the Undo and trash recovery row in `catalog/patterns.md`
+   with the full pattern depth the row now lacks: classify each
+   destructive action by scope, reversibility, and frequency and pick
+   one protection layer per action, name the item or count in the undo
+   offer, keep the offer visible six to ten seconds and paused under
+   pointer or keyboard focus, announce it and hold it far longer where a
+   screen reader is in use, show one offer at a time with a new action
+   committing the previous one to the trash, restore position and
+   selection on undo, delay synced deletion until the window closes,
+   state a failed undo plainly with the next step, and keep destructive
+   controls away from frequent controls with verb-and-object labels.
+   Source so far is a destructive-actions guide opened and verified live
+   on 29 December 2026, recorded as a new source record. Done when the
+   row passes all quality gates. (Implemented this run.)
+
+939. Extend the Call screening row in `catalog/patterns.md` with the
+   three-choice unknown-caller setting the row now lacks: ring normally,
+   screen, or silence, chosen in one privacy place rather than as a
+   single silence toggle, with screened and silenced calls still listed
+   in the call history and notifications so nothing vanishes. State the
+   scope limits plainly — screening covers one-to-one voice calls, not
+   video or group calls — and where transcription runs on the device,
+   say so, name the language choice and any language pack that must be
+   downloaded first, and state which languages are covered now during a
+   phased arrival. A screening option that arrives gradually is stated
+   as such, with the silence choice kept working meanwhile, and the
+   transcript never leaves the device where on-device transcription is
+   the basis for keeping the call private. Source so far is a
+   call-screening update report dated 15 December 2026, opened and
+   verified live on 29 December 2026, recorded as a new source record.
+   Done when the extended row passes all quality gates. Implementation
+   is left to the deep cycle.
+
+940. Extend the Appointment check-in row in `catalog/patterns.md` with
+   the shared-queue depth the row now lacks: booked appointments and
+   walk-ins sit in one queue with one ordering rule published at booking
+   and at the desk, joining works from a link or code in the phone
+   browser without installing anything, and the person sees only their
+   own entry — people ahead, who is being served, and a rounded wait
+   range rather than a precise minute. Position and wait update as the
+   queue changes with a fallback for weak connections, public displays
+   show ticket numbers only and never names or contact details, a called
+   person who is absent is skipped without losing their place while a
+   no-show frees it, and reminders state how many are ahead and what to
+   do if plans change, with a live status page where no contact route
+   was left. Source so far is a phone-first queue design note published
+   21 December 2026, opened and verified live on 29 December 2026,
+   recorded as a new source record. Done when the extended row passes
+   all quality gates. Implementation is left to the deep cycle.
 ## Review notes
+
+- Completed this review (daily planning 2026-12-29): reviewed the
+  roadmap, changelog, coverage matrix, and private log since the
+  2026-12-28 daily run; completed light and deep items are already
+  recorded in `CHANGELOG.md`, with nothing further to move. Three new
+  improvement actions added (938 undo and trash recovery extension, 939
+  call screening extension, 940 appointment check-in extension), among
+  the thinnest pattern rows without an open action at 1521, 1524, and
+  1529 characters against a median of 2652, ordered by coverage impact
+  and deduplicated by text search of the catalogue and this roadmap,
+  setting aside rows added in the last two days; action 938 was
+  implemented in the same run, taking its row from 1521 to 2937
+  characters, and 939 and 940 are left to the deep cycle. Research was
+  four searches (undo and trash recovery, call screening, appointment
+  check-in queues, and December platform and accessibility updates); the
+  platform items were generic release notes with no new substantive
+  finding. 3 new source records (2867 total), guides opened and verified
+  live. Coverage matrix unchanged, since all three rows already sit in
+  the Full cell.
 
 - Completed this review (deep editorial 2026-12-29): three new
   pattern rows in `catalog/patterns.md` — Snowboard season day,
