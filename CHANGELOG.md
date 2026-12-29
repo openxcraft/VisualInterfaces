@@ -246,6 +246,12 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Map pin cluster primitive added in `catalog/primitives.md` — one
+  marker carrying the true count of nearby places, opening by zoom,
+  fan-out, or a list beside the map, with every place also reachable
+  in a plain list and the selected place kept through splits and
+  merges. Source record added.
+
 - Welding and hobby patterns added and print-friendly view
   extended in `catalog/patterns.md` — a process-first welding
   setup with gauge resolved by material, position-aware heat,

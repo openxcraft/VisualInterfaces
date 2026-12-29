@@ -23273,6 +23273,14 @@
       "type": "article",
       "accessed": "2026-12-29",
       "notes": "Page opened and verified live 29 December 2026, published 21 December 2026: an intent to ship dated 8 December 2026 covers six menu elements (menu bar as a single tab stop, dropped item list as an automatic popover anchored to its invoker, command item, submenu wrapper, tickable and single-choice items with browser-maintained expanded and checked states), arrow-key movement with Escape returning focus to the invoker and Tab leaving the set, focus alone selecting nothing, other engines not yet signalling support, the specification still moving, no links or other interactive content such as a search field inside a menu, navigation menus deliberately excluded, and no form association."
+    },
+    {
+      "title": "Map pin cluster component documentation",
+      "url": "https://reactbits.dev/micro/pin-cluster",
+      "category": "primitives",
+      "type": "component documentation",
+      "accessed": "2026-12-29",
+      "notes": "Component page opened and verified live 29 December 2026, listed in the library changelog under 13 December 2026: a group of map pins explored together, with a location selected to see its details. Recorded here as the prompt for the map pin cluster primitive; the rules in the catalogue are written independently."
     }
   ]
 }
