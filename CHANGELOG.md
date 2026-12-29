@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Card stack primitive added in
+  `catalog/primitives.md` — a pile of cards
+  judged one at a time with only the top
+  card readable and interactive, dragging
+  and named outcome buttons doing the same
+  thing, progress stated in words, each
+  dismissal reversible, a plain end state
+  with a review route, and instant changes
+  under reduced motion. 1 new source
+  record.
+
 - Undo and trash recovery row extended in
   `catalog/patterns.md` — each destructive
   action classified by scope, reversibility,
