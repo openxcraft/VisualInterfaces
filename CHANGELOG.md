@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Middle-truncated text primitive added in
+  `catalog/primitives.md` — one line with its beginning
+  and end kept and an ellipsis for the cut middle, the
+  kept part chosen by meaning such as the file extension
+  or the last part of a path, text that fits shown whole,
+  the full text read once by assistive technology and
+  reachable without a mouse, copying giving the full
+  text, whole perceived characters never cut in half,
+  and direction following the text. 1 new source record.
+
 - Button primitive extended in `catalog/primitives.md` —
   a button that starts a slow, non-repeatable action such
   as sending a payment, an answer, or an upload counts a
