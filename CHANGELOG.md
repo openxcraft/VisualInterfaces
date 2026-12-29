@@ -7,6 +7,13 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- Submenu hover preview primitive added in `catalog/primitives.md` —
+  a nested menu panel previews while the pointer rests on its parent
+  item without moving keyboard focus or choosing anything, the same
+  panel opens by click, tap, or keyboard, Escape dismisses the
+  preview before the parent menu, and touch opens on first tap
+  rather than previewing
+
 - Accordion disclosure pattern extended in `catalog/patterns.md` —
   the chevron position is chosen once for the whole set, at the
   start for scanning long heading lists or at the end where short
