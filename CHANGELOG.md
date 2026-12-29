@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Citation card primitive extended
+  in `catalog/primitives.md` —
+  numbered inline markers beside
+  each supported claim, a folded
+  source list under the passage
+  stating its count, and a preview
+  opened by press, tap, or keyboard
+  focus rather than hover alone,
+  with one number kept for a source
+  cited twice. 1 new source record.
+
 - Self-running demo primitive added in
   `catalog/primitives.md` — a working
   copy of the real interface with a

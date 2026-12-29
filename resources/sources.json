@@ -23033,6 +23033,14 @@
    "type": "changelog",
    "accessed": "2026-12-29",
    "notes": "Page opened and verified live 29 December 2026, entry dated 24 December 2026: a self-running demo described as a pointer that presses controls and types in the real interface until a visitor takes over, listed beside callouts and a notification stack."
+  },
+  {
+   "title": "Component library changelog, December 2026 sources addition",
+   "url": "https://ui.ily2a.net/docs/changelog",
+   "category": "primitives",
+   "type": "release-notes",
+   "accessed": "2026-12-29",
+   "notes": "Page opened and verified live 29 December 2026: sources listed among the 25 December 2026 additions as numbers in an answer that preview their page, with the whole list folded under the answer; the 26 December 2026 entry notes that on a phone a tap on a source number opens the preview, with the link to its page inside it."
   }
  ]
 }
