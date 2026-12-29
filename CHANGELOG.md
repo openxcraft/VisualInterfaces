@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Chapter rail primitive added in `catalog/primitives.md` —
+  a slim fixed rail along one edge of a long page with one
+  mark per section in reading order and the current section
+  mark lengthened or filled, never the only route to a
+  section, each mark a real link named for its section with
+  the current section stated in words as well as shown,
+  full touch height behind slim ticks, stable order without
+  flicker at section boundaries, choosing a mark leaving
+  focus and reading position at that section with a shareable
+  address and a working way back, the rail shrinking, moving
+  to a compact contents control, or leaving on narrow screens
+  rather than covering text or controls, and instant mark
+  changes under reduced motion, distinct from the reading
+  progress indicator, a contents list, and a scrollbar.
+  One source record added.
+
 - Switch menu item primitive added in `catalog/primitives.md` —
   a menu item whose label names a setting and whose trailing
   switch shows whether it is on, for settings that apply at

@@ -22793,6 +22793,14 @@
       "type": "component page",
       "accessed": "2026-12-29",
       "notes": "Component page opened and verified live 29 December 2026: text rendered with query matches marked in place, matching case, accent, and ligature insensitive with marks mapped back over the original letters and decomposed accents never split, three rules (every word in any order, the phrase as typed, or letters in order with gaps favouring consecutive letters and word starts), several queries marked at once, precomputed ranges accepted so a list does not match twice, a snippet of a stated length opening a few words before the first match and snapping to word boundaries, soft wash or stronger weight variants keeping full contrast in both themes, native mark element with snippet ellipses hidden from assistive technology, marks widening in place as typing grows the match, and the wash-in removed under reduced motion."
+    },
+    {
+      "title": "Recurring navigation patterns on award-listed sites, December 2026",
+      "url": "https://ui.tsbpartners.mn/guides/award-patterns",
+      "category": "primitives",
+      "type": "guide",
+      "accessed": "2026-12-29",
+      "notes": "Guide opened and verified live 29 December 2026: research over 118 award-listed sites opened in early December 2026 and a third round of sixty further sites, listing recurring navigation forms including a chapter rail and a ruler along the page edge among headers that compact and pill navigation, with carried-over rules that fixed chrome costs space and rails and rulers exist to give content back its room once reading has started, that decoration needs a reduced-motion version showing its finished state at once, and that scroll scenes use the page's own scrolling without hijacking the wheel."
     }
   ]
 }
