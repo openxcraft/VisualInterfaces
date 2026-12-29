@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Month picker primitive added in
+  `catalog/primitives.md` — a grid of the
+  twelve months of one year under a year
+  heading for choosing a whole month where
+  the day does not matter, months outside
+  the limits kept visible but not choosable,
+  one tab stop with calendar-style keys,
+  every month named with its year and
+  chosen state, and the year announced when
+  it changes. 1 new source record.
+
 - Scene wipe primitive added in
   `catalog/primitives.md` — a brief full-width
   wash of colour, particles, or rings covering

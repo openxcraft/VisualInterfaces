@@ -22889,6 +22889,14 @@
    "type": "changelog",
    "accessed": "2026-12-29",
    "notes": "Page opened and verified live 29 December 2026, entry dated 28 December 2026: a scene wipe where whole scenes take over with paint, embers, lightning, fur, balls, or rings, played by scroll or on cue, listed beside new text effects in the same entry."
+  },
+  {
+   "title": "Month picker component: twelve-month grid with year navigation",
+   "url": "https://alea.alevasquez.dev/month-picker",
+   "category": "primitives",
+   "type": "component documentation",
+   "accessed": "2026-12-29",
+   "notes": "Page opened and verified live 29 December 2026: a grid of the 12 months of a year with the year in the header, for a billing period, report month, or card expiry; one tab stop with arrows, home/end, and page keys moving by year; months outside earliest/latest limits shown but not choosable; each month named with month and year and its chosen state; year heading announced on change; month names following page language with arrow sides swapped in right-to-left layouts."
   }
  ]
 }
