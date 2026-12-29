@@ -7,6 +7,13 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- Foot value editor pattern added in `catalog/patterns.md` —
+  one value at a time changes in a panel at the foot of a reading
+  page, previous and next controls step between values without
+  closing the panel, the value being changed stays visible and
+  marked above it with the page undimmed, and each change settles
+  or states its problem before moving on
+
 - Submenu hover preview primitive added in `catalog/primitives.md` —
   a nested menu panel previews while the pointer rests on its parent
   item without moving keyboard focus or choosing anything, the same

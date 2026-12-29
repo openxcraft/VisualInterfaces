@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "sources": [
     {
       "title": "Design trends overview for 2026",
@@ -23305,6 +23305,14 @@
       "type": "design system release notes",
       "accessed": "2026-12-30",
       "notes": "Page opened and verified live 30 December 2026, published 18 December 2026. A nested menu item can preview its submenu on hover without moving keyboard focus, while pointing the click and keyboard target at the same panel lets a person open it deliberately; Escape dismisses the preview. The same notes cover revealing more detail as a viewport zooms in and protecting unsaved edits in a closable workspace panel."
+    },
+    {
+      "title": "Phone screen patterns, December 2026 foot edit panel and bottom search",
+      "url": "https://design.vegastack.com/docs/phone/patterns",
+      "category": "patterns",
+      "type": "design system documentation",
+      "accessed": "2026-12-30",
+      "notes": "Page opened and verified live 30 December 2026, last updated 26 December 2026. A page opens to read; while it is being changed, tapping a value opens a panel at the page foot that names the value, moves to the previous or next value without closing, and ends with a check, with nothing dimmed and the value staying in view above the panel ringed. The panel holds what suits the value, such as a field over the keyboard, a list of choices with a tick on the chosen one, a month, or photo, scan, and file actions. The same page describes a floating bottom search field with filter and close controls beside it, a selection bar taking the bottom bar's place, and content fading under a floating header."
     }
   ]
 }
