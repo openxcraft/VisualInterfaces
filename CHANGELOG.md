@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- Scrolling tab bar pattern extended in `catalog/patterns.md` —
+  edge scroll buttons carry a stated mode per strip (automatic,
+  adaptive to coarse-only input, or never), focused and newly
+  selected tabs keep clear space at each edge in every mode,
+  fresh input interrupts a running scroll where it stands, and
+  the buttons stay out of the tab order while arrow keys reach
+  every tab
+
 - Paged contents strip primitive added in `catalog/primitives.md` —
   a subject split into parts shown one at a time keeps a contents
   strip naming every part with current and read marks in words, a
