@@ -22945,6 +22945,14 @@
       "type": "release-notes",
       "accessed": "2026-12-29",
       "notes": "Page opened and verified live 29 December 2026: card stack listed among the 26 December 2026 additions as cards in a pile where dragging the top one away or pressing a button brings the next card up; right-to-left layouts move the card with the finger direction."
+    },
+    {
+      "title": "Design system release notes, December 2026 reference link addition",
+      "url": "https://designsystem.hitachi.com/6c705d900/p/43c9a1-next-design-system-64/b/577a83",
+      "category": "primitives",
+      "type": "release-notes",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026: the December 2026 release adds a reference link component for linking to specific objects and sources, and adds standalone link and reference link variants to the metadata item."
     }
   ]
 }

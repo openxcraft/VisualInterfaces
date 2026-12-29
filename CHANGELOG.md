@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Reference link primitive added in
+  `catalog/primitives.md` — a link naming
+  one specific object or source rather
+  than a general destination, with kind or
+  identifier where titles collide,
+  unavailable and restricted forms that
+  never silently retarget or leak a title,
+  a metadata-row form, and a grouped list
+  form. 1 new source record.
+
 - Card stack primitive added in
   `catalog/primitives.md` — a pile of cards
   judged one at a time with only the top
