@@ -45,6 +45,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Drilldown navigation pattern
+  added in `catalog/patterns.md`
+  — nested sections open one
+  level at a time (two columns
+  at most on wide screens), the
+  back control names the level
+  it returns to, Tab order is
+  preserved while arrow keys
+  supplement it, and horizontal
+  directions mirror in right-to-
+  left layouts. Source record
+  added.
+
 - Hover card primitive added in
   `catalog/primitives.md` — a
   name or reference previews its

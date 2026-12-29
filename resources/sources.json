@@ -23161,6 +23161,14 @@
       "type": "article",
       "accessed": "2026-12-29",
       "notes": "Page opened and verified live 29 December 2026: navigation choices compared for narrow screens, with a bottom tab bar for three to five primary destinations, a drawer for many sections, a priority-plus arrangement for five to seven items where some are less critical showing the first three or four with a More control opening the overflow, a bottom sheet for contextual actions, and search kept visible or one tap away; the guide also warns against shrinking a wide-screen navigation unchanged and against hiding every destination behind a single menu control."
+    },
+    {
+      "title": "Drilldown navigation keyboard operability proposal",
+      "url": "https://github.com/porsche-design-system/porsche-design-system/issues/4976",
+      "category": "patterns",
+      "type": "pattern proposal",
+      "accessed": "2026-12-29",
+      "notes": "Issue opened 17 December 2026 and read 29 December 2026: a multi-level drilldown navigation component (two to five or more levels, two columns on desktop and one column on mobile) proposes adding arrow-key and Home/End navigation as a progressive enhancement alongside the existing Tab and Shift+Tab order, without menu roles or a roving tabindex that would remove items from the tab sequence; the inline-end arrow drills into a child level or the open secondary column, the inline-start arrow steps back and restores focus to the trigger, horizontal directions mirror in right-to-left layouts, Escape dismisses the whole overlay, and arrow keys are not intercepted inside nested controls or with modifier keys held."
     }
   ]
 }
