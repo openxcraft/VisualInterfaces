@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Recorded preview tile primitive added in `catalog/primitives.md` —
+  a gallery tile that plays a short recording of an interactive
+  piece instead of running every piece live at once, recorded
+  in the page theme with a drawn pointer where the piece answers
+  the pointer, the tile kept as one named link with the recording
+  out of the focus and reading order, fixed tile shape, off-screen
+  tiles paused, a still frame with a play control under reduced
+  motion or data saving, recordings regenerated with the piece
+  they show, and a capped live fallback where no recording exists
+  yet, distinct from the video player and a still thumbnail.
+  Existing source record updated.
+
 - Match highlight primitive added in `catalog/primitives.md` —
   text with the parts that matched a query marked in place,
   matching without regard to case or accents while the mark

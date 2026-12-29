@@ -22779,12 +22779,12 @@
       "notes": "Release list opened and verified live 29 December 2026, entry dated 7 December 2026, with the component page opened the same day: a floating, resizable window showing content the same way across pages and dialogs, toggled open and closed, capped by its containing dialog and lifted clear of the dialog footer, resized by top and side handles within stated limits from a stated starting size, placed in either bottom corner with the width handle moving to match, named as a region for assistive technology, leaving the tab order and accessibility tree while hidden even where content stays mounted, and returning focus to the opener when closed with focus inside."
     },
     {
-      "title": "Component library changelog: movement curve picker, December 2026",
+      "title": "Component library changelog: recorded gallery previews and movement curve picker, December 2026",
       "url": "https://github.com/codse/animata/blob/main/content/docs/changelog/2026-12.mdx",
       "category": "primitives",
       "type": "changelog",
       "accessed": "2026-12-29",
-      "notes": "Changelog dated 1 December 2026, opened and verified live 29 December 2026: a new page for choosing how something should move, where a sheet, a toast, a menu, and a dialog each open on a recommended easing with one line on why it fits, another can be picked, its time and bounce adjusted, or the curve or spring shaped by hand or with exact numbers while it plays as the curve draws itself, the result including the closing movement can be copied out, and a custom easing stays in the page address so it can be shared."
+      "notes": "Changelog dated 1 December 2026, opened and verified live 29 December 2026: a new page for choosing how something should move, where a sheet, a toast, a menu, and a dialog each open on a recommended easing with one line on why it fits, another can be picked, its time and bounce adjusted, or the curve or spring shaped by hand or with exact numbers while it plays as the curve draws itself, the result including the closing movement can be copied out, and a custom easing stays in the page address so it can be shared. Re-opened and verified live 29 December 2026 for the gallery change: tiles play a short recording of each piece in the page's light or dark mode instead of running every piece live at once so the gallery scrolls smoothly on slower devices, pointer-responsive pieces are recorded with a drawn cursor using them, a piece without a recording still runs live in its tile, and the interactive version of each piece is on its own page."
     },
     {
       "title": "Highlight match component: marking why text matched a query",
