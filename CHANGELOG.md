@@ -45,6 +45,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- App shell pattern
+  added in `catalog/patterns.md`
+  — one frame for signed-in
+  pages, with a skip link that
+  moves focus to the main area,
+  a named navigation column
+  that folds to an icon rail of
+  disclosures and becomes a
+  drawer on narrow screens, a
+  remembered whole-application
+  banner, and a loading status
+  written outside the main area
+  only after a short wait.
+  Source record added.
+
 - Undo window primitive
   added in `catalog/primitives.md`
   — recent changes that can

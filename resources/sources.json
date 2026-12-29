@@ -23137,6 +23137,14 @@
       "type": "article",
       "accessed": "2026-12-29",
       "notes": "Page opened and verified live 29 December 2026: a booking flow cut from nine steps to four grouped steps (service, schedule, extras, review) with progress on every step, a live summary and running total beside the steps, group size asked on the first step because it can change price, peak times marked on the schedule step, an availability alert when no slot fits, account and coupon asked only at review, and memberships, packs, and gift cards usable inside the flow, each pattern paired with its trade-off."
+    },
+    {
+      "title": "App shell pattern: folding navigation column, drawer, banner, and busy content area",
+      "url": "https://design.rgaa.dev/patterns/app-shell",
+      "category": "patterns",
+      "type": "documentation",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026: the frame of every signed-in page, with a skip link targeting a focusable main landmark, one named navigation landmark whose sections pair icons with words and carry no heading before the page heading, a fold control stating its expanded state, a folded rail whose sections become one-at-a-time disclosures rather than menus, a drawer under 1024 pixels that starts closed and out of the tab order, a column foot outside the navigation landmark with sign-out as a submitting form, a whole-application banner as a named aside with no live role and remembered dismissal, and a busy content area whose status region sits outside the main landmark, is written only after a wait threshold, and is emptied on arrival; current links use a current marker and a line, empty sections are not rendered, closed sections show one sentence and one opening link, print hides the bar and column, and the folded state is remembered so the server renders the right width from the first byte."
     }
   ]
 }
