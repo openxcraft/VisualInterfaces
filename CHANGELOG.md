@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Growing text area primitive added in
+  `catalog/primitives.md` — a multi-line box that
+  starts at a set number of rows, grows line by line
+  with its text to a stated row cap, then scrolls
+  inside while keeping the caret line visible,
+  shrinking again on deletion, re-measuring on width
+  and text-size changes, falling back to fixed rows
+  where growing sizing is unsupported, and keeping
+  label, limit, and error outside the growing area.
+  1 new source record.
+
 - Funnel chart primitive added in `catalog/primitives.md` —
   an ordered set of stages drawn as stepped bars in
   proportion to how many reached each stage, with the
