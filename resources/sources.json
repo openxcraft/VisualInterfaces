@@ -23241,6 +23241,30 @@
       "type": "article",
       "accessed": "2026-12-29",
       "notes": "Page opened and verified live 29 December 2026, reporting draft status as of 22 December 2026: updated accessible-name computation and accessibility mapping drafts published 16 December 2026, one at candidate-recommendation stage and the rest working drafts, changing no conformance target. Recorded in the standards outlook as horizon work, with the computed spoken name treated as the test result rather than the presence of a naming attribute."
+    },
+    {
+      "title": "Strength training log with plate calculator and progression",
+      "url": "https://platestackapp.com/strength-training-log/",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026: exercises pre-filled with previous weight and repetitions, per-set weight, repetitions, and effort entry, set types and linked exercises, rest timer starting on ticking a set, plate calculator per side, estimated one-repetition maximum with records flagged, explicit beat-one-number progression, muscle-group recency, and a finish summary; the strength log is free with a paid tier for shared workouts and longer trends."
+    },
+    {
+      "title": "Yoga flow builder listing with pose library and timer",
+      "url": "https://play.google.com/store/apps/details?id=com.archernetworks.flowsmithyoga",
+      "category": "patterns",
+      "type": "app listing",
+      "accessed": "2026-12-29",
+      "notes": "Listing opened and verified live 29 December 2026, free with a one-time paid unlock and no subscription, works offline with no account: pose library searchable by name, body area, or goal, drag-ordered sequences with two-sided poses paired, per-pose holds to the second, hands-free spoken cues with countdown, fit-to-time rescaling, modifications and cautions per pose, a no-inversions choice, practice history including classes taken elsewhere, and file backup."
+    },
+    {
+      "title": "Meal prep planner with container target and fridge life",
+      "url": "https://mealprephq.app/",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026, free with no sign-up and the plan saved in the current browser: days and meals per day produce a container target, dishes contribute chosen container counts with fridge life and freezing shown before selection, containers are ordered shortest-lived first, portions wanted and portions per container are separate inputs, and ingredient totals recalculate with container count."
     }
   ]
 }

@@ -232,6 +232,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Welding and hobby patterns added and print-friendly view
+  extended in `catalog/patterns.md` — a process-first welding
+  setup with gauge resolved by material, position-aware heat,
+  a coupled result bundle, saved setups apart from
+  recommendations, and a weld log; several hobby pursuits in
+  one workspace, each with its own kind, unit, and weekly
+  goal, a multi-week heatmap, and a gentle revisit highlight;
+  and print preparation with paper size, orientation, margins,
+  page-break preview, wide-content handling, captions,
+  gathered notes, a date and source line, and interactive-only
+  content expanded or named as omitted. Roadmap actions
+  942-944 completed, actions 947-949 added, coverage matrix
+  updated. 3 new source records.
+
 - Dialog viewport primitive
   added in
   `catalog/primitives.md` — a
