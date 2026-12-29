@@ -23081,6 +23081,14 @@
       "type": "release-notes",
       "accessed": "2026-12-29",
       "notes": "Page opened and verified live 29 December 2026: the release dated 24 December 2026 adds a label field to its selectable card, placing a single-line or multi-line text field inside the option label itself."
+    },
+    {
+      "title": "Immersive image controls, December 2026 platform note",
+      "url": "https://innovative-production.jp/en/news/webkit-img-controls-spatial-photos-panoramas-visionos-27",
+      "category": "primitives",
+      "type": "article",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026: a platform note dated 18 December 2026 adds controls to the ordinary image element so spatial photos and immersive panoramas present with browser-drawn controls on supporting headset software, with conventional still display expected elsewhere and cautions about controls appearing in galleries and thumbnail lists."
     }
   ]
 }

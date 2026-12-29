@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Immersive image primitive added in
+  `catalog/primitives.md` — one still
+  image carries browser-drawn controls
+  only where the device can present
+  its depth or surrounding panorama:
+  the still stays the complete
+  baseline with the same caption and
+  alternative text, entry and exit are
+  explicit with focus restored,
+  controls appear only on images with
+  immersive data, and the fallback is
+  checked so unsupported browsers
+  never show a broken frame. 1 new
+  source record.
+
 - Write-in option primitive added
   in `catalog/primitives.md` — one
   option in a choice group carries
