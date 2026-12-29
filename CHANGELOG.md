@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Funnel chart primitive added in `catalog/primitives.md` —
+  an ordered set of stages drawn as stepped bars in
+  proportion to how many reached each stage, with the
+  period and population stated, exact counts and shares
+  of the first stage in text, step changes named against
+  their own baseline, small multiples kept on one shared
+  scale, empty and still-counting stages stated in
+  words, a plain table equivalent, and narrow stacking
+  in stage order. Existing source record updated.
+
 - Middle-truncated text primitive added in
   `catalog/primitives.md` — one line with its beginning
   and end kept and an ellipsis for the cut middle, the
