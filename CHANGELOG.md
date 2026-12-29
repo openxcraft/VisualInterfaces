@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Switch menu item primitive added in `catalog/primitives.md` —
+  a menu item whose label names a setting and whose trailing
+  switch shows whether it is on, for settings that apply at
+  once and reverse just as easily, the whole row as one target
+  with no nested control, the menu staying open where several
+  settings are changed together, fixed labels with state shown
+  by position and shape as well as colour and spoken in words
+  as one item, arrow, space, enter, escape, and type-ahead
+  behaviour kept, switch items grouped apart from plain
+  actions in stable order, unavailable settings kept visible
+  with a reason, waiting and failed changes shown on the row,
+  and narrow-screen wrapping that keeps the switch beside its
+  label, distinct from the standing switch, the overflow menu,
+  and a checkbox menu item. Existing source record updated.
+
 - Recorded preview tile primitive added in `catalog/primitives.md` —
   a gallery tile that plays a short recording of an interactive
   piece instead of running every piece live at once, recorded

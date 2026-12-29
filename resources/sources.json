@@ -799,8 +799,8 @@
       "url": "https://sanomalearning.design/categories/whats-new/",
       "category": "primitives",
       "type": "article",
-      "accessed": "2026-10-22",
-      "notes": "Design-system update: date-field accessibility rebuild, callout promotion, new tokens (sub-size icons, highlight backgrounds, raised-surface elevation)."
+      "accessed": "2026-12-29",
+      "notes": "Design-system update: date-field accessibility rebuild, callout promotion, new tokens (sub-size icons, highlight backgrounds, raised-surface elevation). October-December 2026 update opened and verified live 29 December 2026: menu supports selectable options displayed with a switch; also segmented control with select fallback, calendar date-range selection with hover previews and keyboard cancellation, form control over field error announcements to avoid duplicates beside an error summary, and toggle group chip spacing."
     },
     {
       "title": "Data-table changelog 2026",
