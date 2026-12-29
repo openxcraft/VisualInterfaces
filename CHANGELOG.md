@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Self-running demo primitive added in
+  `catalog/primitives.md` — a working
+  copy of the real interface with a
+  visible pointer pressing controls
+  and typing sample words in a set
+  sequence, captioned step by step,
+  stopping at once when a visitor
+  takes over, with pause and stop
+  controls and a still finished state
+  under reduced motion. 1 new source
+  record.
+
 - Inline suggestion composer
   primitive added in
   `catalog/primitives.md` — a reply

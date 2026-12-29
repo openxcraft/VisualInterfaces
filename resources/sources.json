@@ -23025,6 +23025,14 @@
    "type": "component documentation",
    "accessed": "2026-12-29",
    "notes": "Page opened and verified live 29 December 2026, listed in the component changelog under 13 December 2026: a reply composer with inline suggestions, where the next word or the whole draft completion is accepted with a single key."
+  },
+  {
+   "title": "Component library changelog with a self-running demo pointer",
+   "url": "https://www.supermotionui.com/changelog",
+   "category": "primitives",
+   "type": "changelog",
+   "accessed": "2026-12-29",
+   "notes": "Page opened and verified live 29 December 2026, entry dated 24 December 2026: a self-running demo described as a pointer that presses controls and types in the real interface until a visitor takes over, listed beside callouts and a notification stack."
   }
  ]
 }
