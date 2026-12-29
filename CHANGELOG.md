@@ -8,6 +8,13 @@ version, with Added, Changed, and Fixed sections where they apply.
 ### Changed
 
 - Standards outlook extended in `trends/2026/standards-outlook.md` —
+  native menu elements tracked as one-engine horizon work for early
+  2027: a menu bar as one tab stop, dropped item lists anchored to
+  their invoker, tickable and single-choice items with states kept by
+  the browser, focus alone selecting nothing, commands only and never
+  site navigation, and no links or search field inside a menu
+
+- Standards outlook extended in `trends/2026/standards-outlook.md` —
   December 2026 accessible-name computation drafts tracked as horizon
   work with no conformance change, and the computed spoken name treated
   as the test result: it contains the visible label, speech input works

@@ -314,6 +314,26 @@ The current stable guidelines (2.x) as the build target; the draft 3.0 direction
   browser and assistive-technology pairing can expose a mismatch in
   another.
 
+- Track the native menu elements proposed for early 2027: an intent
+  to ship dated 8 December 2026 covers six elements for command menus
+  alone — a menu bar as one tab stop, a dropped list of items that
+  behaves as an automatic popover anchored to its invoker, a plain
+  command item, a submenu wrapper pairing one item with one list, and
+  tickable and single-choice items whose expanded and checked states
+  the browser maintains. Arrow keys move between items, Escape closes
+  the current list and returns focus to its invoker, Tab leaves the
+  whole set and closes what is open, and moving focus alone selects
+  or ticks nothing — only Enter or Space acts. Practical stance:
+  treat this as one-engine horizon work until other engines ship it,
+  since the specification is still moving and detail changes are
+  expected, so keep the scripted menu as the working route and
+  feature-detect before use. Keep these elements for commands only,
+  never for site navigation, which keeps its own landmark and links;
+  the first version allows no links and no other interactive content
+  inside a menu, so a menu needing a search field stays a panel, and
+  items take no part in form submission, so a ticked choice that must
+  be sent is mirrored into a real field.
+
 ## States
 
 Every element and page in this group defines all seven states. Missing states are treated as incomplete work.
