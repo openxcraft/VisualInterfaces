@@ -22977,6 +22977,14 @@
       "type": "product page",
       "accessed": "2026-12-29",
       "notes": "Page opened and verified live 29 December 2026: a redesigned interface rolling out gradually from December 2026 to April 2027 in four releases, each bringing a set of screens only after testing, with timeframes rather than firm dates, a pause over the year-end holidays, an early group using the most-used screens first and giving feedback, notice before each major change, new and current screens coexisting until April 2027, and records, templates, workflows, permissions, and integrations staying exactly where they are with nothing to migrate or redo."
+    },
+    {
+      "title": "Property list component guidance, December 2026",
+      "url": "https://design.flouvia.com/guidelines/property-list",
+      "category": "primitives",
+      "type": "component documentation",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026, updated 16 December 2026: a property list for reading and correcting one record in place, one row per property with label and quiet field value, each property saving on its own on confirm with no overall save button, Escape restoring the previous value, failed saves restoring the previous value with the error kept on the row, read-only values as text with their origin, term-and-definition semantics, saved confirmations naming the property, and stacked labels at narrow widths."
     }
   ]
 }

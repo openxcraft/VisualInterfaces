@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Property list primitive added in
+  `catalog/primitives.md` — one row per
+  fact of a record, editable values in
+  quiet fields that read as text and save
+  each on its own when confirmed,
+  read-only values as plain text with
+  their origin where it matters, and
+  term-and-definition semantics so label
+  and value are read together. 1 new
+  source record.
+
 - Interface migration with coexisting
   screens pattern added in
   `catalog/patterns.md` — a redesigned
