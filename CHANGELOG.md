@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- Segmented date and time
+  field primitive added in
+  `catalog/primitives.md` —
+  each part of a known date
+  or time is typed in its
+  own named segment,
+  stepping wraps at the end
+  of the month actually
+  typed, a leap day survives
+  a leap-year change, the
+  period changes only on its
+  own keys, and typing and
+  deleting are tested on a
+  real phone keyboard
+
 - Text input primitive
   extended in
   `catalog/primitives.md` —
