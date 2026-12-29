@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Translated content pattern extended
+  in `catalog/patterns.md` — a
+  longer-word layout check before a
+  translation ships, filling every
+  component with sample wording about
+  two-fifths longer than the source
+  language and reviewing it at small
+  phone width, repairing overflow by
+  wrapping, stacking, or growing the
+  container before truncating.
+  Existing source record updated.
+
 - Citation card primitive extended
   in `catalog/primitives.md` —
   numbered inline markers beside
