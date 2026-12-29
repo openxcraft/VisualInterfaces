@@ -23097,6 +23097,14 @@
       "type": "changelog",
       "accessed": "2026-12-29",
       "notes": "Page opened and verified live 29 December 2026: the entry dated 26 December 2026 adds a composable scheduling timeline canvas with scrolling in both directions, pinned two-tier date headers, resize handles on both bar edges, summary rollups, optional cross-row dragging, stacked multi-bar resource rows, milestones, and live right-angled dependency connectors."
+    },
+    {
+      "title": "Component library changelog, December 2026 mask input addition",
+      "url": "https://next.quietui.org/docs/developers/changelog",
+      "category": "primitives",
+      "type": "changelog",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026: the release dated 7 December 2026 adds a mask input component, and its documentation page, opened from the changelog, describes a field for values with a fixed format where only the varying characters are typed, fixed characters are skipped automatically, characters that do not fit are rejected, pasted and autofilled values may include or omit the fixed characters, an optional trailing section is valid empty or full but not partial, the submitted value may include or omit the fixed characters, a concealed form cannot be copied, and completion is signalled on edit but not when the value is set from code."
     }
   ]
 }

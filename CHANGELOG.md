@@ -7,6 +7,28 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Mask input primitive added in
+  `catalog/primitives.md` — a field
+  for values with one fixed shape,
+  showing the separators and empty
+  positions while only the varying
+  characters are typed: characters
+  that do not fit are refused without
+  clearing the rest, pasting and
+  autofill accept the value with or
+  without its fixed characters and
+  never truncate silently, an optional
+  trailing section is valid empty or
+  full but not partial, the submitted
+  value carries the fixed characters
+  or not by a documented choice, the
+  concealed form cannot be copied,
+  and completion is signalled on edit
+  without submitting or moving focus,
+  unlike the phone input row's
+  country-varying grouping.
+  Source record added.
+
 - Toast primitive extended in
   `catalog/primitives.md` — the short
   message row now covers pausing the
