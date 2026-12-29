@@ -23177,6 +23177,14 @@
       "type": "component page",
       "accessed": "2026-12-29",
       "notes": "Component page opened and verified live 29 December 2026, listed in its changelog under 13 December 2026: a movable magnifier for inspecting fine detail, with the image bending near the rim of the lens; install options are offered in two language and two styling forms."
+    },
+    {
+      "title": "Folded-plane send button component, December 2026",
+      "url": "https://reactbits.dev/micro/fold-send",
+      "category": "primitives",
+      "type": "component page",
+      "accessed": "2026-12-29",
+      "notes": "Component page opened and verified live 29 December 2026, listed in its changelog under 13 December 2026: a send button that folds a paper plane, takes off on success, and offers a retry if delivery fails; install options are offered in two language and two styling forms."
     }
   ]
 }

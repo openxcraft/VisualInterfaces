@@ -58,6 +58,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Folded-plane send button
+  primitive added in
+  `catalog/primitives.md` — the
+  send mark folds into a paper
+  plane while sending and lifts
+  away only once delivery is
+  confirmed, with the label
+  naming each state, one send
+  at a time so no duplicate is
+  sent, the draft kept intact
+  on failure with an in-place
+  retry, and outcomes announced
+  without moving focus. Source
+  record added.
+
 - Movable magnifier lens
   primitive added in
   `catalog/primitives.md` — a
