@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Number field primitive row extended in
+  `catalog/primitives.md` — a scrub area on
+  the label or an icon dragged sideways to
+  change the value as a pointer shortcut
+  only, saving once when the drag ends,
+  wheel stepping only while focused,
+  steppers repeating while held outside
+  the tab order, and the full keyboard
+  contract with larger and finer steps and
+  home and end to the bounds. 1 new source
+  record.
+
 - Skeleton primitive row extended in
   `catalog/primitives.md` — placeholder
   lines taking the line height of the text

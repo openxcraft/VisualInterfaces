@@ -22961,6 +22961,14 @@
       "type": "release-notes",
       "accessed": "2026-12-29",
       "notes": "Page opened and verified live 29 December 2026: the 22 December 2026 release makes skeleton text take the line height of its place, adds a circle form and a still option, pulses all skeletons on a page together, keeps them visible in high contrast, waits half a second before showing a skeleton and keeps it at least half a second, and keeps table headings and pagination while rows become placeholders with the region marked busy."
+    },
+    {
+      "title": "Component documentation, December 2026 number input scrub area",
+      "url": "https://ds-agent-react-docs.vercel.app/components/number-input",
+      "category": "primitives",
+      "type": "component documentation",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026: a number input for quantities, prices, and measurements with bounds, step, large step, and small step, locale formatting while the form submits the raw number, a commit callback once an interaction ends, optional wheel stepping on a focused field, and a scrub area wrapping a label or icon to change the value by dragging; arrow keys step, shift or page keys take a large step, alt takes a small step, home and end jump to the bounds, and the step buttons repeat while held and stay out of the tab order."
     }
   ]
 }
