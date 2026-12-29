@@ -23153,6 +23153,14 @@
       "type": "pattern proposal",
       "accessed": "2026-12-29",
       "notes": "Page opened and verified live 29 December 2026, proposed 27 December 2026: a bottom sheet for a short set of choices gains a stack variation where settings open in levels and each row opens a deeper sheet above the open one; sheets below the top sheet are slightly smaller each with their top edges showing, states cover one, two, and three levels plus long title, tall content, hover and focus, and an unsaved change, and on a wide screen each level is a dialog in the centre while on a tablet the menu opens beside the foot of a narrow side rail."
+    },
+    {
+      "title": "Mobile-first navigation patterns including priority-plus overflow",
+      "url": "https://ui-designer.in/blog/mobile-first-design-strategy-2026",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026: navigation choices compared for narrow screens, with a bottom tab bar for three to five primary destinations, a drawer for many sections, a priority-plus arrangement for five to seven items where some are less critical showing the first three or four with a More control opening the overflow, a bottom sheet for contextual actions, and search kept visible or one tap away; the guide also warns against shrinking a wide-screen navigation unchanged and against hiding every destination behind a single menu control."
     }
   ]
 }

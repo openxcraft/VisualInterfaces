@@ -45,6 +45,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Priority-plus navigation
+  pattern added in
+  `catalog/patterns.md` — the
+  most-used destinations stay
+  visible as width shrinks, the
+  rest move behind one labelled
+  More control in stable order,
+  the current destination is
+  never hidden, and fit is
+  measured from rendered labels
+  including longer translations.
+  Source record added.
+
 - Stacked sheets pattern
   added in `catalog/patterns.md`
   — nested levels of settings or
