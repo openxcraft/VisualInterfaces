@@ -7,6 +7,13 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- Sheet primitive extended in `catalog/primitives.md` — a bottom sheet
+  resting at more than one height names each stop and reaches it by
+  drag, a plain expand and collapse control, and keyboard, dragging
+  starts only from a named swipe area so content scrolling never drags
+  the sheet, and the sheet rises or shrinks above the on-screen keyboard
+  so the focused field and its action stay visible
+
 - Focus-landing rules
   added in
   `catalog/states.md` —

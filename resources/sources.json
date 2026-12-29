@@ -23225,6 +23225,14 @@
       "type": "release-notes",
       "accessed": "2026-12-29",
       "notes": "Page opened and verified live 29 December 2026, 4 December 2026 entry: deleting a row moves keyboard focus to the next row instead of the top of the page, closing an inline editor or save bar moves focus to the first control in that section, stepped dialogs move focus to each new step, and a newly created key receives focus so it can be copied at once. Recorded in the states catalogue as the focus-landing rule for removed rows and closed editors."
+    },
+    {
+      "title": "Bottom sheets and drawers compared, December 2026",
+      "url": "https://juas.dev/blog/bottom-sheets-drawers-dec-2026-base-ui-1-9-vaul-react-modal-sheet-5-7",
+      "category": "primitives",
+      "type": "article",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026, published 18 December 2026: current drawer primitives add a dedicated swipe area, on-screen keyboard handling so inputs are not pushed off screen, multi-stop snap points, and a smooth handoff between dragging a sheet and scrolling its internal content. Recorded in the primitives catalogue as resting-height stops, swipe-area, and keyboard rules for the sheet primitive."
     }
   ]
 }
