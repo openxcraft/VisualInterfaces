@@ -7,6 +7,12 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- Careers section pattern added in `catalog/patterns.md` —
+  open roles at one workplace state team, place, and pay in
+  a fixed order beside a filterable list with a stated count,
+  a timed day timeline that can be stepped through in order
+  or left out, and a write-anyway route where no role fits
+
 - Zoom detail set primitive added in `catalog/primitives.md` —
   an item on a zoomable canvas carries stated overview,
   intermediate, and full-detail forms swapped at canvas-wide
