@@ -18936,7 +18936,7 @@
       "category": "primitives",
       "type": "changelog",
       "accessed": "2026-12-29",
-      "notes": "Changelog entry dated 22 December 2026, opened and verified live: a dedicated read-only field component added for non-editable form values, alongside other component additions in the same release. Changelog entry dated 12 December 2026, re-read 29 December 2026: quick-fill presets added to the number field component, offering common preset values beside the editable field."
+      "notes": "Changelog entry dated 22 December 2026, opened and verified live: a dedicated read-only field component added for non-editable form values, alongside other component additions in the same release. Changelog entry dated 12 December 2026, re-read 29 December 2026: quick-fill presets added to the number field component, offering common preset values beside the editable field. The same 22 December 2026 entry, re-read 29 December 2026, also adds a full-screen-on-mobile form to the dialog component."
     },
     {
       "title": "Design system release notes December 2026",

@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- Dialog primitive extended in
+  `catalog/primitives.md` —
+  a form dialog that needs
+  the whole screen on a
+  narrow phone uses a
+  width-based full-screen
+  form of the same dialog,
+  with title, close control,
+  and actions fixed while
+  the body scrolls, and
+  values, scroll place, and
+  focus kept when the width
+  crosses the boundary
+
 - Focus group primitive
   extended in
   `catalog/primitives.md` —
