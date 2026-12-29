@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Ball pit text primitive added in
+  `catalog/primitives.md` — short
+  display words standing in a shallow
+  bed of loose coloured balls that a
+  pointer or finger pushes through:
+  the words stay real text and
+  readable with every ball removed,
+  pushing changes no state and never
+  intercepts presses or traps
+  scrolling, and a still bed or plain
+  text replaces the effect under
+  reduced motion and on narrow
+  screens, unlike fur text or neon
+  sign text. Source record extended.
+
 - Fur text primitive added in
   `catalog/primitives.md` — short
   display words formed by fine
