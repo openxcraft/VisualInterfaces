@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Skeleton handoff primitive added in
+  `catalog/primitives.md` — a placeholder
+  layer over real content held hidden and
+  inert until it is ready: nothing
+  half-ready can be focused, pressed, or
+  read aloud, the container stays marked
+  busy, both layers swap in one step at
+  the same size with no layout shift and
+  no focus move, loading and loaded are
+  each announced once through one polite
+  status line, and a failed load shows a
+  plain error with retry rather than
+  partial content, unlike the skeleton
+  row's placeholder shapes alone.
+  Source record extended.
+
 - Summary callout primitive added in
   `catalog/primitives.md` — one short
   takeaway above a report or detail
