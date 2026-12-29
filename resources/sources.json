@@ -22905,6 +22905,14 @@
    "type": "component documentation",
    "accessed": "2026-12-29",
    "notes": "Page opened and verified live 29 December 2026: a ring that starts full and empties clockwise over a ticket hold with the exact time in digits at its centre, an urgent form under a minute, a tap opening a short anchored explanation that closes on a second tap, interaction elsewhere, or after six seconds, use only where tickets are actually held, expiry handed to a separate sheet, and a spoken name stating the time left to complete the booking."
+  },
+  {
+   "title": "Status dot with tooltip as a focus stop, 22 December 2026",
+   "url": "https://starstruk.ai/repository/meta/astryx/release/v0.7.33",
+   "category": "primitives",
+   "type": "release notes",
+   "accessed": "2026-12-29",
+   "notes": "Release notes dated 22 December 2026, opened and verified live 29 December 2026: fixes for status dot tooltips, and a standalone status dot with a tooltip becoming a focus stop, listed beside linked-item focus rings and hover card focus fixes in the same release."
   }
  ]
 }

@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Status dot primitive added in
+  `catalog/primitives.md` — a small mark
+  showing one current state on a portrait
+  tile, row, or table cell, never by colour
+  alone, with the state named in real text,
+  a fixed legend, a hollow unknown form, a
+  standalone form that is its own focus stop
+  where it carries a short explanation, and
+  quiet in-place updates. 1 new source
+  record.
+
 - Hold timer ring primitive added in
   `catalog/primitives.md` — a ring that
   empties as a real reservation runs down
