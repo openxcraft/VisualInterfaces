@@ -22873,6 +22873,14 @@
    "type": "component documentation",
    "accessed": "2026-12-29",
    "notes": "Page opened and verified live 29 December 2026, added 27 December 2026: a list filtered from one typed line where a finished key and value pair settles into a two-tone token, keys and values are suggested under the caret, loose words search the text, the number left stands at the end of the line, a pair still being typed is not yet applied, an answer to an older query is dropped, and states cover empty, key and value suggestions, editing a token, excluded, unknown key, no results, word not found, half-typed key, and unavailable."
+  },
+  {
+   "title": "Sidebar activity row component documentation",
+   "url": "https://www.themes.dev/components/sidebar-item/sidebar-item-03/",
+   "category": "primitives",
+   "type": "component documentation",
+   "accessed": "2026-12-29",
+   "notes": "Page opened and verified live 29 December 2026, added 27 December 2026: sidebar rows with one status place at the right end holding a count, a running ring, a live mark, a finished tick, a muted bell, or a failure with retry, swapped for quick actions on hover; states cover default, row hover, menu open, current row, unread, over 99, rename, long name, and folded, with a folded form showing only icons with the sign on the corner and a set time before a finished tick fades."
   }
  ]
 }

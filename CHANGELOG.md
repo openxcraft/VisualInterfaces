@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Sidebar activity row primitive added in
+  `catalog/primitives.md` — side navigation rows
+  with one status place at the end (unread count,
+  running ring, live mark, finished tick, muted
+  mark, or failure with retry) in a stated
+  priority order, status spoken in words, quick
+  actions replacing that place on hover only
+  where nothing urgent is hidden and reachable
+  by keyboard and touch, a finished tick that
+  may fade while its result persists, and a
+  folded-rail form with the sign on the icon
+  corner. 1 new source record.
+
 - Range histogram primitive added in
   `catalog/primitives.md` — bars showing how many
   items fall in each step of a value scale, set
