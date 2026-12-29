@@ -23089,6 +23089,14 @@
       "type": "article",
       "accessed": "2026-12-29",
       "notes": "Page opened and verified live 29 December 2026: a platform note dated 18 December 2026 adds controls to the ordinary image element so spatial photos and immersive panoramas present with browser-drawn controls on supporting headset software, with conventional still display expected elsewhere and cautions about controls appearing in galleries and thumbnail lists."
+    },
+    {
+      "title": "Scheduling timeline block, December 2026 component changelog",
+      "url": "https://rhoe.syadah.my.id/docs/changelog",
+      "category": "patterns",
+      "type": "changelog",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026: the entry dated 26 December 2026 adds a composable scheduling timeline canvas with scrolling in both directions, pinned two-tier date headers, resize handles on both bar edges, summary rollups, optional cross-row dragging, stacked multi-bar resource rows, milestones, and live right-angled dependency connectors."
     }
   ]
 }

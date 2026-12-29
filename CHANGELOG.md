@@ -7,6 +7,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Timeline view pattern extended in
+  `catalog/patterns.md` — the
+  scheduling-chart form now covers a
+  pinned two-tier date header over a
+  canvas scrolling in both directions
+  without moving bars in view, summary
+  rollup bars spanning their group and
+  never edited directly, stacked bars
+  in one resource row with clashes
+  named in words, edge-handle resizing
+  with the new date stated and keyboard
+  reach, and right-angled dependency
+  connectors that redraw live and refuse
+  a circle or an impossible date with
+  the reason in place.
+  Source record added.
+
 - Skeleton handoff primitive added in
   `catalog/primitives.md` — a placeholder
   layer over real content held hidden and
