@@ -192,6 +192,23 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Dialog viewport primitive
+  added in
+  `catalog/primitives.md` — a
+  full-screen scrolling layer
+  holds a modal panel taller
+  than the screen so it
+  scrolls as one piece over
+  a fixed, inert page, with
+  margins at both ends of
+  the scroll, short panels
+  centred, focus trapped and
+  scrolled fully into view,
+  and no nested scrolling
+  with a scrolling dialog
+  body. Source record notes
+  extended.
+
 - Menu arrow primitive in
   `catalog/primitives.md` —
   a small pointer on an

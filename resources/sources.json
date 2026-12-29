@@ -23216,7 +23216,7 @@
       "category": "primitives",
       "type": "release-notes",
       "accessed": "2026-12-29",
-      "notes": "Page opened and verified live 29 December 2026, December 2026 entry: a new unstyled part shows how long a toast has left, alongside a scrolling dialog viewport and a menu arrow pointing at its trigger. The menu arrow part is recorded in the primitives catalogue in this cycle; the scrolling dialog viewport part remains noted here only."
+      "notes": "Page opened and verified live 29 December 2026, December 2026 entry: a new unstyled part shows how long a toast has left, alongside a scrolling dialog viewport and a menu arrow pointing at its trigger. The menu arrow part and the scrolling dialog viewport part are both recorded in the primitives catalogue."
     }
   ]
 }
