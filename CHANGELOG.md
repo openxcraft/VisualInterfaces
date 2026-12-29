@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- Text input primitive extended in `catalog/primitives.md` —
+  where a field shell holds inner buttons beside the editor,
+  the focus ring belongs to the editor alone and appears only
+  while the editor holds focus; each inner button keeps its
+  own tab stop, name, and focus mark, shell padding still
+  lands in the editor, and whole-value state styling stays
+  distinct from the focus mark
+
 - Tree view pattern extended in `catalog/patterns.md` —
   keyboard focus is tracked by the node's own identity rather
   than its row position, so rows loading or collapsing above
