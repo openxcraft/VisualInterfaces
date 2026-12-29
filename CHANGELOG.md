@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- Floating toolbar primitive
+  added in
+  `catalog/primitives.md` —
+  a compact bar of direct
+  actions floats over the
+  work with its own named
+  drag handle and visible
+  focus, dragging triggers
+  nothing else, arrow keys
+  move it and Escape puts
+  it back, it never covers
+  the selection or caret,
+  and narrow screens dock
+  it to one edge
+
 - Menubar primitive added in
   `catalog/primitives.md` — the
   commands of an application or

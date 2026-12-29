@@ -23201,6 +23201,14 @@
       "type": "release-notes",
       "accessed": "2026-12-29",
       "notes": "Page opened and verified live 29 December 2026: menubar listed among the 22 December 2026 additions as the menus of an application in a row, with a marker that slides under the open one."
+    },
+    {
+      "title": "Design system themes changelog, December 2026 floating toolbar",
+      "url": "https://www.telerik.com/design-system/docs/themes/release-notes/changelog/",
+      "category": "primitives",
+      "type": "release-notes",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026, release dated 22 December 2026: a floating toolbar gained a focus indicator on its drag handle and spacing settings for that handle, alongside property grid and tree list additions."
     }
   ]
 }
