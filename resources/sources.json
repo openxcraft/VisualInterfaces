@@ -23113,6 +23113,30 @@
       "type": "release notes",
       "accessed": "2026-12-29",
       "notes": "Release page opened and verified live 29 December 2026, published 29 December 2026: a new experimental option shows picker and menu overlays in the browser top layer through the native popover form, staying beside the target in the document, unclipped by overflow or transform ancestors, above dialogs and other libraries, and usable inside a modal dialog, with outside-click, Escape, focus, events, and motion unchanged; the option applies to the whole application, is off by default, and browsers without support keep the earlier behaviour, with the same markup rendered on the server. Dialogs and drawers are wrapped in place in a native modal dialog, or a manual popover when not modal, stacking above earlier dialogs with the rest of the page inert while modal and Escape closing only the topmost; popovers, confirmation popups, tooltips, toasts, image preview, gallery full screen, and tours are not in the top layer yet and are hidden behind a modal dialog or drawer they are opened from."
+    },
+    {
+      "title": "Hobby tracking, consistency heatmap, and collections, December 2026",
+      "url": "https://hobbyyit.com/hobby-tracking-app",
+      "category": "patterns",
+      "type": "documentation",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026: practice time, reading progress, and collections in one workspace, each pursuit with its own unit and weekly goal, sessions logging minutes, item counts, date, and a reflection note, a 14-week consistency heatmap with streak and milestones, dormant pursuits highlighted gently after 14 days rather than shamed, offline guest mode in local browser storage with three sample pursuits, free up to three hobbies with unlimited logging, and paid tiers for unlimited hobbies, sync, and export."
+    },
+    {
+      "title": "Music practice log, timer, and weekly summary, December 2026",
+      "url": "https://tonelume.com/practice-planner/",
+      "category": "patterns",
+      "type": "documentation",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026, updated 26 December 2026: start and stop timer adding dated sessions to a log kept in browser storage with no account, sessions under ten seconds discarded as accidental, last seven days as bars with weekly total, days practised, and streak counted back from today or yesterday, manual session entry, removal updating totals at once, weekly goals and spreadsheet export free, timer surviving reload by storing the start moment, and plain limits that nothing listens and no reminder is sent."
+    },
+    {
+      "title": "Booking flow steps, live summary, and peak times, December 2026",
+      "url": "https://iftiak.com/journal/booking-flow-ux",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026: a booking flow cut from nine steps to four grouped steps (service, schedule, extras, review) with progress on every step, a live summary and running total beside the steps, group size asked on the first step because it can change price, peak times marked on the schedule step, an availability alert when no slot fits, account and coupon asked only at review, and memberships, packs, and gift cards usable inside the flow, each pattern paired with its trade-off."
     }
   ]
 }

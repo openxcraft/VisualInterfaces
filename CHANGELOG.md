@@ -5,6 +5,44 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ## [Unreleased]
 
+### Changed
+
+- Call screening, Appointment
+  check-in, and Worm bin feeding,
+  tower, and castings harvest log
+  rows extended in
+  `catalog/patterns.md` — unknown
+  callers get one three-choice
+  privacy setting (ring, screen, or
+  silence) with screened and
+  silenced calls still listed,
+  scope limits, on-device
+  transcription, language choice
+  and packs, and phased arrival
+  stated plainly; booked and
+  walk-in appointments share one
+  published queue rule with
+  phone-browser joining, own-entry
+  position and rounded wait,
+  weak-connection fallback,
+  ticket-number-only public
+  displays, and absent-versus-
+  no-show handling; worm bins gain
+  surface-area sizing, a biomass
+  feeding allowance, bedding apart
+  from food, moisture band with
+  squeeze-test entry, health-flag
+  troubleshooting, and migration
+  harvest with castings, worms
+  returned, and drained liquid
+  recorded apart. Three new
+  roadmap actions added for a hobby
+  practice and collection log, a
+  music practice timer and portable
+  log, and a short booking flow
+  with live summary and peak-time
+  marking. Source records added.
+
 ### Added
 
 - Undo window primitive
