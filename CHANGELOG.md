@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Hold timer ring primitive added in
+  `catalog/primitives.md` — a ring that
+  empties as a real reservation runs down
+  with the exact time in digits at its
+  centre, shown only while something is
+  genuinely held, an urgent form under a
+  stated threshold, a short anchored
+  explanation on press, announcements only
+  at the threshold and expiry, and expiry
+  replaced by the stated outcome rather
+  than a quiet restart. 1 new source
+  record.
+
 - Month picker primitive added in
   `catalog/primitives.md` — a grid of the
   twelve months of one year under a year

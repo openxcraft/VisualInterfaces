@@ -22897,6 +22897,14 @@
    "type": "component documentation",
    "accessed": "2026-12-29",
    "notes": "Page opened and verified live 29 December 2026: a grid of the 12 months of a year with the year in the header, for a billing period, report month, or card expiry; one tab stop with arrows, home/end, and page keys moving by year; months outside earliest/latest limits shown but not choosable; each month named with month and year and its chosen state; year heading announced on change; month names following page language with arrow sides swapped in right-to-left layouts."
+  },
+  {
+   "title": "Hold timer component: countdown ring with anchored explanation",
+   "url": "https://wbk-design.github.io/wbk-ds3/design-system/components/hold-timer.html",
+   "category": "primitives",
+   "type": "component documentation",
+   "accessed": "2026-12-29",
+   "notes": "Page opened and verified live 29 December 2026: a ring that starts full and empties clockwise over a ticket hold with the exact time in digits at its centre, an urgent form under a minute, a tap opening a short anchored explanation that closes on a second tap, interaction elsewhere, or after six seconds, use only where tickets are actually held, expiry handed to a separate sheet, and a spoken name stating the time left to complete the booking."
   }
  ]
 }
