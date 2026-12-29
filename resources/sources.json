@@ -22857,6 +22857,14 @@
    "type": "changelog",
    "accessed": "2026-12-29",
    "notes": "Page opened and verified live 29 December 2026, release dated 28 December 2026: a multi-line text box can start at a set number of rows and grow with its text, with a maximum number of rows shown before the text scrolls inside the box, and older browsers showing the fixed starting rows instead."
+  },
+  {
+   "title": "Restricted value component documentation",
+   "url": "https://docs.artisanpackui.dev/documentation/react/components/feedback/restricted-value",
+   "category": "primitives",
+   "type": "component documentation",
+   "accessed": "2026-12-29",
+   "notes": "Page opened and verified live 29 December 2026: a value hidden from the present viewer is stated in words with a lock mark, as an inline pill or a notice above a table, one per view rather than one per row, the hidden value never sent to the viewer and held in no attribute or tooltip, plain text taking no focus, and distinct from a locked field whose value stays visible."
   }
  ]
 }

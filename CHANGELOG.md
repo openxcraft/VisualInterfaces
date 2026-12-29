@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Restricted value primitive added in
+  `catalog/primitives.md` — a statement in words,
+  with a lock mark as decoration, that a value is
+  hidden from the present viewer and what would
+  show it, as an inline pill or one notice above
+  the table it covers rather than one per row, the
+  hidden value never sent to the viewer, plain text
+  taking no focus, and distinct from a locked field
+  whose value stays visible. 1 new source record.
+
 - Growing text area primitive added in
   `catalog/primitives.md` — a multi-line box that
   starts at a set number of rows, grows line by line
