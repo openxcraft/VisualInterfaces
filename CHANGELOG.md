@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Undo window primitive
+  added in `catalog/primitives.md`
+  — recent changes that can
+  still be taken back listed
+  with the time left stated in
+  figures beside a draining
+  bar, undo restoring the
+  earlier state in full, and an
+  expired entry staying listed
+  with the next best step in
+  place of undo rather than
+  vanishing silently; distinct
+  from the toast, the hold
+  timer ring, and confirmation
+  before the change.
 - Top-layer overlay primitive
   added in `catalog/primitives.md`
   — one layering rule for every
