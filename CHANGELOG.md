@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Width-aware component preview
+  primitive added in
+  `catalog/primitives.md` — a working
+  preview under the page title at
+  narrow widths at close to real size,
+  named width choices only where the
+  layout changes with width, no width
+  choice where it never changes, and a
+  full-screen form that returns to the
+  same place and chosen width.
+  Existing source record updated.
+
 - Badge primitive extended in
   `catalog/primitives.md` — grouped
   badges in one flush strip on a shared
