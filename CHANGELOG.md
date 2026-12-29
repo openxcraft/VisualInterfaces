@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Combobox primitive added in
+  `catalog/primitives.md` — a text
+  field whose typing narrows a popup
+  list of options: the toggle opens
+  the full list without typing, arrow
+  keys move the active option while
+  focus stays in the field, Enter
+  commits and Escape restores the
+  earlier value, typed words are
+  never silently replaced with the
+  nearest match, and the read-only
+  form keeps the value focusable and
+  submitted while the popup stays
+  shut, unlike the disabled form.
+  Source record extended.
+
 - Immersive image primitive added in
   `catalog/primitives.md` — one still
   image carries browser-drawn controls
