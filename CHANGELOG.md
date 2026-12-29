@@ -7,6 +7,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Tile grid map primitive added in
+  `catalog/primitives.md` — one equal
+  tile per region in rough geographic
+  order, shaded by value with a key
+  stating each step's range: a small
+  region is never dwarfed by a large
+  one, missing regions stay labelled
+  as no data rather than zero, tiles
+  keep a tappable size with a readout
+  line and a plain table alternative,
+  and the map is never used where
+  exact location, distance, or area
+  is the point, unlike a true
+  geographic map or a treemap chart.
+  Source record extended.
+
 - Ball pit text primitive added in
   `catalog/primitives.md` — short
   display words standing in a shallow
