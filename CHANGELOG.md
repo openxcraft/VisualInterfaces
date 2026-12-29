@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Typed filter line primitive added in
+  `catalog/primitives.md` — one text line that
+  filters a list as it is typed, a finished key
+  and value pair settling into a two-tone token,
+  keys and values suggested under the caret, a
+  pair still being typed filtering nothing until
+  typing rests, unknown keys and unfound words
+  marked and named rather than dropped, the
+  number left stated in words at the end of the
+  line with stale answers dropped, and the whole
+  line plain text that can be copied, saved, and
+  carried in a page address. 1 new source record.
+
 - Restricted value primitive added in
   `catalog/primitives.md` — a statement in words,
   with a lock mark as decoration, that a value is

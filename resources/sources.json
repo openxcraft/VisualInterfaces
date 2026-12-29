@@ -22865,6 +22865,14 @@
    "type": "component documentation",
    "accessed": "2026-12-29",
    "notes": "Page opened and verified live 29 December 2026: a value hidden from the present viewer is stated in words with a lock mark, as an inline pill or a notice above a table, one per view rather than one per row, the hidden value never sent to the viewer and held in no attribute or tooltip, plain text taking no focus, and distinct from a locked field whose value stays visible."
+  },
+  {
+   "title": "Typed filter line component documentation",
+   "url": "https://www.themes.dev/components/condition-builder/condition-builder-03/",
+   "category": "primitives",
+   "type": "component documentation",
+   "accessed": "2026-12-29",
+   "notes": "Page opened and verified live 29 December 2026, added 27 December 2026: a list filtered from one typed line where a finished key and value pair settles into a two-tone token, keys and values are suggested under the caret, loose words search the text, the number left stands at the end of the line, a pair still being typed is not yet applied, an answer to an older query is dropped, and states cover empty, key and value suggestions, editing a token, excluded, unknown key, no results, word not found, half-typed key, and unavailable."
   }
  ]
 }
