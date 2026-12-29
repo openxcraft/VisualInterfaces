@@ -23001,6 +23001,14 @@
       "type": "release-notes",
       "accessed": "2026-12-29",
       "notes": "Page opened and verified live 29 December 2026: approval listed among the 25 December 2026 additions as a request made before acting, answered allow once, always, or not at all, never taking the focus, and folding into the answer once given."
+    },
+    {
+      "title": "Welding calculator listing with process settings and heat input",
+      "url": "https://apps.apple.com/sn/app/weldwise-welding-calculator/id6783706623",
+      "category": "patterns",
+      "type": "app listing",
+      "accessed": "2026-12-29",
+      "notes": "Listing opened and verified live 29 December 2026, free with in-app purchases, a paid-once tier beside recurring shop tiers: settings and heat input for wire-fed, tungsten-arc, and stick processes, with process-conditional fields, thickness by length, fraction, or gauge, position-aware starting heat, a coupled result bundle of current range, voltage, wire feed, gas, and polarity, saved setups storing actual machine values apart from recommendations, and values labelled starting points to confirm on a test coupon."
     }
   ]
 }

@@ -15,8 +15,8 @@ version, with Added, Changed, and Fixed sections where they apply.
   thickness-based soak, and temper cycles; and a guitar
   routine of timed steps under one timer, a manual
   chord-change test, and a song-demand helper. Roadmap
-  actions 935-937 completed, actions 938-940 added,
-  coverage matrix updated. 2 new source records.
+  actions 935-937 completed, actions 941-943 added,
+  coverage matrix updated. 1 new source record.
 
 - Inline approval prompt primitive
   added in `catalog/primitives.md` —
