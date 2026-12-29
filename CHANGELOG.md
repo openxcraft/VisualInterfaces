@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- Focus group primitive
+  extended in
+  `catalog/primitives.md` —
+  a disabled entry item no
+  longer takes the whole
+  group out of the Tab
+  order: the one Tab stop
+  passes to the next enabled
+  item, a tab list stays
+  reachable when its
+  selected tab is disabled,
+  and only a fully disabled
+  group leaves the Tab order
+
 - Floating toolbar primitive
   added in
   `catalog/primitives.md` —
