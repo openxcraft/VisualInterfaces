@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Named content slot primitive added in `catalog/primitives.md` —
+  a named place inside a component where the caller
+  supplies the content, every slot listed in one table
+  on the component page with its position, what belongs
+  there, whether it is required, and what shows when it
+  is empty, start and end slots following reading
+  direction around the value, slot content keeping its
+  own name and keyboard route, an empty optional slot
+  collapsing without a gap, and slot controls following
+  the host disabled, busy, and error states honestly,
+  distinct from the text input and card rows.
+  Existing source record updated.
+
 - Floating panel primitive added in `catalog/primitives.md` —
   a non-modal corner window kept beside the main task and
   shown the same way across pages and dialogs, capped by
