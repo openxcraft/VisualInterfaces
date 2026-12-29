@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Floating panel primitive added in `catalog/primitives.md` —
+  a non-modal corner window kept beside the main task and
+  shown the same way across pages and dialogs, capped by
+  its container and lifted clear of dialog footer actions,
+  resized by top and inner side handles within stated
+  limits with a keyboard route and reset, placed in either
+  bottom corner with the width handle moving to match,
+  named as a region, leaving the tab order and
+  accessibility tree while hidden, and returning focus to
+  the opener when closed with focus inside, distinct from
+  the popover panel, sheet, and dialog rows.
+  One source record added.
+
 - Split card primitive added in `catalog/primitives.md` —
   one card divided into two panels by a vertical rule for
   comparing two things of the same kind, each panel with

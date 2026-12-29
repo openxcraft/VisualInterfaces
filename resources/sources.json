@@ -22769,6 +22769,14 @@
       "type": "documentation",
       "accessed": "2026-12-29",
       "notes": "Release notes dated 18 December 2026, opened and verified live 29 December 2026: a workspace release adding dashboard grid and widget components among report, settings, and editor components, with a release review noting that dashboard widgets can be moved and resized without dragging by pressing the grip to pick a widget up, pressing a cell to place it, and using a size chip button to resize it, alongside chart targets of at least 24 pixels and tooltips that stay open while the pointer rests on them."
+    },
+    {
+      "title": "Floating resizable panel component, December 2026",
+      "url": "https://dsdocs.basis.net/overview/recent-updates",
+      "category": "primitives",
+      "type": "documentation",
+      "accessed": "2026-12-29",
+      "notes": "Release list opened and verified live 29 December 2026, entry dated 7 December 2026, with the component page opened the same day: a floating, resizable window showing content the same way across pages and dialogs, toggled open and closed, capped by its containing dialog and lifted clear of the dialog footer, resized by top and side handles within stated limits from a stated starting size, placed in either bottom corner with the width handle moving to match, named as a region for assistive technology, leaving the tab order and accessibility tree while hidden even where content stays mounted, and returning focus to the opener when closed with focus inside."
     }
   ]
 }
