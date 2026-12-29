@@ -23209,6 +23209,14 @@
       "type": "release-notes",
       "accessed": "2026-12-29",
       "notes": "Page opened and verified live 29 December 2026, release dated 22 December 2026: a floating toolbar gained a focus indicator on its drag handle and spacing settings for that handle, alongside property grid and tree list additions."
+    },
+    {
+      "title": "Component library changelog, December 2026 toast remaining-time part",
+      "url": "https://keyframery.com/docs/changelog",
+      "category": "primitives",
+      "type": "release-notes",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026, December 2026 entry: a new unstyled part shows how long a toast has left, alongside a scrolling dialog viewport and a menu arrow pointing at its trigger."
     }
   ]
 }

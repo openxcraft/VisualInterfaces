@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- Toast primitive extended in
+  `catalog/primitives.md` —
+  an auto-dismissing toast may
+  carry a thin remaining-time
+  bar that drains with its
+  timer, freezes when the
+  timer pauses, stays out of
+  the reading order, and is
+  omitted from persistent
+  toasts
+
 - Dialog primitive extended in
   `catalog/primitives.md` —
   a form dialog that needs
