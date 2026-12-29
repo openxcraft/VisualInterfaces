@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Password field primitive extended
+  in `catalog/primitives.md` — while
+  the entered password is being
+  checked, the field locks against
+  typing, deletion, and pasting but
+  keeps focus, and a failed check
+  unlocks it in place with the value
+  kept so the entry can be corrected
+  without retyping.
+  1 new source record.
+
 - Long-document navigation pattern
   extended in `catalog/patterns.md` —
   an automatically built page outline
