@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Skeleton primitive row extended in
+  `catalog/primitives.md` — placeholder
+  lines taking the line height of the text
+  they stand in for, a circle form, a
+  half-second wait before showing and a
+  half-second minimum once shown so fast
+  responses never flash, headings and
+  pagination kept real while rows wait,
+  one shared pulse with a still form, and
+  visibility kept in high-contrast
+  settings. 1 new source record.
+
 - Reference link primitive added in
   `catalog/primitives.md` — a link naming
   one specific object or source rather

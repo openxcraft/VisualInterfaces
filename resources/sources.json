@@ -22953,6 +22953,14 @@
       "type": "release-notes",
       "accessed": "2026-12-29",
       "notes": "Page opened and verified live 29 December 2026: the December 2026 release adds a reference link component for linking to specific objects and sources, and adds standalone link and reference link variants to the metadata item."
+    },
+    {
+      "title": "Design system changelog, December 2026 skeleton timing update",
+      "url": "https://emadhakimi.com/4/changelog/",
+      "category": "primitives",
+      "type": "release-notes",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026: the 22 December 2026 release makes skeleton text take the line height of its place, adds a circle form and a still option, pulses all skeletons on a page together, keeps them visible in high contrast, waits half a second before showing a skeleton and keeps it at least half a second, and keeps table headings and pagination while rows become placeholders with the region marked busy."
     }
   ]
 }
