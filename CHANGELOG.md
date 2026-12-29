@@ -7,6 +7,29 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Glassblowing, blacksmith, and guitar patterns added in
+  `catalog/patterns.md` — a gather working-time view and an
+  annealer stress verdict kept as two questions, with a fit
+  test, a piece log, and a printable card; a steel record
+  laying out the full heat sequence with sourced values,
+  thickness-based soak, and temper cycles; and a guitar
+  routine of timed steps under one timer, a manual
+  chord-change test, and a song-demand helper. Roadmap
+  actions 935-937 completed, actions 938-940 added,
+  coverage matrix updated. 2 new source records.
+
+- Inline approval prompt primitive
+  added in `catalog/primitives.md` —
+  a request standing in the flow
+  before an action is taken on the
+  person's behalf, answered allow
+  once, always allow this kind, or
+  not at all, never taking the focus,
+  with doing nothing counting as a
+  refusal and the answered prompt
+  folding to one line recording the
+  decision. 1 new source record.
+
 - Width-aware component preview
   primitive added in
   `catalog/primitives.md` — a working
