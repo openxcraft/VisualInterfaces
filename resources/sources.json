@@ -23065,6 +23065,14 @@
       "type": "release-notes",
       "accessed": "2026-12-29",
       "notes": "Page opened and verified live 29 December 2026: the 15 December 2026 release adds standalone checkbox examples to the checkboxes component covering default, required, optional, hint text, and error forms, alongside updated checkboxes guidance."
+    },
+    {
+      "title": "Design system changelog, December 2026 record navigation placement",
+      "url": "https://atlas.datanimbus.com/changelog",
+      "category": "patterns",
+      "type": "release-notes",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026: the 8 December 2026 entry puts previous and next record controls last on the page header title row, after a divider, where they never move, after they had shifted with each record's buttons when placed among the header actions."
     }
   ]
 }

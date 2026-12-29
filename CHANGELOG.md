@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Detail view pattern extended
+  in `catalog/patterns.md` — where
+  people work through records one
+  by one, previous and next record
+  controls keep one fixed place in
+  the header, last on the title row
+  after a divider, outside the
+  record's own changing action set,
+  so they never move between
+  records.
+  1 new source record.
+
 - Checkbox primitive extended
   in `catalog/primitives.md` — a
   standalone checkbox carrying a
