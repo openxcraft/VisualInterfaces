@@ -70,6 +70,18 @@ not replace any of the seven above.
 - Set scroll padding on the root element to match fixed chrome, so a
   focused control is never entirely hidden behind a sticky header, banner,
   or launcher when it scrolls into view.
+- When the focused row or control is removed, focus lands somewhere
+  deliberate, never back at the top of the page: deleting a list row
+  moves focus to the next row, or to the previous row where the last
+  row was deleted, and deleting the only row moves it to the list
+  heading or its empty-state action. Closing an inline editor or a
+  save bar returns focus to the first control of that section, or to
+  the control that opened it where that still exists. A dialog that
+  changes step moves focus to the new step's heading or first field,
+  and a flow that produces a value to copy, such as a new key, lands
+  focus on that value with its copy control beside it. Announce what
+  was removed or completed in words as focus moves, so the landing
+  place is not the only sign of what happened.
 
 ## Rules from the current accessibility standard
 

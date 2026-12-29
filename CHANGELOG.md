@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- Focus-landing rules
+  added in
+  `catalog/states.md` —
+  deleting a focused row
+  moves focus to the next
+  or previous row rather
+  than the top of the
+  page, closing an inline
+  editor or save bar
+  returns focus to that
+  section, and stepped
+  dialogs move focus to
+  each new step
+
 - Primary navigation pattern
   extended in
   `catalog/patterns.md` —

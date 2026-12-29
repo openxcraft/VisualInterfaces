@@ -23217,6 +23217,14 @@
       "type": "release-notes",
       "accessed": "2026-12-29",
       "notes": "Page opened and verified live 29 December 2026, December 2026 entry: a new unstyled part shows how long a toast has left, alongside a scrolling dialog viewport and a menu arrow pointing at its trigger. The menu arrow part and the scrolling dialog viewport part are both recorded in the primitives catalogue."
+    },
+    {
+      "title": "Dashboard accessibility release notes, December 2026 focus-keeping update",
+      "url": "https://beta.screenly.io/releases/screenly/26.12.2/accessibility-step-toward-wcag/",
+      "category": "states",
+      "type": "release-notes",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026, 4 December 2026 entry: deleting a row moves keyboard focus to the next row instead of the top of the page, closing an inline editor or save bar moves focus to the first control in that section, stepped dialogs move focus to each new step, and a newly created key receives focus so it can be copied at once. Recorded in the states catalogue as the focus-landing rule for removed rows and closed editors."
     }
   ]
 }
