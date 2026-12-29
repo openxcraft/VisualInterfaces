@@ -335,6 +335,30 @@ The current stable guidelines (2.x) as the build target; the draft 3.0 direction
   items take no part in form submission, so a ticked choice that must
   be sent is mirrored into a real field.
 
+- Track the platform design principles note published 21 December
+  2026: a group note gathering principles from specification review
+  for people designing platform technologies, issued as a stable
+  reference rather than a formal standard, not endorsed as one, and
+  not a checklist that certifies an ordinary site or a new
+  accessibility requirement. Its stated direction puts user needs
+  first, designs for user intent, makes content accessible and
+  widely usable by default, and minimises user data. Practical
+  stance: use it to make hidden defaults discussable in an
+  interface review, not to mark headings satisfied — name the task
+  a flow supports and the evidence it matters, compare each
+  control's label with the change it actually makes, test the
+  simplest path before adding special settings, and list what
+  data the task requires against what is collected merely because
+  a component makes it convenient. Trace the ordinary route first,
+  recording the visible action, the system response, and any
+  information requested at each step, then repeat it by keyboard,
+  on a narrow viewport, with enlarged text, and under a setting
+  that differs from the designer's own. Keep observation separate
+  from inference in review notes — what the screen does, what
+  consequence may follow, and what revision to test — and finish
+  by naming the tradeoff, who carries the extra effort, and what
+  evidence would change the recommendation.
+
 ## States
 
 Every element and page in this group defines all seven states. Missing states are treated as incomplete work.

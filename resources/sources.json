@@ -23281,6 +23281,14 @@
       "type": "component documentation",
       "accessed": "2026-12-29",
       "notes": "Component page opened and verified live 29 December 2026, listed in the library changelog under 13 December 2026: a group of map pins explored together, with a location selected to see its details. Recorded here as the prompt for the map pin cluster primitive; the rules in the catalogue are written independently."
+    },
+    {
+      "title": "Web platform design principles note used as an interface critique",
+      "url": "https://purincess.com/articles/web-platform-principles-interface-critique/",
+      "category": "trends",
+      "type": "article",
+      "accessed": "2026-12-30",
+      "notes": "Page opened and verified live 30 December 2026, published 28 December 2026: a group note published 21 December 2026 gathers platform design principles as a stable reference, not a formal standard, not endorsed as one, and not a checklist certifying an ordinary site. It directs platform designers to put user needs first, design for user intent, make content accessible and widely usable by default, and minimise user data. The article adapts this into an interface review: name the task and its evidence, compare control labels with actual changes, test the simplest path before special settings, list required data against convenient collection, trace the ordinary route then repeat by keyboard, narrow viewport, enlarged text, and differing settings, keep observation separate from inference, and name the tradeoff and its owner."
     }
   ]
 }

@@ -8,6 +8,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 ### Changed
 
 - Standards outlook extended in `trends/2026/standards-outlook.md` —
+  December 2026 platform design principles note tracked as a stable
+  reference rather than a formal standard or site checklist: user
+  needs and intent first, accessible and widely usable defaults,
+  and minimised user data, applied by tracing the ordinary route,
+  comparing labels with actual changes, testing the simplest path
+  before settings, and separating observation from inference with
+  the tradeoff and its owner named
+
+- Standards outlook extended in `trends/2026/standards-outlook.md` —
   December 2026 single-engine image framing tracked: an inset crop and
   zoom in the stylesheet shows a chosen detail from one source image,
   with the complete picture as the fallback, the focal detail kept
