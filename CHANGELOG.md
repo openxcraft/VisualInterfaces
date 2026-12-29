@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Flip dot text primitive added in
+  `catalog/primitives.md` — a short
+  heading or status phrase formed by
+  a grid of flipping discs as on an
+  old station board, with the same
+  words kept as ordinary text, one
+  brief settle in reading order,
+  cycling held long enough to read
+  with a plain list of every phrase,
+  and the settled words shown at once
+  under reduced motion. 1 new source
+  record.
+
 - Glassblowing, blacksmith, and guitar patterns added in
   `catalog/patterns.md` — a gather working-time view and an
   annealer stress verdict kept as two questions, with a fit

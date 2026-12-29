@@ -23009,6 +23009,14 @@
       "type": "app listing",
       "accessed": "2026-12-29",
       "notes": "Listing opened and verified live 29 December 2026, free with in-app purchases, a paid-once tier beside recurring shop tiers: settings and heat input for wire-fed, tungsten-arc, and stick processes, with process-conditional fields, thickness by length, fraction, or gauge, position-aware starting heat, a coupled result bundle of current range, voltage, wire feed, gas, and polarity, saved setups storing actual machine values apart from recommendations, and values labelled starting points to confirm on a test coupon."
+    },
+    {
+      "title": "Component library changelog with flip dot text like an old station board",
+      "url": "https://www.supermotionui.com/changelog",
+      "category": "primitives",
+      "type": "changelog",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026, entry dated 26 December 2026: a flip dot text component likened to an old station board, listed beside a payment card that fills in as a person types and a card with a record that can be turned by hand."
     }
   ]
 }
