@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Queued follow-up messages pattern added in `catalog/patterns.md` —
+  the message input stays open while the current reply or
+  task runs, waiting messages sit above it in sending
+  order marked as waiting in words, each one editable,
+  movable by labelled controls as well as dragging,
+  removable, or sendable straight away with the effect
+  on running work stated first, attachments staying with
+  their message, the list restored in order after a drop
+  or a return visit, and any cap stated before it is
+  reached, distinct from the chat and messaging and
+  offline-first sync rows.
+  Existing source record updated.
+
 - Character count primitive added in `catalog/primitives.md` —
   a short count beside a text field measured against a
   stated limit, written plainly as used or remaining in

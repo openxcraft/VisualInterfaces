@@ -22683,12 +22683,12 @@
       "notes": "Page opened and verified live 28 December 2026: the hint popover form became newly available across the major engines on 14 December 2026; a hint opens without closing an open auto popover when its button sits inside that popover, while clicking a button outside can dismiss the surface first; content needed to complete a task belongs in the page rather than hidden in a hint."
     },
     {
-      "title": "Component changelog: rolling number added 28 December 2026",
+      "title": "Component changelog: rolling number and task queue added 28 December 2026",
       "url": "https://expressive.grenishrai.pro/docs/changelog",
-      "category": "primitives",
+      "category": "patterns",
       "type": "changelog",
-      "accessed": "2026-12-28",
-      "notes": "Page opened and verified live 28 December 2026: a release dated 28 December 2026 added a rolling number that rolls to a new value digit by digit, in any currency, unit, or language, alongside other new components."
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 28 December 2026: a release dated 28 December 2026 added a rolling number that rolls to a new value digit by digit, in any currency, unit, or language, alongside other new components. Re-opened and verified live 29 December 2026: the same 28 December 2026 release added a task queue where messages wait above the prompt while work is busy and can be edited, put in another order, sent right away, or taken out."
     },
     {
       "title": "Floating bottom bars and grouped settings checklist, December 2026",
