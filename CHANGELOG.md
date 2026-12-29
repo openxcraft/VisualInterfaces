@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Range histogram primitive added in
+  `catalog/primitives.md` — bars showing how many
+  items fall in each step of a value scale, set
+  above a two-thumb range control on the same
+  scale, the chosen span shaded across both,
+  end values and the number left stated in
+  words, typed entry beside each thumb, bars
+  outside the span kept visible, a plain table
+  equivalent, and wider steps rather than
+  unreadable slivers at narrow widths.
+  Existing source record updated.
+
 - Typed filter line primitive added in
   `catalog/primitives.md` — one text line that
   filters a list as it is typed, a finished key

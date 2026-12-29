@@ -14967,8 +14967,8 @@
    "url": "https://ui.codeatlas.com.br/changelog/5.0.0/",
    "category": "resources",
    "type": "changelog",
-   "accessed": "2026-12-09",
-   "notes": "Major release 5.0.0 (4 December 2026): a registry of 119 interface rules, each with a check, a reason and a fix, measured on the rendered page from 320 to 1280 px in light and dark modes; one command wires the rule registry, a tool server and a check after every edit into the coding agent in use; defaults keep text readable on any brand colour, labels uncut at 200% text size, and pages no wider than the phone they are on; 272 components across 79 entry points, including a canvas and flow editor, rich text and email, chat blocks, offline apps and label printing."
+   "accessed": "2026-12-29",
+   "notes": "Major release 5.0.0 (4 December 2026): a registry of 119 interface rules, each with a check, a reason and a fix, measured on the rendered page from 320 to 1280 px in light and dark modes; one command wires the rule registry, a tool server and a check after every edit into the coding agent in use; defaults keep text readable on any brand colour, labels uncut at 200% text size, and pages no wider than the phone they are on; 272 components across 79 entry points, including a canvas and flow editor, rich text and email, chat blocks, offline apps and label printing. Re-opened and verified live 29 December 2026: the additions to the root component set include a range histogram, named in the list of new components."
   },
   {
    "title": "Meet Lumen 6: One Design Language for Web, Native, and Figma",
