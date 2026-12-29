@@ -8,6 +8,13 @@ version, with Added, Changed, and Fixed sections where they apply.
 ### Changed
 
 - Standards outlook extended in `trends/2026/standards-outlook.md` —
+  December 2026 single-engine image framing tracked: an inset crop and
+  zoom in the stylesheet shows a chosen detail from one source image,
+  with the complete picture as the fallback, the focal detail kept
+  inside the inset at every container shape, and any detail the crop
+  adds stated in the caption
+
+- Standards outlook extended in `trends/2026/standards-outlook.md` —
   native menu elements tracked as one-engine horizon work for early
   2027: a menu bar as one tab stop, dropped item lists anchored to
   their invoker, tickable and single-choice items with states kept by
