@@ -7,6 +7,12 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- Standards outlook extended in `trends/2026/standards-outlook.md` —
+  December 2026 accessible-name computation drafts tracked as horizon
+  work with no conformance change, and the computed spoken name treated
+  as the test result: it contains the visible label, speech input works
+  by the visible words, and names are rechecked after state changes
+
 - Sheet primitive extended in `catalog/primitives.md` — a bottom sheet
   resting at more than one height names each stop and reaches it by
   drag, a plain expand and collapse control, and keyboard, dragging

@@ -297,6 +297,23 @@ The current stable guidelines (2.x) as the build target; the draft 3.0 direction
   keep the visible trigger primary, since intercepting an edge
   swipe there takes a gesture the person expects the system to own.
 
+- Track the accessible-name computation drafts published 16 December
+  2026: updated drafts cover how a control's spoken name and description
+  are calculated and how page semantics map into platform accessibility
+  interfaces, with one mapping at candidate-recommendation stage and the
+  rest still working drafts, one of them explicitly not ready to build
+  from. They change no conformance target and replace nothing in the
+  current guidelines. Practical stance: treat the computed name as the
+  test result, not the presence of a naming attribute — a hidden label
+  can override the visible wording, so the spoken name contains the
+  visible label, ideally starting with it, speech input can activate a
+  control by its visible words, repeated generic names such as a bare
+  close or menu are distinguished by purpose, longer help sits in the
+  description rather than the name, and names are rechecked after state
+  changes such as loading, error, and expansion, since a fix in one
+  browser and assistive-technology pairing can expose a mismatch in
+  another.
+
 ## States
 
 Every element and page in this group defines all seven states. Missing states are treated as incomplete work.

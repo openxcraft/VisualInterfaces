@@ -23233,6 +23233,14 @@
       "type": "article",
       "accessed": "2026-12-29",
       "notes": "Page opened and verified live 29 December 2026, published 18 December 2026: current drawer primitives add a dedicated swipe area, on-screen keyboard handling so inputs are not pushed off screen, multi-stop snap points, and a smooth handoff between dragging a sheet and scrolling its internal content. Recorded in the primitives catalogue as resting-height stops, swipe-area, and keyboard rules for the sheet primitive."
+    },
+    {
+      "title": "Accessible names for buttons and forms, December 2026 draft update",
+      "url": "https://adaaccess.group/blog/accessible-names-buttons-forms-w3c-2026-drafts/",
+      "category": "trends",
+      "type": "article",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026, reporting draft status as of 22 December 2026: updated accessible-name computation and accessibility mapping drafts published 16 December 2026, one at candidate-recommendation stage and the rest working drafts, changing no conformance target. Recorded in the standards outlook as horizon work, with the computed spoken name treated as the test result rather than the presence of a naming attribute."
     }
   ]
 }
