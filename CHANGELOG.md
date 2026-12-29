@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Ruler index primitive added in `catalog/primitives.md` —
+  a contents list drawn as a graduated scale, a long tick
+  and section name per section with short ticks between,
+  the scale stating what it measures so evenly spaced short
+  ticks never imply equal section lengths, only long ticks
+  as named links with the current section in words, names
+  revealed on focus as well as hover and always shown
+  where hover is unavailable, short ticks dropped before
+  labels where height runs short, and instant change under
+  reduced motion. 1 new source record.
+
 - Snowboard, natural dye, and boxing patterns added in
   `catalog/patterns.md` — a snowboard day logged in a few
   taps on the lift and finished in the evening, with a
