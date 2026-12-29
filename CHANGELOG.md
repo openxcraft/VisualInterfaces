@@ -45,6 +45,22 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Stacked sheets pattern
+  added in `catalog/patterns.md`
+  — nested levels of settings or
+  choices open as sheets above
+  the sheet underneath, each
+  lower sheet slightly smaller
+  with its top edge showing,
+  back closing only the top
+  level with focus, scroll, and
+  pending choices restored, an
+  unsaved change settled in
+  place before stepping back,
+  and the same levels becoming
+  centred dialogs on wide
+  screens. Source record added.
+
 - App shell pattern
   added in `catalog/patterns.md`
   — one frame for signed-in

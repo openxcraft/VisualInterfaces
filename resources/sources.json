@@ -23145,6 +23145,14 @@
       "type": "documentation",
       "accessed": "2026-12-29",
       "notes": "Page opened and verified live 29 December 2026: the frame of every signed-in page, with a skip link targeting a focusable main landmark, one named navigation landmark whose sections pair icons with words and carry no heading before the page heading, a fold control stating its expanded state, a folded rail whose sections become one-at-a-time disclosures rather than menus, a drawer under 1024 pixels that starts closed and out of the tab order, a column foot outside the navigation landmark with sign-out as a submitting form, a whole-application banner as a named aside with no live role and remembered dismissal, and a busy content area whose status region sits outside the main landmark, is written only after a wait threshold, and is emptied on arrival; current links use a current marker and a line, empty sections are not rendered, closed sections show one sentence and one opening link, print hides the bar and column, and the folded state is remembered so the server renders the right width from the first byte."
+    },
+    {
+      "title": "Bottom sheet stack variation: nested levels with visible top edges, December 2026",
+      "url": "https://github.com/asabirov/sketch-skill/issues/233",
+      "category": "patterns",
+      "type": "pattern proposal",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026, proposed 27 December 2026: a bottom sheet for a short set of choices gains a stack variation where settings open in levels and each row opens a deeper sheet above the open one; sheets below the top sheet are slightly smaller each with their top edges showing, states cover one, two, and three levels plus long title, tall content, hover and focus, and an unsaved change, and on a wide screen each level is a dialog in the centre while on a tablet the menu opens beside the foot of a narrow side rail."
     }
   ]
 }
