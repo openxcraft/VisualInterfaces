@@ -45,6 +45,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Hover card primitive added in
+  `catalog/primitives.md` — a
+  name or reference previews its
+  destination in a small anchored
+  card after a short pointer rest
+  or on keyboard focus, closing
+  without swallowing the next
+  focus move, while a touch tap
+  still follows the trigger as a
+  plain link. Source record
+  notes extended.
+
 - Priority-plus navigation
   pattern added in
   `catalog/patterns.md` — the
