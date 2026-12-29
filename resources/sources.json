@@ -23304,7 +23304,7 @@
       "category": "primitives",
       "type": "design system release notes",
       "accessed": "2026-12-30",
-      "notes": "Page opened and verified live 30 December 2026, published 18 December 2026. A nested menu item can preview its submenu on hover without moving keyboard focus, while pointing the click and keyboard target at the same panel lets a person open it deliberately; Escape dismisses the preview. The same notes cover revealing more detail as a viewport zooms in and protecting unsaved edits in a closable workspace panel."
+      "notes": "Page opened and verified live 30 December 2026, published 18 December 2026. A nested menu item can preview its submenu on hover without moving keyboard focus, while pointing the click and keyboard target at the same panel lets a person open it deliberately; Escape dismisses the preview. The same notes cover revealing more detail as a viewport zooms in and protecting unsaved edits in a closable workspace panel. Re-read live 30 December 2026 for the zoom detail set: a simple overview view, an intermediate view, and full detail switch at stated viewport thresholds, each view stays mounted so zooming out and back loses no input values, and a hand-drawn chart form can read the current detail level and pause work while out of view."
     },
     {
       "title": "Phone screen patterns, December 2026 foot edit panel and bottom search",

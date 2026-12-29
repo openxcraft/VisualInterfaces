@@ -7,6 +7,13 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- Zoom detail set primitive added in `catalog/primitives.md` —
+  an item on a zoomable canvas carries stated overview,
+  intermediate, and full-detail forms swapped at canvas-wide
+  zoom thresholds, with identity, selection, and entered
+  values surviving the swap, only the visible form announced
+  or reachable, and a non-zoom route to the full detail
+
 - Text input primitive extended in `catalog/primitives.md` —
   where a field shell holds inner buttons beside the editor,
   the focus ring belongs to the editor alone and appears only
