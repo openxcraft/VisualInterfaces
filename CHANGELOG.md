@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Interface migration with coexisting
+  screens pattern added in
+  `catalog/patterns.md` — a redesigned
+  interface released screen by screen
+  with new and current screens live
+  together, one release map, advance
+  notice per group, records and settings
+  stated untouched, pointers where
+  things moved, a route back where a
+  task is blocked, and a stated end date
+  for the old screens. 1 new source
+  record.
+
 - Form flow pattern row extended in
   `catalog/patterns.md` — one
   announcement path for a failed

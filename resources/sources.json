@@ -22969,6 +22969,14 @@
       "type": "component documentation",
       "accessed": "2026-12-29",
       "notes": "Page opened and verified live 29 December 2026: a number input for quantities, prices, and measurements with bounds, step, large step, and small step, locale formatting while the form submits the raw number, a commit callback once an interaction ends, optional wheel stepping on a focused field, and a scrub area wrapping a label or icon to change the value by dragging; arrow keys step, shift or page keys take a large step, alt takes a small step, home and end jump to the bounds, and the step buttons repeat while held and stay out of the tab order."
+    },
+    {
+      "title": "Interface redesign rollout page, December 2026 to April 2027",
+      "url": "https://netlex.io/en/lp/new-netlex-interface",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026: a redesigned interface rolling out gradually from December 2026 to April 2027 in four releases, each bringing a set of screens only after testing, with timeframes rather than firm dates, a pause over the year-end holidays, an early group using the most-used screens first and giving feedback, notice before each major change, new and current screens coexisting until April 2027, and records, templates, workflows, permissions, and integrations staying exactly where they are with nothing to migrate or redo."
     }
   ]
 }
