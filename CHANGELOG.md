@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Form flow pattern row extended in
+  `catalog/patterns.md` — one
+  announcement path for a failed
+  submission, so a focused error summary
+  that is read out is not repeated by
+  per-field announcements, while the
+  inline messages stay visible and
+  linked to their fields. Existing
+  source record updated.
+
 - Number field primitive row extended in
   `catalog/primitives.md` — a scrub area on
   the label or an icon dragged sideways to

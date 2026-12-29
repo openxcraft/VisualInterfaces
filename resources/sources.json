@@ -800,7 +800,7 @@
       "category": "primitives",
       "type": "article",
       "accessed": "2026-12-29",
-      "notes": "Design-system update: date-field accessibility rebuild, callout promotion, new tokens (sub-size icons, highlight backgrounds, raised-surface elevation). October-December 2026 update opened and verified live 29 December 2026: menu supports selectable options displayed with a switch; also segmented control with select fallback, calendar date-range selection with hover previews and keyboard cancellation, form control over field error announcements to avoid duplicates beside an error summary, and toggle group chip spacing."
+      "notes": "Design-system update: date-field accessibility rebuild, callout promotion, new tokens (sub-size icons, highlight backgrounds, raised-surface elevation). October-December 2026 update opened and verified live 29 December 2026: menu supports selectable options displayed with a switch; also segmented control with select fallback, calendar date-range selection with hover previews and keyboard cancellation, form control over field error announcements to avoid duplicates beside an error summary, and toggle group chip spacing. Form flow row extended 29 December 2026 with the single announcement path rule for error summaries beside inline field messages."
     },
     {
       "title": "Data-table changelog 2026",
