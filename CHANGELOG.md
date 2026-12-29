@@ -7,6 +7,24 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Summary callout primitive added in
+  `catalog/primitives.md` — one short
+  takeaway above a report or detail
+  view, with a heading stating the
+  conclusion, one to three supporting
+  figures, and the period and scope
+  they cover: every figure matches
+  the detail below under the same
+  filters and rounding, the callout
+  updates with the detail and never
+  shows stale numbers as current,
+  tone is carried by words rather
+  than colour alone, and it stays
+  plain reading matter rather than
+  an alert, unlike a metric card or
+  an announcement bar.
+  Source record extended.
+
 - Tile grid map primitive added in
   `catalog/primitives.md` — one equal
   tile per region in rough geographic
