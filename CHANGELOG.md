@@ -7,6 +7,31 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Top-layer overlay primitive
+  added in `catalog/primitives.md`
+  — one layering rule for every
+  overlay: the panel stays beside
+  its trigger in the document
+  order yet renders above the
+  page, unclipped by scrolling or
+  transformed ancestors and
+  without hand-assigned stacking
+  numbers, stays usable inside a
+  modal dialog, stacks in opening
+  order with Escape closing only
+  the topmost layer, and keeps the
+  plain overlay's dismissal,
+  focus, events, and motion;
+  unsupported browsers keep the
+  earlier behaviour in full, the
+  mode is opt-in for the whole
+  interface while it settles, and
+  surfaces not yet covered, such
+  as tooltips and toasts opened
+  from a modal, must be audited so
+  they are not hidden behind it.
+  Source record added.
+
 - Mask input primitive added in
   `catalog/primitives.md` — a field
   for values with one fixed shape,

@@ -23105,6 +23105,14 @@
       "type": "changelog",
       "accessed": "2026-12-29",
       "notes": "Page opened and verified live 29 December 2026: the release dated 7 December 2026 adds a mask input component, and its documentation page, opened from the changelog, describes a field for values with a fixed format where only the varying characters are typed, fixed characters are skipped automatically, characters that do not fit are rejected, pasted and autofilled values may include or omit the fixed characters, an optional trailing section is valid empty or full but not partial, the submitted value may include or omit the fixed characters, a concealed form cannot be copied, and completion is signalled on edit but not when the value is set from code."
+    },
+    {
+      "title": "Component library release, December 2026 top-layer overlay option",
+      "url": "https://github.com/e-xiste/exhaustive-ui/releases/tag/v22.26.0",
+      "category": "primitives",
+      "type": "release notes",
+      "accessed": "2026-12-29",
+      "notes": "Release page opened and verified live 29 December 2026, published 29 December 2026: a new experimental option shows picker and menu overlays in the browser top layer through the native popover form, staying beside the target in the document, unclipped by overflow or transform ancestors, above dialogs and other libraries, and usable inside a modal dialog, with outside-click, Escape, focus, events, and motion unchanged; the option applies to the whole application, is off by default, and browsers without support keep the earlier behaviour, with the same markup rendered on the server. Dialogs and drawers are wrapped in place in a native modal dialog, or a manual popover when not modal, stacking above earlier dialogs with the rest of the page inert while modal and Escape closing only the topmost; popovers, confirmation popups, tooltips, toasts, image preview, gallery full screen, and tours are not in the top layer yet and are hidden behind a modal dialog or drawer they are opened from."
     }
   ]
 }
