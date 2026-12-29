@@ -23329,6 +23329,14 @@
       "type": "design system documentation",
       "accessed": "2026-12-30",
       "notes": "Page opened and verified live 30 December 2026. A December 2026 release adds responsive scroll-button modes to tab strips and tab menus: automatic by default, adaptive for coarse-only input, and never. The same release improves keyboard-focus clearance and interrupted scrolling in every mode, including automatic, while preserving pointer click targets and revealing newly selected items; an earlier October 2026 entry stabilised the horizontal navigation arrows at the scroll edges."
+    },
+    {
+      "title": "Folder picker keyboard focus by row identity, December 2026",
+      "url": "https://github.com/grafana/grafana/pull/141054",
+      "category": "patterns",
+      "type": "source repository change record",
+      "accessed": "2026-12-30",
+      "notes": "Page opened and verified live 30 December 2026. A December 2026 change to a folder picker tracks keyboard focus by row key rather than row position, so rows that load or collapse above the focused row do not move it. Arrow keys are kept off rows still loading in both directions, the list scrolls to the focused row including rows not yet rendered, focus is dropped when its row goes away and does not return when the row reappears, the active-descendant reference is unset while no row has focus, and Enter with no row focused selects nothing."
     }
   ]
 }

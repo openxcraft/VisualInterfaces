@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- Tree view pattern extended in `catalog/patterns.md` —
+  keyboard focus is tracked by the node's own identity rather
+  than its row position, so rows loading or collapsing above
+  it never move the focus, arrow keys skip rows still loading,
+  the list scrolls to a focused row not yet rendered, focus
+  leaves with a row that goes away, and Enter with no row
+  focused selects nothing
+
 - Scrolling tab bar pattern extended in `catalog/patterns.md` —
   edge scroll buttons carry a stated mode per strip (automatic,
   adaptive to coarse-only input, or never), focused and newly
