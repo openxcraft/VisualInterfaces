@@ -23289,6 +23289,14 @@
       "type": "article",
       "accessed": "2026-12-30",
       "notes": "Page opened and verified live 30 December 2026, published 28 December 2026: a group note published 21 December 2026 gathers platform design principles as a stable reference, not a formal standard, not endorsed as one, and not a checklist certifying an ordinary site. It directs platform designers to put user needs first, design for user intent, make content accessible and widely usable by default, and minimise user data. The article adapts this into an interface review: name the task and its evidence, compare control labels with actual changes, test the simplest path before special settings, list required data against convenient collection, trace the ordinary route then repeat by keyboard, narrow viewport, enlarged text, and differing settings, keep observation separate from inference, and name the tradeoff and its owner."
+    },
+    {
+        "title": "Design system release notes, December 2026 accordion and floating elements",
+        "url": "https://design-system.deutschebahn.com/documentation/releases/release-notes/",
+        "category": "patterns",
+        "type": "design system release notes",
+        "accessed": "2026-12-30",
+        "notes": "Page opened and verified live 30 December 2026. The 10 December 2026 release adds an accordion item header part holding the heading text and icons with start and end areas, and a chevron position choice placing the chevron at the start or the end of accordion items; the previous header form is deprecated in favour of a header slot. The 3 December 2026 release moves popovers, tooltips, custom selects, and a navigation item group to stylesheet anchor positioning in the top layer, so ancestor overflow no longer clips them, with script positioning kept as a fallback and closed popovers and tooltips removed from display entirely."
     }
   ]
 }

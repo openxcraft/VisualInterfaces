@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- Accordion disclosure pattern extended in `catalog/patterns.md` —
+  the chevron position is chosen once for the whole set, at the
+  start for scanning long heading lists or at the end where short
+  headings come first, stated in start and end terms so
+  right-to-left layouts mirror cleanly, with distinct header start
+  and end areas for status words and counts kept apart from the
+  heading text and state marks read on the chevron side
+
 - Standards outlook extended in `trends/2026/standards-outlook.md` —
   December 2026 platform design principles note tracked as a stable
   reference rather than a formal standard or site checklist: user
