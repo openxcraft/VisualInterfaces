@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Motion curve picker primitive added in `catalog/primitives.md` —
+  a list of named movement curves with a live preview of
+  the surface being tuned, a recommended starting curve
+  for each surface kind with a one-line reason, duration
+  and bounce controls, hand-shaped curve or spring handles
+  kept in sync with exact number fields and adjustable by
+  keyboard, the closing movement previewed and copied
+  with the opening, a custom curve carried in the page
+  address so a shared link reproduces it, still-frame
+  preview under reduced motion, and a plain preset list
+  where curve drawing is unavailable, distinct from the
+  reduced-motion preference pattern and kinetic type.
+  One source record added.
+
 - Hold-to-confirm button primitive added in `catalog/primitives.md` —
   a button that confirms a consequential action only while
   held for a stated duration, with progress filling inside
