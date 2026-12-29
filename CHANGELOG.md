@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Checkbox primitive extended
+  in `catalog/primitives.md` — a
+  standalone checkbox carrying a
+  whole statement on its own gets
+  its own treatment: the label
+  reads as one sentence with the
+  box, required or optional is
+  stated in words, hint and error
+  text belong to that one control,
+  and a consent or charge box is
+  never pre-ticked.
+  1 new source record.
+
 - Password field primitive extended
   in `catalog/primitives.md` — while
   the entered password is being

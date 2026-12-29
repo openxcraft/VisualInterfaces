@@ -23057,6 +23057,14 @@
       "type": "release-notes",
       "accessed": "2026-12-29",
       "notes": "Page opened and verified live 29 December 2026: the 26 December 2026 fixes state that on the password page the field locks while the password is checked and keeps the focus, where it previously stayed open so the caret and the keys still acted as if typing were possible."
+    },
+    {
+      "title": "Design system release notes, December 2026 standalone checkbox examples",
+      "url": "https://designsystem.ontario.ca/docs/documentation/release-notes.html",
+      "category": "primitives",
+      "type": "release-notes",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026: the 15 December 2026 release adds standalone checkbox examples to the checkboxes component covering default, required, optional, hint text, and error forms, alongside updated checkboxes guidance."
     }
   ]
 }
