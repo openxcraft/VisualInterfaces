@@ -7,6 +7,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Scroll curtain overlay primitive added in
+  `catalog/primitives.md` — a decorative
+  curtain of light or flat colour bands
+  that rises or falls in step with
+  scrolling and reverses exactly when
+  scrolling back: it never carries
+  information or marks progress, never
+  covers text, focus, or sticky controls,
+  never intercepts presses or locks
+  scrolling, and becomes a still edge
+  band or nothing under reduced motion
+  and on narrow screens, unlike the
+  scene wipe that covers the screen
+  between scenes. Source record extended.
+
 - Combobox primitive added in
   `catalog/primitives.md` — a text
   field whose typing narrows a popup
