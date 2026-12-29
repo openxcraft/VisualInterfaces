@@ -7,6 +7,25 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- Language and locale
+  selection pattern extended
+  in `catalog/patterns.md` —
+  a saved language choice
+  follows the person across
+  account, team, invitation,
+  and post-purchase pages,
+  parts staying in the source
+  language by design are
+  stated plainly and kept
+  identical for quoting and
+  searching, search accepts
+  words in every offered
+  language, and long words
+  are checked in menus and
+  buttons at the narrowest
+  width. Source record notes
+  extended.
+
 - Number field primitive
   extended in
   `catalog/primitives.md` —
