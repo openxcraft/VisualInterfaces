@@ -22833,6 +22833,14 @@
    "type": "component page",
    "accessed": "2026-12-29",
    "notes": "Page opened and verified live 29 December 2026: a contents list drawn as a ruler, a long tick with a section label per section and four short ticks evenly spaced between consecutive sections, the current tick lengthened and lit with its label shown while other labels stay hidden until the scale is hovered, labels always shown where hover is unavailable, a labelled navigation region of real anchor links with the current location marked, visible focus on each tick, and shortened movement under reduced motion."
+  },
+  {
+   "title": "Component library changelog with a double-activation guard",
+   "url": "https://uistacks.dev/changelog",
+   "category": "primitives",
+   "type": "changelog",
+   "accessed": "2026-12-29",
+   "notes": "Page opened and verified live 29 December 2026, newest entry dated 29 December 2026: a double click or a held Enter key no longer sends a payment, an answer, or an upload twice when the server is slow; the same release notes reduced-motion following in project settings, dark colours for installed parts, and focus never hidden under the site header when moving by keyboard."
   }
  ]
 }

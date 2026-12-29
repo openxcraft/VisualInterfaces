@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Button primitive extended in `catalog/primitives.md` —
+  a button that starts a slow, non-repeatable action such
+  as sending a payment, an answer, or an upload counts a
+  double click, a held Enter key, or a second tap once,
+  entering its pending state on the first press with the
+  action under way stated, the guard held on the action
+  itself rather than only the visible control, and
+  released only with the result stated. 1 new source
+  record.
+
 - Ruler index primitive added in `catalog/primitives.md` —
   a contents list drawn as a graduated scale, a long tick
   and section name per section with short ticks between,
