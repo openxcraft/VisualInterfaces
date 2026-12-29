@@ -7,6 +7,13 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- Paged contents strip primitive added in `catalog/primitives.md` —
+  a subject split into parts shown one at a time keeps a contents
+  strip naming every part with current and read marks in words, a
+  part counter, previous and next controls, a hold control with a
+  stated countdown where parts turn by themselves, and a
+  first-unread control that disables once every part has been read
+
 - Foot value editor pattern added in `catalog/patterns.md` —
   one value at a time changes in a panel at the foot of a reading
   page, previous and next controls step between values without

@@ -23313,6 +23313,14 @@
       "type": "design system documentation",
       "accessed": "2026-12-30",
       "notes": "Page opened and verified live 30 December 2026, last updated 26 December 2026. A page opens to read; while it is being changed, tapping a value opens a panel at the page foot that names the value, moves to the previous or next value without closing, and ends with a check, with nothing dimmed and the value staying in view above the panel ringed. The panel holds what suits the value, such as a field over the keyboard, a list of choices with a tick on the chosen one, a month, or photo, scan, and file actions. The same page describes a floating bottom search field with filter and close controls beside it, a selection bar taking the bottom bar's place, and content fading under a floating header."
+    },
+    {
+      "title": "Paged contents pattern with current and read marks, December 2026",
+      "url": "https://sailop.com/patterns/navigation/navigation-on-this-page-contents-with-current",
+      "category": "primitives",
+      "type": "pattern documentation",
+      "accessed": "2026-12-30",
+      "notes": "Page opened and verified live 30 December 2026. A subject in four parts shown one at a time keeps a contents row naming each part with a counter, the part on show marked as current, parts already seen marked as read in words, and parts not yet seen left plain. Entries, number keys, and previous and next controls change the part; without a hold the parts turn on a stated interval with a countdown, any hand-made change restarts the interval, and the hold control stops the turning and states which part stays. A further control goes to the first part not yet read and disables once all are read; hand-made changes are announced politely while automatic turns are not, and reduced motion starts held."
     }
   ]
 }
