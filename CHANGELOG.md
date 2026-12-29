@@ -7,6 +7,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Split card primitive added in `catalog/primitives.md` —
+  one card divided into two panels by a vertical rule for
+  comparing two things of the same kind, each panel with
+  its own heading and the same parts in the same order,
+  both footers kept level at the foot of the card, the
+  taller panel setting the height with honest empty space
+  or an empty statement in the shorter one, reading order
+  taking one panel in full before the other, stacking in
+  reading order below the width where two readable columns
+  fit with each footer under its own panel, and any
+  recommended side marked in words, distinct from the
+  card, comparison table, and dashboard grid rows.
+  Existing source record updated.
+
 - Queued follow-up messages pattern added in `catalog/patterns.md` —
   the message input stays open while the current reply or
   task runs, waiting messages sit above it in sending
