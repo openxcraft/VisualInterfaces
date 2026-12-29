@@ -58,6 +58,20 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Echo text primitive added in
+  `catalog/primitives.md` — short
+  display words repeat as widening
+  bands of colour that fill the
+  surrounding screen, with the
+  words stated once as real text,
+  bands kept clear of controls and
+  nearby text, slow even spread
+  with no flashing, and still
+  bands or plain text under
+  reduced motion and on narrow
+  screens. Source record notes
+  extended.
+
 - Folded-plane send button
   primitive added in
   `catalog/primitives.md` — the
