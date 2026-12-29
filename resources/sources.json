@@ -22881,6 +22881,14 @@
    "type": "component documentation",
    "accessed": "2026-12-29",
    "notes": "Page opened and verified live 29 December 2026, added 27 December 2026: sidebar rows with one status place at the right end holding a count, a running ring, a live mark, a finished tick, a muted bell, or a failure with retry, swapped for quick actions on hover; states cover default, row hover, menu open, current row, unread, over 99, rename, long name, and folded, with a folded form showing only icons with the sign on the corner and a set time before a finished tick fades."
+  },
+  {
+   "title": "Component library changelog with a scene wipe transition",
+   "url": "https://www.supermotionui.com/changelog",
+   "category": "primitives",
+   "type": "changelog",
+   "accessed": "2026-12-29",
+   "notes": "Page opened and verified live 29 December 2026, entry dated 28 December 2026: a scene wipe where whole scenes take over with paint, embers, lightning, fur, balls, or rings, played by scroll or on cue, listed beside new text effects in the same entry."
   }
  ]
 }

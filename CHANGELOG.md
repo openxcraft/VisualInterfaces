@@ -7,6 +7,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Scene wipe primitive added in
+  `catalog/primitives.md` — a brief full-width
+  wash of colour, particles, or rings covering
+  the screen between scenes, scroll-triggered
+  or started by an explicit cue, decoration
+  only with the new scene present in ordinary
+  text, never locking scroll or replaying on
+  every boundary crossing, interrupted by
+  navigating away, and reduced to an instant
+  cut or plain cross-fade under reduced
+  motion. 1 new source record.
+
 - Sidebar activity row primitive added in
   `catalog/primitives.md` — side navigation rows
   with one status place at the end (unread count,
