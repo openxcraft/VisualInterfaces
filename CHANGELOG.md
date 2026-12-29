@@ -7,6 +7,19 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- Number field primitive
+  extended in
+  `catalog/primitives.md` —
+  preset value controls offer a
+  few common amounts beside the
+  field, each label stating
+  whether pressing sets or adds
+  the value, with the same
+  bounds and validation as typed
+  entry and typing kept as the
+  primary route. Source record
+  notes extended.
+
 - Call screening, Appointment
   check-in, and Worm bin feeding,
   tower, and castings harvest log
