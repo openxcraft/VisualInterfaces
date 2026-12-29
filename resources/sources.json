@@ -22985,6 +22985,14 @@
       "type": "component documentation",
       "accessed": "2026-12-29",
       "notes": "Page opened and verified live 29 December 2026, updated 16 December 2026: a property list for reading and correcting one record in place, one row per property with label and quiet field value, each property saving on its own on confirm with no overall save button, Escape restoring the previous value, failed saves restoring the previous value with the error kept on the row, read-only values as text with their origin, term-and-definition semantics, saved confirmations naming the property, and stacked labels at narrow widths."
+    },
+    {
+      "title": "Badge group component guidance, December 2026",
+      "url": "https://www.milandekruijf.com/en/docs/ui/components/badge-group",
+      "category": "primitives",
+      "type": "component documentation",
+      "accessed": "2026-12-29",
+      "notes": "Page opened and verified live 29 December 2026: a flush strip of badges on one shared surface with hairline dividers between segments, an overflow segment such as +3 for the remainder of a set, a wrapping form so dense sets of tags or filters break onto multiple lines, a chosen segment shown with contrast among plain segments, and links or buttons wrapping a badge rendered as separate blocks."
     }
   ]
 }

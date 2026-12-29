@@ -7,6 +7,17 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Badge primitive extended in
+  `catalog/primitives.md` — grouped
+  badges in one flush strip on a shared
+  surface with hairline dividers, an
+  overflow segment for the remainder of
+  a set, wrapping for dense tag sets,
+  and the line between a plain label
+  segment and a chosen segment that
+  acts as a control. 1 new source
+  record.
+
 - Property list primitive added in
   `catalog/primitives.md` — one row per
   fact of a record, editable values in
