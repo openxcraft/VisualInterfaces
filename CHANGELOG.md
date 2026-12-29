@@ -192,6 +192,18 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Menu arrow primitive in
+  `catalog/primitives.md` —
+  a small pointer on an
+  anchored panel edge,
+  centred on its trigger,
+  sliding when the panel
+  shifts to fit, moving
+  with a side flip, hidden
+  from assistive technology,
+  and removed where the
+  panel becomes a sheet
+
 - Echo text primitive added in
   `catalog/primitives.md` — short
   display words repeat as widening
