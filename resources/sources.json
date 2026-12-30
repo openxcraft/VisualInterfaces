@@ -23361,6 +23361,14 @@
       "type": "design system changelog",
       "accessed": "2026-12-30",
       "notes": "Page opened and verified live 30 December 2026. A 16 December 2026 entry records that a disabled multiple-select option no longer lights under the pointer and its box is drawn disabled, as a checkbox draws it, and that the highlight now also shows on an option that is already selected, so the keyboard position stays visible there. A same-day entry keeps keyboard focus on a choice tile distinct from the chosen state, with the check badge staying through both."
+    },
+    {
+      "title": "Web client accessibility release notes, December 2026 register tabs",
+      "url": "https://platform.help.adito.de/changelog/2026-1-7/",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-30",
+      "notes": "Page opened and verified live 30 December 2026, published 11 December 2026. Register tabs now render a jump link at the end of the active tab panel that moves keyboard focus directly to the next tab, labelled with the next tab's title. The same release adds a live character counter below text areas with a configured maximum, turning red past the limit and announcing the return into the limit, and validation messages stating the actual numeric limit."
     }
   ]
 }

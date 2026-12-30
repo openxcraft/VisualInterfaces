@@ -7,6 +7,13 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- Scrolling tab bar pattern extended in `catalog/patterns.md` —
+  a long active panel ends with a jump link labelled with
+  the next tab's title, moving keyboard focus straight to
+  that tab without opening it unasked or discarding entered
+  values, and left out of the final panel and of short
+  panels where the strip stays in easy reach
+
 - Listbox primitive extended in `catalog/primitives.md` —
   the active highlight stays visible on an option that is
   already selected, layered with the selected mark so the
