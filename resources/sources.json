@@ -23409,6 +23409,14 @@
       "type": "product page",
       "accessed": "2026-12-30",
       "notes": "Page opened and verified live 30 December 2026: each part counts distance and riding time since installation, rides arrive from a connected ride record or by hand and land in a review list, reminders run by distance, riding time, or date with good, soon, and due states, components keep their history through swaps between bicycles or time on the shelf, retired parts keep their records, and the maintenance log totals cost per bicycle and per part; one bicycle is free, the paid tier covers the whole garage, and it works offline."
+    },
+    {
+      "title": "Baseline web features December 2026: dialog outside-click closing",
+      "url": "https://heygirish.com/blog/baseline-december-2026-web-features",
+      "category": "patterns",
+      "type": "article",
+      "accessed": "2026-12-30",
+      "notes": "Article published 22 December 2026, opened and verified live 30 December 2026: a dialog can now close on an outside click through one declarative attribute, with the close button kept for older browsers and for people who expect it; without the attribute a modal dialog closes on Escape but not on an outside click, and for something that should not be lost by accident, such as a half-filled form, that plainer behaviour is left in place. A hand-written backdrop handler that only checks where the click landed also closes the dialog when text is selected by dragging inside and the pointer is released outside, so a fallback handler must also check that the press started outside."
     }
   ]
 }

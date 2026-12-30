@@ -7,6 +7,16 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- Modal dialog pattern extended in `catalog/patterns.md` —
+  the outside-press policy is decided on purpose: a backdrop
+  press may close a light, reversible dialog but never one
+  holding a half-filled form, unsaved work, or a costly
+  decision, the visible close control and Escape stay either
+  way, and a hand-built backdrop handler closes only when the
+  press both started and ended outside, so dragging to select
+  text and releasing outside never closes the dialog. Source
+  record added.
+
 - Hold-to-confirm button primitive extended in `catalog/primitives.md` —
   where the input route cannot hold, two presses stand in for
   the hold: the first arms the button and announces that
