@@ -369,6 +369,21 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Added
 
+- Music practice, short booking, and strength training
+  patterns added in `catalog/patterns.md` — a one-tap
+  practice timer with a labelled session log, seven-day
+  bars, and a streak that never reads broken in the
+  morning; a short booking flow with progress on every
+  step, a live summary and running total, peak times
+  marked in words and shape, and account and coupon asked
+  only at review; and a strength log opening with last
+  time's weight and repetitions, one-tap set logging, a
+  plate calculator, an estimated one-repetition maximum
+  with records flagged, and an explicit beat-one-number
+  progression. Roadmap actions 945-947 completed, actions
+  950-952 added, coverage matrix updated. 3 new source
+  records.
+
 - Map pin cluster primitive added in `catalog/primitives.md` — one
   marker carrying the true count of nearby places, opening by zoom,
   fan-out, or a list beside the map, with every place also reachable

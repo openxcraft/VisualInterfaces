@@ -23385,6 +23385,30 @@
       "type": "release notes",
       "accessed": "2026-12-30",
       "notes": "Page opened and verified live 30 December 2026, release dated 14 December 2026. Below the mobile breakpoint the open sidebar is a named dialog with focus moved in, Tab contained, Escape closing, and focus returned to the toggler; active links carry the current-page mark. A sidebar navigation group exposes its expanded state on the toggle, focus moves to the toggle when navigation closes the group, and the group item list is no longer a navigation landmark. The same release covers carousel keyboard and autoplay-pause work, an extra-large modal size, and tooltip and popover delay settings."
+    },
+    {
+      "title": "Reformer Pilates journal listing with spring settings and weekly goals",
+      "url": "https://apps.apple.com/in/app/reformlog-pilates-journal/id6790127617?platform=ipad",
+      "category": "patterns",
+      "type": "app listing",
+      "accessed": "2026-12-30",
+      "notes": "Listing opened and verified live 30 December 2026, version 1.1 dated 22 December: a private reformer Pilates journal capturing duration, place, instructor, spring settings, movements, effort, and notes, with weekly goals, calendar, trends, optional private progress photos, document, spreadsheet, and open data export, and entries kept on the device with no account; free includes ten sessions, the paid tier adds unlimited history, photos, trends, and exports, and the listing states it is a journal, not a programme or medical advice."
+    },
+    {
+      "title": "Lawn care planner listing with soil temperature and season plan",
+      "url": "https://apps.apple.com/us/app/mowjo-lawn-care-planner/id6759396730",
+      "category": "patterns",
+      "type": "app listing",
+      "accessed": "2026-12-30",
+      "notes": "Listing opened and verified live 30 December 2026, version 1.1.0: grass type and place drive a schedule following local weather and soil temperature, a starter plan, repeating tasks with list and calendar views, a watering balance against recent and expected rain, a season plan with soil temperature trend, a fertiliser calculator from lawn size and bag numbers, per-area grass type and mowing height, a dated photo journal, and a paid tier adding multiple areas, a full-season fertiliser plan, and a product log; advice is labelled general guidance with product labels to follow."
+    },
+    {
+      "title": "Bicycle maintenance page with part wear and service reminders",
+      "url": "https://mybikesapp.com/",
+      "category": "patterns",
+      "type": "product page",
+      "accessed": "2026-12-30",
+      "notes": "Page opened and verified live 30 December 2026: each part counts distance and riding time since installation, rides arrive from a connected ride record or by hand and land in a review list, reminders run by distance, riding time, or date with good, soon, and due states, components keep their history through swaps between bicycles or time on the shelf, retired parts keep their records, and the maintenance log totals cost per bicycle and per part; one bicycle is free, the paid tier covers the whole garage, and it works offline."
     }
   ]
 }
