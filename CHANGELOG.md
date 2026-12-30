@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- Quorum approval rail primitive added in `catalog/primitives.md` —
+  one rail carries a stop per approval slot with the required
+  number stated in words, waiting, approved, and blocking kept
+  as three distinct states, a blocker naming its reason and
+  resolution route while stopping only the next step, and the
+  count reopening plainly when an approval is withdrawn or
+  the item under review changes. Source record added.
+
 - Scrolling tab bar pattern extended in `catalog/patterns.md` —
   a long active panel ends with a jump link labelled with
   the next tab's title, moving keyboard focus straight to

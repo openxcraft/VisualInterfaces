@@ -23369,6 +23369,14 @@
       "type": "release notes",
       "accessed": "2026-12-30",
       "notes": "Page opened and verified live 30 December 2026, published 11 December 2026. Register tabs now render a jump link at the end of the active tab panel that moves keyboard focus directly to the next tab, labelled with the next tab's title. The same release adds a live character counter below text areas with a configured maximum, turning red past the limit and announcing the return into the limit, and validation messages stating the actual numeric limit."
+    },
+    {
+      "title": "Component library changelog, December 2026 multi-reviewer approval rail",
+      "url": "https://mova-ui.com/changelog",
+      "category": "primitives",
+      "type": "design system changelog",
+      "accessed": "2026-12-30",
+      "notes": "Page opened and verified live 30 December 2026. A 21 December 2026 entry describes a multi-reviewer approval rail that pulls taut when the required number of approvals is reached and drops a gate on blockers. The same changelog lists a dithered privacy veil with timed auto-lock and a draggable alert-threshold chart highlighting days past the threshold."
     }
   ]
 }
