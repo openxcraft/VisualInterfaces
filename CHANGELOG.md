@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- List navigation pattern extended in `catalog/patterns.md` —
+  a rows-per-page choice is labelled in words beside a stated
+  range on show, changing it keeps the first item on show in
+  view on its new page, and where the page size is fixed the
+  selector is left out entirely with no hidden setting
+  contradicting the fixed size, while the range statement and
+  page links stay
+
 - Careers section pattern added in `catalog/patterns.md` —
   open roles at one workplace state team, place, and pay in
   a fixed order beside a filterable list with a stated count,

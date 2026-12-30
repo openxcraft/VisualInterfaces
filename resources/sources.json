@@ -23345,6 +23345,14 @@
       "type": "component documentation",
       "accessed": "2026-12-30",
       "notes": "Page opened and verified live 30 December 2026, listed in its changelog under 26 December 2026 beside a status page template and an uptime chart. Open roles state where they are and what they pay, with filters, beside a day at the workplace to slide through from morning to evening; each role carries a short statement, a few duties, and its own apply action, the section states the open-role count, and a write-anyway route covers people who find nothing in the list. The day list can be passed empty to leave it out."
+    },
+    {
+      "title": "Design system release notes, December 2026",
+      "url": "https://github.com/Royal-Navy/design-system/releases",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-30",
+      "notes": "Page opened and verified live 30 December 2026. Release 4.71.0 dated 17 December 2026 adds a switch to hide the rows-per-page select in both a data grid and table pagination, and rejects rows-per-page settings when the select is hidden, so a hidden selector cannot carry a conflicting page size. The same release names toggle and navigation buttons with their visible text."
     }
   ]
 }
