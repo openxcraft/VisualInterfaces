@@ -23353,6 +23353,14 @@
       "type": "release notes",
       "accessed": "2026-12-30",
       "notes": "Page opened and verified live 30 December 2026. Release 4.71.0 dated 17 December 2026 adds a switch to hide the rows-per-page select in both a data grid and table pagination, and rejects rows-per-page settings when the select is hidden, so a hidden selector cannot carry a conflicting page size. The same release names toggle and navigation buttons with their visible text."
+    },
+    {
+      "title": "Component library changelog, December 2026 multiple-select highlight",
+      "url": "https://ui.bydiorama.com/changelog/",
+      "category": "primitives",
+      "type": "design system changelog",
+      "accessed": "2026-12-30",
+      "notes": "Page opened and verified live 30 December 2026. A 16 December 2026 entry records that a disabled multiple-select option no longer lights under the pointer and its box is drawn disabled, as a checkbox draws it, and that the highlight now also shows on an option that is already selected, so the keyboard position stays visible there. A same-day entry keeps keyboard focus on a choice tile distinct from the chosen state, with the check badge staying through both."
     }
   ]
 }

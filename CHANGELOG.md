@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- Listbox primitive extended in `catalog/primitives.md` —
+  the active highlight stays visible on an option that is
+  already selected, layered with the selected mark so the
+  keyboard position never vanishes on a chosen option, and
+  a disabled option never lights up under the pointer, with
+  its box drawn in the same disabled form as a disabled
+  checkbox
+
 - List navigation pattern extended in `catalog/patterns.md` —
   a rows-per-page choice is labelled in words beside a stated
   range on show, changing it keeps the first item on show in
