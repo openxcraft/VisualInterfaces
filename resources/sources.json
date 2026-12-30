@@ -23377,6 +23377,14 @@
       "type": "design system changelog",
       "accessed": "2026-12-30",
       "notes": "Page opened and verified live 30 December 2026. A 21 December 2026 entry describes a multi-reviewer approval rail that pulls taut when the required number of approvals is reached and drops a gate on blockers. The same changelog lists a dithered privacy veil with timed auto-lock and a draggable alert-threshold chart highlighting days past the threshold."
+    },
+    {
+      "title": "Component library release notes, December 2026 sidebar navigation",
+      "url": "https://coreui.io/changelog/coreui/angular/v5.7.47/",
+      "category": "patterns",
+      "type": "release notes",
+      "accessed": "2026-12-30",
+      "notes": "Page opened and verified live 30 December 2026, release dated 14 December 2026. Below the mobile breakpoint the open sidebar is a named dialog with focus moved in, Tab contained, Escape closing, and focus returned to the toggler; active links carry the current-page mark. A sidebar navigation group exposes its expanded state on the toggle, focus moves to the toggle when navigation closes the group, and the group item list is no longer a navigation landmark. The same release covers carousel keyboard and autoplay-pause work, an extra-large modal size, and tooltip and popover delay settings."
     }
   ]
 }

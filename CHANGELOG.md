@@ -7,6 +7,15 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- Primary navigation pattern extended in `catalog/patterns.md` —
+  a sidebar is the one navigation landmark, with groups
+  exposing expanded state on their toggle and their item
+  lists kept as plain lists, focus moving to the group
+  toggle when choosing a destination closes the group, and
+  the overlaying sidebar below its breakpoint behaving as
+  a named dialog that contains Tab, closes on Escape, and
+  returns focus to its toggle. Source record added.
+
 - Quorum approval rail primitive added in `catalog/primitives.md` —
   one rail carries a stop per approval slot with the required
   number stated in words, waiting, approved, and blocking kept
