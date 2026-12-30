@@ -7,6 +7,14 @@ version, with Added, Changed, and Fixed sections where they apply.
 
 ### Changed
 
+- Hold-to-confirm button primitive extended in `catalog/primitives.md` —
+  where the input route cannot hold, two presses stand in for
+  the hold: the first arms the button and announces that
+  pressing again confirms, the second within a stated window
+  confirms, and Escape, focus leaving, or the window running
+  out disarms it with nothing done; the fill grows from the
+  right in right-to-left layouts. Source record extended.
+
 - Primary navigation pattern extended in `catalog/patterns.md` —
   a sidebar is the one navigation landmark, with groups
   exposing expanded state on their toggle and their item
